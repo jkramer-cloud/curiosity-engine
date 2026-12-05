@@ -4471,5 +4471,2744 @@
       "c03b01-can-lightning-help-feed-a-forest",
       "c03b02-why-the-moon-shows-up-before-bedtime"
     ]
+  },
+  {
+    "id": "exp01-gecko-feet",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Lizard That Can Walk Across a Ceiling",
+    "hook": "A gecko can climb smooth glass without glue, suction cups or sticky slime.",
+    "paragraphs": [
+      "Imagine being able to run up a window, stop upside down, and walk back to the floor without leaving a trail of glue. Many climbing geckos do exactly that. Their broad toe pads are covered with hairlike structures called setae. Each one branches into even smaller tips, which can get extremely close to a surface. At that tiny distance, weak attractions between molecules, called van der Waals forces, help the foot grip. One attraction is very small, but an enormous number of contacts work together. A climbing gecko is not using tiny suction cups, and it does not need to squeeze a rough edge with its claws every time it takes a step.",
+      "The clever part is that the animal must also release its feet. A foot that stuck permanently would make a terrible climbing tool. Changing the angle of the tiny hairs changes how they contact a surface, allowing the gecko to detach its toes. Engineers study these feet for ideas about reusable adhesives and climbing robots. A robot that can grip a wall and release it again might be useful for inspecting places that are difficult to reach. This is an example of learning from a design already found in nature, rather than copying the entire animal. The next time you see a photograph of a gecko on glass, look closely at the enormous toe pads: the real magic happens on a scale too small for your eyes to see."
+    ],
+    "word_count": 242,
+    "vocabulary": [
+      "van der Waals forces"
+    ],
+    "ticker_text": "A gecko can climb smooth glass without glue, suction cups or sticky slime.",
+    "source_leads": [
+      {
+        "name": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/geckos-change-angles-their-toe-hairs-cling-walls-let-go-180952427/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Conceptual artwork; confirm toe anatomy before publication.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "An illustrated gecko clinging to a vertical glass surface with its broad toes visible.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-gecko-feet.webp",
+      "thumbnail": "assets/thumbnails/exp01-gecko-feet.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-frog-that-can-survive-a-frozen-winter",
+      "founders-r05-octopus",
+      "exp01-tardigrade"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Animals & Natural Life",
+      "van der Waals forces",
+      "gecko feet"
+    ],
+    "ad_teaser": "A gecko can climb smooth glass without glue, suction cups or sticky slime.",
+    "source_evidence": [
+      {
+        "name": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/geckos-change-angles-their-toe-hairs-cling-walls-let-go-180952427/",
+        "supports": "Toe microstructures, intermolecular adhesion, directional detachment and engineering inspiration."
+      }
+    ]
+  },
+  {
+    "id": "exp01-tardigrade",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Tiny Water Bear That Can Put Life on Pause",
+    "hook": "What happens when the water surrounding a microscopic animal disappears?",
+    "paragraphs": [
+      "A tardigrade, sometimes called a water bear, looks like a miniature creature from a science-fiction game. It has eight short legs and lives in watery environments, including the thin films of water around moss. Many tardigrades have an unusual response when those surroundings dry out. Instead of continuing to crawl and feed, they pull in their legs and shrink into a compact shape known as a tun. Their body loses much of its water, and ordinary life processes slow dramatically. This remarkable state belongs to a broader survival strategy called cryptobiosis. When suitable conditions return, some of these tiny animals can absorb water and become active again.",
+      "That does not make a tardigrade immortal. Different species have different tolerances, and surviving a particular condition depends on its severity, duration and the animal's state. A dried tun and an active, feeding tardigrade are not equally resistant to every danger. Scientists have investigated special proteins that can help protect cell components during dehydration. Studying such protection may inspire new ways to preserve fragile biological materials, although an idea inspired by a water bear is not automatically a working technology. Imagine trying to protect a delicate machine by putting it into a safe storage mode until it can operate again. A tardigrade's ability to stop and restart much of its activity is a biological solution to a similar problem."
+    ],
+    "word_count": 226,
+    "vocabulary": [
+      "cryptobiosis"
+    ],
+    "ticker_text": "What happens when the water surrounding a microscopic animal disappears?",
+    "source_leads": [
+      {
+        "name": "Marine Biological Laboratory",
+        "url": "https://www.mbl.edu/news/living-life-extremes-how-water-bear-survives-without-water",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "UC Davis Bohart Museum",
+        "url": "https://bohart.ucdavis.edu/tardigradewater-bear",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Not a microscope photograph; verify the eight-legged anatomy and avoid claims of invulnerability.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "Magnified artist’s impression of a water bear crawling among moss.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-tardigrade.webp",
+      "thumbnail": "assets/thumbnails/exp01-tardigrade.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-frog-that-can-survive-a-frozen-winter",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "exp01-gecko-feet"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Animals & Natural Life",
+      "cryptobiosis",
+      "tardigrade"
+    ],
+    "ad_teaser": "What happens when the water surrounding a microscopic animal disappears?",
+    "source_evidence": [
+      {
+        "name": "Marine Biological Laboratory",
+        "url": "https://www.mbl.edu/news/living-life-extremes-how-water-bear-survives-without-water",
+        "supports": "Tun formation, species differences and protective proteins."
+      },
+      {
+        "name": "UC Davis Bohart Museum",
+        "url": "https://bohart.ucdavis.edu/tardigradewater-bear",
+        "supports": "Cryptobiosis, drying and return to activity after rehydration."
+      }
+    ]
+  },
+  {
+    "id": "exp01-glacier-blue",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why Glaciers Can Look Like Frozen Blue Glass",
+    "hook": "Ice can appear brilliant blue without containing blue dye.",
+    "paragraphs": [
+      "Put an ordinary ice cube next to a photograph of a glacier and the colors might seem completely different. The cube often looks clear or cloudy white, while a deep crack in a glacier can glow a rich blue. Both are made mostly of the same substance: frozen water. The difference has much to do with what happens to light as it travels through the ice. White sunlight contains a range of colors, each associated with a different wavelength. Ice absorbs more of the red part of visible light than the blue part. When light has traveled through a sufficiently long stretch of ice, more of the red has been removed, leaving the light that reaches your eyes looking blue.",
+      "The thickness of the ice matters because a short trip through ice gives light less opportunity to be absorbed. A small ice cube can therefore seem almost colorless even though it has similar light-absorbing properties. Snow, with many surfaces between ice grains and air, scatters light strongly and commonly appears white. A glacier can display many different colors because its structure, surface snow, lighting and the path light takes are not the same everywhere. This is one reason scientists and photographers pay attention to how light interacts with materials. A blue patch is not necessarily made from a blue chemical pigment. The appearance of a familiar material can change dramatically depending on the journey light makes before it reaches an observer."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "wavelength"
+    ],
+    "ticker_text": "Ice can appear brilliant blue without containing blue dye.",
+    "source_leads": [
+      {
+        "name": "US Geological Survey",
+        "url": "https://www.usgs.gov/faqs/why-glacier-ice-blue",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "USGS Water Science School",
+        "url": "https://www.usgs.gov/water-science-school/science/glaciers-things-know",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Illustrative landscape, not a specific glacier; never imply entering a crevasse is safe.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "A blue crevasse cutting through a large glacier surrounded by snowy mountains.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-glacier-blue.webp",
+      "thumbnail": "assets/thumbnails/exp01-glacier-blue.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "founders-r05-ice-floats",
+      "c03b01-the-ancient-air-hidden-inside-ice",
+      "c03b01-why-the-second-rainbow-flips-its-colors"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Earth, Space & Weather",
+      "wavelength",
+      "glacier blue"
+    ],
+    "ad_teaser": "Ice can appear brilliant blue without containing blue dye.",
+    "source_evidence": [
+      {
+        "name": "US Geological Survey",
+        "url": "https://www.usgs.gov/faqs/why-glacier-ice-blue",
+        "supports": "Preferential absorption of red light and greater blue appearance with longer paths through ice."
+      },
+      {
+        "name": "USGS Water Science School",
+        "url": "https://www.usgs.gov/water-science-school/science/glaciers-things-know",
+        "supports": "Physical properties of glacier ice and common ice."
+      }
+    ]
+  },
+  {
+    "id": "exp01-basalt-columns",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Naches, Yakima & Washington",
+    "category": "Naches, Yakima & Washington",
+    "title": "How Lava Builds Cliffs Out of Stone Columns",
+    "hook": "Those giant stone pillars can form without a single builder or chisel.",
+    "paragraphs": [
+      "Drive through parts of central Washington and you may notice rock cliffs that look as though someone stacked enormous stone posts next to one another. Some of these formations belong to the Columbia River Basalt Group, the remains of ancient lava flows. The posts are not separate pieces that people placed in rows. They formed through a process called columnar jointing. When a mass of hot rock cools, it contracts. That shrinking creates stress, and eventually the rock breaks along a network of cracks. The cracks can extend inward from cooling surfaces and divide the solidifying flow into long columns.",
+      "Many columns have a roughly six-sided cross section. A network of cracks meeting at angles close to 120 degrees helps relieve the stress of contraction. That is why a cliff may resemble a giant honeycomb when the ends of its columns are exposed. But nature does not work from an exact geometric blueprint: other shapes and irregular arrangements occur, especially where the cooling conditions differ. Geologists can study the direction and pattern of these joints to learn about how a lava flow cooled. The columns are therefore more than spectacular scenery. They preserve a record of a physical process that took place long before the roads, orchards and communities in the region existed. Next time a roadside cliff looks like a wall made from giant pencils, you may be looking at an example of cooling rock organizing its own fractures."
+    ],
+    "word_count": 240,
+    "vocabulary": [
+      "columnar jointing"
+    ],
+    "ticker_text": "Those giant stone pillars can form without a single builder or chisel.",
+    "source_leads": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/subjects/volcanoes/columnar-jointing.htm",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Conceptual regional landscape; not a photograph of a named site.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "An imagined Columbia Plateau canyon with exposed vertical basalt columns.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-basalt-columns.webp",
+      "thumbnail": "assets/thumbnails/exp01-basalt-columns.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-day-a-washington-mountain-lost-its-summit",
+      "c03b01-the-shrub-steppe-is-not-empty-land",
+      "exp01-tree-rings"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Naches, Yakima & Washington",
+      "columnar jointing",
+      "basalt columns"
+    ],
+    "ad_teaser": "Those giant stone pillars can form without a single builder or chisel.",
+    "source_evidence": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/subjects/volcanoes/columnar-jointing.htm",
+        "supports": "Contraction fractures, hexagonal patterns, cooling direction and Columbia River Basalts."
+      }
+    ]
+  },
+  {
+    "id": "exp01-roman-concrete",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Ancient Concrete That Can Repair Tiny Cracks",
+    "hook": "Some Roman building materials contain a chemical repair system hidden in plain sight.",
+    "paragraphs": [
+      "A ruined Roman building can look as though it is simply waiting for the next century to pass. Some ancient Roman concrete has remained durable for an astonishing length of time, and scientists want to understand why. One research team examined small white pieces of lime-rich material, known as lime clasts, in samples of Roman mortar. Rather than dismissing these pieces as imperfect mixing, the researchers investigated whether they could be useful. Their evidence pointed to a manufacturing technique involving quicklime and hot mixing. This process could leave reactive calcium-rich pieces distributed throughout the hardened material.",
+      "When a tiny crack reaches such a piece and water enters, calcium can dissolve and later form solid minerals in the opening. That may help seal some small cracks. Researchers tested newly made concrete mixtures inspired by ancient examples and observed cracks sealing in their experiments. This is not a claim that every Roman building used an identical recipe, that ancient concrete never fails, or that a damaged bridge can be trusted to fix itself. It is evidence for a particular material mechanism that engineers may be able to use in new designs. A building material that needs fewer repairs might last longer and reduce the need for replacement. Studying an ancient construction site is therefore not just a history lesson; it can be part of inventing better materials for the future."
+    ],
+    "word_count": 228,
+    "vocabulary": [
+      "lime clast"
+    ],
+    "ticker_text": "Some Roman building materials contain a chemical repair system hidden in plain sight.",
+    "source_leads": [
+      {
+        "name": "MIT News",
+        "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "MIT research repository",
+        "url": "https://dspace.mit.edu/entities/publication/d114c164-bdc9-4faf-8cd2-bb5075acfc0e",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Inset is illustrative, not a micrograph; no claim that this specific structure used the studied mortar.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "An imagined Roman aqueduct with a conceptual inset showing mineral material in a small crack.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-roman-concrete.webp",
+      "thumbnail": "assets/thumbnails/exp01-roman-concrete.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-why-steel-hides-inside-concrete-bridges",
+      "c03b01-why-long-bridges-are-built-to-move",
+      "exp01-basalt-columns"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "History & Remarkable People",
+      "lime clast",
+      "roman concrete"
+    ],
+    "ad_teaser": "Some Roman building materials contain a chemical repair system hidden in plain sight.",
+    "source_evidence": [
+      {
+        "name": "MIT News",
+        "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106",
+        "supports": "Hot mixing, reactive lime clasts, calcium carbonate precipitation and laboratory crack sealing."
+      },
+      {
+        "name": "MIT research repository",
+        "url": "https://dspace.mit.edu/entities/publication/d114c164-bdc9-4faf-8cd2-bb5075acfc0e",
+        "supports": "2023 peer-reviewed study of Roman mortar and tested modern mixtures."
+      }
+    ]
+  },
+  {
+    "id": "exp01-maglev",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Vehicles & Transportation",
+    "category": "Vehicles & Transportation",
+    "title": "The Train That Floats Above Its Track",
+    "hook": "What if a train did not need its wheels to touch the rails at high speed?",
+    "paragraphs": [
+      "A conventional train rolls along steel rails. A magnetic levitation train, usually shortened to maglev, can travel without its main running surfaces touching the guideway during normal levitated operation. Magnetic forces do the supporting work. In one design described by the US Department of Energy, powerful magnets interact with electrical coils in the guideway to lift and center the train. Another set of coils produces changing magnetic fields that move it along the route. Think of the guideway as part of an electric motor stretched out into a long line instead of arranged around a spinning shaft. Different maglev designs use different methods of creating lift and keeping the vehicle stable.",
+      "Avoiding ordinary wheel-to-rail contact removes an important source of rolling resistance and mechanical wear, but it does not remove air resistance or the need for energy. At high speed, moving air out of the way is still a major challenge. Maglev systems also need specially designed infrastructure, power equipment and controls, so building a route involves much more than purchasing a futuristic train. A transportation engineer must weigh travel time, cost, energy, terrain and passenger needs before deciding which technology makes sense. The important discovery is that wheels are not the only way to support and move a vehicle. Electricity and magnetism can perform tasks that people usually associate with physical contact between solid objects."
+    ],
+    "word_count": 226,
+    "vocabulary": [
+      "magnetic levitation"
+    ],
+    "ticker_text": "What if a train did not need its wheels to touch the rails at high speed?",
+    "source_leads": [
+      {
+        "name": "US Department of Energy",
+        "url": "https://www.energy.gov/articles/how-maglev-works",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Blue light is a stylized visual effect, not actual visible magnetic fields; no specific model claimed.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "Futuristic magnetic levitation train gliding over an elevated guideway.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-maglev.webp",
+      "thumbnail": "assets/thumbnails/exp01-maglev.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-why-a-freight-train-cannot-stop-like-a-bicycle",
+      "c03b02-how-a-car-can-recharge-while-slowing-down",
+      "exp01-touchscreen"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Vehicles & Transportation",
+      "magnetic levitation",
+      "maglev"
+    ],
+    "ad_teaser": "What if a train did not need its wheels to touch the rails at high speed?",
+    "source_evidence": [
+      {
+        "name": "US Department of Energy",
+        "url": "https://www.energy.gov/articles/how-maglev-works",
+        "supports": "Magnetic lifting, guidance, linear propulsion and reduced wheel contact."
+      }
+    ]
+  },
+  {
+    "id": "exp01-touchscreen",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "How Your Screen Knows Where Your Finger Is",
+    "hook": "A phone can detect a gentle touch without a button moving underneath it.",
+    "paragraphs": [
+      "Tap a game icon on a phone and something surprisingly complicated happens almost instantly. Many modern phones use a capacitive touchscreen. Beneath the protective surface is a patterned network of electrically conducting material. The electronics can measure how the electrodes store or couple electrical charge, a property called capacitance. When your finger approaches or touches the screen, it changes the local electrical conditions. The touchscreen controller can measure that change at different locations and estimate where your finger is. In a common design, a grid of electrodes allows the controller to measure many positions rather than treating the whole glass surface as one giant button.",
+      "That grid also helps explain how a tablet can recognize a gesture made with two fingers. A controller designed for multi-touch can track multiple contact locations and send the information to the software. The game or app then decides what the input means: perhaps zoom in, drag an object or press a virtual control. Touch detection and drawing the picture are separate jobs, even when they happen together so quickly that they feel like one action. Not every touchscreen uses this technology; some use pressure, light or other sensing methods. The next time you play a game with a touchscreen, remember that your finger is not directly pressing a character inside the display. It is changing a small electrical measurement, and software is translating that measurement into an action."
+    ],
+    "word_count": 234,
+    "vocabulary": [
+      "capacitance"
+    ],
+    "ticker_text": "A phone can detect a gentle touch without a button moving underneath it.",
+    "source_leads": [
+      {
+        "name": "Sensors — touchscreen technology review",
+        "url": "https://doi.org/10.3390/s21144776",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Grid and glowing lines are conceptual, not a wiring diagram; publisher search excerpt checked, full-text access via PMC was blocked.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "A finger touching a tablet with a stylized luminous sensor grid beneath the surface.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-touchscreen.webp",
+      "thumbnail": "assets/thumbnails/exp01-touchscreen.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-invisible-shapes-behind-video-game-hits",
+      "c03b01-why-passkeys-are-different-from-passwords",
+      "founders-r05-qr-codes"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Technology & Gaming",
+      "capacitance",
+      "touchscreen"
+    ],
+    "ad_teaser": "A phone can detect a gentle touch without a button moving underneath it.",
+    "source_evidence": [
+      {
+        "name": "Sensors — touchscreen technology review",
+        "url": "https://doi.org/10.3390/s21144776",
+        "supports": "Capacitive touch sensing, electrode schemes, position estimation, multi-touch and alternative touchscreen technologies."
+      }
+    ]
+  },
+  {
+    "id": "exp01-bat-echo",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Animal That Builds a Picture With Sound",
+    "hook": "A bat hunting at night can find a tiny insect by listening to returning echoes.",
+    "paragraphs": [
+      "Imagine calling out inside a large empty room and hearing your own voice return from the far wall. An echo is sound that has traveled away from its source and reflected back. Many bats use a much more finely controlled version of this idea. A bat makes short sounds, often at frequencies too high for people to hear, and listens for echoes from objects around it. The time between the sound and its echo helps reveal distance, while differences in the returning signals provide clues about the surroundings. A little brown bat can use this information to find flying insects even when the light is too dim for a human observer to see them clearly.",
+      "Echolocation is not evidence that bats are blind. They are animals with multiple senses, and many use both vision and sound in different ways. Their insect prey have also developed interesting responses: some insects can detect the approaching calls, and others produce sounds that interfere with the bat's search. Engineers use related principles in sonar equipment, which sends out sound and interprets echoes to learn about objects or distances. The details of a bat's hearing are much more complex than a simple echo in a hallway, but the basic idea is familiar. A silent-looking night sky can actually contain an extraordinary amount of information carried by sound, much of it outside the range of human hearing."
+    ],
+    "word_count": 231,
+    "vocabulary": [
+      "echolocation"
+    ],
+    "ticker_text": "A bat hunting at night can find a tiny insect by listening to returning echoes.",
+    "source_leads": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/articles/netn-species-spotlight-little-brown-bat.htm",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/subjects/bats/echolocation.htm",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Sound waves are illustrative; not all bats echolocate in the same way.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "A bat flying at dusk with stylized arcs representing outgoing sound.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-bat-echo.webp",
+      "thumbnail": "assets/thumbnails/exp01-bat-echo.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-why-some-birds-sleep-with-one-eye-open",
+      "c03b02-who-turned-on-the-lights-in-the-deep-ocean",
+      "exp01-gecko-feet"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Animals & Natural Life",
+      "echolocation",
+      "bat echo"
+    ],
+    "ad_teaser": "A bat hunting at night can find a tiny insect by listening to returning echoes.",
+    "source_evidence": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/articles/netn-species-spotlight-little-brown-bat.htm",
+        "supports": "Ultrasonic calls, prey detection and insect counterstrategies."
+      },
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/subjects/bats/echolocation.htm",
+        "supports": "Echolocation and recordings of bat calls."
+      }
+    ]
+  },
+  {
+    "id": "exp01-graphite-pencil",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "Why a Pencil Writes Without Any Lead",
+    "hook": "The ordinary yellow pencil in your desk contains a surprisingly slippery form of carbon.",
+    "paragraphs": [
+      "A pencil leaves behind a dark line, but its core is not a piece of the metal lead. A typical writing pencil contains a mixture of graphite and clay. Graphite is a form of carbon arranged in layers. When the pencil moves across a piece of paper, small pieces of graphite can transfer from the core to the paper's rough surface. That is why you can make a mark without melting anything or releasing liquid ink. The arrangement of the carbon atoms matters: graphite behaves very differently from diamond, another form of carbon. A familiar pencil is a good reminder that materials made of the same element can have very different properties when their structures are different.",
+      "Manufacturers adjust the mixture of graphite and clay to give pencils different writing characteristics. More clay generally produces a harder core that leaves a lighter line, while softer cores are useful for dark shading. An artist can take advantage of those differences by selecting pencils for outlines, shadows and broad areas of texture. An eraser works by removing graphite from the paper, which is why the mark can fade or disappear without needing a chemical reaction that changes the paper's color. The next time you sketch an object, look at the marks you make with different pencils. You are not just drawing a picture; you are seeing how the design of a material changes the way it interacts with another surface."
+    ],
+    "word_count": 238,
+    "vocabulary": [
+      "graphite"
+    ],
+    "ticker_text": "The ordinary yellow pencil in your desk contains a surprisingly slippery form of carbon.",
+    "source_leads": [
+      {
+        "name": "American Chemical Society",
+        "url": "https://www.acs.org/education/whatischemistry/adventures-in-chemistry/secret-science-stuff/pencil.html",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Inset is a stylized material illustration, not an atomic-scale diagram.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "A pencil drawing a line with a conceptual magnified inset of layered graphite.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-graphite-pencil.webp",
+      "thumbnail": "assets/thumbnails/exp01-graphite-pencil.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-six-dots-that-changed-reading",
+      "c03b02-the-silent-space-between-comic-panels",
+      "exp01-touchscreen"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Scientific Mysteries",
+      "graphite",
+      "graphite pencil"
+    ],
+    "ad_teaser": "The ordinary yellow pencil in your desk contains a surprisingly slippery form of carbon.",
+    "source_evidence": [
+      {
+        "name": "American Chemical Society",
+        "url": "https://www.acs.org/education/whatischemistry/adventures-in-chemistry/secret-science-stuff/pencil.html",
+        "supports": "Graphite-and-clay pencil cores, hardness and erasing."
+      }
+    ]
+  },
+  {
+    "id": "exp01-soccer-curve",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Sports & Competition",
+    "category": "Sports & Competition",
+    "title": "How a Soccer Ball Bends Around a Wall",
+    "hook": "A ball can turn in midair even after the player’s foot has stopped touching it.",
+    "paragraphs": [
+      "A soccer free kick can seem to break the rules of straight-line motion. A player sends the ball around a wall of defenders, and the ball changes direction as it flies toward the goal. The foot is no longer touching the ball, so what produces the turn? Spin and moving air can create an aerodynamic force that acts sideways on the ball. As the spinning surface interacts with the airflow, the path of the air changes. The resulting sideways force, commonly associated with the Magnus effect, can gradually change the ball's direction. This is related to the way spin affects balls in other sports, but the size, speed and shape of a soccer ball make its flight a problem of its own.",
+      "Several factors affect the curve, including the ball's speed, spin rate and the properties of the surrounding air. Gravity pulls the ball downward, and drag resists its forward motion. The visible flight is the combined result of these forces, not a single invisible hand steering the ball. A game developer designing a soccer simulation can use a simplified model of this behavior, while a scientist can study the airflow around a real ball. Neither model needs to assume that the ball always follows a perfect circular path. A successful curved shot is a demonstration of how motion can change after an object leaves the person who launched it, because the environment continues to exert forces during the journey."
+    ],
+    "word_count": 240,
+    "vocabulary": [
+      "Magnus effect"
+    ],
+    "ticker_text": "A ball can turn in midair even after the player’s foot has stopped touching it.",
+    "source_leads": [
+      {
+        "name": "NASA Glenn Research Center",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bending-a-soccer-ball/",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "NASA Glenn Research Center",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/forces-on-a-soccer-ball/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Trajectory is illustrative, not a measured path; cross-reference table-tennis spin as related rather than identical.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "A soccer player taking a free kick with a stylized curved trajectory toward the goal.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-soccer-curve.webp",
+      "thumbnail": "assets/thumbnails/exp01-soccer-curve.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-spin-changes-a-table-tennis-rally",
+      "c03b01-what-sweeping-really-does-in-curling",
+      "c03b02-how-sailboats-travel-toward-the-wind"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Sports & Competition",
+      "Magnus effect",
+      "soccer curve"
+    ],
+    "ad_teaser": "A ball can turn in midair even after the player’s foot has stopped touching it.",
+    "source_evidence": [
+      {
+        "name": "NASA Glenn Research Center",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bending-a-soccer-ball/",
+        "supports": "Spin-induced aerodynamic force, flight curvature, air density and speed."
+      },
+      {
+        "name": "NASA Glenn Research Center",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/forces-on-a-soccer-ball/",
+        "supports": "Gravity, drag and lift forces on a soccer ball."
+      }
+    ]
+  },
+  {
+    "id": "exp01-road-salt",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "Why Salt Can Melt Ice on a Cold Road",
+    "hook": "Adding salt can change the temperature at which water freezes.",
+    "paragraphs": [
+      "A winter road may be covered with ice even though the air is cold enough to keep pure water frozen. Road crews sometimes apply a salt to change the way water behaves. Pure water freezes at about zero degrees Celsius, or 32 degrees Fahrenheit, under ordinary pressure. When sodium chloride dissolves in water, the resulting solution can remain liquid at a lower temperature. This is called freezing-point depression. As salt meets moisture on an icy surface, it can form salty water, or brine. Under suitable temperature and concentration conditions, the brine helps more ice melt and makes it harder for the water to freeze again.",
+      "Salt is not a tiny heater that makes the ice hot. In fact, an ice-and-salt mixture can become colder while ice melts. The process requires energy, and the temperature at which the water and ice reach a balance has changed. That same principle explains why salt mixed with ice can help cool a container of ice cream ingredients. Road salt also has limits: it is less useful at very low temperatures, and the choice of deicing material depends on conditions. Salt can affect the environment, so simply applying more is not always the best approach. A familiar winter maintenance problem is really a lesson about mixtures. Changing what is dissolved in water can change an important property of the entire solution."
+    ],
+    "word_count": 226,
+    "vocabulary": [
+      "freezing-point depression"
+    ],
+    "ticker_text": "Adding salt can change the temperature at which water freezes.",
+    "source_leads": [
+      {
+        "name": "University of Washington Chemistry",
+        "url": "https://chem.washington.edu/lecture-demos/freezing-point-depression",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Lunar and Planetary Institute",
+        "url": "https://www.lpi.usra.edu/education/explore/ice/activities/investigations/melting_point/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Educational chemistry only, not road-treatment or winter-driving instructions.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "Crystalline road salt scattered beside melting ice on dark pavement.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-road-salt.webp",
+      "thumbnail": "assets/thumbnails/exp01-road-salt.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "founders-r05-ice-floats",
+      "exp01-glacier-blue",
+      "c03b01-why-airplanes-get-sprayed-before-takeoff"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Scientific Mysteries",
+      "freezing-point depression",
+      "road salt"
+    ],
+    "ad_teaser": "Adding salt can change the temperature at which water freezes.",
+    "source_evidence": [
+      {
+        "name": "University of Washington Chemistry",
+        "url": "https://chem.washington.edu/lecture-demos/freezing-point-depression",
+        "supports": "Salt lowers freezing point and can melt ice on roads."
+      },
+      {
+        "name": "Lunar and Planetary Institute",
+        "url": "https://www.lpi.usra.edu/education/explore/ice/activities/investigations/melting_point/",
+        "supports": "Brine formation, concentration limits, deicing and ice-cream cooling."
+      }
+    ]
+  },
+  {
+    "id": "exp01-tree-rings",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Weather Records Hidden Inside Trees",
+    "hook": "A tree can preserve clues about weather long before modern instruments existed.",
+    "paragraphs": [
+      "Cut across the trunk of many trees that grow in seasonal climates and you will see a pattern of growth rings. These bands can reveal more than the age of the tree. Growth depends on conditions such as temperature and available moisture, so the width and density of the wood can vary from year to year. A tree growing in a place where water is often scarce may form a wider ring during a favorable wet growing season and a narrower one during a dry season. Another tree in a colder environment may respond more strongly to temperature. The same ring pattern does not mean exactly the same thing in every location, which is why scientists study the species and its surroundings.",
+      "The study of dating and interpreting tree rings is called dendrochronology. Researchers can compare patterns across several trees and match overlapping sequences from living trees and older wood. This approach, called crossdating, helps build a timeline that reaches farther back than the life of a single tree. They can compare the ring measurements with modern weather records to see whether the patterns reliably reflect past climate. Ring widths are clues rather than direct readings from an ancient thermometer, and other influences on growth must be considered. Together with evidence such as ice cores, these clues help reconstruct conditions before modern weather stations existed. A slice of wood can be part of a much larger environmental history, written in the changing growth of living things."
+    ],
+    "word_count": 246,
+    "vocabulary": [
+      "dendrochronology"
+    ],
+    "ticker_text": "A tree can preserve clues about weather long before modern instruments existed.",
+    "source_leads": [
+      {
+        "name": "NOAA National Centers for Environmental Information",
+        "url": "https://www.ncei.noaa.gov/news/how-can-tree-rings-teach-us-about-climate",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Conceptual cross section; avoid implying every ring in every tree equals exactly one year.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "A tree trunk cross section with concentric growth rings visible.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-tree-rings.webp",
+      "thumbnail": "assets/thumbnails/exp01-tree-rings.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-ancient-air-hidden-inside-ice",
+      "c03b02-the-mountain-range-that-steals-rain-from-clouds",
+      "exp01-basalt-columns"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Earth, Space & Weather",
+      "dendrochronology",
+      "tree rings"
+    ],
+    "ad_teaser": "A tree can preserve clues about weather long before modern instruments existed.",
+    "source_evidence": [
+      {
+        "name": "NOAA National Centers for Environmental Information",
+        "url": "https://www.ncei.noaa.gov/news/how-can-tree-rings-teach-us-about-climate",
+        "supports": "Growth-ring measurements, crossdating, climate relationships and calibration."
+      }
+    ]
+  },
+  {
+    "id": "exp02-mars-samples",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why a Robot on Mars Collects Rocks",
+    "hook": "A tiny tube of Martian rock could help answer one of science’s biggest questions.",
+    "paragraphs": [
+      "Imagine being a detective who cannot bring a suspect back to the laboratory. That is something like the challenge facing scientists who study Mars. NASA designed its Perseverance rover to explore Jezero Crater, where an ancient river once carried sediment into a lake. Rocks from that environment may contain information about the planet's past, including whether it once offered conditions suitable for microscopic life. The rover uses scientific instruments to investigate rocks before its team chooses which ones to collect. Its drill can remove a narrow core, preserving material that scientists might otherwise have to study only through measurements transmitted across space.",
+      "A sample is useful not just because it comes from another planet, but because researchers can connect it to the place where it was found. A rock from an ancient lake deposit might tell a different story from one formed by cooling molten material. Perseverance stores selected samples in sealed tubes intended for possible future collection. Returning them to Earth would allow researchers to use laboratory instruments too large or complicated to put on a rover. Such a return is a separate mission challenge, not something already accomplished. Astrobiology, the study of life in the universe, includes searching for evidence of past life as well as investigating environments where life could have existed."
+    ],
+    "word_count": 215,
+    "vocabulary": [
+      "astrobiology"
+    ],
+    "ticker_text": "A tiny tube of Martian rock could help answer one of science’s biggest questions.",
+    "source_leads": [
+      {
+        "name": "NASA Mars 2020",
+        "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Artwork is imaginary; prominent planet in sky is not a scientifically accurate view from Mars. Replace with accurate rover scene before student release."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "Conceptual illustration of a robotic rover exploring a rocky red landscape.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-mars-samples.webp",
+      "thumbnail": "assets/thumbnails/exp02-mars-samples.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "founders-r05-venus",
+      "c03b02-the-day-a-washington-mountain-lost-its-summit",
+      "exp01-tree-rings"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Earth, Space & Weather",
+      "astrobiology",
+      "mars samples"
+    ],
+    "ad_teaser": "A tiny tube of Martian rock could help answer one of science’s biggest questions.",
+    "source_evidence": [
+      {
+        "name": "NASA Mars 2020",
+        "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+        "supports": "Mission objectives, Jezero Crater delta, rock sampling and caching."
+      }
+    ]
+  },
+  {
+    "id": "exp02-turtle-navigation",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Turtle With a Map Inside Its Head",
+    "hook": "Sea turtles can travel across open ocean using clues that people cannot directly sense.",
+    "paragraphs": [
+      "The ocean does not come with road signs. Yet a sea turtle can cross enormous stretches of water and some adult females return to nest near the region where they hatched. One clue to this ability is the magnetic field surrounding Earth. Its properties change from place to place, so an animal able to sense those differences may obtain information about its position. Experiments have found that young sea turtles change their swimming direction when exposed to magnetic fields resembling those found in different parts of the ocean. The response can help keep them on a useful migration route even before they have traveled it themselves.",
+      "Scientists call this kind of positional information a magnetic map. It is not a little picture of the planet inside the animal's brain, and researchers are still studying how the sense works. Older turtles can also learn magnetic information associated with particular locations. Studies of nesting patterns provide evidence that magnetic signatures help guide some turtles back toward their natal beaches. Other cues can matter too, especially when an animal is close to its destination. Unlike a phone that receives navigation signals from satellites, the turtle uses biological senses and environmental information. Studying these remarkable journeys can help researchers understand how migration depends on ocean conditions and why protecting animals may require cooperation across many countries."
+    ],
+    "word_count": 222,
+    "vocabulary": [
+      "magnetic field"
+    ],
+    "ticker_text": "Sea turtles can travel across open ocean using clues that people cannot directly sense.",
+    "source_leads": [
+      {
+        "name": "Magnetic maps in animal navigation, peer-reviewed review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8918461/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "A sea turtle swimming in clear tropical water above a reef.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-turtle-navigation.webp",
+      "thumbnail": "assets/thumbnails/exp02-turtle-navigation.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-who-turned-on-the-lights-in-the-deep-ocean",
+      "founders-r05-octopus",
+      "exp01-bat-echo"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Animals & Natural Life",
+      "magnetic field",
+      "turtle navigation"
+    ],
+    "ad_teaser": "Sea turtles can travel across open ocean using clues that people cannot directly sense.",
+    "source_evidence": [
+      {
+        "name": "Magnetic maps in animal navigation, peer-reviewed review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8918461/",
+        "supports": "Magnetic positional cues, experiments in young turtles and natal homing evidence."
+      }
+    ]
+  },
+  {
+    "id": "exp02-panda-bamboo",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "Why a Giant Panda Spends So Much Time Eating",
+    "hook": "A bear with a mostly bamboo diet faces an unusual energy challenge.",
+    "paragraphs": [
+      "A giant panda looks like a bear, and it belongs to the bear family. Its usual food, however, is very different from what many people expect a bear to eat. Bamboo makes up almost all of a wild giant panda's diet. The leaves, shoots and stems provide food, but the animal's digestive system is not especially efficient at extracting nutrients from this tough plant material. Unlike specialized plant-eating animals with digestive systems adapted to breaking down large amounts of fibrous food, the panda has a digestive tract that retains many features associated with its meat-eating ancestors. As a result, much of the bamboo it consumes passes through without being fully digested.",
+      "Eating large quantities helps compensate for that limitation. Pandas also have useful physical adaptations for collecting and chewing their food. An enlarged wrist bone acts like an extra thumb, allowing the panda to grip bamboo while it eats. Its powerful jaws help process the plant. Different parts of bamboo can be available or more desirable at different times of the year, so a panda needs access to a suitable food supply throughout the seasons. This connection explains why protecting panda habitat means more than protecting individual animals: it also means maintaining the forests and plants that support them. Evolution can produce a workable combination of adaptations without making every part of an animal perfectly suited to its lifestyle."
+    ],
+    "word_count": 229,
+    "vocabulary": [
+      "digestion"
+    ],
+    "ticker_text": "A bear with a mostly bamboo diet faces an unusual energy challenge.",
+    "source_leads": [
+      {
+        "name": "Smithsonian National Zoo",
+        "url": "https://nationalzoo.si.edu/animals/giant-panda",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "A giant panda chewing green bamboo in a forest.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-panda-bamboo.webp",
+      "thumbnail": "assets/thumbnails/exp02-panda-bamboo.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "exp01-tardigrade",
+      "c03b01-how-languages-borrow-words-from-one-another"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Animals & Natural Life",
+      "digestion",
+      "panda bamboo"
+    ],
+    "ad_teaser": "A bear with a mostly bamboo diet faces an unusual energy challenge.",
+    "source_evidence": [
+      {
+        "name": "Smithsonian National Zoo",
+        "url": "https://nationalzoo.si.edu/animals/giant-panda",
+        "supports": "Bamboo-based diet, carnivore-like digestive system, food intake and habitat."
+      }
+    ]
+  },
+  {
+    "id": "exp02-monarch-relay",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Butterfly Migration That Takes Several Generations",
+    "hook": "The monarchs that head south in fall are not the same butterflies that started north in spring.",
+    "paragraphs": [
+      "Imagine a relay race in which each runner is the next generation of a family. That is a useful way to picture the annual migration of many North American monarch butterflies. In the eastern population, monarchs travel south in autumn to mountain forests in central Mexico. They spend the winter there and begin moving north as warmer conditions return. The butterflies that leave those forests lay eggs along the journey. Their offspring continue the cycle of moving, feeding and reproducing. Several generations may pass during spring and summer before the next southbound generation emerges, so no single butterfly normally completes the entire annual round trip.",
+      "The autumn generation has a different schedule from the short-lived generations that reproduce during warmer months. These butterflies postpone reproduction while undertaking their long journey and surviving the winter. They need nectar from flowering plants to fuel their flight, and their caterpillars depend on milkweed as a food source. Migration therefore connects many different habitats rather than just two distant endpoints. Western North American monarchs can follow different routes, including journeys to coastal California. Scientists continue to investigate how butterflies navigate and how changes in weather and habitat affect the journey. A patch of suitable flowers along a migration route might look ordinary to us, but it can be part of an important network of places that makes a remarkable seasonal movement possible."
+    ],
+    "word_count": 228,
+    "vocabulary": [
+      "migration"
+    ],
+    "ticker_text": "The monarchs that head south in fall are not the same butterflies that started north in spring.",
+    "source_leads": [
+      {
+        "name": "US Fish & Wildlife Service",
+        "url": "https://www.fws.gov/species/monarch-danaus-plexippus",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "An orange and black monarch butterfly feeding on a pink flower.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-monarch-relay.webp",
+      "thumbnail": "assets/thumbnails/exp02-monarch-relay.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-how-honeybees-give-directions-without-words",
+      "c03b01-why-a-lake-can-have-invisible-layers",
+      "exp01-tree-rings"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Animals & Natural Life",
+      "migration",
+      "monarch relay"
+    ],
+    "ad_teaser": "The monarchs that head south in fall are not the same butterflies that started north in spring.",
+    "source_evidence": [
+      {
+        "name": "US Fish & Wildlife Service",
+        "url": "https://www.fws.gov/species/monarch-danaus-plexippus",
+        "supports": "Long-distance eastern migration, successive generations and seasonal breeding."
+      }
+    ]
+  },
+  {
+    "id": "exp02-giza-builders",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The People Behind the Great Pyramids",
+    "hook": "Archaeology reveals the lives of the workers who made ancient Egypt’s enormous monuments possible.",
+    "paragraphs": [
+      "The pyramids at Giza are often presented as mysterious objects standing alone in the desert. But building them was a vast human project involving many different kinds of work. Ancient Egyptian kings commissioned these monuments as part of royal burial complexes. To shape and transport the stone, workers needed tools, food, places to live and a system for coordinating their tasks. Archaeological investigations near the pyramids have revealed remains of a settlement associated with the builders. Their living spaces and nearby burials offer clues that help historians understand the communities behind the impressive structures. The evidence points to organized Egyptian labor rather than the popular fantasy that some mysterious outside civilization built the pyramids.",
+      "A project of this scale requires much more than people moving blocks of stone. Skilled craftspeople, planners, supervisors and people supplying food all contribute to the result. Archaeologists study evidence such as buildings, tools, inscriptions and the remains of meals to piece together this organization. They do not have a complete record of every construction technique, and some details of how the largest stones were moved and positioned remain debated. That uncertainty is part of historical research, not a reason to abandon the evidence. The next time you see a pyramid, consider the thousands of individual decisions and ordinary jobs that made its construction possible. The monument tells a story about people as much as it tells one about architecture."
+    ],
+    "word_count": 234,
+    "vocabulary": [
+      "archaeology"
+    ],
+    "ticker_text": "Archaeology reveals the lives of the workers who made ancient Egypt’s enormous monuments possible.",
+    "source_leads": [
+      {
+        "name": "Harvard Digital Giza",
+        "url": "https://giza.fas.harvard.edu/faq/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual historical architecture; not an exact site reconstruction. Historical specialist review recommended."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "Illustrated view of the Great Sphinx and pyramids on the Giza plateau.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-giza-builders.webp",
+      "thumbnail": "assets/thumbnails/exp02-giza-builders.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-mary-anning-and-the-creatures-hidden-in-stone",
+      "exp01-roman-concrete",
+      "c03b02-sign-languages-have-grammar-you-can-see"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "History & Remarkable People",
+      "archaeology",
+      "giza builders"
+    ],
+    "ad_teaser": "Archaeology reveals the lives of the workers who made ancient Egypt’s enormous monuments possible.",
+    "source_evidence": [
+      {
+        "name": "Harvard Digital Giza",
+        "url": "https://giza.fas.harvard.edu/faq/",
+        "supports": "Royal cemetery, workers’ settlement and tombs, skilled crafts and labor organization."
+      }
+    ]
+  },
+  {
+    "id": "exp02-learning-breaks",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Why Your Brain Keeps Practicing During a Break",
+    "hook": "A short pause can be part of learning, not just time away from it.",
+    "paragraphs": [
+      "Learning to play a difficult rhythm or type a new pattern can feel like a process of repeating the same action until it becomes easier. But what happens between attempts might also matter. In a study described by the National Institutes of Health, adults practiced typing a short sequence of numbers with their nondominant hand. Their practice was divided into brief periods of activity and rest. Researchers measured brain activity as the participants alternated between the two. They found evidence that patterns associated with the practiced sequence were rapidly replayed during the pauses. The amount of this replay was related to improvements in performance during the early learning period.",
+      "Consolidation is a term researchers use for processes that help stabilize a memory or newly learned skill. The study suggests that some of this work can occur during quiet moments when a person is awake, rather than only during sleep. That does not mean breaks alone can teach someone a new skill, or that the same timing is best for every subject and every learner. The experiment tested a particular motor task under controlled conditions. Still, the findings offer a useful way to think about practice: a person can try a task, take a brief pause and return to it with another attempt. Learning is not just a matter of how many seconds your hands are moving. Scientists are investigating how the brain changes throughout the entire experience."
+    ],
+    "word_count": 237,
+    "vocabulary": [
+      "consolidation"
+    ],
+    "ticker_text": "A short pause can be part of learning, not just time away from it.",
+    "source_leads": [
+      {
+        "name": "National Institutes of Health",
+        "url": "https://www.nih.gov/news-events/nih-research-matters/how-short-breaks-help-brain-learn-new-skills",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Study concerns a specific adult motor-learning task; do not generalize results to every student or subject."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "Conceptual glowing network of connections inside a human brain.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-learning-breaks.webp",
+      "thumbnail": "assets/thumbnails/exp02-learning-breaks.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b02-how-tournament-rules-change-who-gets-a-trophy",
+      "c03b01-when-the-storyteller-cannot-be-trusted"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Careers & Life Skills",
+      "consolidation",
+      "learning breaks"
+    ],
+    "ad_teaser": "A short pause can be part of learning, not just time away from it.",
+    "source_evidence": [
+      {
+        "name": "National Institutes of Health",
+        "url": "https://www.nih.gov/news-events/nih-research-matters/how-short-breaks-help-brain-learn-new-skills",
+        "supports": "Finger-sequence practice experiment and rapid neural replay during rest."
+      }
+    ]
+  },
+  {
+    "id": "exp02-clownfish-roommates",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Fish That Lives Among Stinging Tentacles",
+    "hook": "Clownfish and sea anemones share a surprisingly useful partnership.",
+    "paragraphs": [
+      "A sea anemone may look like a colorful underwater flower, but it is an animal with tentacles equipped to capture prey. Those tentacles can sting many small creatures that swim too close. A clownfish, however, can shelter among the tentacles of a suitable host anemone. A protective mucus coating helps the fish avoid being stung, allowing it to occupy a place that many of its predators cannot safely enter. Clownfish are adapted to particular kinds of host anemones, so the relationship is more specific than simply moving into any colorful tentacled animal on a reef. From the fish's point of view, its host provides both shelter and opportunities to find food.",
+      "The anemone can benefit from this arrangement as well. Nutrients from the fish's waste can help the host, and the fish's activity may bring additional opportunities for the anemone to capture food. Biologists call a relationship in which both partners benefit mutualism. The partners do not need to understand the arrangement or consciously agree to cooperate. Their behaviors and physical adaptations can make the relationship useful to both species. A coral reef contains many such connections, and the survival of one organism can depend on the presence of another. Studying these relationships helps explain why an ecosystem is more than a collection of individual species. Protecting the habitat and the interactions among its residents can be just as important as protecting a particularly famous animal."
+    ],
+    "word_count": 236,
+    "vocabulary": [
+      "mutualism"
+    ],
+    "ticker_text": "Clownfish and sea anemones share a surprisingly useful partnership.",
+    "source_leads": [
+      {
+        "name": "Seattle Aquarium",
+        "url": "https://www.seattleaquarium.org/animal/clownfish/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "Orange clownfish swimming among the tentacles of a sea anemone.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-clownfish-roommates.webp",
+      "thumbnail": "assets/thumbnails/exp02-clownfish-roommates.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-who-turned-on-the-lights-in-the-deep-ocean",
+      "founders-r05-octopus",
+      "exp01-gecko-feet"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Animals & Natural Life",
+      "mutualism",
+      "clownfish roommates"
+    ],
+    "ad_teaser": "Clownfish and sea anemones share a surprisingly useful partnership.",
+    "source_evidence": [
+      {
+        "name": "Seattle Aquarium",
+        "url": "https://www.seattleaquarium.org/animal/clownfish/",
+        "supports": "Anemone protection, protective mucus and mutual benefits."
+      }
+    ]
+  },
+  {
+    "id": "exp02-wing-lift",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Vehicles & Transportation",
+    "category": "Vehicles & Transportation",
+    "title": "How an Airplane Wing Pushes Back Against Gravity",
+    "hook": "An airplane wing changes the motion of air to create an upward force.",
+    "paragraphs": [
+      "A heavy airplane stays airborne because its wings interact with the air around them. As a wing travels forward, the shape of its cross section and its angle to the incoming air influence how the air flows. The pressure on different parts of the wing changes. In ordinary lifting conditions, the pressure above a wing is generally lower than the pressure below it, creating a net upward force. The wing also directs air downward as it moves forward. These are connected ways of describing the same interaction: the air changes its motion and exerts a force back on the wing. Engineers call the component of aerodynamic force perpendicular to the incoming airflow lift.",
+      "The amount of lift depends on several things, including the speed and density of the air, the wing's size and shape, and its angle to the airflow. Changing that angle can change lift, but increasing it too far can cause airflow to separate from the wing and produce a stall. This is one reason an airplane cannot simply point its nose higher and higher to keep climbing. Designers balance lift with drag, stability and other demands, and different aircraft have different wing shapes depending on their intended jobs. The same underlying physics helps explain why a glider can stay airborne without a running engine and why a powered aircraft still needs suitable airflow over its wings. Flight is a carefully managed interaction between a machine and the atmosphere."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "lift"
+    ],
+    "ticker_text": "An airplane wing changes the motion of air to create an upward force.",
+    "source_leads": [
+      {
+        "name": "NASA Glenn Research Center",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/downwash-effects-on-lift/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "General physics, not flight instruction; review technical accuracy."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "A conceptual jet aircraft flying above a layer of white clouds.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-wing-lift.webp",
+      "thumbnail": "assets/thumbnails/exp02-wing-lift.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-how-a-helicopter-stays-in-one-spot",
+      "c03b01-why-airplanes-get-sprayed-before-takeoff",
+      "c03b02-how-sailboats-travel-toward-the-wind"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Vehicles & Transportation",
+      "lift",
+      "wing lift"
+    ],
+    "ad_teaser": "An airplane wing changes the motion of air to create an upward force.",
+    "source_evidence": [
+      {
+        "name": "NASA Glenn Research Center",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/downwash-effects-on-lift/",
+        "supports": "Pressure differences, airflow deflection and dependence of lift on wing geometry and angle."
+      }
+    ]
+  },
+  {
+    "id": "exp02-greek-columns",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "How to Read the Columns of an Ancient Greek Temple",
+    "hook": "Even a broken piece of stone can reveal the design rules of a whole building.",
+    "paragraphs": [
+      "If you look closely at a photograph of an ancient Greek temple, its columns may reveal more than the height of the roof. Greek builders developed design systems known as architectural orders. These systems described how parts of a building related to one another, including columns and the horizontal structures above them. The Doric order typically uses columns with vertical grooves and simple capitals, the parts at the top of each column. In Greek Doric architecture, the columns generally have no separate base. Ionic columns usually stand on bases and can be recognized by capitals with curled shapes. The Corinthian order is often associated with more elaborate leaf decoration at the top.",
+      "The differences are not just a choice between three decorative patterns. Each order organizes proportions and details across a building, so recognizing one piece can give archaeologists clues about other pieces that are missing. A fragment of a carved band or a capital might help them reconstruct how a damaged temple originally appeared. Ancient builders also adapted their designs over time and across regions, so not every building fits a single neat pattern. Later architects, including Roman builders and designers in much more recent centuries, adapted classical ideas for new purposes. When you see a column on a courthouse or museum, you may be looking at a design tradition that connects modern architecture with buildings made thousands of years ago. Architectural history can begin with noticing a single detail."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "architectural order"
+    ],
+    "ticker_text": "Even a broken piece of stone can reveal the design rules of a whole building.",
+    "source_leads": [
+      {
+        "name": "Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/it/essays/architecture-in-ancient-greece",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual historical architecture; not an exact site reconstruction. Historical specialist review recommended."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "Conceptual classical Greek temple with tall stone columns at sunset.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-greek-columns.webp",
+      "thumbnail": "assets/thumbnails/exp02-greek-columns.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp01-roman-concrete",
+      "c03b02-why-steel-hides-inside-concrete-bridges",
+      "c03b01-why-long-bridges-are-built-to-move"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "History & Remarkable People",
+      "architectural order",
+      "greek columns"
+    ],
+    "ad_teaser": "Even a broken piece of stone can reveal the design rules of a whole building.",
+    "source_evidence": [
+      {
+        "name": "Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/it/essays/architecture-in-ancient-greece",
+        "supports": "Doric, Ionic and Corinthian orders; relationships among building components."
+      }
+    ]
+  },
+  {
+    "id": "exp02-pipette",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "The Tiny Tool That Measures a Fraction of a Drop",
+    "hook": "A laboratory pipette can measure liquid in amounts much smaller than a teaspoon.",
+    "paragraphs": [
+      "A recipe might call for a cup of water, but a laboratory experiment might need only a few microliters of liquid. One microliter is one millionth of a liter. At that scale, guessing the size of a droplet would introduce too much variation. Scientists use instruments called pipettes to transfer carefully measured amounts of liquid. Many common laboratory pipettes contain a piston that moves through a cylinder. In an air displacement pipette, a small cushion of air separates the piston from the liquid. Moving the piston changes the pressure inside the tip, allowing liquid to be drawn into it and later dispensed. The instrument is designed to control the volume moved by the piston.",
+      "Different liquids can behave differently, however. Temperature, thickness and other physical properties may affect the accuracy of an air displacement instrument. Some specialized pipettes instead place a piston directly against the liquid, a design called positive displacement. Laboratory workers select instruments suitable for the amounts and materials involved, and instruments need calibration to check whether they deliver the intended volume. Precision means getting consistent results, while accuracy means getting close to the intended measurement. Both matter when an experiment depends on tiny amounts. Pipettes are useful in many fields, from biology to environmental testing, because they make small-scale measurements more repeatable. The tool shows how a seemingly ordinary task, moving a little liquid from one place to another, becomes an important engineering problem when the quantities are extremely small."
+    ],
+    "word_count": 243,
+    "vocabulary": [
+      "microliter"
+    ],
+    "ticker_text": "A laboratory pipette can measure liquid in amounts much smaller than a teaspoon.",
+    "source_leads": [
+      {
+        "name": "Thermo Fisher Scientific",
+        "url": "https://www.thermofisher.com/us/en/home/life-science/lab-plasticware-supplies/lab-plasticware-supplies-learning-center/lab-plasticware-supplies-resource-library/fundamentals-of-pipetting/liquid-handling-selection/air-vs-positive-displacement-pipettes.html",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Illustration is conceptual; no procedural lab instruction intended."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "A pipette tip holding a small droplet above laboratory test tubes.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-pipette.webp",
+      "thumbnail": "assets/thumbnails/exp02-pipette.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-cutting-an-onion-makes-your-eyes-water",
+      "c03b02-can-you-really-use-that-picture-in-your-project",
+      "founders-r05-aurora"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Scientific Mysteries",
+      "microliter",
+      "pipette"
+    ],
+    "ad_teaser": "A laboratory pipette can measure liquid in amounts much smaller than a teaspoon.",
+    "source_evidence": [
+      {
+        "name": "Thermo Fisher Scientific",
+        "url": "https://www.thermofisher.com/us/en/home/life-science/lab-plasticware-supplies/lab-plasticware-supplies-learning-center/lab-plasticware-supplies-resource-library/fundamentals-of-pipetting/liquid-handling-selection/air-vs-positive-displacement-pipettes.html",
+        "supports": "Piston mechanisms, air and positive displacement, variables affecting accuracy."
+      }
+    ]
+  },
+  {
+    "id": "exp02-eagle-thermals",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "How an Eagle Rides an Invisible Elevator",
+    "hook": "Rising warm air can help a soaring bird gain height without constant wingbeats.",
+    "paragraphs": [
+      "A bald eagle circling high overhead may appear to be flying without effort. Its wings remain spread while it turns slowly above the ground. One way soaring birds can gain altitude is by using rising currents of air called thermals. Sunlight warms different parts of the landscape at different rates. Air near a warmer surface can become warmer and less dense than nearby air, causing it to rise. A bird flying within a rising current can gain height when the air rises faster than the bird would otherwise sink while gliding. Circling helps the bird remain in the useful region of rising air rather than quickly leaving it behind.",
+      "After gaining altitude, the bird can glide toward another area. This creates a pattern of climbing and traveling that can reduce the amount of continuous flapping needed on a long trip. Bald eagles often migrate during the middle of the day, when thermals tend to be stronger. But rising air is not equally available everywhere or at every moment. Conditions depend on sunlight, wind and the landscape, and birds can also flap or use air pushed upward by terrain. Pilots of unpowered gliders take advantage of similar atmospheric processes. Watching a soaring bird can therefore become a way to observe air movement that is otherwise invisible. The bird is not escaping gravity; it is finding a moving part of the atmosphere that helps it manage the energy required to stay aloft."
+    ],
+    "word_count": 240,
+    "vocabulary": [
+      "thermal"
+    ],
+    "ticker_text": "Rising warm air can help a soaring bird gain height without constant wingbeats.",
+    "source_leads": [
+      {
+        "name": "U.S. Fish & Wildlife Service",
+        "url": "https://www.fws.gov/node/30159",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "A bald eagle with spread wings above a mountainous landscape.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-eagle-thermals.webp",
+      "thumbnail": "assets/thumbnails/exp02-eagle-thermals.webp",
+      "hero_dimensions": [
+        378,
+        213
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-how-a-helicopter-stays-in-one-spot",
+      "c03b02-how-sailboats-travel-toward-the-wind",
+      "exp01-bat-echo"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Animals & Natural Life",
+      "thermal",
+      "eagle thermals"
+    ],
+    "ad_teaser": "Rising warm air can help a soaring bird gain height without constant wingbeats.",
+    "source_evidence": [
+      {
+        "name": "U.S. Fish & Wildlife Service",
+        "url": "https://www.fws.gov/node/30159",
+        "supports": "Bald eagle flight behavior and migration when thermals are strongest."
+      }
+    ]
+  },
+  {
+    "id": "exp02-spiral-galaxy",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why Some Galaxies Look Like Giant Pinwheels",
+    "hook": "Our own galaxy belongs to a family of vast spinning systems with curved arms.",
+    "paragraphs": [
+      "A photograph of a spiral galaxy can look like a glowing pinwheel suspended in darkness. A galaxy is an enormous system containing stars, gas, dust and other matter held together by gravity. In a spiral galaxy, much of the visible material lies in a rotating disk around a central region. Curving arms are especially noticeable in images because they can contain bright young stars and gas clouds where new stars are forming. Dust can make dark lanes that trace parts of the same structure. Older stars also populate the galaxy, including regions where the spiral pattern is less obvious. The result is not a solid object with fixed blades, but a vast system of moving material.",
+      "Our solar system belongs to the Milky Way, which astronomers classify as a barred spiral galaxy. A bar is an elongated concentration of stars through the central region, and spiral arms extend outward from the inner part of the galaxy. Because we are located inside its disk, we cannot take an ordinary photograph of the entire Milky Way from above. Scientists instead use observations of stars, gas and dust, including wavelengths of light that can reveal structures hidden from visible-light telescopes. They combine these measurements to build and revise models of our galaxy. Other galaxies offer views from outside that help astronomers study different shapes. Seeing a spiral galaxy is a reminder that the familiar stars in our night sky belong to a much larger structure."
+    ],
+    "word_count": 242,
+    "vocabulary": [
+      "galaxy"
+    ],
+    "ticker_text": "Our own galaxy belongs to a family of vast spinning systems with curved arms.",
+    "source_leads": [
+      {
+        "name": "NASA Hubble galaxies",
+        "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-galaxies/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "Conceptual spiral galaxy with bright center and curved blue and orange arms.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-spiral-galaxy.webp",
+      "thumbnail": "assets/thumbnails/exp02-spiral-galaxy.webp",
+      "hero_dimensions": [
+        378,
+        213
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "founders-r05-venus",
+      "c03b02-why-the-moon-shows-up-before-bedtime",
+      "founders-r05-aurora"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Earth, Space & Weather",
+      "galaxy",
+      "spiral galaxy"
+    ],
+    "ad_teaser": "Our own galaxy belongs to a family of vast spinning systems with curved arms.",
+    "source_evidence": [
+      {
+        "name": "NASA Hubble galaxies",
+        "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-galaxies/",
+        "supports": "Spiral and barred spiral structure, star-forming regions and Milky Way classification."
+      }
+    ]
+  },
+  {
+    "id": "exp03-owl-flight",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "How an Owl Flies Without Giving Itself Away",
+    "hook": "An owl has a surprisingly sophisticated sound-control system built into its feathers.",
+    "paragraphs": [
+      "Imagine trying to listen for a mouse while riding a bicycle with a noisy chain. Every sound from your own movement makes the mouse harder to hear. A barn owl faces a similar problem when it hunts in darkness, except that its wings are the moving parts. Compared with many other birds, a barn owl can fly remarkably quietly. Its relatively broad wings help it travel slowly, and several unusual feather structures help reduce noise. Along the front edge of parts of the wing, tiny comb-like projections interact with moving air. Soft feather surfaces and fringed edges also contribute to its quiet flight. Researchers continue to investigate exactly how these features work together, so there is no single magical feather responsible for all the quietness.",
+      "Quiet flight can help an owl hear the rustle of an animal moving through grass, and it may also make the approaching owl harder for prey to detect. Notice that quiet does not mean completely silent. Scientists can measure differences in the sound produced by wings and investigate the flow of air around them. Engineers are interested in such discoveries because moving air also creates noise around machines. An owl's wing is not a blueprint that can simply be copied onto every aircraft, but its feather structures offer ideas for experiments with quieter equipment. The next time you see an owl illustration, look closely at its wings: their shape matters just as much as their size."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "serration"
+    ],
+    "ticker_text": "An owl has a surprisingly sophisticated sound-control system built into its feathers.",
+    "source_leads": [
+      {
+        "name": "Research on owl wings",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5206597/",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Texas Parks and Wildlife",
+        "url": "https://tpwd.texas.gov/publications/nonpwdpubs/introducing_birds/owls/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Barn owl spreading its wings over a meadow at dusk.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-owl-flight.webp",
+      "thumbnail": "assets/thumbnails/exp03-owl-flight.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "exp01-bat-echo",
+      "exp02-eagle-thermals"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Animals & Natural Life",
+      "serration",
+      "owl flight"
+    ],
+    "ad_teaser": "An owl has a surprisingly sophisticated sound-control system built into its feathers.",
+    "source_evidence": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5206597/",
+        "name": "Research on owl wings",
+        "supports": "Wing geometry, slow flight and feather features associated with reduced flight noise."
+      },
+      {
+        "url": "https://tpwd.texas.gov/publications/nonpwdpubs/introducing_birds/owls/",
+        "name": "Texas Parks and Wildlife",
+        "supports": "Quiet flight and the role of hearing in hunting."
+      }
+    ]
+  },
+  {
+    "id": "exp03-salmon-homing",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Naches, Yakima & Washington",
+    "category": "Naches, Yakima & Washington",
+    "title": "How Salmon Find Their Way Back Home",
+    "hook": "A salmon can learn the chemical signature of its childhood stream.",
+    "paragraphs": [
+      "A river is not marked with street signs, yet many Pacific salmon return to the waters where they began their lives. For salmon that migrate to the ocean, the journey can include years away from freshwater before they return to spawn, or reproduce. How can a fish recognize a particular stream after spending so much time elsewhere? One important part of the answer is its sense of smell. Water contains dissolved chemicals from the land, plants and other materials it passes. Young salmon can learn the odor patterns associated with their home waters. Scientists call this kind of learning imprinting. As adults approach freshwater, their memory of those smells helps them distinguish among possible routes through a river system.",
+      "Smell is not a complete explanation for navigation across the entire ocean, and not every returning salmon reaches its original stream. Researchers study different stages of migration and the conditions that influence where fish eventually spawn. This matters in Washington, where salmon connect rivers, the ocean, wildlife and human communities. A stream is not simply a pipe carrying water to the sea; it is also habitat that can provide the conditions young fish need to grow. Scientists who study salmon can investigate questions about water conditions, fish movement and migration success. Think of a familiar place whose smell you recognize, such as a bakery or a forest after rain. For a returning salmon, chemical clues can carry much more important information than a pleasant memory."
+    ],
+    "word_count": 244,
+    "vocabulary": [
+      "olfaction"
+    ],
+    "ticker_text": "A salmon can learn the chemical signature of its childhood stream.",
+    "source_leads": [
+      {
+        "name": "NOAA Fisheries fish olfaction research",
+        "url": "https://www.fisheries.noaa.gov/west-coast/science-data/fish-olfaction-and-homing-research",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "NOAA Fisheries Pacific salmon life history",
+        "url": "https://www.fisheries.noaa.gov/west-coast/science-data/pacific-salmon-life-history-research",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Red salmon swimming upstream over river stones.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-salmon-homing.webp",
+      "thumbnail": "assets/thumbnails/exp03-salmon-homing.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp02-turtle-navigation",
+      "c03b01-the-hidden-water-routes-of-the-yakima-valley",
+      "c03b01-the-shrub-steppe-is-not-empty-land"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Naches, Yakima & Washington",
+      "olfaction",
+      "salmon homing"
+    ],
+    "ad_teaser": "A salmon can learn the chemical signature of its childhood stream.",
+    "source_evidence": [
+      {
+        "url": "https://www.fisheries.noaa.gov/west-coast/science-data/fish-olfaction-and-homing-research",
+        "name": "NOAA Fisheries fish olfaction research",
+        "supports": "Juvenile salmon learn odors associated with their natal stream."
+      },
+      {
+        "url": "https://www.fisheries.noaa.gov/west-coast/science-data/pacific-salmon-life-history-research",
+        "name": "NOAA Fisheries Pacific salmon life history",
+        "supports": "Migration, odor memory and adult homing."
+      }
+    ]
+  },
+  {
+    "id": "exp03-cumulus",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why Clouds Have Flat Bottoms and Fluffy Tops",
+    "hook": "The shape of a fair-weather cloud reveals invisible movements in the air.",
+    "paragraphs": [
+      "Have you ever noticed a collection of clouds that look like scoops of whipped cream arranged on an invisible shelf? Those are often cumulus clouds. They are made of many tiny water droplets, not of cotton or steam you could hold in your hand. On a sunny day, the ground warms the air above it. A rising pocket of air expands as the surrounding pressure decreases, and it cools. If the air becomes cool enough for water vapor to condense, tiny droplets begin to form on particles in the air. When many droplets are gathered together, they scatter enough light for the cloud to become visible. The nearly flat base of a cumulus cloud often marks the approximate height at which this process begins.",
+      "Above that base, pockets of air continue rising and mixing with their surroundings. Different parts of the cloud can grow or evaporate at different rates, creating rounded bumps and changing shapes. This is why a cloud can look like a rabbit one moment and a mountain a few minutes later. Some cumulus clouds remain small, while others grow much taller when atmospheric conditions favor strong upward motion. The appearance of a single cloud cannot tell you everything about future weather. Meteorologists study clouds together with temperature, moisture and air movement to understand what is happening. Look at a group of clouds from a safe location and compare their bases: you may be looking at the visible boundary of an otherwise invisible process."
+    ],
+    "word_count": 246,
+    "vocabulary": [
+      "condensation"
+    ],
+    "ticker_text": "The shape of a fair-weather cloud reveals invisible movements in the air.",
+    "source_leads": [
+      {
+        "name": "NOAA cloud types",
+        "url": "https://www.noaa.gov/jetstream/clouds/four-core-types-of-clouds",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "NOAA cloud formation",
+        "url": "https://www.noaa.gov/jetstream/clouds/how-clouds-form",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Large white cumulus clouds with a flat base above a valley.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-cumulus.webp",
+      "thumbnail": "assets/thumbnails/exp03-cumulus.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-mountain-range-that-steals-rain-from-clouds",
+      "c03b01-can-lightning-help-feed-a-forest",
+      "c03b01-why-a-lake-can-have-invisible-layers"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Earth, Space & Weather",
+      "condensation",
+      "cumulus"
+    ],
+    "ad_teaser": "The shape of a fair-weather cloud reveals invisible movements in the air.",
+    "source_evidence": [
+      {
+        "url": "https://www.noaa.gov/jetstream/clouds/four-core-types-of-clouds",
+        "name": "NOAA cloud types",
+        "supports": "Cumulus shape and flat base at the height of condensation."
+      },
+      {
+        "url": "https://www.noaa.gov/jetstream/clouds/how-clouds-form",
+        "name": "NOAA cloud formation",
+        "supports": "Rising air cools, condensation and evaporation occur as air mixes."
+      }
+    ]
+  },
+  {
+    "id": "exp03-star-twinkle",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why Stars Seem to Flicker Like Tiny Candles",
+    "hook": "Most of the twinkling you see happens much closer to Earth than to the stars.",
+    "paragraphs": [
+      "Stars look like tiny lights that keep changing brightness, even when the sky is clear. Most of that rapid flickering is not caused by the stars repeatedly turning themselves brighter and darker. The light has traveled an enormous distance through space, but just before reaching your eyes it must pass through Earth's atmosphere. Air is always moving, and pockets of air can have different temperatures and densities. As the light passes through these changing regions, its direction is bent slightly. The changing paths of the light can make a distant star appear to wobble or change brightness. Astronomers call this effect atmospheric scintillation. From a location above Earth's atmosphere, this particular cause of twinkling would disappear.",
+      "Planets usually shine more steadily than stars when seen with the unaided eye. Although a distant planet may look like a point to us, it has a larger apparent disk than a typical star. Changes to light from different parts of that disk tend to average together, so the total brightness varies less. Strong atmospheric turbulence can still affect planets, especially near the horizon. The same moving air that makes a star twinkle can blur an image in a ground-based telescope. That is one reason studying the atmosphere is important to astronomers. A sparkling star can be a beautiful sight, but it also provides a small clue about the moving blanket of air between you and the universe."
+    ],
+    "word_count": 234,
+    "vocabulary": [
+      "scintillation"
+    ],
+    "ticker_text": "Most of the twinkling you see happens much closer to Earth than to the stars.",
+    "source_leads": [
+      {
+        "name": "NASA StarChild",
+        "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question26.html",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "University of Wisconsin Madison",
+        "url": "https://news.wisc.edu/curiosities-why-do-stars-appear-to-twinkle-in-the-night-sky/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "A star-filled sky above a dark mountain landscape.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-star-twinkle.webp",
+      "thumbnail": "assets/thumbnails/exp03-star-twinkle.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-why-the-moon-shows-up-before-bedtime",
+      "exp02-spiral-galaxy",
+      "founders-r05-aurora"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Earth, Space & Weather",
+      "scintillation",
+      "star twinkle"
+    ],
+    "ad_teaser": "Most of the twinkling you see happens much closer to Earth than to the stars.",
+    "source_evidence": [
+      {
+        "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question26.html",
+        "name": "NASA StarChild",
+        "supports": "Atmospheric turbulence bends starlight."
+      },
+      {
+        "url": "https://news.wisc.edu/curiosities-why-do-stars-appear-to-twinkle-in-the-night-sky/",
+        "name": "University of Wisconsin Madison",
+        "supports": "Stars seen through turbulent air twinkle; planetary disk averaging reduces the effect."
+      }
+    ]
+  },
+  {
+    "id": "exp03-elevator-balance",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "The Hidden Weight That Helps Lift an Elevator",
+    "hook": "A common elevator design uses a second moving mass to reduce the motor's work.",
+    "paragraphs": [
+      "When you press an elevator button, it is easy to imagine a motor simply pulling the entire elevator car upward. Many elevators in taller buildings use a clever balancing arrangement instead. In a common traction elevator, ropes or similar supporting members connect the car and a heavy counterweight through a motor-driven wheel. As the car goes up, the counterweight travels down. When the car descends, the weight rises. The motor does not have to lift the full mass of the loaded car without help from the other side. It controls the movement of the connected system. A counterweight is chosen to balance a typical load rather than magically matching the number of people who happen to be in the car.",
+      "A helpful way to picture this is a seesaw. Two people of similar weight can move a seesaw with relatively little effort, but an empty seat opposite a much heavier person is harder to move. In an elevator, the balancing arrangement reduces the force the drive system must provide for many trips. The motor must still overcome differences in weight, friction and the effort of accelerating the moving parts. This design also needs dedicated control and safety equipment; the counterweight alone is not a safety system. Other types of elevators use different mechanisms, such as hydraulic systems. The engineering idea worth remembering is that a machine can save effort by balancing forces, instead of simply installing a larger motor."
+    ],
+    "word_count": 239,
+    "vocabulary": [
+      "counterweight"
+    ],
+    "ticker_text": "A common elevator design uses a second moving mass to reduce the motor's work.",
+    "source_leads": [
+      {
+        "name": "APPA elevator systems",
+        "url": "https://www.appa.org/elevator-systems",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Otis elevator patent background",
+        "url": "https://patents.google.com/patent/US5788018A/en",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual image only; not a technical diagram, exact molecular model or operating/safety instruction."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Conceptual cutaway of an elevator car beside a suspended counterweight.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-elevator-balance.webp",
+      "thumbnail": "assets/thumbnails/exp03-elevator-balance.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-long-bridges-are-built-to-move",
+      "c03b02-how-a-car-can-recharge-while-slowing-down",
+      "c03b02-why-steel-hides-inside-concrete-bridges"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Engineering & Energy",
+      "counterweight",
+      "elevator balance"
+    ],
+    "ad_teaser": "A common elevator design uses a second moving mass to reduce the motor's work.",
+    "source_evidence": [
+      {
+        "url": "https://www.appa.org/elevator-systems",
+        "name": "APPA elevator systems",
+        "supports": "Traction car and counterweight connected by ropes over a drive sheave."
+      },
+      {
+        "url": "https://patents.google.com/patent/US5788018A/en",
+        "name": "Otis elevator patent background",
+        "supports": "Counterweight offsets typical car and passenger load, reducing required torque in a conventional traction system."
+      }
+    ]
+  },
+  {
+    "id": "exp03-fiber-optics",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "How a Glass Thread Carries an Internet Message",
+    "hook": "Light traveling through a tiny strand can deliver videos, games and conversations.",
+    "paragraphs": [
+      "When a friend sends you a message from far away, part of that message's trip might happen inside glass. An optical fiber is a thin strand with a central region called a core and an outer optical layer called cladding. The materials are selected so that light entering the fiber in the right way can remain guided along the core. One physical principle behind this is total internal reflection: under suitable conditions, light reaching the boundary between the two materials is redirected inward instead of escaping. A real optical fiber does not need to glow along its entire length like a science-fiction decoration. Its job is to carry light efficiently toward a receiver at the far end.",
+      "Communication equipment turns information into carefully controlled changes in light. One simple way to understand the idea is to imagine sending a message with a flashlight by switching it on and off in a pattern. Fiber optic equipment does this on a vastly faster and more precise scale, using technology that encodes and decodes signals. At the receiving end, equipment converts the optical signal into information that electronic systems can use. Fibers can be bundled into cables to connect buildings, cities and even continents. Your device might use Wi-Fi for the final part of the trip, while the wider network uses optical cables. When a video arrives on your screen, the invisible infrastructure behind it may be just as impressive as the video itself."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "total internal reflection"
+    ],
+    "ticker_text": "Light traveling through a tiny strand can deliver videos, games and conversations.",
+    "source_leads": [
+      {
+        "name": "Fiber Optic Association optical fiber",
+        "url": "https://www.foa.org/tech/ref/basic/fiber.html",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "University of Rochester fiber optics",
+        "url": "https://www.rochester.edu/newscenter/what-is-fiber-optics-how-fiber-optics-works-658492/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Glowing ends of thin optical fibers arranged in a bundle.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-fiber-optics.webp",
+      "thumbnail": "assets/thumbnails/exp03-fiber-optics.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-how-computers-notice-a-mistake-in-a-message",
+      "founders-r05-qr-codes",
+      "exp01-touchscreen"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Technology & Gaming",
+      "total internal reflection",
+      "fiber optics"
+    ],
+    "ad_teaser": "Light traveling through a tiny strand can deliver videos, games and conversations.",
+    "source_evidence": [
+      {
+        "url": "https://www.foa.org/tech/ref/basic/fiber.html",
+        "name": "Fiber Optic Association optical fiber",
+        "supports": "Core, cladding and light guidance through total internal reflection."
+      },
+      {
+        "url": "https://www.rochester.edu/newscenter/what-is-fiber-optics-how-fiber-optics-works-658492/",
+        "name": "University of Rochester fiber optics",
+        "supports": "Thin glass fibers carry data encoded as short light pulses."
+      }
+    ]
+  },
+  {
+    "id": "exp03-clay-writing",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "Before Paper, Messages Were Pressed Into Mud",
+    "hook": "Ancient clay tablets preserved written records for thousands of years.",
+    "paragraphs": [
+      "If you wanted to record a delivery of grain thousands of years ago in ancient Mesopotamia, you could not reach for a notebook or open a spreadsheet. One important writing technology was a clay tablet. Clay could be shaped while damp, and a writer could press marks into its surface with a tool called a stylus, often made from a reed. Over time, a writing system developed using combinations of wedge-shaped impressions. It is known as cuneiform. The term describes the appearance of the signs, not a single spoken language. Different peoples used cuneiform to write different languages. Early records included practical information, and later tablets recorded many other kinds of writing, including letters and religious texts.",
+      "A dried clay tablet can be much more durable than an ordinary piece of paper under some conditions, although tablets can also break or become difficult to read. Archaeologists and specialists examine surviving objects, compare signs and work to understand the languages and societies that produced them. A tablet containing a few lines of accounting may seem less exciting than an ancient treasure, but it can reveal what people traded, counted or needed to remember. Writing made it possible to preserve information beyond the memory of one person. Cuneiform is one example from the long history of writing, rather than the only way humans developed written communication. The next time you save a file, consider how different your storage medium is from a small piece of marked clay."
+    ],
+    "word_count": 245,
+    "vocabulary": [
+      "cuneiform"
+    ],
+    "ticker_text": "Ancient clay tablets preserved written records for thousands of years.",
+    "source_leads": [
+      {
+        "name": "Metropolitan Museum of Art origins of writing",
+        "url": "https://www.metmuseum.org/pt/essays/the-origins-of-writing",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Library of Congress cuneiform collection",
+        "url": "https://www.loc.gov/collections/cuneiform-tablets/about-this-collection/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Historical artwork is conceptual; not an authentic artifact or verified reconstruction. Tablet marks are decorative, not a transcription."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Conceptual clay tablet covered in wedge-like impressions with a reed stylus.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-clay-writing.webp",
+      "thumbnail": "assets/thumbnails/exp03-clay-writing.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-six-dots-that-changed-reading",
+      "c03b01-why-one-folktale-can-have-many-endings",
+      "exp02-clownfish-roommates"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "History & Remarkable People",
+      "cuneiform",
+      "clay writing"
+    ],
+    "ad_teaser": "Ancient clay tablets preserved written records for thousands of years.",
+    "source_evidence": [
+      {
+        "url": "https://www.metmuseum.org/pt/essays/the-origins-of-writing",
+        "name": "Metropolitan Museum of Art origins of writing",
+        "supports": "Development of early writing and wedge-shaped signs in ancient Mesopotamia."
+      },
+      {
+        "url": "https://www.loc.gov/collections/cuneiform-tablets/about-this-collection/",
+        "name": "Library of Congress cuneiform collection",
+        "supports": "Reed stylus impressions in clay and ancient written records."
+      }
+    ]
+  },
+  {
+    "id": "exp03-movable-type",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Tiny Reusable Letters That Changed Books",
+    "hook": "Printing with movable type transformed the effort needed to reproduce a page.",
+    "paragraphs": [
+      "Imagine creating thirty identical classroom handouts without a copier. If every page had to be written by hand, a single mistake might require extra work for each copy. Printing technologies offered ways to reproduce the same arrangement of marks repeatedly. With movable type, a printer can arrange individual reusable characters to form a page. Ink is applied to the raised printing surfaces, and an impression is transferred to paper. Once the needed copies are printed, those characters can be rearranged for a different page. Printing has a long history in East Asia: Chinese woodblock printing and earlier movable-type technologies preceded the work of Johannes Gutenberg in Europe. The Korean book Jikji, printed in 1377, is recognized as the oldest surviving book printed using movable metal type.",
+      "Around the middle of the fifteenth century, Gutenberg used a system of movable metal type and mechanical printing to produce his famous Bible in Mainz. The technology helped transform the production and circulation of books in Europe. It did not mean books instantly became free or that everyone suddenly learned to read. Printers still needed skilled workers, paper, ink and carefully arranged type. The reusable pieces nevertheless made repeated reproduction of a page more practical. Digital publishing now lets us change and duplicate text with a few commands, but we still make decisions about letters, spacing, layout and readability. Typography connects modern design tools with the long history of people finding ways to reproduce written information accurately."
+    ],
+    "word_count": 243,
+    "vocabulary": [
+      "movable type"
+    ],
+    "ticker_text": "Printing with movable type transformed the effort needed to reproduce a page.",
+    "source_leads": [
+      {
+        "name": "Library of Congress From Jikji to Gutenberg",
+        "url": "https://blogs.loc.gov/preservation/2023/05/jikji-gutenberg/",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Library of Congress Johannes Gutenberg",
+        "url": "https://guides.loc.gov/gutenberg/the-printer",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "European press illustration is conceptual; it does not depict the earlier Asian printing technologies discussed."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Conceptual wooden European printing press beside trays of reusable type.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-movable-type.webp",
+      "thumbnail": "assets/thumbnails/exp03-movable-type.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-clay-writing",
+      "c03b01-the-six-dots-that-changed-reading",
+      "c03b02-the-nurse-who-used-charts-to-change-minds"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "History & Remarkable People",
+      "movable type",
+      "movable type"
+    ],
+    "ad_teaser": "Printing with movable type transformed the effort needed to reproduce a page.",
+    "source_evidence": [
+      {
+        "url": "https://blogs.loc.gov/preservation/2023/05/jikji-gutenberg/",
+        "name": "Library of Congress From Jikji to Gutenberg",
+        "supports": "Chinese woodblock printing, Korean movable metal type and Gutenberg chronology."
+      },
+      {
+        "url": "https://guides.loc.gov/gutenberg/the-printer",
+        "name": "Library of Congress Johannes Gutenberg",
+        "supports": "Gutenberg's role in European printing and limits of the invention attribution."
+      }
+    ]
+  },
+  {
+    "id": "exp03-apple-browning",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "Why an Apple Slice Changes Color in Minutes",
+    "hook": "Cutting an apple brings ingredients for a chemical reaction together.",
+    "paragraphs": [
+      "A freshly cut apple has a pale interior, but leave the slice exposed to air and its surface can begin to turn brown. The color change is an example of chemistry happening in an everyday food. Inside the apple are substances called phenolic compounds and an enzyme called polyphenol oxidase. An enzyme is a biological catalyst, which means it helps certain chemical reactions happen. Cutting or bruising the fruit damages cells and allows ingredients that were separated inside the tissue to mix. Oxygen from the air also becomes available. The enzyme helps reactions involving oxygen and the phenolic compounds, leading to products that can form brown pigments. Different apples may brown at different rates, depending on the fruit and the conditions around it.",
+      "Changing the conditions can change how quickly the browning reaction proceeds. For instance, lemon juice can slow visible browning, in part because its acidity and other components interfere with the reaction. Limiting oxygen exposure can also affect the process. These ideas explain why food scientists study how fruit behaves after it has been cut, transported or processed. Browning itself is not a complete test of whether food is safe to eat; appearance alone cannot establish food safety. Think about how a researcher might compare two apple slices to learn which conditions influence their color. Keeping other conditions similar makes the comparison more useful. In the Yakima Valley, where apples are a familiar crop, this small chemical reaction provides a connection between a kitchen observation and agricultural science."
+    ],
+    "word_count": 250,
+    "vocabulary": [
+      "enzyme"
+    ],
+    "ticker_text": "Cutting an apple brings ingredients for a chemical reaction together.",
+    "source_leads": [
+      {
+        "name": "University of Maine Extension fruit science",
+        "url": "https://extension.umaine.edu/4h/stem-toolkits/fruit-science/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Fresh and browned apple slices shown side by side.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-apple-browning.webp",
+      "thumbnail": "assets/thumbnails/exp03-apple-browning.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-how-an-apple-stays-crisp-months-after-harvest",
+      "c03b01-why-cutting-an-onion-makes-your-eyes-water",
+      "c03b01-the-hidden-water-routes-of-the-yakima-valley"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Agriculture & Food",
+      "enzyme",
+      "apple browning"
+    ],
+    "ad_teaser": "Cutting an apple brings ingredients for a chemical reaction together.",
+    "source_evidence": [
+      {
+        "url": "https://extension.umaine.edu/4h/stem-toolkits/fruit-science/",
+        "name": "University of Maine Extension fruit science",
+        "supports": "Polyphenol oxidase, oxygen and enzymatic browning of cut fruit."
+      }
+    ]
+  },
+  {
+    "id": "exp03-soap-oil",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "How Soap Gives Water a Way to Grab Grease",
+    "hook": "One end of a soap molecule interacts with water and the other with oil.",
+    "paragraphs": [
+      "Water is excellent at carrying away many substances, but it does not mix easily with oil. Think about drops of cooking oil floating in a bowl of water: they tend to gather together rather than disappear evenly throughout the liquid. Soap helps solve this problem because its molecules have two very different regions. One end interacts favorably with water and is described as hydrophilic. The other end interacts more favorably with oily substances and is called hydrophobic. These different ends allow soap to act like a molecular bridge between materials that normally do not mix. A soap molecule is far too small to see with your eyes, but an enlarged model can help explain why its structure matters.",
+      "When soap and water encounter grease, soap molecules can help surround and disperse oily material. Groups of these molecules can form structures called micelles, with water-friendly regions facing outward and oil-friendly regions sheltered inside. This makes it easier for oily dirt to be carried away in the wash water. Real cleaning involves several processes, including movement of the water and the way the cleaning solution contacts a surface. Different soaps and detergents have different properties, so the same product is not ideal for every material. The important idea is that the shape and chemical properties of molecules can change what happens on a much larger scale. A substance you use almost every day depends on chemistry that is invisible without scientific models."
+    ],
+    "word_count": 240,
+    "vocabulary": [
+      "micelle"
+    ],
+    "ticker_text": "One end of a soap molecule interacts with water and the other with oil.",
+    "source_leads": [
+      {
+        "name": "OpenStax organic chemistry",
+        "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Yale National Initiative",
+        "url": "https://teachers.yale.edu/curriculum/units/2011/5/1/3",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual image only; not a technical diagram, exact molecular model or operating/safety instruction."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Conceptual enlarged soap molecules surrounding droplets of oil in water.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-soap-oil.webp",
+      "thumbnail": "assets/thumbnails/exp03-soap-oil.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-apple-browning",
+      "c03b01-why-cutting-an-onion-makes-your-eyes-water",
+      "exp01-road-salt"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Scientific Mysteries",
+      "micelle",
+      "soap oil"
+    ],
+    "ad_teaser": "One end of a soap molecule interacts with water and the other with oil.",
+    "source_evidence": [
+      {
+        "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+        "name": "OpenStax organic chemistry",
+        "supports": "Hydrophilic and hydrophobic ends of soap molecules; micelles and grease removal."
+      },
+      {
+        "url": "https://teachers.yale.edu/curriculum/units/2011/5/1/3",
+        "name": "Yale National Initiative",
+        "supports": "Soap helps suspend unwanted oil in water so it can be rinsed away."
+      }
+    ]
+  },
+  {
+    "id": "exp03-zipper",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "The Tiny Machine That Lives on Your Jacket",
+    "hook": "A zipper joins two rows of separate pieces using a surprisingly simple sliding part.",
+    "paragraphs": [
+      "A zipper can turn two separate pieces of fabric into one joined edge in a second or two. Look closely and you will see that it is not a single strip of metal glued together. A typical zipper has two flexible strips of tape, rows of small fastening elements and a sliding component that guides the elements. In a toothed zipper, those elements are shaped to mesh with one another when the rows are brought together correctly. As the slider travels in the closing direction, it guides the two rows into alignment so the elements engage. Moving the slider in the opposite direction guides them apart. The slider does not need an electric motor, glue or a new supply of fasteners each time it moves.",
+      "Making a reliable zipper requires more precision than its everyday appearance suggests. The size and spacing of the elements must work with the shape of the slider, so that the two sides line up repeatedly. Designers also choose materials and styles for different uses. Some zippers use metal teeth, some use molded plastic elements, and others use continuous coils. These different constructions accomplish a similar task with different shapes. A zipper is a good example of a mechanical system made from many small parts that work together. It also illustrates why product designers pay attention to things that seem ordinary: an object that opens easily and holds securely can make a large difference to how useful a backpack, jacket or tent becomes."
+    ],
+    "word_count": 247,
+    "vocabulary": [
+      "fastening element"
+    ],
+    "ticker_text": "A zipper joins two rows of separate pieces using a surprisingly simple sliding part.",
+    "source_leads": [
+      {
+        "name": "YKK zipper engineering",
+        "url": "https://www.ykk.com/english/ykk/tech/01.html",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Close-up of brass zipper teeth and slider on denim fabric.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-zipper.webp",
+      "thumbnail": "assets/thumbnails/exp03-zipper.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-long-bridges-are-built-to-move",
+      "c03b02-why-steel-hides-inside-concrete-bridges",
+      "exp01-graphite-pencil"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Engineering & Energy",
+      "fastening element",
+      "zipper"
+    ],
+    "ad_teaser": "A zipper joins two rows of separate pieces using a surprisingly simple sliding part.",
+    "source_evidence": [
+      {
+        "url": "https://www.ykk.com/english/ykk/tech/01.html",
+        "name": "YKK zipper engineering",
+        "supports": "Zipper elements, tape and slider; moving slider meshes or separates elements."
+      }
+    ]
+  },
+  {
+    "id": "exp03-noise-cancel",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "How Headphones Fight Sound With More Sound",
+    "hook": "Noise-canceling headphones use waves that can reduce the effect of other waves.",
+    "paragraphs": [
+      "It sounds backward, but some headphones reduce unwanted noise by making an additional sound. Sound travels through air as changing pressure. When two sound waves meet, their pressure changes combine. If one wave raises the pressure at the same moment that another lowers it by a similar amount, the combined pressure change can be smaller. This is called destructive interference. Active noise-canceling headphones use small microphones to detect unwanted sound. Electronic equipment processes those measurements and directs the headphone speakers to produce a signal designed to reduce the unwanted pressure changes near the listener's ears. Rather than creating a perfectly silent room, the headphones attempt to reduce particular sounds at a particular location.",
+      "The process tends to work well on steady low sounds such as the rumbling of a vehicle. Sudden or irregular sounds can be more difficult to reduce because the system must respond accurately and quickly. Headphones may also use physical barriers around or inside the ears to reduce outside sound without electronics; that is called passive noise isolation. The two methods are different, even when they appear in the same product. Active noise cancellation does not remove every sound, nor does it automatically make every pair of headphones suitable as hearing protection in a loud workplace. It is an interesting example of how understanding waves allows engineers to design useful tools. The same physics that explains why sound waves can add together also explains how they can partly cancel each other."
+    ],
+    "word_count": 244,
+    "vocabulary": [
+      "destructive interference"
+    ],
+    "ticker_text": "Noise-canceling headphones use waves that can reduce the effect of other waves.",
+    "source_leads": [
+      {
+        "name": "OpenStax University Physics",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Simon Fraser University sound handbook",
+        "url": "https://www.sfu.ca/sonic-studio-webdav/cmns/Handbook%20Tutorial/Sound-Sound.html",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual image only; not a technical diagram, exact molecular model or operating/safety instruction."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Over-ear headphones with conceptual blue and orange sound waves.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-noise-cancel.webp",
+      "thumbnail": "assets/thumbnails/exp03-noise-cancel.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-when-a-sand-dune-becomes-a-musical-instrument",
+      "c03b01-why-passkeys-are-different-from-passwords",
+      "c03b01-words-that-try-to-sound-like-what-they-mean"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Technology & Gaming",
+      "destructive interference",
+      "noise cancel"
+    ],
+    "ad_teaser": "Noise-canceling headphones use waves that can reduce the effect of other waves.",
+    "source_evidence": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave",
+        "name": "OpenStax University Physics",
+        "supports": "Active noise cancellation through destructive interference and opposite sound waves."
+      },
+      {
+        "url": "https://www.sfu.ca/sonic-studio-webdav/cmns/Handbook%20Tutorial/Sound-Sound.html",
+        "name": "Simon Fraser University sound handbook",
+        "supports": "Active headphones work best with low-frequency steady noise."
+      }
+    ]
   }
 ]
