@@ -1,0 +1,896 @@
+[
+  {
+    "id": "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Hummingbird's Overnight Power-Saving Mode",
+    "hook": "A bird that seems to run on fast-forward has a surprisingly slow setting.",
+    "paragraphs": [
+      "A hummingbird can look like a flying blur as it visits flowers, hovers in place, and darts between branches. Those movements consume a remarkable amount of energy for such a small animal. But what happens when the sun goes down and flowers stop offering fresh nectar? Some hummingbirds enter a temporary energy-saving condition called torpor. Their heart rate and breathing slow, and their body temperature can drop. Instead of keeping every system running at daytime speed, the bird uses much less fuel. Torpor is not the same as being sick, and it is not a permanent winter sleep. It is a survival strategy that helps bridge the hours between meals.",
+      "In the morning, a bird in torpor must warm up and return to its usual activity level. Different hummingbird species use this strategy in different ways, depending on temperature and available food. Scientists study torpor because it reveals how animals solve a difficult problem: balancing energy spent against energy collected. Imagine a game character who can either sprint all night and drain the power meter or switch to standby until breakfast. A hummingbird cannot press a button, of course, but its body has a biological version of that adjustment. The next time you see one hovering beside a flower, remember that its most impressive trick might happen after dark."
+    ],
+    "word_count": 219,
+    "vocabulary": [
+      "torpor"
+    ],
+    "ticker_text": "A bird that seems to run on fast-forward has a surprisingly slow setting.",
+    "source_leads": [
+      {
+        "name": "nationalzoo.si.edu",
+        "url": "https://nationalzoo.si.edu/migratory-birds/hummingbirds",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Confirm species-specific differences in torpor before using numerical examples.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 1 (2026-12-05)",
+      "alt": "A hummingbird resting on a leafy branch in moonlight.",
+      "note": "Conceptual illustration; not documentary photography.",
+      "hero": "assets/heroes/hummingbird.webp",
+      "thumbnail": "assets/thumbnails/hummingbird.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-how-honeybees-give-directions-without-words",
+      "c03b02-the-frog-that-can-survive-a-frozen-winter",
+      "c03b01-why-the-second-rainbow-flips-its-colors"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 1,
+    "tags": [
+      "Animals & Natural Life",
+      "torpor"
+    ],
+    "ad_teaser": "A bird that seems to run on fast-forward has a surprisingly slow setting.",
+    "source_evidence": [
+      {
+        "name": "Smithsonian National Zoo",
+        "url": "https://nationalzoo.si.edu/migratory-birds/hummingbirds",
+        "supports": "High metabolic demands; temporary torpor and reduced body temperature; temperature and food conditions."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-how-honeybees-give-directions-without-words",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "How Honeybees Give Directions Without Words",
+    "hook": "A short dance inside a hive can point workers toward lunch.",
+    "paragraphs": [
+      "Imagine finding an amazing patch of flowers but having no map, phone, or spoken language to tell your teammates where to go. Honeybees have a solution called the waggle dance. After collecting food, a forager can move across the comb in a repeated pattern. The straight, waggling part of the movement communicates information about a food source, including its direction relative to the sun. The duration of that movement helps convey distance. Other bees sense the performance through contact and movement inside the hive, which may be dark. A tiny dance is not a perfect street address, but it gives workers useful clues about where searching could pay off.",
+      "The dance does not mean every bee must follow instructions like a robot. Flowers change as blossoms open, weather shifts, and nectar becomes scarce. Bees also use smells, memories, and their own observations. Researchers who study communication compare these signals to questions familiar in technology: How can one animal encode information? How does another decode it? What happens if the message is incomplete? The hive's answer is a surprisingly rich and flexible combination of movement and experience. If you could invent a dance to direct a friend to a hidden treasure, you would need at least a direction, an estimate of distance, and a way to make the message recognizable."
+    ],
+    "word_count": 219,
+    "vocabulary": [
+      "waggle dance"
+    ],
+    "ticker_text": "A short dance inside a hive can point workers toward lunch.",
+    "source_leads": [
+      {
+        "name": "content.ces.ncsu.edu",
+        "url": "https://content.ces.ncsu.edu/honey-bee-dance-language",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Independently verify dance interpretation and sources before approval.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 1 (2026-12-05)",
+      "alt": "Honeybees on honeycomb with a stylized glowing motion trail.",
+      "note": "Motion trail is decorative; use the linked university diagram to explain the actual dance.",
+      "hero": "assets/heroes/bee-dance.webp",
+      "thumbnail": "assets/thumbnails/bee-dance.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b02-the-frog-that-can-survive-a-frozen-winter",
+      "c03b01-why-the-second-rainbow-flips-its-colors"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 1,
+    "tags": [
+      "Animals & Natural Life",
+      "waggle dance"
+    ],
+    "ad_teaser": "A short dance inside a hive can point workers toward lunch.",
+    "source_evidence": [
+      {
+        "name": "NC State Extension",
+        "url": "https://content.ces.ncsu.edu/honey-bee-dance-language",
+        "supports": "Duration conveys distance; angle relative to gravity on a vertical comb conveys direction relative to the sun."
+      },
+      {
+        "name": "Oregon State Extension",
+        "url": "https://extension.oregonstate.edu/podcast/pollination-podcast/57-drs-margaret-couvillon-roger-schurch-assessing-habitat-through-honey",
+        "supports": "Repeated waggle runs and return loops."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-why-the-second-rainbow-flips-its-colors",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why the Second Rainbow Flips Its Colors",
+    "hook": "The fainter rainbow outside the first one has a secret reversal.",
+    "paragraphs": [
+      "A bright rainbow usually places red along its outer edge and violet toward its inner edge. Occasionally, a second, dimmer arc appears outside it. Look closely and the colors are reversed. That is not a camera mistake. It happens because light takes a different path through drops of water. Sunlight contains many colors. When it enters and leaves a drop, it bends, or refracts; some of it also reflects inside the drop. In the common primary rainbow, the important path includes one internal reflection. Light that forms the secondary rainbow reflects twice inside the water drop before reaching your eyes. The extra reflection changes the geometry and reverses the color order.",
+      "You are not seeing colors painted across a fixed object in the sky. Each observer receives light from many different droplets at particular angles, so two people nearby do not see exactly the same collection of drops. A rainbow is best viewed with the sun behind you and rain or mist ahead. The second bow usually looks weaker because light is lost or redirected during its longer journey through droplets. There is sometimes a darker-looking strip between the two bows, too. This phenomenon is a beautiful reminder that even something familiar can be explained through physics. A double rainbow is really a natural experiment in bending and bouncing light."
+    ],
+    "word_count": 220,
+    "vocabulary": [
+      "refracts"
+    ],
+    "ticker_text": "The fainter rainbow outside the first one has a secret reversal.",
+    "source_leads": [
+      {
+        "name": "www.nesdis.noaa.gov",
+        "url": "https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-causes-rainbow",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Confirm optical diagram and exact light-path explanation.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 1 (2026-12-05)",
+      "alt": "Two colorful rainbow arcs above a mountain valley.",
+      "note": "Illustrative rainbow; verify color order and arcs before publication.",
+      "hero": "assets/heroes/double-rainbow.webp",
+      "thumbnail": "assets/thumbnails/double-rainbow.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words",
+      "c03b01-the-ancient-air-hidden-inside-ice"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 1,
+    "tags": [
+      "Earth, Space & Weather",
+      "refracts"
+    ],
+    "ad_teaser": "The fainter rainbow outside the first one has a secret reversal.",
+    "source_evidence": [
+      {
+        "name": "NOAA NESDIS",
+        "url": "https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-causes-rainbow",
+        "supports": "Refraction, one versus two internal reflections, reversed secondary colors and fainter secondary arc."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-the-ancient-air-hidden-inside-ice",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "The Ancient Air Hidden Inside Ice",
+    "hook": "Scientists can examine tiny bubbles that formed before modern cities existed.",
+    "paragraphs": [
+      "In very cold regions, snow can pile up year after year instead of completely melting. New layers press down on older ones, gradually turning snow into dense ice. As that happens, small pockets of air become trapped. When scientists drill out a long cylinder called an ice core, they can study parts of the atmosphere preserved long ago. Special laboratory equipment measures gases such as carbon dioxide and methane inside some of those bubbles. Dust, ash, and other particles in the ice offer additional clues. It is like opening an archive in which the pages are frozen layers, except the information is stored in chemistry and physical patterns rather than sentences.",
+      "Reading that archive takes caution. The age of trapped air may differ from the age of the ice surrounding it, because snow does not close its pores instantly. Researchers use dating techniques, compare patterns, and check evidence from other records such as ocean sediments and tree rings. An ice core cannot replay yesterday's weather like a video. Instead, it helps reveal how conditions and atmospheric gases changed across very long periods. By combining independent clues, scientists make stronger reconstructions of the past. If someone handed you a mystery object with no written label, you would compare its material, surroundings, and age clues. Ice-core researchers do something similar on an enormous scale."
+    ],
+    "word_count": 222,
+    "vocabulary": [
+      "ice core"
+    ],
+    "ticker_text": "Scientists can examine tiny bubbles that formed before modern cities existed.",
+    "source_leads": [
+      {
+        "name": "nsidc.org",
+        "url": "https://nsidc.org/learn/ask-scientist/core-climate-history",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Review dating methods and depth-to-age claims for each proposed illustration.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 1 (2026-12-05)",
+      "alt": "A researcher inspecting a cylindrical ice core in a cold laboratory.",
+      "note": "Conceptual illustration; not documentary photography.",
+      "hero": "assets/heroes/ice-core.webp",
+      "thumbnail": "assets/thumbnails/ice-core.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-who-turned-on-the-lights-in-the-deep-ocean",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 1,
+    "tags": [
+      "Scientific Mysteries",
+      "ice core"
+    ],
+    "ad_teaser": "Scientists can examine tiny bubbles that formed before modern cities existed.",
+    "source_evidence": [
+      {
+        "name": "National Snow and Ice Data Center",
+        "url": "https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-science",
+        "supports": "Snow accumulation and compression, atmospheric gas and particles, dating methods and past climate."
+      },
+      {
+        "name": "South Pole ice-core chronology",
+        "url": "https://cp.copernicus.org/articles/16/2431/2020/index.html",
+        "supports": "Enclosed gas can be younger than surrounding ice."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-why-long-bridges-are-built-to-move",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "Why Long Bridges Are Built to Move",
+    "hook": "A bridge that never flexed could have a bigger problem than one that sways.",
+    "paragraphs": [
+      "Imagine a bridge stretching over a wide river. Cars roll across it, wind pushes against it, and temperatures change between cold mornings and hot afternoons. Engineers cannot design a large bridge as though every part will stay perfectly still. Materials expand as they warm and contract as they cool. Traffic loads shift from one span to another. On some bridges, bearings and expansion joints let parts move without building up damaging stresses. A suspension bridge carries much of its deck's weight through cables that transfer forces to tall towers and anchorages. Those cables work in tension, meaning they resist being pulled. Flexibility and strength must work together in careful balance.",
+      "This does not mean unlimited movement is safe. Engineers calculate how a bridge should respond to traffic, earthquakes, and strong winds. They test materials, inspect connections, and examine vibrations that could become dangerous. A famous bridge disaster is a warning that motion can interact with wind in unexpected ways, not proof that all flexible bridges are weak. For a smaller example, think of a tree branch: a branch that bends a little under a breeze may survive better than a brittle one, but a severe storm can still break it. The goal in bridge engineering is controlled movement, with predictable forces and enough safety margin for real conditions."
+    ],
+    "word_count": 218,
+    "vocabulary": [
+      "suspension bridge"
+    ],
+    "ticker_text": "A bridge that never flexed could have a bigger problem than one that sways.",
+    "source_leads": [
+      {
+        "name": "www.fhwa.dot.gov",
+        "url": "https://www.fhwa.dot.gov/bridge/pubs/hif17019.pdf",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Add authoritative structural-engineering source before publication; generic FHWA hub is a lead only.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 1 (2026-12-05)",
+      "alt": "A suspension bridge and a close view of an expansion joint.",
+      "note": "Joint and bridge geometry are illustrative, not construction details.",
+      "hero": "assets/heroes/bridge.webp",
+      "thumbnail": "assets/thumbnails/bridge.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words",
+      "c03b01-why-the-second-rainbow-flips-its-colors"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 1,
+    "tags": [
+      "Engineering & Energy",
+      "suspension bridge"
+    ],
+    "ad_teaser": "A bridge that never flexed could have a bigger problem than one that sways.",
+    "source_evidence": [
+      {
+        "name": "Federal Highway Administration",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/structures/bridge/15080/002.cfm",
+        "supports": "Thermal movement, appropriate joint and bearing design, movement limits."
+      },
+      {
+        "name": "Washington State DOT",
+        "url": "https://www.wsdot.wa.gov/TNBHistory/suspension-bridges.htm",
+        "supports": "Suspension cable load transfer and anchorages."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-why-cutting-an-onion-makes-your-eyes-water",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "Why Cutting an Onion Makes Your Eyes Water",
+    "hook": "Your tears are part of a tiny chemistry experiment.",
+    "paragraphs": [
+      "An onion can sit harmlessly on a kitchen counter, yet slicing it may make you cry. The explanation begins inside its cells. When a knife breaks those cells apart, chemicals that were separated can mix. Enzymes help transform sulfur-containing materials into a small, irritating compound that can travel through the air. Its complicated name is not essential to remember, but its job is easy to recognize: it reaches your eyes and stimulates the glands that produce tears. Those tears help wash away the irritation. The onion is not trying to make people sad. This chemical response is connected to substances that plants use as defenses against damage and some animals.",
+      "The amount of irritation varies with the onion, the way it is cut, and the conditions in the kitchen. Scientists can study this process by identifying molecules and following how each reaction happens, rather than guessing from the final tears. That approach is part of biochemistry, the study of chemistry in living organisms. Here is another surprising connection: cooking changes food partly because heat changes its molecules and their interactions. An onion's sharp bite can become sweeter and less harsh as it cooks, although several reactions are involved. The next time someone asks why chopping vegetables is such an emotional activity, you can explain that it begins with broken cells, not broken hearts."
+    ],
+    "word_count": 223,
+    "vocabulary": [
+      "biochemistry"
+    ],
+    "ticker_text": "Your tears are part of a tiny chemistry experiment.",
+    "source_leads": [
+      {
+        "name": "www.acs.org",
+        "url": "https://www.acs.org/molecule-of-the-week/archive/p/syn-propanethial-s-oxide.html",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Confirm precise reaction steps and avoid untested home remedies.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 1 (2026-12-05)",
+      "alt": "Freshly sliced purple onion rings on a cutting board.",
+      "note": "Original panel contained a speculative molecular model; cropped it out to avoid misleading chemistry.",
+      "hero": "assets/heroes/onion.webp",
+      "thumbnail": "assets/thumbnails/onion.webp",
+      "hero_dimensions": [
+        369,
+        200
+      ],
+      "thumbnail_dimensions": [
+        320,
+        173
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words",
+      "c03b01-why-the-second-rainbow-flips-its-colors"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 1,
+    "tags": [
+      "Agriculture & Food",
+      "biochemistry"
+    ],
+    "ad_teaser": "Your tears are part of a tiny chemistry experiment.",
+    "source_evidence": [
+      {
+        "name": "American Chemical Society",
+        "url": "https://www.acs.org/molecule-of-the-week/archive/p/syn-propanethial-s-oxide.html",
+        "supports": "Enzyme reactions produce a volatile tear-inducing compound when onions are cut."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-mary-anning-and-the-creatures-hidden-in-stone",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "Mary Anning and the Creatures Hidden in Stone",
+    "hook": "Fossils on an English beach helped change what people knew about prehistoric life.",
+    "paragraphs": [
+      "Today, images of giant prehistoric animals appear in books, museums, and movies. In the early 1800s, scientists were still developing their understanding of many extinct creatures. Mary Anning searched the cliffs and shore near Lyme Regis in southern England for fossils. She became an expert at finding, cleaning, and interpreting remains hidden in rock. Her discoveries included important marine-reptile fossils, such as ichthyosaurs and plesiosaurs. These animals were not dinosaurs, although they lived during parts of the same distant geological eras. Their bodies showed that oceans once contained creatures unlike those people commonly saw alive. A fossil was more than a curiosity: it was evidence that life on Earth had changed.",
+      "Fossil collecting was demanding and sometimes dangerous along unstable cliffs and a changing coast. Anning also worked in a period when women and people without wealthy academic connections often received less recognition for scientific contributions. Modern museums increasingly explain the role of collectors and researchers whose work had been overlooked. Paleontology is the science of ancient life through fossils and related evidence. It combines observation, careful comparison, and a willingness to revise earlier ideas. Imagine finding a strange pattern in a rock and having to decide whether it was a shell, a bone, or something else entirely. Anning's life reminds us that scientific progress depends on sharp eyes as much as famous titles."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "Paleontology"
+    ],
+    "ticker_text": "Fossils on an English beach helped change what people knew about prehistoric life.",
+    "source_leads": [
+      {
+        "name": "www.nhm.ac.uk",
+        "url": "https://www.nhm.ac.uk/discover/mary-anning-fossils.html",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Historical reviewer should verify dates and attribution before approval.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 1 (2026-12-05)",
+      "alt": "Imagined scene of an early nineteenth-century fossil collector examining an ammonite on the coast.",
+      "note": "Imagined historical scene, not a verified portrait of Mary Anning.",
+      "hero": "assets/heroes/mary-anning.webp",
+      "thumbnail": "assets/thumbnails/mary-anning.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words",
+      "c03b01-why-the-second-rainbow-flips-its-colors"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 1,
+    "tags": [
+      "History & Remarkable People",
+      "Paleontology"
+    ],
+    "ad_teaser": "Fossils on an English beach helped change what people knew about prehistoric life.",
+    "source_evidence": [
+      {
+        "name": "Oxford University Museum of Natural History",
+        "url": "https://oumnh.ox.ac.uk/node/572071",
+        "supports": "Lyme Regis fossil collecting, marine reptiles, limited recognition and exclusion from Geological Society."
+      },
+      {
+        "name": "Natural History Museum",
+        "url": "https://www.nhm.ac.uk/discover/mary-anning-fossils.html",
+        "supports": "Specific fossil discoveries."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-the-invisible-shapes-behind-video-game-hits",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "The Invisible Shapes Behind Video-Game Hits",
+    "hook": "A character's artwork and its collision shape are not always the same.",
+    "paragraphs": [
+      "A game character may have flowing hair, a backpack, and a sword, but the computer cannot always check every visible pixel whenever something approaches. Many 2D games use simpler invisible shapes called hitboxes or collision shapes. A rectangle or circle can represent the space an object occupies for certain interactions. When two shapes overlap, the game may register a collision, deal damage, block movement, or trigger another action. This method saves computation and can make movement feel more consistent. A sword swing may use a temporary attack area while the character's body has a separate shape. The artwork tells the player what they see; the collision system helps the game decide what happened.",
+      "A hitbox that is too large can make a game feel unfair because an attack appears to connect from far away. A hitbox that is too small may let a character walk through obstacles. Developers test these invisible boundaries and adjust them to support predictable gameplay. Some games use more precise shapes or several shapes at once, but greater precision costs work and sometimes computing power. This is a type of abstraction: replacing a complicated real-looking object with a simpler model for a specific purpose. The next time you narrowly dodge an obstacle in a platformer, you may be seeing the result of a designer's careful decisions about geometry, timing, and player expectations."
+    ],
+    "word_count": 226,
+    "vocabulary": [
+      "hitboxes",
+      "abstraction"
+    ],
+    "ticker_text": "A character's artwork and its collision shape are not always the same.",
+    "source_leads": [
+      {
+        "name": "developer.mozilla.org",
+        "url": "https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Developer should test examples across 2D and 3D engines.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 1 (2026-12-05)",
+      "alt": "A game developer viewing a platformer with outlined collision rectangles.",
+      "note": "Conceptual illustration; not documentary photography.",
+      "hero": "assets/heroes/hitboxes.webp",
+      "thumbnail": "assets/thumbnails/hitboxes.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-why-two-game-worlds-can-start-from-one-tiny-number",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 1,
+    "tags": [
+      "Technology & Gaming",
+      "hitboxes",
+      "abstraction"
+    ],
+    "ad_teaser": "A character's artwork and its collision shape are not always the same.",
+    "source_evidence": [
+      {
+        "name": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection",
+        "supports": "Simplified shapes for collision detection and efficiency in 2D games."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-the-frog-that-can-survive-a-frozen-winter",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Frog That Can Survive a Frozen Winter",
+    "hook": "For one North American frog, winter can temporarily stop the heartbeat.",
+    "paragraphs": [
+      "Most animals cannot survive when ice forms inside their bodies. A wood frog, however, can spend part of winter in a remarkable frozen state. As temperatures fall, ice forms in spaces outside many of its cells. The frog's body releases substances, including large amounts of glucose, that help protect sensitive cells from damage. Its breathing and heartbeat can become undetectable while it remains frozen. When conditions warm, the frog thaws and resumes normal activity. This is not a trick that works for every frog or every temperature. It is an evolved adaptation that depends on carefully regulated changes in the animal's chemistry.",
+      "Scientists call this ability freeze tolerance. It differs from what many insects do when their bodies use special chemicals to avoid freezing in the first place. Both strategies solve the same problem in different ways: how to survive months when food and warmth are scarce. Wood frogs often overwinter in sheltered places on the forest floor, with leaves and snow helping shape the temperatures they experience. Researchers study these frogs to understand how cells handle extreme stress, although that does not mean people could safely copy the process. Imagine pressing pause on the systems that keep a video-game character alive, then pressing play after spring arrives. A wood frog makes that comparison seem less like science fiction."
+    ],
+    "word_count": 219,
+    "vocabulary": [
+      "freeze tolerance"
+    ],
+    "ticker_text": "For one North American frog, winter can temporarily stop the heartbeat.",
+    "source_leads": [
+      {
+        "name": "U.S. Fish and Wildlife Service",
+        "url": "https://www.fws.gov/media/wood-frog-0",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Check extent of bodily freezing, protective-solute mechanism, and geographic variation; do not generalize to all frogs.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 1 (2026-12-05)",
+      "alt": "A brown frog among frosty leaves.",
+      "note": "Frost is illustrative; it does not depict the internal freezing mechanism.",
+      "hero": "assets/heroes/wood-frog.webp",
+      "thumbnail": "assets/thumbnails/wood-frog.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words",
+      "c03b01-why-the-second-rainbow-flips-its-colors"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 1,
+    "tags": [
+      "Animals & Natural Life",
+      "freeze tolerance"
+    ],
+    "ad_teaser": "For one North American frog, winter can temporarily stop the heartbeat.",
+    "source_evidence": [
+      {
+        "name": "National Park Service — Denali",
+        "url": "https://home.nps.gov/dena/learn/nature/amphibians.htm",
+        "supports": "Glucose protects cells during freezing, heartbeat and breathing cease, spring thaw and geographic variation."
+      },
+      {
+        "name": "National Park Service — Sleeping Bear Dunes",
+        "url": "https://www.nps.gov/slbe/learn/nature/amphibians.htm",
+        "supports": "Heart and lung activity stop; sugar protects cells."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-who-turned-on-the-lights-in-the-deep-ocean",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "Who Turned On the Lights in the Deep Ocean?",
+    "hook": "Far below the sunny surface, living things make light of their own.",
+    "paragraphs": [
+      "Sunlight fades rapidly as you descend into the ocean. Yet some deep-sea creatures flash, sparkle, or shine in darkness. This phenomenon is called bioluminescence. A chemical reaction inside an organism, sometimes involving light-making substances and enzymes, releases energy as visible light. Different species use different chemistry and glowing body parts. A fish may carry glowing organs, while a tiny drifting organism may flash when disturbed. This is not the same as simply reflecting light from a flashlight. The light is produced by the living organism itself, sometimes with help from microscopic partners. Scientists have found bioluminescence in creatures with very different body plans.",
+      "Why spend energy making light where predators could notice it? One answer is that glowing can help animals find food, attract mates, communicate, or confuse an attacker. Different species may use light differently, and researchers test these possibilities by observing animals in their habitats. Researchers are still testing which explanation fits each species; a glowing creature does not necessarily use its light for every purpose. Marine scientists explore with cameras and remotely operated vehicles because bringing deep-sea animals to the surface can change their behavior. Each glowing spot in a dark video might be part of a food web, a warning signal, or a mystery waiting for a new experiment."
+    ],
+    "word_count": 213,
+    "vocabulary": [
+      "bioluminescence"
+    ],
+    "ticker_text": "Far below the sunny surface, living things make light of their own.",
+    "source_leads": [
+      {
+        "name": "NOAA Ocean Service",
+        "url": "https://oceanservice.noaa.gov/facts/biolum.html",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Review the range of luminous mechanisms and distinguish demonstrated functions from hypotheses for particular species.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 1 (2026-12-05)",
+      "alt": "Stylized glowing marine creatures in a dark ocean scene.",
+      "note": "The montage includes stylized light effects; it is not evidence that every depicted organism or color is bioluminescent.",
+      "hero": "assets/heroes/deep-ocean.webp",
+      "thumbnail": "assets/thumbnails/deep-ocean.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-ancient-air-hidden-inside-ice",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 1,
+    "tags": [
+      "Scientific Mysteries",
+      "bioluminescence"
+    ],
+    "ad_teaser": "Far below the sunny surface, living things make light of their own.",
+    "source_evidence": [
+      {
+        "name": "NOAA Ocean Exploration",
+        "url": "https://oceanexplorer.noaa.gov/ocean-fact/living-light/",
+        "supports": "Chemical light production; possible feeding, defensive and reproductive functions; distinction from fluorescence."
+      },
+      {
+        "name": "NOAA — What is bioluminescence?",
+        "url": "https://oceanexplorer.noaa.gov/ocean-fact/bioluminescence/",
+        "supports": "Functions may vary; many remain uncertain."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-the-day-a-washington-mountain-lost-its-summit",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Naches, Yakima & Washington",
+    "category": "Naches, Yakima & Washington",
+    "title": "The Day a Washington Mountain Lost Its Summit",
+    "hook": "A single eruption changed the shape of Mount St. Helens.",
+    "paragraphs": [
+      "Before May 18, 1980, Mount St. Helens rose to a pointed, snow-covered summit in southwestern Washington. Then a powerful eruption transformed the volcano. After earthquakes and a growing bulge on its northern side, a huge part of the mountain collapsed in a landslide. That sudden change released pressure and helped trigger a devastating sideways blast. The eruption sent ash high into the sky and altered forests, rivers, and valleys. The summit dropped by roughly 1,300 feet, leaving a broad horseshoe-shaped crater. The volcano was not simply a mountain with its top chopped off. It became a landscape reshaped by several linked processes happening in a short period.",
+      "The story did not end when the ash settled. Later lava-dome growth changed parts of the crater, and scientists continued to monitor volcanic activity and new rock formations. Ecologists also watched plants and animals return in different ways across damaged areas. Different organisms returned to different parts of the landscape over time. Mount St. Helens became an outdoor laboratory showing that disturbances can create complicated patterns of destruction and recovery. Photographs taken before and after 1980 are especially powerful because they let you compare the same place at different times. Next time you look at a Washington mountain, consider that a landscape can have a history as dramatic as any story, written in rock instead of pages."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "debris avalanche"
+    ],
+    "ticker_text": "A single eruption changed the shape of Mount St. Helens.",
+    "source_leads": [
+      {
+        "name": "U.S. Geological Survey",
+        "url": "https://www.usgs.gov/volcanoes/mount-st.-helens",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Geological review for eruption sequence, summit elevation, and ensure respectful treatment of people affected by disaster.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 1 (2026-12-05)",
+      "alt": "Artist interpretation of a broad volcanic crater and surrounding forested mountains.",
+      "note": "Not a documentary or geographically exact image of Mount St. Helens; compare with USGS photography.",
+      "hero": "assets/heroes/mount-st-helens.webp",
+      "thumbnail": "assets/thumbnails/mount-st-helens.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words",
+      "c03b01-why-the-second-rainbow-flips-its-colors"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 1,
+    "tags": [
+      "Naches, Yakima & Washington",
+      "debris avalanche"
+    ],
+    "ad_teaser": "A single eruption changed the shape of Mount St. Helens.",
+    "source_evidence": [
+      {
+        "name": "USGS",
+        "url": "https://www.usgs.gov/media/images/mount-st-helens-washington-usa-1983",
+        "supports": "1980 north-flank collapse, lateral blast, summit reduction of about 1,300 feet and crater."
+      },
+      {
+        "name": "USGS — 1980 Cataclysmic Eruption",
+        "url": "https://www.usgs.gov/volcanoes/mount-st.-helens/science/1980-cataclysmic-eruption",
+        "supports": "Landslide and eruption process."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-why-two-game-worlds-can-start-from-one-tiny-number",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "Why Two Game Worlds Can Start From One Tiny Number",
+    "hook": "A procedural world may begin with a seed rather than a hand-drawn map.",
+    "paragraphs": [
+      "Some video games can build an enormous landscape without storing every hill, road, and tree as a separate hand-placed object. They use procedural generation: a set of rules and algorithms that creates content. A number called a seed can initialize the generation process. If the algorithm, settings, and relevant software behavior stay the same, entering the same seed can often reproduce the same world. Change the seed and the results may look different, even though the rules are unchanged. This is useful for generating maps, terrain, dungeons, or small decorative details. It does not mean a game world is truly random in every sense.",
+      "Designers choose which features to generate and which to craft by hand. Too much uncontrolled variation can produce confusing levels, unfair challenges, or places that look repetitive despite their differences. A good generator needs constraints, tests, and sometimes human editing. Imagine being handed a box of building bricks and instructions that describe how to assemble a town, but not one exact arrangement. Small changes in the starting choices can create a different result. Procedural generation shows how creative systems can mix rules with surprise. You could try the idea on paper by inventing a dice-based rule for choosing the size, color, and placement of buildings. The interesting part is deciding which results count as a fun, navigable world rather than merely a pile of random shapes."
+    ],
+    "word_count": 230,
+    "vocabulary": [
+      "procedural generation"
+    ],
+    "ticker_text": "A procedural world may begin with a seed rather than a hand-drawn map.",
+    "source_leads": [
+      {
+        "name": "Unity Scripting API",
+        "url": "https://docs.unity3d.com/jp/current/ScriptReference/Random.InitState.html",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Review deterministic seed conditions, random number generators, and distinction between hand-authored and generated content.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 1 (2026-12-05)",
+      "alt": "Two contrasting block-built game landscapes, one green and one snowy and volcanic.",
+      "note": "Concept art, not actual screenshots of a seeded game or proof of reproducibility.",
+      "hero": "assets/heroes/game-seeds.webp",
+      "thumbnail": "assets/thumbnails/game-seeds.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-invisible-shapes-behind-video-game-hits",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 1,
+    "tags": [
+      "Technology & Gaming",
+      "procedural generation"
+    ],
+    "ad_teaser": "A procedural world may begin with a seed rather than a hand-drawn map.",
+    "source_evidence": [
+      {
+        "name": "Unity documentation",
+        "url": "https://docs.unity.com/en-us/engine/6000.6/script-reference/unityengine/random/initstate",
+        "supports": "A seed initializes the pseudorandom generator; identical algorithm and conditions may reproduce results."
+      },
+      {
+        "name": "Unity — Random.state",
+        "url": "https://docs.unity.cn/6000.2/Documentation/ScriptReference/Random-state.html",
+        "supports": "Determinism and restoration of random state."
+      }
+    ]
+  }
+]

@@ -1,0 +1,869 @@
+[
+  {
+    "id": "c03b01-why-one-folktale-can-have-many-endings",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Books & Literature",
+    "category": "Books & Literature",
+    "title": "Why One Folktale Can Have Many Endings",
+    "hook": "A story told for centuries does not have to stay word-for-word the same.",
+    "paragraphs": [
+      "Imagine a story being told around one family's table, then retold by a cousin in another town, and later written down in a book. The characters might stay recognizable while the jokes, setting, or ending change. This happens with folktales, stories shared and adapted within communities over time. A storyteller may add local details, change the pacing for an audience, or emphasize a different lesson. Scholars sometimes find several recorded versions from the same region or even the same family. That does not mean every version is a mistaken copy. Variation can be part of how a living storytelling tradition works, especially when tales are passed along orally rather than memorized from one printed edition.",
+      "Readers can compare versions like detectives. Which events remain constant? Which characters change? Does the ending reward a different behavior? Those questions reveal what a retelling emphasizes. Still, not every story is free for anyone to copy or publish. Some traditions have community rules about when a story can be told and who may share it, and modern written retellings can be protected by copyright. Respect for the storytellers matters as much as curiosity about the plot. Try retelling a familiar, openly shareable classroom story from a side character's point of view. You may discover that the same events create a very different meaning depending on the person holding the microphone."
+    ],
+    "word_count": 226,
+    "vocabulary": [
+      "folktales"
+    ],
+    "ticker_text": "A story told for centuries does not have to stay word-for-word the same.",
+    "source_leads": [
+      {
+        "name": "blogs.loc.gov",
+        "url": "https://blogs.loc.gov/folklife/2025/07/jack-in-the-books-jack-tales-in-printed-collections/",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Check examples for accurate origin attribution and culturally respectful framing.",
+      "Fantasy sky crop avoids depicting a specific cultural tradition; replace with a higher-resolution culturally neutral storybook illustration before release.",
+      "Core source screening is not independent sentence-level verification; final teacher/editorial and artwork review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 5 (2026-12-05)",
+      "alt": "An imagined wolf, flying eagle, moon and mountains in a fantastical story scene.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/folktale.webp",
+      "thumbnail": "assets/thumbnails/folktale.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-silent-space-between-comic-panels",
+      "c03b01-when-the-storyteller-cannot-be-trusted",
+      "c03b02-when-the-setting-becomes-the-main-obstacle",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "source_evidence": [
+      {
+        "name": "Library of Congress",
+        "url": "https://blogs.loc.gov/folklife/2025/06/bunday-old-story-jack-tales-from-the-bahamas/",
+        "supports": "Collected variants of Jack tales demonstrate variation in oral storytelling; community permissions and attribution still require review."
+      }
+    ],
+    "release_round": 5,
+    "tags": [
+      "Books & Literature",
+      "folktales"
+    ],
+    "ad_teaser": "A story told for centuries does not have to stay word-for-word the same."
+  },
+  {
+    "id": "c03b01-how-languages-borrow-words-from-one-another",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Language & Vocabulary",
+    "category": "Language & Vocabulary",
+    "title": "How Languages Borrow Words From One Another",
+    "hook": "Some everyday English words have traveled a long way.",
+    "paragraphs": [
+      "Languages are not sealed boxes. When people trade, travel, share inventions, or live together, their words can cross language boundaries too. English has adopted vocabulary from many languages over centuries. Linguists call an adopted word a loanword, even though nobody is expected to return it. A borrowed word often changes its pronunciation or spelling to fit the sounds and habits of its new language. Sometimes it keeps a meaning close to the original; other times the meaning shifts. This is why researching a word's history can be more surprising than simply checking its dictionary definition. Vocabulary is a living record of human contact as well as a tool for communication.",
+      "Borrowing does not mean a language is weak or incomplete. It is one ordinary way languages develop, alongside inventing words and changing older ones. Researchers examine old documents and compare patterns across languages to learn when and how expressions spread. A claimed word origin should be checked carefully, because catchy internet stories about etymology are often oversimplified. The next time you encounter a word that looks or sounds unfamiliar, try tracing it through reliable dictionaries and historical sources. Ask whether people borrowed it for a food, an invention, an idea, or something else. One ordinary word can reveal a route that once connected distant speakers, cultures, and places."
+    ],
+    "word_count": 218,
+    "vocabulary": [
+      "loanword"
+    ],
+    "ticker_text": "Some everyday English words have traveled a long way.",
+    "source_leads": [
+      {
+        "name": "journeyofwords.ling-phil.ox.ac.uk",
+        "url": "https://journeyofwords.ling-phil.ox.ac.uk/",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Check the etymology of any examples before publication.",
+      "Core source screening is not independent sentence-level verification; final teacher/editorial and artwork review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 5 (2026-12-05)",
+      "alt": "Books, spices and trade goods along an imagined historic trading route.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/loanwords.webp",
+      "thumbnail": "assets/thumbnails/loanwords.webp",
+      "hero_dimensions": [
+        476,
+        266
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-words-that-try-to-sound-like-what-they-mean",
+      "c03b02-the-words-that-fool-bilingual-readers",
+      "c03b02-sign-languages-have-grammar-you-can-see",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "source_evidence": [
+      {
+        "name": "Oxford University Press",
+        "url": "https://academic.oup.com/book/25623",
+        "supports": "Historical research into English loanwords supports the general account of language borrowing."
+      }
+    ],
+    "release_round": 5,
+    "tags": [
+      "Language & Vocabulary",
+      "loanword"
+    ],
+    "ad_teaser": "Some everyday English words have traveled a long way."
+  },
+  {
+    "id": "c03b01-a-budget-is-a-plan-for-choices",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "A Budget Is a Plan for Choices",
+    "hook": "Having enough money for one thing does not mean you can buy everything.",
+    "paragraphs": [
+      "Imagine you have thirty dollars to spend at a school event. A meal costs twelve dollars, an activity costs fifteen, and a souvenir costs eight. You cannot buy all three without going over your total. A budget is a plan for deciding where limited money should go. It can include income, expected expenses, savings, and a little room for surprises. One common starting point is separating needs from wants, although the boundary depends on context. Food may be a need, but a particular expensive snack may be a want. A useful budget helps you see these choices before the money is gone instead of discovering the problem afterward.",
+      "Budgets are not only for adults paying bills. Students can plan for supplies, gifts, class projects, or saving toward a larger purchase. The most important habit is comparing the entire cost with the amount available, not judging each item separately. Sometimes the best choice is waiting, finding a less expensive alternative, or changing the goal. Economists call what you give up by choosing one option the opportunity cost. The phrase sounds technical, but the idea appears whenever you decide how to spend time or money. A budget is not a punishment that removes every fun option. It is a map that helps you choose which fun options matter most without forgetting your other responsibilities."
+    ],
+    "word_count": 222,
+    "vocabulary": [
+      "budget",
+      "opportunity cost"
+    ],
+    "ticker_text": "Having enough money for one thing does not mean you can buy everything.",
+    "source_leads": [
+      {
+        "name": "www.consumerfinance.gov",
+        "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Adapt examples to student age and avoid recommending financial products.",
+      "Core source screening is not independent sentence-level verification; final teacher/editorial and artwork review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 5 (2026-12-05)",
+      "alt": "A student sorts coins into savings jars and writes a plan.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/budget.webp",
+      "thumbnail": "assets/thumbnails/budget.webp",
+      "hero_dimensions": [
+        477,
+        266
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-people-who-keep-airplanes-apart",
+      "c03b02-can-you-really-use-that-picture-in-your-project",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "source_evidence": [
+      {
+        "name": "Consumer Financial Protection Bureau",
+        "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/learn/financial-knowledge-decision-making-skills/",
+        "supports": "Age-appropriate budgeting, comparisons of costs, spending and saving decisions."
+      }
+    ],
+    "release_round": 5,
+    "tags": [
+      "Careers & Life Skills",
+      "budget",
+      "opportunity cost"
+    ],
+    "ad_teaser": "Having enough money for one thing does not mean you can buy everything."
+  },
+  {
+    "id": "c03b02-the-nurse-who-used-charts-to-change-minds",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Nurse Who Used Charts to Change Minds",
+    "hook": "Florence Nightingale did not only care for patients; she studied the numbers.",
+    "paragraphs": [
+      "Florence Nightingale is remembered for nursing during the Crimean War in the nineteenth century. Less familiar is her work collecting and presenting evidence about health and death. She examined records showing how many soldiers died from different causes, including diseases associated with poor sanitary conditions. To communicate her findings, she used carefully designed diagrams rather than relying only on tables full of numbers. Some of her most famous charts used colored sections arranged in a circle to help viewers compare causes of mortality across months. Their design was unusual enough to attract attention, although interpreting the areas correctly requires care.",
+      "Why would a chart matter in a hospital? People with the power to change systems might ignore a long explanation but notice a clear pattern in a visual display. Nightingale argued for improvements in sanitation and health administration, and her statistical work became part of that effort. Historical outcomes were influenced by many people and changing conditions, so one chart did not single-handedly save everyone. The lesson is still powerful: good evidence and thoughtful design can work together. In class, you might make two versions of the same data display and ask which communicates the pattern more clearly. A chart is not automatically truthful just because it looks convincing. Its labels, scale, and explanation must let an audience understand what the numbers really mean."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "mortality"
+    ],
+    "ticker_text": "Florence Nightingale did not only care for patients; she studied the numbers.",
+    "source_leads": [
+      {
+        "name": "Duke University Libraries",
+        "url": "https://exhibits.library.duke.edu/exhibits/show/2024sciencewomen/women/fnightingale",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Historical review: mortality categories, diagrams, timeline, and avoid single-cause account of improved hospital conditions.",
+      "Core source screening is not independent sentence-level verification; final teacher/editorial and artwork review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 5 (2026-12-05)",
+      "alt": "An imagined Victorian nurse studies records beside circular statistical charts.",
+      "note": "Imagined historical scene; chart details are not reproductions of original data.",
+      "hero": "assets/heroes/nightingale.webp",
+      "thumbnail": "assets/thumbnails/nightingale.webp",
+      "hero_dimensions": [
+        477,
+        265
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-mary-anning-and-the-creatures-hidden-in-stone",
+      "c03b02-ada-lovelace-saw-more-than-a-calculator",
+      "c03b01-the-six-dots-that-changed-reading",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "source_evidence": [
+      {
+        "name": "Duke University Libraries",
+        "url": "https://exhibits.library.duke.edu/exhibits/show/2024sciencewomen/women/fnightingale",
+        "supports": "Nightingale used mortality diagrams and revised their designs to communicate statistical findings."
+      }
+    ],
+    "release_round": 5,
+    "tags": [
+      "History & Remarkable People",
+      "mortality"
+    ],
+    "ad_teaser": "Florence Nightingale did not only care for patients; she studied the numbers."
+  },
+  {
+    "id": "c03b02-sign-languages-have-grammar-you-can-see",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Language & Vocabulary",
+    "category": "Language & Vocabulary",
+    "title": "Sign Languages Have Grammar You Can See",
+    "hook": "A signed language is not simply spoken English acted out with hands.",
+    "paragraphs": [
+      "American Sign Language, usually called ASL, is a natural language used by many Deaf people and others. It has its own grammar, vocabulary, and ways of organizing meaning. A signer can use handshape, movement, location, facial expression, and body position in coordinated ways. Those features are not random gestures added to spoken words. They can distinguish one sign from another and help convey questions, emphasis, or relationships between ideas. ASL also has a history shaped by communities and language contact. It is not identical to English, and it is not automatically understood by people who use other signed languages around the world.",
+      "Because ASL uses a visual space, some grammatical features can appear simultaneously rather than being spoken one word after another. Skilled signers manage these patterns naturally, just as fluent speakers manage complex patterns in a spoken language. Learning isolated signs from a poster is not the same as being able to hold a conversation. That takes practice, feedback, and exposure to the language and its communities. Respectful learners seek instruction from qualified teachers, including Deaf educators, and avoid assuming a gesture means the same thing in every country. The big discovery is that human language is not defined by sound. Our brains can build rich systems of expression through hands, faces, and space as well as voices."
+    ],
+    "word_count": 219,
+    "vocabulary": [
+      "visual grammar"
+    ],
+    "ticker_text": "A signed language is not simply spoken English acted out with hands.",
+    "source_leads": [
+      {
+        "name": "American School for the Deaf",
+        "url": "https://www.asd-1817.org/admissions/language-and-communication",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Deaf-community review recommended, especially for precise grammatical statements and cultural representation.",
+      "Core source screening is not independent sentence-level verification; final teacher/editorial and artwork review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 5 (2026-12-05)",
+      "alt": "Two students communicating using their hands; conceptual illustration, not an accurate sign demonstration.",
+      "note": "Conceptual scene; gestures are not verified ASL signs. Not an instructional image.",
+      "hero": "assets/heroes/sign-language.webp",
+      "thumbnail": "assets/thumbnails/sign-language.webp",
+      "hero_dimensions": [
+        476,
+        265
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-words-that-try-to-sound-like-what-they-mean",
+      "c03b02-the-words-that-fool-bilingual-readers",
+      "c03b01-how-languages-borrow-words-from-one-another",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "source_evidence": [
+      {
+        "name": "NIDCD",
+        "url": "https://www.nidcd.nih.gov/health/american-sign-language",
+        "supports": "ASL is a natural language with its own grammar and visual features, distinct from English."
+      }
+    ],
+    "release_round": 5,
+    "tags": [
+      "Language & Vocabulary",
+      "visual grammar"
+    ],
+    "ad_teaser": "A signed language is not simply spoken English acted out with hands."
+  },
+  {
+    "id": "c03b02-can-you-really-use-that-picture-in-your-project",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Can You Really Use That Picture in Your Project?",
+    "hook": "An image appearing in search results does not make it free to copy.",
+    "paragraphs": [
+      "Students often find an excellent photograph online and assume they can put it anywhere. But a picture's availability is not the same as permission to reuse it. Images can have different copyright and licensing conditions. Some creators allow reuse with credit, some allow only certain uses, and others keep broad control over copying and sharing. Public-domain material and clearly licensed images can be helpful starting points, but the details still matter. A Creative Commons license, for example, may require attribution or place limits on modifications and commercial use. The small text describing a picture can be just as important as the picture itself.",
+      "A responsible project workflow starts by identifying who created the image and where it came from. Read the license at the original source, note its conditions, and keep a record of the creator, title, link, and any required credit. When a search result gives no trustworthy licensing information, choose another image or request permission rather than guessing. Schools may have exceptions for certain classroom uses, but those exceptions do not automatically allow public posting or unrestricted distribution. This skill matters for presentations, videos, websites, and future creative jobs. It also teaches respect for other people's work. A good visual project does not become weaker when you credit the photographer; it becomes more professional and easier to share responsibly."
+    ],
+    "word_count": 221,
+    "vocabulary": [
+      "attribution"
+    ],
+    "ticker_text": "An image appearing in search results does not make it free to copy.",
+    "source_leads": [
+      {
+        "name": "Creative Commons",
+        "url": "https://creativecommons.org/share-your-work/cclicenses/",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Legal/editorial check: license types, fair-use exceptions, attribution requirements; not legal advice.",
+      "Core source screening is not independent sentence-level verification; final teacher/editorial and artwork review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 5 (2026-12-05)",
+      "alt": "A student reviews a photo on a computer beside a camera and copyright symbols.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/image-rights.webp",
+      "thumbnail": "assets/thumbnails/image-rights.webp",
+      "hero_dimensions": [
+        477,
+        265
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-people-who-keep-airplanes-apart",
+      "c03b01-a-budget-is-a-plan-for-choices",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "source_evidence": [
+      {
+        "name": "Creative Commons",
+        "url": "https://creativecommons.org/share-your-work/use-remix/cc-licenses/",
+        "supports": "The six licenses specify differing permissions, attribution and restrictions; classroom exceptions need separate review."
+      }
+    ],
+    "release_round": 5,
+    "tags": [
+      "Careers & Life Skills",
+      "attribution"
+    ],
+    "ad_teaser": "An image appearing in search results does not make it free to copy."
+  },
+  {
+    "id": "founders-r05-venus",
+    "cycle": 3,
+    "batch": 3,
+    "intended_version": "founders-phase5",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "A Planet That Spins Slower Than Its Year",
+    "hook": "On Venus, one trip around the Sun finishes before one complete spin.",
+    "paragraphs": [
+      "Imagine a planet where you could finish an entire trip around the Sun before the ground beneath you had turned all the way around once. Venus is that planet. It takes about 225 Earth days to orbit the Sun, but about 243 Earth days to complete one spin relative to distant stars. That spin is called its sidereal rotation. Venus also rotates in the opposite direction from Earth. This means that, if you could watch the Sun from the surface through its thick clouds, the Sun would appear to rise in the west rather than the east. The planet's unusual motion makes the ordinary words day and year surprisingly complicated.",
+      "A rotation is not quite the same as the time between one sunrise and the next, because a planet is also traveling around the Sun while it spins. On Venus, those motions combine to produce a solar day of roughly 117 Earth days. To imagine the difference, picture a spinning character moving along a circular track while a light shines from the center. The character's orientation to a distant wall and its orientation to the light change in different ways. Scientists use precise definitions so that everyone knows which measurement is being compared. Venus reminds us that a calendar designed for Earth would be a very strange fit for another world."
+    ],
+    "vocabulary": [
+      "sidereal rotation"
+    ],
+    "ticker_text": "On Venus, one trip around the Sun finishes before one complete spin.",
+    "source_leads": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/venus/venus-facts/",
+        "status": "core_source_screened"
+      }
+    ],
+    "source_evidence": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/venus/venus-facts/",
+        "supports": "Slow retrograde rotation and orbital period; NASA fact sheet distinguishes solar day from rotation."
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level review and illustration accuracy/rights approval required.",
+      "Core source screening is not independent sentence-level verification; final teacher/editorial and artwork review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 5,
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "word_count": 221,
+    "tags": [
+      "Earth, Space & Weather",
+      "sidereal rotation"
+    ],
+    "ad_teaser": "On Venus, one trip around the Sun finishes before one complete spin.",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 5 (2026-12-05)",
+      "alt": "A golden, cloud-covered planet Venus in space.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/venus.webp",
+      "thumbnail": "assets/thumbnails/venus.webp",
+      "hero_dimensions": [
+        477,
+        265
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-the-second-rainbow-flips-its-colors",
+      "c03b02-the-mountain-range-that-steals-rain-from-clouds",
+      "c03b01-can-lightning-help-feed-a-forest",
+      "c03b02-why-the-moon-shows-up-before-bedtime"
+    ]
+  },
+  {
+    "id": "founders-r05-octopus",
+    "cycle": 3,
+    "batch": 3,
+    "intended_version": "founders-phase5",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Animal That Can Change Its Own Colors",
+    "hook": "An octopus carries a remarkable living disguise on its skin.",
+    "paragraphs": [
+      "An octopus moving across the ocean floor can change its appearance so quickly that it seems to disappear into the scenery. Instead of wearing a costume, the animal changes the way its own skin looks. Part of this trick depends on tiny structures called chromatophores. Each contains pigment, and muscles can change the area over which the pigment is visible. By controlling many of these structures together, an octopus can produce patterns and shifts in color. Some octopuses can also change the texture of their skin, making themselves look more like the uneven surface of rocks or other objects nearby. The result is much more complicated than simply switching from one color to another.",
+      "Camouflage can help an octopus avoid being noticed by predators or approach potential prey. It is not a perfect invisibility shield, though: the animal still needs to respond to its surroundings, and different backgrounds may require different appearances. Think about designing a video-game creature that can hide in a rocky reef. A single gray texture might work in one location, but a system that changes patterns and shapes would be more flexible. An actual octopus has a biological version of that challenge. Its remarkable skin is one reason researchers are interested in how living organisms control color, movement, and appearance together."
+    ],
+    "vocabulary": [
+      "chromatophore"
+    ],
+    "ticker_text": "An octopus carries a remarkable living disguise on its skin.",
+    "source_leads": [
+      {
+        "name": "Smithsonian Ocean",
+        "url": "https://ocean.si.edu/ocean-life/invertebrates/how-octopuses-and-squids-change-color",
+        "status": "core_source_screened"
+      }
+    ],
+    "source_evidence": [
+      {
+        "name": "Smithsonian Ocean",
+        "url": "https://ocean.si.edu/ocean-life/invertebrates/how-octopuses-and-squids-change-color",
+        "supports": "Pigment-filled chromatophores and changes in skin appearance help cephalopods camouflage."
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level review and illustration accuracy/rights approval required.",
+      "Core source screening is not independent sentence-level verification; final teacher/editorial and artwork review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 5,
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "word_count": 215,
+    "tags": [
+      "Animals & Natural Life",
+      "chromatophore"
+    ],
+    "ad_teaser": "An octopus carries a remarkable living disguise on its skin.",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 5 (2026-12-05)",
+      "alt": "A colorful octopus against a rocky underwater habitat.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/octopus.webp",
+      "thumbnail": "assets/thumbnails/octopus.webp",
+      "hero_dimensions": [
+        476,
+        265
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words",
+      "c03b02-the-frog-that-can-survive-a-frozen-winter",
+      "c03b02-why-some-birds-sleep-with-one-eye-open"
+    ]
+  },
+  {
+    "id": "founders-r05-ice-floats",
+    "cycle": 3,
+    "batch": 3,
+    "intended_version": "founders-phase5",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "Why Ice Floats Instead of Sinking",
+    "hook": "Water breaks a common pattern when it becomes a solid.",
+    "paragraphs": [
+      "Drop an ice cube into water and it rises toward the surface. That familiar result is actually unusual. Many substances become more closely packed when they freeze, but ordinary ice is less dense than liquid water. Density describes how much mass is contained in a certain amount of space. As water freezes, its molecules form an ordered structure that leaves more space between them than in liquid water. The same mass of water therefore takes up more room as ice. Because the surrounding liquid is denser, the ice floats. That is why an iceberg can have a large portion hidden underneath the surface while still remaining afloat.",
+      "This property has important consequences beyond a glass of lemonade. When the surface of a lake freezes, a layer of ice can remain above the liquid water instead of immediately dropping to the bottom. That surface layer can slow the transfer of heat between the water and the cold air, although conditions vary and some shallow bodies of water can freeze solid. An everyday observation has led us from tiny molecular arrangements to the behavior of whole lakes. The next time you watch ice floating, picture the molecules arranged in a more open pattern. It is a reminder that the arrangement of matter can change how it behaves even when the material itself is still water."
+    ],
+    "vocabulary": [
+      "density"
+    ],
+    "ticker_text": "Water breaks a common pattern when it becomes a solid.",
+    "source_leads": [
+      {
+        "name": "US Geological Survey",
+        "url": "https://www.usgs.gov/water-science-school/science/water-density?qt-science_center_objects=0",
+        "status": "core_source_screened"
+      }
+    ],
+    "source_evidence": [
+      {
+        "name": "US Geological Survey",
+        "url": "https://www.usgs.gov/water-science-school/science/water-density?qt-science_center_objects=0",
+        "supports": "Ice has an open molecular lattice and lower density than liquid water."
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level review and illustration accuracy/rights approval required.",
+      "Core source screening is not independent sentence-level verification; final teacher/editorial and artwork review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 5,
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "word_count": 223,
+    "tags": [
+      "Scientific Mysteries",
+      "density"
+    ],
+    "ad_teaser": "Water breaks a common pattern when it becomes a solid.",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 5 (2026-12-05)",
+      "alt": "An illustrated iceberg with a large submerged portion beneath the waterline.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/ice-floats.webp",
+      "thumbnail": "assets/thumbnails/ice-floats.webp",
+      "hero_dimensions": [
+        477,
+        265
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-ancient-air-hidden-inside-ice",
+      "c03b02-who-turned-on-the-lights-in-the-deep-ocean",
+      "c03b02-when-a-sand-dune-becomes-a-musical-instrument",
+      "c03b01-why-a-lake-can-have-invisible-layers"
+    ]
+  },
+  {
+    "id": "founders-r05-qr-codes",
+    "cycle": 3,
+    "batch": 3,
+    "intended_version": "founders-phase5",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "How a QR Code Survives a Smudge",
+    "hook": "A square full of tiny blocks can carry information and recover some missing pieces.",
+    "paragraphs": [
+      "A QR code looks like a tiny maze, but its black and white squares follow rules that a computer can interpret. The large square patterns near three corners help a reader locate the code and determine its orientation. That means a phone does not need to hold the picture at exactly the same angle each time. The smaller squares carry encoded information along with other patterns that help the scanner interpret it. QR codes can represent different kinds of information, such as text or a website address. Their two-dimensional layout lets them store information across both the width and height of the printed square.",
+      "The clever part is that a QR code can sometimes be read even when a small part is damaged. Its design includes extra information used for error correction, which allows a reader to recover some data that cannot be read correctly. This is not magic and does not guarantee that a badly damaged code will work. The amount of recoverable damage depends on the code's settings and which parts are affected. Imagine sending a friend a message with enough extra clues that they can reconstruct a missing piece. Computers use carefully defined mathematical rules for a similar purpose. QR codes show why good engineering often involves planning for imperfect conditions rather than expecting every message to arrive perfectly."
+    ],
+    "vocabulary": [
+      "error correction"
+    ],
+    "ticker_text": "A square full of tiny blocks can carry information and recover some missing pieces.",
+    "source_leads": [
+      {
+        "name": "DENSO WAVE",
+        "url": "https://www.denso-wave.com/en/adcd/fundamental/2dcode/qrc/",
+        "status": "core_source_screened"
+      }
+    ],
+    "source_evidence": [
+      {
+        "name": "DENSO WAVE",
+        "url": "https://www.denso-wave.com/en/adcd/fundamental/2dcode/qrc/",
+        "supports": "QR code position detection patterns and partial damage recovery using error correction."
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level review and illustration accuracy/rights approval required.",
+      "Core source screening is not independent sentence-level verification; final teacher/editorial and artwork review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 5,
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "word_count": 222,
+    "tags": [
+      "Technology & Gaming",
+      "error correction"
+    ],
+    "ad_teaser": "A square full of tiny blocks can carry information and recover some missing pieces.",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 5 (2026-12-05)",
+      "alt": "A phone scanning an illustrated QR-like pattern; not a functional code.",
+      "note": "Conceptual QR-like pattern, not intended to be scanned.",
+      "hero": "assets/heroes/qr-codes.webp",
+      "thumbnail": "assets/thumbnails/qr-codes.webp",
+      "hero_dimensions": [
+        477,
+        266
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-invisible-shapes-behind-video-game-hits",
+      "c03b02-why-two-game-worlds-can-start-from-one-tiny-number",
+      "c03b02-how-computers-notice-a-mistake-in-a-message",
+      "c03b01-why-passkeys-are-different-from-passwords"
+    ]
+  },
+  {
+    "id": "founders-r05-popcorn",
+    "cycle": 3,
+    "batch": 3,
+    "intended_version": "founders-phase5",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "The Tiny Pressure Chamber Inside Popcorn",
+    "hook": "A popcorn kernel holds a little water that powers an enormous transformation.",
+    "paragraphs": [
+      "A hard popcorn kernel seems too small to turn into the fluffy snack that appears after it pops. Inside the kernel, however, there is a little water and a supply of starch surrounded by a tough outer layer. As the kernel heats, some of that water becomes steam. Because the shell holds the contents together for a while, pressure builds inside. Meanwhile the starch softens as it is heated. Eventually the shell can no longer contain the pressure and breaks. The sudden release lets the softened material expand rapidly, and it cools into the light shape we recognize as popcorn. The white fluffy part is mostly expanded starch rather than a completely new ingredient.",
+      "Not every piece of corn makes good popcorn. The kernel's structure and moisture matter because the shell needs to hold pressure long enough for the transformation to happen. A kernel with a damaged shell or unsuitable moisture may fail to pop properly. This makes popcorn an interesting example of food science: a useful result depends on the properties of the material and the way those properties interact. Think of a snack bag filled with air compared with an empty one; changing pressure can change how an object behaves. Popcorn is more complex, but the general idea of stored pressure helps explain why a small kernel can suddenly become much larger."
+    ],
+    "vocabulary": [
+      "steam pressure"
+    ],
+    "ticker_text": "A popcorn kernel holds a little water that powers an enormous transformation.",
+    "source_leads": [
+      {
+        "name": "USDA National Agricultural Library",
+        "url": "https://www.nal.usda.gov/exhibits/speccoll/exhibits/show/popcorn/how-does-popcorn-pop-",
+        "status": "core_source_screened"
+      }
+    ],
+    "source_evidence": [
+      {
+        "name": "USDA National Agricultural Library",
+        "url": "https://www.nal.usda.gov/exhibits/speccoll/exhibits/show/popcorn/how-does-popcorn-pop-",
+        "supports": "Water inside a kernel becomes steam; shell rupture and expanding starch produce popcorn."
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level review and illustration accuracy/rights approval required.",
+      "Core source screening is not independent sentence-level verification; final teacher/editorial and artwork review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 5,
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "word_count": 224,
+    "tags": [
+      "Agriculture & Food",
+      "steam pressure"
+    ],
+    "ad_teaser": "A popcorn kernel holds a little water that powers an enormous transformation.",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 5 (2026-12-05)",
+      "alt": "Popcorn kernels bursting above a pan, a conceptual action illustration.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/popcorn.webp",
+      "thumbnail": "assets/thumbnails/popcorn.webp",
+      "hero_dimensions": [
+        476,
+        266
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-cutting-an-onion-makes-your-eyes-water",
+      "c03b02-how-an-apple-stays-crisp-months-after-harvest",
+      "c03b02-the-tiny-living-helpers-that-lift-bread",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode"
+    ]
+  },
+  {
+    "id": "founders-r05-aurora",
+    "cycle": 3,
+    "batch": 3,
+    "intended_version": "founders-phase5",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why the Northern Lights Glow in Different Colors",
+    "hook": "A sky full of green and purple can reveal what is happening far above Earth.",
+    "paragraphs": [
+      "The northern lights can look like bright curtains waving above the mountains. Their glow begins far beyond the clouds, through interactions between the Sun and Earth's magnetic environment. Energetic particles can travel along Earth's magnetic field toward the polar regions, where they collide with atoms and molecules high in the atmosphere. Those collisions transfer energy to the gases. When the gases release that energy as light, we see an aurora. Earth's magnetic field helps explain why the lights appear most frequently around the high-latitude regions rather than evenly across the planet. During stronger space-weather events, auroras can sometimes be seen farther from the poles.",
+      "The colors are also clues about the gases and conditions where the light is produced. Oxygen can emit green or red light, while nitrogen can contribute blue or purple. The colors depend partly on the altitude and the particular interactions taking place. An aurora is not simply sunlight reflecting off clouds, even though sunlight and solar activity are important to the larger system. It is an example of energy being transferred and released in a form our eyes can detect. Imagine a science display that lights up differently depending on which material receives energy. Earth's atmosphere performs a much grander version of that idea, turning invisible activity in space into a remarkable show in the night sky."
+    ],
+    "vocabulary": [
+      "aurora"
+    ],
+    "ticker_text": "A sky full of green and purple can reveal what is happening far above Earth.",
+    "source_leads": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/sun/auroras/",
+        "status": "core_source_screened"
+      }
+    ],
+    "source_evidence": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/sun/auroras/",
+        "supports": "Energetic particles interact with atmospheric gases; oxygen and nitrogen contribute different colors."
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level review and illustration accuracy/rights approval required.",
+      "Core source screening is not independent sentence-level verification; final teacher/editorial and artwork review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 5,
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "word_count": 221,
+    "tags": [
+      "Earth, Space & Weather",
+      "aurora"
+    ],
+    "ad_teaser": "A sky full of green and purple can reveal what is happening far above Earth.",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 5 (2026-12-05)",
+      "alt": "Illustrated green and violet aurora curtains above snowy mountains.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/aurora.webp",
+      "thumbnail": "assets/thumbnails/aurora.webp",
+      "hero_dimensions": [
+        477,
+        266
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-the-second-rainbow-flips-its-colors",
+      "c03b02-the-mountain-range-that-steals-rain-from-clouds",
+      "c03b01-can-lightning-help-feed-a-forest",
+      "c03b02-why-the-moon-shows-up-before-bedtime"
+    ]
+  }
+]

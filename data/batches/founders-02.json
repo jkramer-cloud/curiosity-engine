@@ -1,0 +1,911 @@
+[
+  {
+    "id": "c03b02-why-some-birds-sleep-with-one-eye-open",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "Why Some Birds Sleep With One Eye Open",
+    "hook": "A sleeping bird may still be watching for trouble.",
+    "paragraphs": [
+      "Picture a duck resting beside a pond. One eye appears closed, but the other stays open. In some birds, this may be more than an odd expression. Certain species can use a sleep pattern called unihemispheric slow-wave sleep. One side of the brain shows more of the slow electrical activity associated with sleep, while the other remains more responsive. Because each eye is strongly connected to the opposite side of the brain, an open eye can help monitor the surroundings. Birds are not simply awake and asleep at the same time in the ordinary human sense. Scientists measure brain signals to study what is actually happening.",
+      "This ability may help birds rest in situations where ignoring danger would be costly. In groups of ducks, for example, birds on the outside may have different opportunities to watch for threats than birds nestled in the middle. Not every bird sleeps this way, and patterns vary with species and conditions. Sleep is also important for memory, recovery, and many other functions, so staying alert has trade-offs. Think of it as a security camera running in one part of a building while the lights are dimmed elsewhere. The comparison is imperfect, but it captures the puzzle: how can an animal rest without completely surrendering awareness? Studying bird sleep helps researchers ask larger questions about why brains sleep at all."
+    ],
+    "word_count": 225,
+    "vocabulary": [
+      "unihemispheric"
+    ],
+    "ticker_text": "A sleeping bird may still be watching for trouble.",
+    "source_leads": [
+      {
+        "name": "Cornell Lab of Ornithology",
+        "url": "https://www.birds.cornell.edu/k12/do-birds-sleep/",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Verify species examples and connection of open eye to opposite-hemisphere vigilance; avoid claiming birds can fully function while asleep.",
+      "Teacher editorial approval and full sentence-level evidence review pending. Artwork is an AI-generated illustration; accuracy and rights review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 2 (2026-12-05)",
+      "alt": "A duck resting beside a pond at dusk with its visible eye open.",
+      "note": "Illustration of a resting duck, not proof of its brain state.",
+      "hero": "assets/heroes/sleeping-duck.webp",
+      "thumbnail": "assets/thumbnails/sleeping-duck.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b02-the-frog-that-can-survive-a-frozen-winter",
+      "c03b01-why-the-second-rainbow-flips-its-colors"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 2,
+    "tags": [
+      "Animals & Natural Life",
+      "unihemispheric",
+      "sleeping duck"
+    ],
+    "ad_teaser": "A sleeping bird may still be watching for trouble.",
+    "source_evidence": [
+      {
+        "name": "Rattenborg et al., Behavioral Brain Research",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10563490/",
+        "supports": "Mallard EEG and eye state, outside-of-group vigilance and asymmetric sleep."
+      },
+      {
+        "name": "Local Aspects of Avian Non-REM and REM Sleep",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6560081/",
+        "supports": "Asymmetry in sleep activity and species-specific patterns."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-the-mountain-range-that-steals-rain-from-clouds",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Mountain Range That Steals Rain From Clouds",
+    "hook": "A wet mountain slope can sit surprisingly close to a dry valley.",
+    "paragraphs": [
+      "Why do forests grow thick on parts of western Washington while many valleys east of the Cascades have dry hillsides and shrub-steppe? One big reason is the rain-shadow effect. Moist air moving inland from the Pacific Ocean meets the mountain range and is pushed upward. As that air rises, it cools, and water vapor can condense into clouds and precipitation. Much of the moisture falls on the windward side of the mountains. Air that travels over the crest and descends on the other side tends to warm and become relatively drier, making rainfall less likely. Mountains do not literally steal every drop, but they strongly influence where rain and snow fall.",
+      "A rain shadow helps explain why places only a few hours apart can have very different landscapes. In the Yakima and Naches valleys, the effect combines with elevation, seasons, storm direction, and local geography. It also matters to people: communities plan irrigation, farms choose crops, and hikers prepare for changing conditions along a route. A mountain range is like an enormous obstacle in an invisible river of air. As that river flows over the obstacle, its temperature and moisture change. When you travel across Washington, watch the vegetation and ask where the air came from before it reached you. The answer can reveal more about the landscape than the distance on a road sign."
+    ],
+    "word_count": 225,
+    "vocabulary": [
+      "rain shadow"
+    ],
+    "ticker_text": "A wet mountain slope can sit surprisingly close to a dry valley.",
+    "source_leads": [
+      {
+        "name": "Washington State Climate Office",
+        "url": "https://climate.uw.edu/washingtons-climate/",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Check local exceptions, seasonal pattern, and keep explanation qualitative rather than asserting exact local rainfall.",
+      "Teacher editorial approval and full sentence-level evidence review pending. Artwork is an AI-generated illustration; accuracy and rights review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 2 (2026-12-05)",
+      "alt": "An imagined Cascade landscape with wet forests on one side and dry hills on the other.",
+      "note": "Conceptual weather illustration; arrows and terrain are schematic, not an exact map.",
+      "hero": "assets/heroes/cascade-rain-shadow.webp",
+      "thumbnail": "assets/thumbnails/cascade-rain-shadow.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-the-second-rainbow-flips-its-colors",
+      "c03b02-the-day-a-washington-mountain-lost-its-summit",
+      "c03b02-how-an-apple-stays-crisp-months-after-harvest"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 2,
+    "tags": [
+      "Earth, Space & Weather",
+      "rain shadow",
+      "cascade rain shadow"
+    ],
+    "ad_teaser": "A wet mountain slope can sit surprisingly close to a dry valley.",
+    "source_evidence": [
+      {
+        "name": "Washington State Climate Office",
+        "url": "https://climate.uw.edu/washingtons-climate/",
+        "supports": "Cascade rain shadow and the contrasting regional climates."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-when-a-sand-dune-becomes-a-musical-instrument",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "When a Sand Dune Becomes a Musical Instrument",
+    "hook": "A hill of sand can make a booming sound you feel in your chest.",
+    "paragraphs": [
+      "Some sand dunes do something strange when sand slides down their steep sides: they hum, rumble, or boom. A moving avalanche of grains can produce a low sound that travels through the sand and air. This does not happen on every beach or every dune. The grains need particular physical conditions, including properties of their surfaces, size distribution, and movement together. Scientists investigate how countless tiny collisions and grain motions become a single noticeable tone. The sound can be surprisingly musical, even though there is no hidden speaker underneath. Reports of singing or booming sand come from desert locations in several parts of the world.",
+      "Imagine an entire crowd trying to clap. If everyone claps randomly, the noise is scattered. If their movements become coordinated, a strong beat emerges. A singing dune offers a rough comparison, though grains are not making decisions. Researchers have tested different sands, observed grain flows, and recorded vibrations to understand the process. Questions remain about exactly which conditions create particular sounds. The phenomenon reminds us that ordinary materials can behave in unexpected ways when millions of pieces interact. Sand looks simple in a jar, but a whole dune is a moving system shaped by wind, gravity, moisture, and friction. Sometimes the best way to study a landscape is not only to look, but also to listen."
+    ],
+    "word_count": 221,
+    "vocabulary": [
+      "granular flow"
+    ],
+    "ticker_text": "A hill of sand can make a booming sound you feel in your chest.",
+    "source_leads": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/places/kelso-dunes.htm",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Check explanatory analogy; exact grain synchronization theory is an active research area, not completely settled.",
+      "Teacher editorial approval and full sentence-level evidence review pending. Artwork is an AI-generated illustration; accuracy and rights review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 2 (2026-12-05)",
+      "alt": "Sunlit desert sand cascading down the steep face of a dune.",
+      "note": "Illustration of dune movement; sound cannot be inferred from a still image.",
+      "hero": "assets/heroes/singing-dunes.webp",
+      "thumbnail": "assets/thumbnails/singing-dunes.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-the-second-rainbow-flips-its-colors",
+      "c03b01-the-ancient-air-hidden-inside-ice",
+      "c03b02-the-mountain-range-that-steals-rain-from-clouds"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 2,
+    "tags": [
+      "Scientific Mysteries",
+      "granular flow",
+      "singing dunes"
+    ],
+    "ad_teaser": "A hill of sand can make a booming sound you feel in your chest.",
+    "source_evidence": [
+      {
+        "name": "National Park Service, Kelso Dunes",
+        "url": "https://www.nps.gov/places/kelso-dunes.htm",
+        "supports": "Some dunes emit a low booming sound."
+      },
+      {
+        "name": "Annual Review of Earth and Planetary Sciences",
+        "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-earth-040809-152336",
+        "supports": "Avalanching sand and acoustic resonance; physical explanations remain nuanced."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-how-a-car-can-recharge-while-slowing-down",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "How a Car Can Recharge While Slowing Down",
+    "hook": "Some brakes do more than turn movement into heat.",
+    "paragraphs": [
+      "When a traditional car slows, friction brakes convert much of its movement energy into heat. Many electric and hybrid vehicles can recover some of that energy instead. In regenerative braking, the drive motor operates as a generator as the vehicle slows. Motion turns part of the motor's system, which creates electrical energy that can be routed back toward the battery. It is not free energy: the vehicle is giving up speed, and some energy still escapes as heat and other losses. It also cannot capture everything. Battery condition, traction, vehicle design, and braking demands affect how much energy the system can recover.",
+      "That recovered energy can be useful when a driver accelerates again, especially in stop-and-go travel. A bicycle dynamo provides a small comparison: wheel motion can power a light, but generating electricity takes energy from the wheel. Electric-car systems manage the process with computers and, when needed, conventional friction brakes. A driver does not need to understand every electrical detail to appreciate the physics. A moving object has kinetic energy, which can change form instead of simply disappearing. Engineers ask whether a wasteful-looking part of a process might hold something worth saving. Regenerative braking is one answer, and similar ideas can be used in other machines that frequently start and stop."
+    ],
+    "word_count": 212,
+    "vocabulary": [
+      "regenerative braking"
+    ],
+    "ticker_text": "Some brakes do more than turn movement into heat.",
+    "source_leads": [
+      {
+        "name": "U.S. Department of Energy / FuelEconomy.gov",
+        "url": "https://www.fueleconomy.gov/feg/atv-ev.shtml",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Verify vehicle-specific variation and make clear friction braking still exists for safety and stopping.",
+      "Teacher editorial approval and full sentence-level evidence review pending. Artwork is an AI-generated illustration; accuracy and rights review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 2 (2026-12-05)",
+      "alt": "An electric vehicle with a stylized glowing energy path between wheels and battery.",
+      "note": "Conceptual energy-flow illustration, not a vehicle wiring schematic.",
+      "hero": "assets/heroes/regenerative-braking.webp",
+      "thumbnail": "assets/thumbnails/regenerative-braking.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-long-bridges-are-built-to-move",
+      "c03b01-the-invisible-shapes-behind-video-game-hits",
+      "c03b02-how-sailboats-travel-toward-the-wind"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 2,
+    "tags": [
+      "Engineering & Energy",
+      "regenerative braking"
+    ],
+    "ad_teaser": "Some brakes do more than turn movement into heat.",
+    "source_evidence": [
+      {
+        "name": "U.S. Department of Energy, Alternative Fuels Data Center",
+        "url": "https://afdc.energy.gov/vehicles/electric-basics-ev",
+        "supports": "Regenerative braking and its benefits in stop-and-go driving."
+      },
+      {
+        "name": "U.S. Department of Energy, hybrid vehicles",
+        "url": "https://afdc.energy.gov/vehicles/how-do-hybrid-electric-cars-work",
+        "supports": "Energy recovery and hybrid electric drive components."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-how-an-apple-stays-crisp-months-after-harvest",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "How an Apple Stays Crisp Months After Harvest",
+    "hook": "Some apples on a grocery shelf have spent months in a carefully managed atmosphere.",
+    "paragraphs": [
+      "An apple is still alive after it is picked. Its cells continue to use oxygen, release carbon dioxide, and change as the fruit ripens. That presents a puzzle for growers who want apples to stay flavorful and crisp long after autumn. Along with refrigeration, some storage buildings use controlled-atmosphere systems. Workers carefully adjust the amounts of gases around the apples, commonly lowering oxygen compared with ordinary air. This can slow parts of the fruit's metabolism and delay ripening. The process is not the same as freezing the apple, and the fruit does not stop being alive. Different varieties also respond differently to storage conditions.",
+      "Washington is famous for apples, so the science matters throughout the state's fruit-growing regions. Researchers monitor firmness, internal browning, taste, and other quality changes to learn which conditions work best for each variety. Temperature and humidity also matter, and fruit still has a limited useful storage life. There is a useful comparison with slowing down a video rather than pressing a permanent pause button. The chemistry continues, just more slowly under the right conditions. When you bite into a crisp apple outside harvest season, think about the many decisions behind that crunch: the variety, picking time, sorting, storage atmosphere, and transport. Food science is not only about recipes. It is also about understanding living things after they have left the orchard."
+    ],
+    "word_count": 225,
+    "vocabulary": [
+      "controlled atmosphere"
+    ],
+    "ticker_text": "Some apples on a grocery shelf have spent months in a carefully managed atmosphere.",
+    "source_leads": [
+      {
+        "name": "Washington State University Tree Fruit",
+        "url": "https://treefruit.wsu.edu/article/storage-of-organic-apples/",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Review storage chemistry, temperature and humidity, and avoid promises about how long all apple varieties remain fresh.",
+      "Teacher editorial approval and full sentence-level evidence review pending. Artwork is an AI-generated illustration; accuracy and rights review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 2 (2026-12-05)",
+      "alt": "Red and green apples in large bins inside a refrigerated storage warehouse.",
+      "note": "Illustration of commercial fruit storage, not a photograph of a specific facility.",
+      "hero": "assets/heroes/apple-storage.webp",
+      "thumbnail": "assets/thumbnails/apple-storage.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-cutting-an-onion-makes-your-eyes-water",
+      "c03b02-why-the-yakima-valley-grows-tall-green-towers",
+      "c03b02-the-mountain-range-that-steals-rain-from-clouds"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 2,
+    "tags": [
+      "Agriculture & Food",
+      "controlled atmosphere",
+      "apple storage"
+    ],
+    "ad_teaser": "Some apples on a grocery shelf have spent months in a carefully managed atmosphere.",
+    "source_evidence": [
+      {
+        "name": "University of Maine Cooperative Extension",
+        "url": "https://extension.umaine.edu/fruit/harvest-and-storage-of-tree-fruits/controlled-atmosphere-storage/",
+        "supports": "Reduced oxygen slows respiration and helps maintain fruit quality."
+      },
+      {
+        "name": "WSU Tree Fruit",
+        "url": "https://treefruit.wsu.edu/wa-38-resp-rate-lol/",
+        "supports": "Variety-specific oxygen limits, quality measurements and storage studies."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-how-sailboats-travel-toward-the-wind",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Vehicles & Transportation",
+    "category": "Vehicles & Transportation",
+    "title": "How Sailboats Travel Toward the Wind",
+    "hook": "A sailboat can make progress toward where the breeze is coming from.",
+    "paragraphs": [
+      "If the wind blows toward you, how could a sailboat ever travel roughly into it? The answer involves the shape of the sail, the direction of the wind, and the boat's underwater surfaces. A well-trimmed sail can act somewhat like a wing, producing a force with a forward component when the boat moves at an angle to the wind. Meanwhile, the keel or centerboard helps resist being pushed sideways across the water. The boat cannot normally point straight into the wind and make steady progress by sailing alone. Instead, it follows one angled course, changes direction, and follows another. That zigzag strategy is called tacking.",
+      "Imagine trying to climb a steep hill on a trail that winds back and forth. Each segment points partly across the slope but still gains height. Tacking uses a similar idea to gain distance upwind, although the physics is completely different. The best course depends on wind, waves, hull design, and the sailor's choices. People who race sailboats watch the smallest changes in conditions because a different angle can mean a faster route. This is a reminder that solving a problem does not always mean pushing directly toward the goal. Sometimes the useful path is indirect. A sailing course may look inefficient on a map, yet its clever use of forces makes an impossible straight-line journey possible."
+    ],
+    "word_count": 222,
+    "vocabulary": [
+      "tacking"
+    ],
+    "ticker_text": "A sailboat can make progress toward where the breeze is coming from.",
+    "source_leads": [
+      {
+        "name": "Royal Yachting Association",
+        "url": "https://www.rya.org.uk/training/do-you-know-your-points-of-sail/",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Check aerodynamic explanation and exact role of keel; source a verified instructional sailing reference before approval.",
+      "Teacher editorial approval and full sentence-level evidence review pending. Artwork is an AI-generated illustration; accuracy and rights review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 2 (2026-12-05)",
+      "alt": "A white sailboat leaning under sail on blue water.",
+      "note": "Illustration of sailing; not an exact diagram of sail forces or a specific tacking angle.",
+      "hero": "assets/heroes/sailboat-tacking.webp",
+      "thumbnail": "assets/thumbnails/sailboat-tacking.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-long-bridges-are-built-to-move",
+      "c03b02-the-mountain-range-that-steals-rain-from-clouds",
+      "c03b02-how-a-car-can-recharge-while-slowing-down"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 2,
+    "tags": [
+      "Vehicles & Transportation",
+      "tacking",
+      "sailboat tacking"
+    ],
+    "ad_teaser": "A sailboat can make progress toward where the breeze is coming from.",
+    "source_evidence": [
+      {
+        "name": "Royal Yachting Association",
+        "url": "https://www.rya.org.uk/training/do-you-know-your-points-of-sail/",
+        "supports": "Upwind sailing, no-go zone and tacking."
+      },
+      {
+        "name": "Physics Today, The Physics of Sailing",
+        "url": "https://doi.org/10.1063/1.2883908",
+        "supports": "Sail and keel forces and boat movement."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-ada-lovelace-saw-more-than-a-calculator",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "Ada Lovelace Saw More Than a Calculator",
+    "hook": "In the 1840s, a mathematician imagined possibilities beyond arithmetic.",
+    "paragraphs": [
+      "Ada Lovelace worked with ideas for Charles Babbage's proposed Analytical Engine, a mechanical machine that was never fully constructed in her lifetime. In 1843, she published an English translation of an article about the design and added unusually extensive notes of her own. One note described a method for the machine to handle a sequence of mathematical operations involving Bernoulli numbers. Today that discussion is often connected with the history of computer programming. But Lovelace's most memorable insight went beyond an instruction sequence. She recognized that a general-purpose machine might manipulate symbols according to rules, not just produce a table of numbers.",
+      "That vision invites a question modern students understand: if a computer can follow rules for numbers, could similar systems work with music or other patterns represented symbolically? Lovelace explored that possibility long before laptops and video games existed. Historians also study her collaboration with Babbage and the limits of what the unbuilt machine could have done. Calling her the sole inventor of programming oversimplifies a complicated history, but her writing remains extraordinary. An invention can change the world even before it exists physically, because imagining a new use influences how later people think. When you use an app for art, music, or games, you are benefiting from a bigger idea than fast calculation: machines can work with many kinds of information."
+    ],
+    "word_count": 223,
+    "vocabulary": [
+      "Analytical Engine"
+    ],
+    "ticker_text": "In the 1840s, a mathematician imagined possibilities beyond arithmetic.",
+    "source_leads": [
+      {
+        "name": "Computer History Museum",
+        "url": "https://www.computerhistory.org/babbage/adalovelace",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Specialist review should distinguish historical claims from modern interpretations and clarify collaboration with Babbage.",
+      "Teacher editorial approval and full sentence-level evidence review pending. Artwork is an AI-generated illustration; accuracy and rights review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 2 (2026-12-05)",
+      "alt": "An imagined nineteenth-century mathematician writing beside a brass mechanical computing model.",
+      "note": "Imagined historical scene; Babbage’s complete Analytical Engine was never built. This is not a historical portrait or a faithful machine reconstruction.",
+      "hero": "assets/heroes/ada-lovelace.webp",
+      "thumbnail": "assets/thumbnails/ada-lovelace.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-mary-anning-and-the-creatures-hidden-in-stone",
+      "c03b01-the-invisible-shapes-behind-video-game-hits",
+      "c03b02-how-computers-notice-a-mistake-in-a-message"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 2,
+    "tags": [
+      "History & Remarkable People",
+      "Analytical Engine",
+      "ada lovelace"
+    ],
+    "ad_teaser": "In the 1840s, a mathematician imagined possibilities beyond arithmetic.",
+    "source_evidence": [
+      {
+        "name": "Computer History Museum, Ada Lovelace",
+        "url": "https://www.computerhistory.org/babbage/adalovelace/",
+        "supports": "1843 translation, notes, Bernoulli-number procedure and broader symbolic possibilities."
+      },
+      {
+        "name": "Computer History Museum, Babbage Engine History",
+        "url": "https://www.computerhistory.org/babbage/history",
+        "supports": "Proposed general-purpose computation and historical context."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-why-the-yakima-valley-grows-tall-green-towers",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Naches, Yakima & Washington",
+    "category": "Naches, Yakima & Washington",
+    "title": "Why the Yakima Valley Grows Tall Green Towers",
+    "hook": "Hop fields turn long summer days into cones full of flavor compounds.",
+    "paragraphs": [
+      "Drive through parts of the Yakima Valley during the growing season and you may see tall rows of green vines climbing wires high above the ground. These are hop plants. Technically, the climbing stems are often called bines because they wrap around their supports rather than using the same tendrils as many true vines. Growers train them upward to make use of light and manage the crop. The part most commonly harvested is the cone-shaped cluster of the female hop plant. The cones contain plant compounds responsible for distinctive aromas. Hops are an agricultural crop with its own soils, irrigation needs, pests, harvest timing, and processing challenges.",
+      "Washington is a major part of the United States hop industry, and the Yakima region is especially well known for production. Growing hops connects biology with mechanics: tall trellis systems support plants, specialized equipment helps at harvest, and drying and storage protect useful qualities of the cones. Different varieties can have very different aromas, even though the fields look similar at a distance. It is a good example of how one region can become known for a specialty crop through climate, water infrastructure, research, and farming expertise. When you see those towers of leaves, you are looking at both a living plant and a carefully engineered production system."
+    ],
+    "word_count": 215,
+    "vocabulary": [
+      "hop bine"
+    ],
+    "ticker_text": "Hop fields turn long summer days into cones full of flavor compounds.",
+    "source_leads": [
+      {
+        "name": "USDA National Agricultural Statistics Service",
+        "url": "https://www.nass.usda.gov/Statistics_by_State/Washington/Publications/Hops/",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Check plant terminology, geography, annual production changes; keep article agricultural and age-appropriate, not a beverage promotion.",
+      "Teacher editorial approval and full sentence-level evidence review pending. Artwork is an AI-generated illustration; accuracy and rights review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 2 (2026-12-05)",
+      "alt": "Rows of tall hop plants climbing trellis strings in a sunny valley.",
+      "note": "Illustrative agricultural scene, not a photograph of a particular Yakima farm.",
+      "hero": "assets/heroes/yakima-hops.webp",
+      "thumbnail": "assets/thumbnails/yakima-hops.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-how-an-apple-stays-crisp-months-after-harvest",
+      "c03b02-the-mountain-range-that-steals-rain-from-clouds",
+      "c03b02-the-day-a-washington-mountain-lost-its-summit"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 2,
+    "tags": [
+      "Naches, Yakima & Washington",
+      "hop bine",
+      "yakima hops"
+    ],
+    "ad_teaser": "Hop fields turn long summer days into cones full of flavor compounds.",
+    "source_evidence": [
+      {
+        "name": "University of Wisconsin–Madison Extension, Hops",
+        "url": "https://cropsandsoils.extension.wisc.edu/hops/",
+        "supports": "Annual bines, trellis structures and agricultural practices."
+      },
+      {
+        "name": "Yakima Valley Hops, growing guide",
+        "url": "https://yakimavalleyhops.com/blogs/news/how-to-grow-your-own-hops",
+        "supports": "Regional grower context and typical commercial trellis height; industry source."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-the-silent-space-between-comic-panels",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Books & Literature",
+    "category": "Books & Literature",
+    "title": "The Silent Space Between Comic Panels",
+    "hook": "In a graphic story, the blank strip between pictures does important work.",
+    "paragraphs": [
+      "Two panels show a character standing at a locked door and then running down a hallway. What happened between those pictures? Maybe the character opened the door, climbed through a window, or heard something frightening. Readers mentally connect the images to build a continuous story. The space between comic panels is often called the gutter. The artist may leave an action out on purpose, trusting readers to infer what happened. A panel might capture a split second, while the next jumps hours into the future. The story's rhythm depends on the pictures, the words, the size of the panels, and what is deliberately omitted.",
+      "Compare a page with six small panels to one with a single huge image. Small panels can emphasize a sequence of quick actions or slow a moment into several tiny changes. A large panel may invite you to linger on an important place or event. Different comics use these tools in different ways; there is no rule that one layout always means speed. You could test the idea by drawing four boxes showing a person discovering a mysterious package, then redraw the sequence using only two. Which details must the reader imagine? Comics are not just illustrated sentences. Their meaning comes from how images, text, and spaces work together, making readers active partners in constructing time and movement."
+    ],
+    "word_count": 222,
+    "vocabulary": [
+      "gutter"
+    ],
+    "ticker_text": "In a graphic story, the blank strip between pictures does important work.",
+    "source_leads": [
+      {
+        "name": "University of Connecticut Libraries",
+        "url": "https://guides.lib.uconn.edu/c.php?g=1477877&p=11010156",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Seek a recognized comics-literacy reference; verify terminology and avoid asserting universal panel pacing rules.",
+      "Teacher editorial approval and full sentence-level evidence review pending. Artwork is an AI-generated illustration; accuracy and rights review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 2 (2026-12-05)",
+      "alt": "Two comic panels show an adventurer crouching on a rock and landing beyond it.",
+      "note": "Original comic illustration of a skipped action between panels.",
+      "hero": "assets/heroes/comic-gutter.webp",
+      "thumbnail": "assets/thumbnails/comic-gutter.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-invisible-shapes-behind-video-game-hits",
+      "c03b02-ada-lovelace-saw-more-than-a-calculator",
+      "c03b02-how-computers-notice-a-mistake-in-a-message"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 2,
+    "tags": [
+      "Books & Literature",
+      "gutter",
+      "comic gutter"
+    ],
+    "ad_teaser": "In a graphic story, the blank strip between pictures does important work.",
+    "source_evidence": [
+      {
+        "name": "Reading Comics for Citizenship",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7184869/",
+        "supports": "Sequential visual storytelling, gutters, closure and panel transitions."
+      },
+      {
+        "name": "Yale National Initiative",
+        "url": "https://teachers.yale.edu/curriculum/units/2025/3/8/3",
+        "supports": "Narrative transitions, panel structure and closure."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-what-sweeping-really-does-in-curling",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Sports & Competition",
+    "category": "Sports & Competition",
+    "title": "What Sweeping Really Does in Curling",
+    "hook": "Teammates scrub ice so a heavy stone reaches the right place.",
+    "paragraphs": [
+      "In curling, players slide polished stones across a sheet of ice toward a target of colored rings. Teammates may sweep the ice in front of a moving stone with special brushes. It can look as if they are cleaning a dusty floor, but the purpose is to influence how the stone travels. Curling ice contains tiny frozen bumps called pebble. Brushing changes conditions where the stone's running surface touches that pebbled ice. These changes can affect friction and the stone's path or distance. Players combine the original throw, the stone's rotation, and sweeping decisions to guide a shot. They cannot simply steer the stone like a remote-control car.",
+      "The exact physics of curling is surprisingly complicated, and scientists continue to study how stone surfaces, ice, and different brushing methods interact. Different sweeping techniques can produce different effects, which is one reason organized competitions regulate equipment and methods. Curling is also a strategy game. A team may want to place a stone to protect another, knock an opponent's stone away, or keep a future route open. A shot that looks slow can require careful decisions before and after release. This makes curling a useful example of friction, teamwork, and planning working together. The brush, stone, and target are simple objects, but the choices between them create a difficult challenge."
+    ],
+    "word_count": 218,
+    "vocabulary": [
+      "pebble",
+      "friction"
+    ],
+    "ticker_text": "Teammates scrub ice so a heavy stone reaches the right place.",
+    "source_leads": [
+      {
+        "name": "worldcurling.org",
+        "url": "https://worldcurling.org/about/curling/",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Check sweeping-physics details and current competition rules.",
+      "Teacher editorial approval and full sentence-level evidence review pending. Artwork is an AI-generated illustration; accuracy and rights review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 2 (2026-12-05)",
+      "alt": "Two curling players sweep the ice near a moving stone.",
+      "note": "Illustration of a curling scene, not a demonstration of official technique.",
+      "hero": "assets/heroes/curling.webp",
+      "thumbnail": "assets/thumbnails/curling.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-long-bridges-are-built-to-move",
+      "c03b02-how-sailboats-travel-toward-the-wind",
+      "c03b02-the-silent-space-between-comic-panels"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 2,
+    "tags": [
+      "Sports & Competition",
+      "pebble",
+      "friction",
+      "curling"
+    ],
+    "ad_teaser": "Teammates scrub ice so a heavy stone reaches the right place.",
+    "source_evidence": [
+      {
+        "name": "World Curling, What is curling?",
+        "url": "https://worldcurling.org/about/curling/",
+        "supports": "Sweeping, shot direction and distance, pebble and team strategy."
+      },
+      {
+        "name": "World Curling, sweeping technique policy",
+        "url": "https://worldcurling.org/2026/01/sweeping-technique-policy/",
+        "supports": "Competition regulates sweeping techniques; rules may change."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-the-bay-where-the-ocean-rises-like-an-elevator",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "World Geography & Cultures",
+    "category": "World Geography & Cultures",
+    "title": "The Bay Where the Ocean Rises Like an Elevator",
+    "hook": "At one Canadian bay, low tide can reveal ground that soon disappears underwater.",
+    "paragraphs": [
+      "At the Bay of Fundy in eastern Canada, the difference between high and low tide can be enormous. An area that looks like a broad beach or muddy flat at one moment may be covered by deep water hours later. Ocean tides are driven mainly by the gravitational effects of the moon and sun, combined with Earth's rotation and the motion of ocean water. Fundy's unusually high tides also depend on the bay's shape and resonance. Resonance happens when a repeated push matches a system's natural timing and produces a stronger response. The ocean water moves back and forth through the bay in a way that can amplify the rise and fall.",
+      "Tides are not simply a giant wave crashing over the beach all at once. Water levels change over hours, and currents can become powerful. Coastal organisms must adapt to repeated periods underwater and exposed to air. Parks Canada warns visitors to check tide information because areas that seem easy to walk across can become dangerous when water returns. Scientists studying the bay measure not just the height of the tides, but also the shape of the coast, water movement, and ecosystems. It is a place where geography and physics combine to create an unforgettable landscape. A map shows where the water is expected to be; the clock helps explain when."
+    ],
+    "word_count": 222,
+    "vocabulary": [
+      "resonance"
+    ],
+    "ticker_text": "At one Canadian bay, low tide can reveal ground that soon disappears underwater.",
+    "source_leads": [
+      {
+        "name": "parks.canada.ca",
+        "url": "https://parks.canada.ca/pn-np/nb/fundy/nature/environment/marees-tides",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Check local safety wording, ecological context, and place-name pronunciation.",
+      "Teacher editorial approval and full sentence-level evidence review pending. Artwork is an AI-generated illustration; accuracy and rights review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 2 (2026-12-05)",
+      "alt": "Two imagined views of coastal rock formations at higher and lower water levels.",
+      "note": "Conceptual comparison, not measured tide heights or an exact view of Hopewell Rocks.",
+      "hero": "assets/heroes/fundy-tides.webp",
+      "thumbnail": "assets/thumbnails/fundy-tides.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-ancient-air-hidden-inside-ice",
+      "c03b02-the-mountain-range-that-steals-rain-from-clouds",
+      "c03b02-when-a-sand-dune-becomes-a-musical-instrument"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 2,
+    "tags": [
+      "World Geography & Cultures",
+      "resonance",
+      "fundy tides"
+    ],
+    "ad_teaser": "At one Canadian bay, low tide can reveal ground that soon disappears underwater.",
+    "source_evidence": [
+      {
+        "name": "Parks Canada, Tides in Fundy National Park",
+        "url": "https://parks.canada.ca/pn-np/nb/fundy/nature/environment/marees-tides",
+        "supports": "Large tidal range, bay shape, resonance and visitor safety."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-how-computers-notice-a-mistake-in-a-message",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "How Computers Notice a Mistake in a Message",
+    "hook": "Extra information can help detect errors and sometimes repair them.",
+    "paragraphs": [
+      "Suppose you send a digital message, but a few bits change as the information travels or gets stored. Computers need ways to discover that the data no longer matches what was intended. One simple idea is a parity bit: an extra bit chosen so the total number of ones follows a rule. If one bit flips, checking that rule can reveal a problem. But a basic parity check cannot always identify which bit changed, and certain combinations of mistakes can escape it. More advanced error-correcting codes add structured redundancy so a receiving system can sometimes locate and correct errors. That extra information takes space, but it makes communication more dependable.",
+      "Error detection and correction appear in many settings, including data storage, wireless communication, and barcode systems. Different applications choose different methods depending on how much damage they expect, how fast information must move, and how costly mistakes would be. A code cannot repair unlimited errors; every design has limits. Think of a teacher sending a sentence with a few carefully chosen clues that allow the class to reconstruct a missing letter. The clues add length, but they protect meaning. Computer engineers turn that principle into mathematics. The surprising lesson is that a message can become more reliable when we intentionally add information that looks unnecessary. Sometimes efficiency means protecting the important content instead of making everything as short as possible."
+    ],
+    "word_count": 230,
+    "vocabulary": [
+      "error correction"
+    ],
+    "ticker_text": "Extra information can help detect errors and sometimes repair them.",
+    "source_leads": [
+      {
+        "name": "Carnegie Mellon University",
+        "url": "https://www.cs.cmu.edu/~realworld/errorcorrecting.html",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Technical specialist review required; check parity examples, correction limits, and avoid conflating checksums with forward error correction.",
+      "Teacher editorial approval and full sentence-level evidence review pending. Artwork is an AI-generated illustration; accuracy and rights review required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 2 (2026-12-05)",
+      "alt": "Glowing binary digits with one changed bit highlighted.",
+      "note": "Symbolic illustration, not an actual working error-correcting code.",
+      "hero": "assets/heroes/error-correction.webp",
+      "thumbnail": "assets/thumbnails/error-correction.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-invisible-shapes-behind-video-game-hits",
+      "c03b02-why-two-game-worlds-can-start-from-one-tiny-number",
+      "c03b02-ada-lovelace-saw-more-than-a-calculator"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 2,
+    "tags": [
+      "Technology & Gaming",
+      "error correction"
+    ],
+    "ad_teaser": "Extra information can help detect errors and sometimes repair them.",
+    "source_evidence": [
+      {
+        "name": "University of Michigan EECS, Error detecting and correcting codes",
+        "url": "https://www.eecs.umich.edu/courses/eecs373.w05/lecture/errorcode.html",
+        "supports": "Single-bit parity detection, limitations of parity, Hamming-code correction and redundancy."
+      }
+    ]
+  }
+]

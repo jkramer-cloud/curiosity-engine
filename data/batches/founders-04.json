@@ -1,0 +1,909 @@
+[
+  {
+    "id": "c03b01-why-airplanes-get-sprayed-before-takeoff",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Vehicles & Transportation",
+    "category": "Vehicles & Transportation",
+    "title": "Why Airplanes Get Sprayed Before Takeoff",
+    "hook": "Even a thin layer of frost can change the shape of a wing.",
+    "paragraphs": [
+      "On a cold morning, you might see bright fluid sprayed over the wings of an airplane before it leaves the gate. The aircraft is not getting a bath for appearance. Ice, frost, and snow can interfere with the carefully designed surfaces that guide airflow. A wing creates lift partly because of how its shape and angle interact with moving air. Contamination can roughen that surface and change the air's motion, increasing drag and reducing available lift. Even a small amount can matter, especially during takeoff when the aircraft must safely climb. Ground deicing removes frozen contamination; some additional treatments help protect the clean surface for a limited period under specified conditions.",
+      "Approved fluids and professional checks are part of the process. Exact procedures depend on aircraft, weather, fluid type, and regulations. Pilots and ground crews follow professional rules instead of guessing based on how clean the airplane looks from a passenger window. This is an example of aerodynamics, the study of how moving air interacts with objects. It also illustrates why seemingly tiny details can have large safety consequences. A smooth wing is not simply polished metal; it is part of an accurately engineered system. When an airplane is delayed for deicing, the extra preparation supports safe flight rather than wasting time."
+    ],
+    "word_count": 212,
+    "vocabulary": [
+      "lift",
+      "aerodynamics"
+    ],
+    "ticker_text": "Even a thin layer of frost can change the shape of a wing.",
+    "source_leads": [
+      {
+        "name": "www.faa.gov",
+        "url": "https://www.faa.gov/blog/clearedfortakeoff/frost-flight",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Aviation safety specialist must approve any operational language; this is not a procedure guide.",
+      "Core source screening is not sentence-level verification. Teacher/editorial and illustration accuracy/rights approval required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 4 (2026-12-05)",
+      "alt": "A ground crew sprays an airliner during snowy weather.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/deicing.webp",
+      "thumbnail": "assets/thumbnails/deicing.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-how-sailboats-travel-toward-the-wind",
+      "c03b01-how-a-helicopter-stays-in-one-spot",
+      "c03b02-why-a-freight-train-cannot-stop-like-a-bicycle",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 4,
+    "tags": [
+      "Vehicles & Transportation",
+      "lift",
+      "aerodynamics"
+    ],
+    "ad_teaser": "Even a thin layer of frost can change the shape of a wing.",
+    "source_evidence": [
+      {
+        "name": "FAA",
+        "url": "https://www.faa.gov/blog/clearedfortakeoff/frost-flight",
+        "supports": "Ice changes wing surfaces and flight characteristics; ground deicing supports safe flight."
+      },
+      {
+        "name": "Federal aviation regulation, 14 CFR 121.629",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol3/xhtml/CFR-2026-title14-vol3-part121-subpartU.html",
+        "supports": "Approved procedures and limited protection periods; not operational instructions."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-the-hidden-water-routes-of-the-yakima-valley",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Naches, Yakima & Washington",
+    "category": "Naches, Yakima & Washington",
+    "title": "The Hidden Water Routes of the Yakima Valley",
+    "hook": "Orchards and farms depend on a water network most drivers barely notice.",
+    "paragraphs": [
+      "Drive through parts of the Yakima Valley and you may pass rows of fruit trees, fields, and roadside canals. The landscape looks natural from a distance, but much of its farming depends on carefully planned water delivery. Mountains collect snow during winter, and melting snow helps supply rivers and reservoirs. Irrigation systems can store, divert, and distribute water to land that does not receive enough rain for many crops. The federal Yakima Project includes dams, canals, and other facilities that help deliver water to agricultural districts. Some canals look like simple ditches, yet they form pieces of a coordinated engineering system extending across the basin.",
+      "The history is more complicated than saying that irrigation simply made a desert bloom. People lived and managed resources in this region long before large federal canals were built, and water development has affected fish, river ecosystems, Indigenous treaty rights, and communities. Modern planning must consider drought, growing needs, and different legal claims to water. A canal is therefore both an engineering structure and part of a continuing public decision. The next time you see water flowing beside an orchard, imagine the journey from mountain snow through a river, diversion, canal, and field. Water arriving in the right place at the right time takes more than gravity; it also takes people cooperating over a limited resource."
+    ],
+    "word_count": 221,
+    "vocabulary": [
+      "Yakima Project"
+    ],
+    "ticker_text": "Orchards and farms depend on a water network most drivers barely notice.",
+    "source_leads": [
+      {
+        "name": "www.usbr.gov",
+        "url": "https://www.usbr.gov/projects/index.php?id=400",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Local historian and water manager should review dates, rights, and present-day context.",
+      "Core source screening is not sentence-level verification. Teacher/editorial and illustration accuracy/rights approval required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 4 (2026-12-05)",
+      "alt": "Apple trees beside an irrigation canal in a dry mountain valley.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/yakima-irrigation.webp",
+      "thumbnail": "assets/thumbnails/yakima-irrigation.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-day-a-washington-mountain-lost-its-summit",
+      "c03b02-why-the-yakima-valley-grows-tall-green-towers",
+      "c03b01-the-shrub-steppe-is-not-empty-land",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 4,
+    "tags": [
+      "Naches, Yakima & Washington",
+      "Yakima Project"
+    ],
+    "ad_teaser": "Orchards and farms depend on a water network most drivers barely notice.",
+    "source_evidence": [
+      {
+        "name": "Bureau of Reclamation",
+        "url": "https://usbr.gov/projects/index.php?id=400",
+        "supports": "Yakima Project irrigation facilities and fish passage measures."
+      },
+      {
+        "name": "Bureau of Reclamation regional history",
+        "url": "https://www.usbr.gov/pn/about/history/pipe.html",
+        "supports": "Tieton division and canal distribution system."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-words-that-try-to-sound-like-what-they-mean",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Language & Vocabulary",
+    "category": "Language & Vocabulary",
+    "title": "Words That Try to Sound Like What They Mean",
+    "hook": "Crash, buzz, and splash are tiny sound effects made of letters.",
+    "paragraphs": [
+      "Read the word “buzz” aloud. It seems to imitate a humming insect or vibrating machine. “Splash” suggests water striking a surface, and “clang” suggests metal ringing. Words like these are examples of onomatopoeia, language that imitates or suggests a sound. Writers use onomatopoeia in poetry, comic books, and stories to make an action feel immediate. It can bring a scene closer to your senses without adding a long description. A comic artist may stretch a sound across a page with huge letters, but the effect begins with the word itself. Sound words help readers vividly imagine all sorts of noises even in a silent room or a quiet classroom.",
+      "There is a twist: not every language spells the same sound in the same way. People learn the sound patterns of their language, and those patterns influence how an animal call or impact is written. That means onomatopoeia is not a perfect recording of sound. It is a human interpretation shaped by speech and culture. Writers also have choices about when to use it. Too many sound effects can overwhelm a paragraph; one well-placed word may be stronger. Try writing a short scene in a quiet library, then add one sudden “thud” or “click.” Notice how the atmosphere changes. This shows how even playful vocabulary can serve a precise storytelling purpose."
+    ],
+    "word_count": 220,
+    "vocabulary": [
+      "onomatopoeia"
+    ],
+    "ticker_text": "Crash, buzz, and splash are tiny sound effects made of letters.",
+    "source_leads": [
+      {
+        "name": "www.poetryfoundation.org",
+        "url": "https://www.poetryfoundation.org/education/glossary/onomatopoeia",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Confirm examples and note differences between languages.",
+      "Core source screening is not sentence-level verification. Teacher/editorial and illustration accuracy/rights approval required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 4 (2026-12-05)",
+      "alt": "A drummer striking a cymbal surrounded by splashing water.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/sound-words.webp",
+      "thumbnail": "assets/thumbnails/sound-words.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-words-that-fool-bilingual-readers",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words",
+      "c03b01-why-the-second-rainbow-flips-its-colors"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 4,
+    "tags": [
+      "Language & Vocabulary",
+      "onomatopoeia"
+    ],
+    "ad_teaser": "Crash, buzz, and splash are tiny sound effects made of letters.",
+    "source_evidence": [
+      {
+        "name": "Poetry Foundation",
+        "url": "https://www.poetryfoundation.org/education/glossary/onomatopoeia",
+        "supports": "Sound imitation in literary language."
+      },
+      {
+        "name": "Oregon State University",
+        "url": "https://liberalarts.oregonstate.edu/wlf/what-onomatopoeia",
+        "supports": "Literary effect and relationship between sounds and words."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-why-passkeys-are-different-from-passwords",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "Why Passkeys Are Different From Passwords",
+    "hook": "A safer sign-in method can work without a secret word to remember.",
+    "paragraphs": [
+      "A password is a secret you remember and type. That creates a problem: a fake website can trick someone into entering the secret, and a stolen password may work anywhere it has been reused. A passkey works differently. It uses cryptography, or mathematical techniques for protecting information. When an account creates a passkey, a pair of connected keys is used. The public key can be held by the service, while the private key is protected by the user's device or passkey provider. During sign-in, the device proves it holds the private key without sending that secret to the website. This design helps resist many phishing attacks involving fake sign-in pages.",
+      "Passkeys often let people unlock their sign-in with a fingerprint, face recognition, or device PIN, but that does not mean a website automatically receives their fingerprint. Those local checks help the device decide whether to use a key. Passkeys are not magic shields against every online threat. Someone can still be deceived into sharing information after signing in, and access to a lost device or account may require recovery steps. But they reduce the need to memorize and type reusable secrets. Think of a game where you prove you own a special item without giving the item away. The clever part is proving possession while keeping the most important secret protected."
+    ],
+    "word_count": 221,
+    "vocabulary": [
+      "passkey"
+    ],
+    "ticker_text": "A safer sign-in method can work without a secret word to remember.",
+    "source_leads": [
+      {
+        "name": "www.nist.gov",
+        "url": "https://www.nist.gov/cybersecurity-and-privacy/how-do-i-create-good-password",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Cybersecurity specialist should check current account-recovery and device-sharing details.",
+      "Core source screening is not sentence-level verification. Teacher/editorial and illustration accuracy/rights approval required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 4 (2026-12-05)",
+      "alt": "A laptop and phone displaying symbolic glowing digital keys.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/passkeys.webp",
+      "thumbnail": "assets/thumbnails/passkeys.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-invisible-shapes-behind-video-game-hits",
+      "c03b02-why-two-game-worlds-can-start-from-one-tiny-number",
+      "c03b02-how-computers-notice-a-mistake-in-a-message",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 4,
+    "tags": [
+      "Technology & Gaming",
+      "passkey"
+    ],
+    "ad_teaser": "A safer sign-in method can work without a secret word to remember.",
+    "source_evidence": [
+      {
+        "name": "FIDO Alliance",
+        "url": "https://fidoalliance.org/passkeys/",
+        "supports": "Public-private key authentication, phishing resistance, and device-based sign-in."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-the-people-who-keep-airplanes-apart",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The People Who Keep Airplanes Apart",
+    "hook": "Air traffic controllers solve a moving puzzle with real lives at stake.",
+    "paragraphs": [
+      "Look up at a busy sky and imagine dozens of airplanes traveling through different layers of air. Pilots control their aircraft, but air traffic controllers help organize traffic so planes maintain required separation and move safely through airports and airspace. Some controllers work in towers and can see parts of an airport directly. Others work in radar or other surveillance facilities and coordinate aircraft that may be far beyond the tower's view. They communicate with pilots using standardized procedures and specialized equipment. Their main challenge is not simply knowing where each airplane is. They must anticipate where aircraft will be next, how fast they are traveling, and what changes may affect nearby traffic.",
+      "Weather, delays, runway use, and unexpected situations make the job a demanding mix of communication, spatial reasoning, and teamwork. Controllers train extensively and follow professional procedures; a classroom simulation cannot replace that expertise. Still, students can learn about the underlying skills. Try planning a fictional schedule in which several teams need the same narrow hallway at different times. You will quickly discover why clear directions, timing, and shared information matter. Air traffic control is one example of a career where careful thinking happens in real time and small mistakes can have large consequences. It is also a reminder that transportation depends on many skilled people who never sit in the pilot's seat."
+    ],
+    "word_count": 225,
+    "vocabulary": [
+      "air traffic controllers"
+    ],
+    "ticker_text": "Air traffic controllers solve a moving puzzle with real lives at stake.",
+    "source_leads": [
+      {
+        "name": "www.faa.gov",
+        "url": "https://www.faa.gov/nextgen/programs/weather/tfm_support/overview",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Confirm role distinctions and avoid depicting simplified steps as operational instructions.",
+      "Core source screening is not sentence-level verification. Teacher/editorial and illustration accuracy/rights approval required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 4 (2026-12-05)",
+      "alt": "An air traffic controller working in a tower overlooking an airport.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/air-traffic.webp",
+      "thumbnail": "assets/thumbnails/air-traffic.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words",
+      "c03b01-why-the-second-rainbow-flips-its-colors",
+      "c03b01-the-ancient-air-hidden-inside-ice"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 4,
+    "tags": [
+      "Careers & Life Skills",
+      "air traffic controllers"
+    ],
+    "ad_teaser": "Air traffic controllers solve a moving puzzle with real lives at stake.",
+    "source_evidence": [
+      {
+        "name": "FAA general control responsibilities",
+        "url": "https://www.faa.gov/Air_Traffic/publications/atpubs/atc_html/chap2_section_10.html",
+        "supports": "Controller separation and traffic coordination responsibilities."
+      },
+      {
+        "name": "FAA STARS",
+        "url": "https://www.faa.gov/air_traffic/technology/tamr",
+        "supports": "Surveillance equipment used in terminal control facilities."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-why-time-zones-make-jagged-lines-on-maps",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "World Geography & Cultures",
+    "category": "World Geography & Cultures",
+    "title": "Why Time Zones Make Jagged Lines on Maps",
+    "hook": "The world's clocks follow people and politics as well as the sun.",
+    "paragraphs": [
+      "Earth rotates once in roughly a day, so places far apart in longitude experience sunrise and noon at different times. Dividing the world into time zones helps people coordinate clocks, travel, and communication. A simple classroom drawing might show twenty-four straight bands around the globe, each about fifteen degrees wide. Real maps are much messier. Country borders, islands, commerce, and decisions by governments change where clock boundaries lie. Some places use offsets that are not whole hours. Others change clocks seasonally, while neighboring regions may keep the same time all year. Civil time is therefore a shared social system built on astronomy but not determined by astronomy alone.",
+      "Computer systems must handle these complications. The IANA Time Zone Database records histories and rules for many regions, and it receives updates when governments change their decisions. That is why storing only a number such as “three hours behind” may be insufficient for planning an event months in the future. The correct offset can depend on the date and location. The same problem appears when students from different countries join an online tournament or when a relative schedules a video call from overseas. A clock tells you a number, but a reliable calendar must also understand the place and the rules that apply there. Time zones turn geography into a coordination challenge."
+    ],
+    "word_count": 220,
+    "vocabulary": [
+      "Civil time"
+    ],
+    "ticker_text": "The world's clocks follow people and politics as well as the sun.",
+    "source_leads": [
+      {
+        "name": "www.iana.org",
+        "url": "https://www.iana.org/time-zones",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Confirm all examples against the current IANA database before publication.",
+      "Core source screening is not sentence-level verification. Teacher/editorial and illustration accuracy/rights approval required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 4 (2026-12-05)",
+      "alt": "The Earth from space with several symbolic clocks.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/time-zones.webp",
+      "thumbnail": "assets/thumbnails/time-zones.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-bay-where-the-ocean-rises-like-an-elevator",
+      "c03b02-the-problem-every-flat-world-map-must-solve",
+      "c03b02-the-country-inside-another-country",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 4,
+    "tags": [
+      "World Geography & Cultures",
+      "Civil time"
+    ],
+    "ad_teaser": "The world's clocks follow people and politics as well as the sun.",
+    "source_evidence": [
+      {
+        "name": "NIST",
+        "url": "https://www.nist.gov/pml/time-and-frequency-division/local-time-faqs",
+        "supports": "Civil time boundaries and governance."
+      },
+      {
+        "name": "IANA",
+        "url": "https://www.iana.org/time-zones/tz-link",
+        "supports": "Historical local time and government-defined rules."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-why-steel-hides-inside-concrete-bridges",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "Why Steel Hides Inside Concrete Bridges",
+    "hook": "Two construction materials can solve each other’s weaknesses.",
+    "paragraphs": [
+      "Concrete is impressive when it is squeezed, which engineers call compression. But pulling or bending can make ordinary concrete crack because it is much weaker under tension. That is one reason many bridges and buildings use reinforced concrete. Steel bars, often called rebar, are placed in carefully designed positions before concrete is poured around them. When a beam bends under a load, some regions are pushed together while others are stretched apart. Properly placed steel helps resist the stretching forces that concrete alone does not handle well. The two materials also bond and can work together over a range of temperatures, though engineers still plan for movement and stress.",
+      "You can see the idea by imagining a ruler supported at both ends. Push downward at its middle and the top and bottom experience different forces. Real structures are much more complicated, so engineers calculate loads from traffic, wind, temperature, and even earthquakes. They also plan to protect the embedded steel from corrosion, because rusting reinforcement can damage surrounding concrete. A strong design is not the result of one magical material. It often comes from understanding what each material does best and combining them in the right way. That principle appears in sports equipment, aircraft, bicycles, and everyday tools too. Look at a bridge and you are looking at a carefully planned partnership between forces and materials."
+    ],
+    "word_count": 226,
+    "vocabulary": [
+      "reinforcement"
+    ],
+    "ticker_text": "Two construction materials can solve each other’s weaknesses.",
+    "source_leads": [
+      {
+        "name": "American Concrete Institute",
+        "url": "https://www.concrete.org/frequentlyaskedquestions/faqid/666.aspx",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Obtain and review a structural-engineering source about tensile/compressive behavior, bond, placement, and corrosion before approval.",
+      "Core source screening is not sentence-level verification. Teacher/editorial and illustration accuracy/rights approval required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 4 (2026-12-05)",
+      "alt": "A conceptual concrete bridge cutaway showing embedded reinforcing steel.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/rebar.webp",
+      "thumbnail": "assets/thumbnails/rebar.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-long-bridges-are-built-to-move",
+      "c03b02-how-a-car-can-recharge-while-slowing-down",
+      "c03b01-how-a-heat-pump-moves-warmth-the-wrong-way",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 4,
+    "tags": [
+      "Engineering & Energy",
+      "reinforcement"
+    ],
+    "ad_teaser": "Two construction materials can solve each other’s weaknesses.",
+    "source_evidence": [
+      {
+        "name": "Structural Elements, Jonathan Ochshorn",
+        "url": "https://jonochshorn.com/structuralelements/book/5.07-beams.html",
+        "supports": "Concrete compression and steel tension in reinforced beams."
+      },
+      {
+        "name": "FHWA",
+        "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/bridge/11060/001.cfm",
+        "supports": "Corrosion of reinforcement in concrete bridges."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-why-a-freight-train-cannot-stop-like-a-bicycle",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Vehicles & Transportation",
+    "category": "Vehicles & Transportation",
+    "title": "Why a Freight Train Cannot Stop Like a Bicycle",
+    "hook": "A long train carries an enormous amount of momentum.",
+    "paragraphs": [
+      "A bicycle rider can brake and often stop over a short distance. A moving freight train may need far more room, even with powerful braking systems. One reason is mass: a train can weigh thousands of tons. Another is speed, because the energy of motion rises quickly as speed increases. Steel wheels rolling on steel rails are efficient, but they offer limited grip compared with many rubber-tire situations. Train brakes work across many cars, and the way braking forces travel through a long train also matters. Engineers must consider traction, slope, load distribution, track conditions, and the design of the braking system.",
+      "This is why railroads use signals, operating rules, and carefully planned distances between trains. A crossing gate is not a challenge to beat; it warns that a vehicle with very little ability to change course is approaching. Never enter a crossing when lights or gates are active, and never assume a train can stop in time. From an engineering viewpoint, there is a surprising trade-off: the features that make trains efficient at moving heavy cargo also make stopping them complicated. If you were designing a transportation game, a train should not behave like a small car when the player taps the brake. Real transportation systems need controls and safety margins matched to their physics."
+    ],
+    "word_count": 216,
+    "vocabulary": [
+      "momentum"
+    ],
+    "ticker_text": "A long train carries an enormous amount of momentum.",
+    "source_leads": [
+      {
+        "name": "Operation Lifesaver",
+        "url": "https://oli.org/safety-near-trains/track-safety-basics",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Verify stopping-distance framing, brake propagation, and crossing-safety language with FRA or Operation Lifesaver materials; do not cite a universal distance.",
+      "Core source screening is not sentence-level verification. Teacher/editorial and illustration accuracy/rights approval required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 4 (2026-12-05)",
+      "alt": "A long freight train moving through a dry valley.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/freight-train.webp",
+      "thumbnail": "assets/thumbnails/freight-train.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-how-sailboats-travel-toward-the-wind",
+      "c03b01-how-a-helicopter-stays-in-one-spot",
+      "c03b01-why-airplanes-get-sprayed-before-takeoff",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 4,
+    "tags": [
+      "Vehicles & Transportation",
+      "momentum"
+    ],
+    "ad_teaser": "A long train carries an enormous amount of momentum.",
+    "source_evidence": [
+      {
+        "name": "Operation Lifesaver",
+        "url": "https://oli.org/about-us/news/operation-lifesaver-inc-offers-safety-tips-during-international-crossing-awareness",
+        "supports": "Train size and weight contribute to long stopping distances."
+      },
+      {
+        "name": "Operation Lifesaver crossing safety",
+        "url": "https://oli.org/safety-near-trains/driving-safely-near-tracks",
+        "supports": "Crossing safety and inability to stop quickly."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-when-the-setting-becomes-the-main-obstacle",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Books & Literature",
+    "category": "Books & Literature",
+    "title": "When the Setting Becomes the Main Obstacle",
+    "hook": "A dangerous landscape can shape a story as strongly as a villain.",
+    "paragraphs": [
+      "Imagine two stories about the same character trying to deliver a message. In one, the character crosses a quiet neighborhood. In the other, a rising flood blocks streets and forces difficult choices. The goal is identical, but the setting changes the plot. Writers use weather, geography, rules of a fictional world, and the passage of time to create obstacles. The setting can also influence what a character notices, fears, or values. A mountain storm does not have human intentions, yet it can become a major source of conflict. Readers often describe such stories as involving a character versus nature, though the labels used in different classrooms vary.",
+      "A setting is more than a backdrop if removing it would change the decisions the characters make. Consider a mystery in a noisy stadium versus the same mystery in an empty library. What clues could someone hear or miss? Who could move unnoticed? What rules would become important? An author can use those questions to build tension without adding another villain. A useful writing exercise is to take one simple plot and place it in a desert, on a crowded train, or in a space station. Keep the protagonist and goal the same, then describe how the problems change. Strong settings make a story feel connected to a particular place rather than happening in an interchangeable room."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "setting"
+    ],
+    "ticker_text": "A dangerous landscape can shape a story as strongly as a villain.",
+    "source_leads": [
+      {
+        "name": "ReadWriteThink",
+        "url": "https://www.readwritethink.org/classroom-resources/lesson-plans/exploring-setting-constructing-character",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Review illustrative examples and conflict labels as pedagogical approaches rather than universal rules of fiction.",
+      "Core source screening is not sentence-level verification. Teacher/editorial and illustration accuracy/rights approval required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 4 (2026-12-05)",
+      "alt": "A fictional hiker facing a rushing mountain river.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/story-setting.webp",
+      "thumbnail": "assets/thumbnails/story-setting.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-silent-space-between-comic-panels",
+      "c03b01-when-the-storyteller-cannot-be-trusted",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 4,
+    "tags": [
+      "Books & Literature",
+      "setting"
+    ],
+    "ad_teaser": "A dangerous landscape can shape a story as strongly as a villain.",
+    "source_evidence": [
+      {
+        "name": "ReadWriteThink",
+        "url": "https://www.readwritethink.org/classroom-resources/lesson-plans/exploring-setting-constructing-character",
+        "supports": "Setting, character, atmosphere, conflict and theme."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-the-words-that-fool-bilingual-readers",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Language & Vocabulary",
+    "category": "Language & Vocabulary",
+    "title": "The Words That Fool Bilingual Readers",
+    "hook": "Some familiar-looking words are not true friends.",
+    "paragraphs": [
+      "When students learn a second language, a word that looks familiar can feel like a shortcut. Sometimes it is. English animal and Spanish animal refer to the same kind of thing, and similar pairs are called cognates. But other pairs can be misleading. The English word actual means real or existing, while Spanish actual often refers to something current or present-day. English sensible means showing good judgment, while Spanish sensible commonly means sensitive. These look-alike pairs are often called false friends. They can lead to surprising translation mistakes, especially when a reader trusts the shape of a word more than the whole sentence.",
+      "The solution is not to avoid familiar words; it is to check them in context. If you read a sentence about the actual schedule, ask whether the writer means the real schedule or the current one. The meaning depends on which language is being used. Dictionaries can help, but example sentences are often more useful than a single-word definition. Language learners gain a stronger skill when they notice patterns and test their guesses instead of memorizing isolated lists. False friends also show how languages can influence one another while developing different meanings over time. A word may feel like an old acquaintance, but it still deserves a proper introduction before you rely on it."
+    ],
+    "word_count": 217,
+    "vocabulary": [
+      "false friend"
+    ],
+    "ticker_text": "Some familiar-looking words are not true friends.",
+    "source_leads": [
+      {
+        "name": "SpanishDictionary.com",
+        "url": "https://www.spanishdict.com/guide/false-cognates",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Review Spanish-English examples with bilingual educator, including regional nuances, inflection, and contextual exceptions.",
+      "Core source screening is not sentence-level verification. Teacher/editorial and illustration accuracy/rights approval required.",
+      "Full bilingual dictionary entries were not retrievable in this review; verify both examples before release."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "partial_source_screening_dictionary_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 4 (2026-12-05)",
+      "alt": "Two students discussing words, with symbolic book and library thought bubbles.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/false-friends.webp",
+      "thumbnail": "assets/thumbnails/false-friends.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-words-that-try-to-sound-like-what-they-mean",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b01-how-honeybees-give-directions-without-words",
+      "c03b01-why-the-second-rainbow-flips-its-colors"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 4,
+    "tags": [
+      "Language & Vocabulary",
+      "false friend"
+    ],
+    "ad_teaser": "Some familiar-looking words are not true friends.",
+    "source_evidence": [
+      {
+        "name": "Cambridge Dictionary (research lead)",
+        "url": "https://dictionary.cambridge.org/dictionary/spanish-english/actual",
+        "supports": "Spanish actual: current/present; full dictionary page could not be retrieved in this review."
+      },
+      {
+        "name": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/dictionary/spanish-english/sensible",
+        "supports": "Spanish sensible: sensitive. Full dictionary page could not be retrieved; search excerpt supports sensitive."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-why-the-fastest-start-can-lose-a-long-race",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Sports & Competition",
+    "category": "Sports & Competition",
+    "title": "Why the Fastest Start Can Lose a Long Race",
+    "hook": "In endurance events, controlling effort can matter more than early speed.",
+    "paragraphs": [
+      "Imagine two runners racing the same distance. One sprints ahead immediately but struggles near the finish. The other begins at a manageable speed and gradually increases the effort. Depending on fitness and conditions, the second runner may finish sooner. This is a question of pacing: how an athlete spreads energy and effort over time. Bodies can supply energy in different ways, but no runner can sprint at maximum speed indefinitely. Starting too fast may cause fatigue that is hard to overcome later. Starting too slowly also costs time. Successful pacing means making a plan that fits the distance, terrain, and athlete rather than copying someone else's first few seconds.",
+      "Coaches and athletes study split times, which show how long different sections of a race take. A steady pace, a faster second half, or a carefully timed finish may work under different conditions. Wind, hills, temperature, and competition can change the best choice. Pacing also appears in swimming, cycling, cross-country skiing, and even esports tournaments where concentration must last through multiple matches. A smart athlete monitors how current choices affect later performance. This is not about ignoring ambition. It is about using a limited resource at the right moments. In daily life, a long school project raises a similar planning question: what happens if you use all your energy at the beginning and leave nothing for the final stages?"
+    ],
+    "word_count": 228,
+    "vocabulary": [
+      "pacing"
+    ],
+    "ticker_text": "In endurance events, controlling effort can matter more than early speed.",
+    "source_leads": [
+      {
+        "name": "Frontiers in Physiology",
+        "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1741125/full",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Check distinctions between endurance and sprint events; avoid prescriptive training or health advice.",
+      "Core source screening is not sentence-level verification. Teacher/editorial and illustration accuracy/rights approval required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 4 (2026-12-05)",
+      "alt": "Runners competing on an outdoor track.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/race-pacing.webp",
+      "thumbnail": "assets/thumbnails/race-pacing.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-what-sweeping-really-does-in-curling",
+      "c03b01-why-spin-changes-a-table-tennis-rally",
+      "c03b02-how-tournament-rules-change-who-gets-a-trophy",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 4,
+    "tags": [
+      "Sports & Competition",
+      "pacing"
+    ],
+    "ad_teaser": "In endurance events, controlling effort can matter more than early speed.",
+    "source_evidence": [
+      {
+        "name": "Journal of Sport and Health Science",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8500812/",
+        "supports": "Pacing strategies vary with distance, competition and circumstances."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-how-tournament-rules-change-who-gets-a-trophy",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Sports & Competition",
+    "category": "Sports & Competition",
+    "title": "How Tournament Rules Change Who Gets a Trophy",
+    "hook": "A competition format can shape the outcome before anyone plays.",
+    "paragraphs": [
+      "Suppose eight students enter a gaming tournament. In single elimination, one loss usually ends a player's chance at the title. That format can move quickly and create exciting high-stakes matches. But a strong player who has one poor game may disappear early. A round-robin format gives each player a chance to face every other competitor, providing more results to compare. It also takes many more matches. With eight solo players meeting each other once, a full round robin contains 28 matches, while a standard eight-player single-elimination bracket has seven matches. Neither number proves which format is best for every event.",
+      "Organizers also decide how to handle ties, byes, seeding, rematches, and equipment fairness. In a school tournament, the best choice might depend on available class periods, console stations, and whether the goal is competition or practice. A double-elimination system gives many players a second chance after a loss, but it introduces more scheduling complexity. Different formats reward consistency, recovery, or peak performance in different ways. Before launching an event, ask what it means to call someone the champion. Is the winner supposed to survive one bracket, perform well against everyone, or demonstrate improvement over several rounds? A well-designed tournament starts with rules that match its purpose and are explained before play begins."
+    ],
+    "word_count": 212,
+    "vocabulary": [
+      "single elimination"
+    ],
+    "ticker_text": "A competition format can shape the outcome before anyone plays.",
+    "source_leads": [
+      {
+        "name": "FIDE tournament rules — format comparison research lead",
+        "url": "https://handbook.fide.com/chapter/C0401202507",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Check exact eight-player match arithmetic and distinguish school esports formats from FIDE-specific rules; explain tie-break choices.",
+      "Core source screening is not sentence-level verification. Teacher/editorial and illustration accuracy/rights approval required."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 4 (2026-12-05)",
+      "alt": "Two esports players with a symbolic tournament bracket and trophy.",
+      "note": "Conceptual illustration; not documentary photography or a technical diagram.",
+      "hero": "assets/heroes/tournament-formats.webp",
+      "thumbnail": "assets/thumbnails/tournament-formats.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-what-sweeping-really-does-in-curling",
+      "c03b01-why-spin-changes-a-table-tennis-rally",
+      "c03b02-why-the-fastest-start-can-lose-a-long-race",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 4,
+    "tags": [
+      "Sports & Competition",
+      "single elimination"
+    ],
+    "ad_teaser": "A competition format can shape the outcome before anyone plays.",
+    "source_evidence": [
+      {
+        "name": "Emory & Henry campus recreation",
+        "url": "https://www.emoryhenry.edu/live/profiles/3068-section-9-intramural-scheduling",
+        "supports": "Examples of round robin and elimination tournament formats. Match arithmetic independently checked: 8×7/2=28 and 8−1=7."
+      }
+    ]
+  }
+]

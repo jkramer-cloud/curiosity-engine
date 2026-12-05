@@ -1,0 +1,898 @@
+[
+  {
+    "id": "c03b01-can-lightning-help-feed-a-forest",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Can Lightning Help Feed a Forest?",
+    "hook": "A storm can rearrange nitrogen molecules in the air.",
+    "paragraphs": [
+      "Plants need nitrogen to build proteins and other important molecules. Yet even though Earth's atmosphere contains a great deal of nitrogen gas, most plants cannot use that gas directly. The two nitrogen atoms in each molecule are held together by a strong bond. Lightning brings enough energy to start chemical reactions that would otherwise be difficult. During an electrical discharge, some atmospheric nitrogen reacts with oxygen, creating nitrogen-containing compounds that can eventually reach soil in rain. This is one pathway in the nitrogen cycle, the movement of nitrogen through air, water, soil, and living things. The storm is not simply watering plants; it can also help transform a nutrient into usable forms.",
+      "Lightning is not the main supplier of nitrogen to most ecosystems. Certain microorganisms perform enormous amounts of nitrogen fixation, and farming practices can also add nitrogen-containing fertilizers. That distinction matters because a fascinating process can be real without being the most important one. The same lesson appears throughout science: ask not just whether something happens, but how much it matters. When you hear thunder, you are listening to rapidly expanding air heated by lightning, not a giant fertilizer machine switching on. Still, every storm offers a reminder that the atmosphere and the ground constantly exchange materials. The sky is part of a living ecosystem, not separate from it."
+    ],
+    "word_count": 220,
+    "vocabulary": [
+      "nitrogen cycle"
+    ],
+    "ticker_text": "A storm can rearrange nitrogen molecules in the air.",
+    "source_leads": [
+      {
+        "name": "mynasadata.larc.nasa.gov",
+        "url": "https://mynasadata.larc.nasa.gov/basic-page/energy-and-matter-cycles",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Quantify lightning's contribution only after specialist verification.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check remain pending."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 3 (2026-12-05)",
+      "alt": "Lightning over a forested mountain valley.",
+      "note": "Atmospheric illustration, not an invitation to observe a thunderstorm outdoors.",
+      "hero": "assets/heroes/lightning.webp",
+      "thumbnail": "assets/thumbnails/lightning.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-why-the-moon-shows-up-before-bedtime",
+      "c03b01-why-the-second-rainbow-flips-its-colors",
+      "c03b02-the-mountain-range-that-steals-rain-from-clouds"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 3,
+    "tags": [
+      "Earth, Space & Weather",
+      "nitrogen cycle"
+    ],
+    "ad_teaser": "A storm can rearrange nitrogen molecules in the air.",
+    "source_evidence": [
+      {
+        "name": "UF/IFAS Extension",
+        "url": "https://ask.ifas.ufl.edu/publication/ss684",
+        "supports": "Nitrogen cycle, microbial fixation, plant-available nitrogen, atmospheric deposition and lightning fixation."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-why-a-lake-can-have-invisible-layers",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "Why a Lake Can Have Invisible Layers",
+    "hook": "A lake that looks uniform from shore may behave like a layered cake.",
+    "paragraphs": [
+      "A lake on a hot summer day can hide an odd surprise: the water near the surface may be warm, but a few feet deeper it can be much colder. Sunlight warms the upper water. Because warmer freshwater is generally less dense than colder freshwater in the summer temperature range, the warm layer tends to stay on top. A middle region called the thermocline may have a rapid temperature change with depth. Below that, colder water can remain separated for weeks or months. These layers are invisible from shore, but scientists can detect them by lowering temperature and oxygen sensors through the water. A lake is more complicated than a giant swimming pool.",
+      "The layers affect living things. Wind and surface contact with air often replenish oxygen near the top, while organisms and decomposition can use oxygen in deeper water. Some fish must find a depth that offers both acceptable temperature and enough oxygen. When seasonal cooling makes surface water denser, a lake may mix more thoroughly; scientists call this turnover. Not every lake mixes in the same way, and shallow or tropical lakes can behave differently. This explains why measuring one spot on a lake does not tell the whole story. A good scientist asks where and when a measurement was taken. Even water that appears still can contain a changing, three-dimensional habitat."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "thermocline",
+      "turnover"
+    ],
+    "ticker_text": "A lake that looks uniform from shore may behave like a layered cake.",
+    "source_leads": [
+      {
+        "name": "www.usgs.gov",
+        "url": "https://www.usgs.gov/water-science-school/science/temperature-and-water",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Note that mixing varies by lake depth, climate, and season.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check remain pending."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 3 (2026-12-05)",
+      "alt": "A lake scene showing the surface and deeper underwater habitat.",
+      "note": "Conceptual cross-section; colors do not measure temperature or oxygen.",
+      "hero": "assets/heroes/lake-layers.webp",
+      "thumbnail": "assets/thumbnails/lake-layers.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-ancient-air-hidden-inside-ice",
+      "c03b02-who-turned-on-the-lights-in-the-deep-ocean",
+      "c03b02-when-a-sand-dune-becomes-a-musical-instrument"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 3,
+    "tags": [
+      "Scientific Mysteries",
+      "thermocline",
+      "turnover"
+    ],
+    "ad_teaser": "A lake that looks uniform from shore may behave like a layered cake.",
+    "source_evidence": [
+      {
+        "name": "North American Lake Management Society",
+        "url": "https://www.nalms.org/home/basics-of-lake-management/",
+        "supports": "Seasonal thermal layers, thermocline and effects on oxygen and organisms."
+      },
+      {
+        "name": "Michigan Sea Grant",
+        "url": "https://www.michiganseagrant.org/lessons/lessons/by-broad-concept/physical-science/dissolved-oxygen-and-lake-stratification/",
+        "supports": "Cooling, turnover and dissolved oxygen in lake habitats."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-how-a-heat-pump-moves-warmth-the-wrong-way",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "How a Heat Pump Moves Warmth the Wrong Way",
+    "hook": "A machine can warm your home using heat from chilly outdoor air.",
+    "paragraphs": [
+      "When you touch a cold window, heat naturally travels from your warm hand toward the colder glass. A heat pump uses electricity to move heat in the opposite direction: from a cooler place toward a warmer one. In heating mode, refrigerant absorbs energy from outdoor air and carries it through a system with a compressor and coils. The compressor helps raise the refrigerant's pressure and temperature so that heat can be released indoors. There can still be useful heat energy in air that feels cold to you. The device does not create all the warmth by directly turning electricity into heat; much of its job is transferring energy already present elsewhere.",
+      "A refrigerator performs a related trick by moving heat out of its food compartment and releasing that heat into the kitchen. Many heat pumps can reverse their operation to cool a building during summer. Their performance changes with weather, equipment design, and how a building is insulated, so no single efficiency number describes every situation. The important engineering question is how much heat a system moves for the electricity it consumes. A heat pump shows that understanding physical laws can lead to surprising inventions. You cannot make energy from nothing, but you can build machines that move energy to the place where people need it most."
+    ],
+    "word_count": 217,
+    "vocabulary": [
+      "heat pump"
+    ],
+    "ticker_text": "A machine can warm your home using heat from chilly outdoor air.",
+    "source_leads": [
+      {
+        "name": "www.energy.gov",
+        "url": "https://www.energy.gov/articles/pump-your-savings-heat-pumps",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Check illustrations for correct refrigerant direction in heating and cooling modes.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check remain pending."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 3 (2026-12-05)",
+      "alt": "An outdoor heat pump with blue and orange symbolic arrows.",
+      "note": "Conceptual energy transfer illustration; arrows are not a refrigerant circuit or installation diagram.",
+      "hero": "assets/heroes/heat-pump.webp",
+      "thumbnail": "assets/thumbnails/heat-pump.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-long-bridges-are-built-to-move",
+      "c03b02-how-a-car-can-recharge-while-slowing-down",
+      "c03b01-can-lightning-help-feed-a-forest"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 3,
+    "tags": [
+      "Engineering & Energy",
+      "heat pump"
+    ],
+    "ad_teaser": "A machine can warm your home using heat from chilly outdoor air.",
+    "source_evidence": [
+      {
+        "name": "U.S. Department of Energy",
+        "url": "https://www.regulations.doe.gov/product-lookup/heat-pumps",
+        "supports": "Electricity-powered heat transfer from cool to warm spaces and reversible heating/cooling."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-how-a-helicopter-stays-in-one-spot",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Vehicles & Transportation",
+    "category": "Vehicles & Transportation",
+    "title": "How a Helicopter Stays in One Spot",
+    "hook": "A helicopter's spinning blades are really moving wings.",
+    "paragraphs": [
+      "An airplane usually needs forward movement to send air across its wings and generate lift. A helicopter takes a different approach. Its main rotor spins long blades through the air even while the aircraft stays over one spot. Each blade behaves like a wing moving in a circle. As the rotor pushes air downward, aerodynamic forces can hold the helicopter up. To hover, the aircraft must balance its weight with the upward force produced by its rotor while also controlling any sideways motion. It sounds simple when described as a balance, but small gusts and changes in load mean a real pilot and the aircraft's control systems must make careful adjustments.",
+      "A typical helicopter also needs to manage torque, the turning force that would otherwise make the body rotate in reaction to the main rotor. Many designs use a tail rotor, while other helicopters use two main rotors or different anti-torque systems. Changing blade angles lets pilots control the amount and direction of the forces acting on the aircraft. Helicopters are useful for tasks such as rescue and reaching places without long runways, but they have limits involving weather, weight, and fuel. Their hover is not magic or a break in gravity. It is a clever engineering tradeoff: keep the wings moving around the aircraft instead of moving the entire aircraft rapidly forward."
+    ],
+    "word_count": 223,
+    "vocabulary": [
+      "hover"
+    ],
+    "ticker_text": "A helicopter's spinning blades are really moving wings.",
+    "source_leads": [
+      {
+        "name": "www.nasa.gov",
+        "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-helicopter/",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Verify simplified descriptions of rotor control and tail-rotor alternatives.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check remain pending."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 3 (2026-12-05)",
+      "alt": "A helicopter hovering above a meadow with disturbed grass and dust.",
+      "note": "Illustration of rotor downwash; not an aircraft operating guide.",
+      "hero": "assets/heroes/helicopter.webp",
+      "thumbnail": "assets/thumbnails/helicopter.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-how-sailboats-travel-toward-the-wind",
+      "c03b01-can-lightning-help-feed-a-forest",
+      "c03b01-why-a-lake-can-have-invisible-layers"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 3,
+    "tags": [
+      "Vehicles & Transportation",
+      "hover"
+    ],
+    "ad_teaser": "A helicopter's spinning blades are really moving wings.",
+    "source_evidence": [
+      {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-helicopter/",
+        "supports": "Rotor blades act as wings; helicopter flight and controls."
+      },
+      {
+        "name": "NASA Spinoff",
+        "url": "https://spinoff.nasa.gov/Spinoff2010/t_2.html",
+        "supports": "Tail rotor stabilization and aircraft design."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-the-six-dots-that-changed-reading",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Six Dots That Changed Reading",
+    "hook": "A young inventor found a new way to put language at people's fingertips.",
+    "paragraphs": [
+      "Before convenient electronic devices, reading books could be especially difficult for blind students. Some early learning materials used large raised versions of printed letters, which were bulky and slow to identify by touch. Louis Braille, who lost his sight as a child, developed a system using combinations of six raised dots arranged in a small cell. Different patterns represent letters and other symbols. Rather than tracing a complicated printed shape, a reader can recognize a compact dot pattern with a fingertip. Braille developed his approach as a teenager in nineteenth-century France, and it later grew into an international reading and writing system. Its greatest achievement was not a clever code alone; it expanded access to independent literacy.",
+      "Braille can represent mathematics, music, punctuation, and many languages, although conventions differ. Modern devices may use refreshable braille displays with small pins that rise and fall, allowing digital text to be read by touch. Audio tools are also useful, but listening and reading with braille are not identical skills. Both can be valuable, and individual preferences vary. A key historical lesson is that accessibility inventions should be judged by whether they give people greater choice and control. Louis Braille's work shows how the best technology can come from someone who directly understands the problem. Six dots may look small, but the opportunities they helped unlock were enormous."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "refreshable braille displays"
+    ],
+    "ticker_text": "A young inventor found a new way to put language at people's fingertips.",
+    "source_leads": [
+      {
+        "name": "www.loc.gov",
+        "url": "https://www.loc.gov/exhibits/louis-braille/overview.html",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Accessibility reviewer should check terminology and representation.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check remain pending."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 3 (2026-12-05)",
+      "alt": "A hand feeling raised dots on a sheet of paper.",
+      "note": "Illustrative dots, not verified readable braille or an instructional alphabet.",
+      "hero": "assets/heroes/braille.webp",
+      "thumbnail": "assets/thumbnails/braille.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-mary-anning-and-the-creatures-hidden-in-stone",
+      "c03b02-ada-lovelace-saw-more-than-a-calculator",
+      "c03b01-can-lightning-help-feed-a-forest"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 3,
+    "tags": [
+      "History & Remarkable People",
+      "refreshable braille displays"
+    ],
+    "ad_teaser": "A young inventor found a new way to put language at people's fingertips.",
+    "source_evidence": [
+      {
+        "name": "Library of Congress",
+        "url": "https://www.loc.gov/exhibits/louis-braille/overview.html",
+        "supports": "Louis Braille and the six-dot system, music and mathematics."
+      },
+      {
+        "name": "National Library Service",
+        "url": "https://www.loc.gov/nls/services-and-resources/informational-publications/about-braille/",
+        "supports": "History, braille codes and electronic refreshable displays."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-the-shrub-steppe-is-not-empty-land",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Naches, Yakima & Washington",
+    "category": "Naches, Yakima & Washington",
+    "title": "The Shrub-Steppe Is Not Empty Land",
+    "hook": "Eastern Washington's dry hills hide a busy community of plants and animals.",
+    "paragraphs": [
+      "A hillside covered in sagebrush and bunchgrass can look plain compared with a forest full of tall trees. But the shrub-steppe is an ecosystem adapted to dry conditions, cold winters, and hot summers. Its plants may have deep roots, small leaves, or ways to conserve water. Birds and other wildlife use the shrubs for shelter, food, and nesting areas. On some eastern Washington sites, birds such as sage thrashers depend on this kind of habitat. The ground itself matters, too. Biological soil crusts and small organisms can help shape how soil holds together and how nutrients move. What looks sparse from a road can contain many connected lives.",
+      "The shrub-steppe is vulnerable to changes that may seem small at first. Roads, development, invasive plants, and altered fire patterns can break larger habitat areas into isolated patches. Some animals need connected stretches of suitable land rather than a few protected shrubs. Washington has natural area preserves that safeguard examples of this ecosystem and help researchers learn about it. A useful exercise is to compare two photographs: one of a green forest and one of a dry grassland. The forest may look richer at first glance, but visual greenness is not a measure of ecological importance. To understand a place, you must look closely at what lives there and what it needs to survive."
+    ],
+    "word_count": 222,
+    "vocabulary": [
+      "shrub-steppe"
+    ],
+    "ticker_text": "Eastern Washington's dry hills hide a busy community of plants and animals.",
+    "source_leads": [
+      {
+        "name": "dnr.wa.gov",
+        "url": "https://dnr.wa.gov/natural-areas/natural-area-preserves/marcellus-shrub-steppe-natural-area-preserve",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Regional ecologist should verify species examples and habitat descriptions.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check remain pending."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 3 (2026-12-05)",
+      "alt": "Sagebrush, grasses and rocky dry hills in an eastern Washington-inspired landscape.",
+      "note": "Regional habitat illustration, not a photograph or verified species identification.",
+      "hero": "assets/heroes/shrub-steppe.webp",
+      "thumbnail": "assets/thumbnails/shrub-steppe.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-day-a-washington-mountain-lost-its-summit",
+      "c03b02-why-the-yakima-valley-grows-tall-green-towers",
+      "c03b01-can-lightning-help-feed-a-forest"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 3,
+    "tags": [
+      "Naches, Yakima & Washington",
+      "shrub-steppe"
+    ],
+    "ad_teaser": "Eastern Washington's dry hills hide a busy community of plants and animals.",
+    "source_evidence": [
+      {
+        "name": "Washington Department of Fish and Wildlife",
+        "url": "https://wdfw.wa.gov/species-habitats/ecosystems/shrubsteppe",
+        "supports": "Shrubsteppe plants, biological crusts, wildlife, fragmentation and invasive grasses."
+      },
+      {
+        "name": "Washington Department of Natural Resources",
+        "url": "https://dnr.wa.gov/natural-areas/natural-area-preserves/cleveland-shrub-steppe-natural-area-preserve",
+        "supports": "Example of protected Washington shrub-steppe habitat."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-why-spin-changes-a-table-tennis-rally",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Sports & Competition",
+    "category": "Sports & Competition",
+    "title": "Why Spin Changes a Table-Tennis Rally",
+    "hook": "The ball can look ordinary until it bounces in an unexpected direction.",
+    "paragraphs": [
+      "A table-tennis ball can move through the air while spinning rapidly. Its spin matters because the ball touches both the table and a racket, and friction affects what happens during those contacts. A player creating topspin makes the ball rotate forward relative to its flight. That rotation can help it dip more sharply and produce a lively forward bounce. Backspin has a different effect and can make a return feel awkward or appear to lose forward speed after it hits the table. Sidespin can affect how the ball curves through the air and responds to racket contact. Skilled players read the opponent's racket angle and motion because the ball's visible path alone may not tell the whole story.",
+      "The forces in the air matter, too. A rotating ball interacts with the surrounding air in ways that can bend its flight; the Magnus effect is one part of that explanation. Players do not need a physics textbook during a point, but they learn through practice how changes in racket angle, timing, and contact affect the next shot. To understand a rally, compare a fast flat hit with a slower spinning one. The slower ball might be harder to return because its bounce is less predictable to an inexperienced opponent. Table tennis is therefore not only a test of reaction speed. It rewards anticipation, controlled movement, and the ability to recognize invisible forces from visible clues."
+    ],
+    "word_count": 234,
+    "vocabulary": [
+      "topspin",
+      "Magnus effect"
+    ],
+    "ticker_text": "The ball can look ordinary until it bounces in an unexpected direction.",
+    "source_leads": [
+      {
+        "name": "www.ittf.com",
+        "url": "https://www.ittf.com/2019/09/03/flicks-trade-tactics-special/",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Sports physics reviewer should approve spin diagrams and serve examples.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check remain pending."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 3 (2026-12-05)",
+      "alt": "A red table-tennis paddle and a moving white ball.",
+      "note": "Motion trails are artistic, not measured spin or trajectory vectors.",
+      "hero": "assets/heroes/table-tennis.webp",
+      "thumbnail": "assets/thumbnails/table-tennis.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-what-sweeping-really-does-in-curling",
+      "c03b01-can-lightning-help-feed-a-forest",
+      "c03b01-why-a-lake-can-have-invisible-layers"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 3,
+    "tags": [
+      "Sports & Competition",
+      "topspin",
+      "Magnus effect"
+    ],
+    "ad_teaser": "The ball can look ordinary until it bounces in an unexpected direction.",
+    "source_evidence": [
+      {
+        "name": "Technical University of Denmark research portal",
+        "url": "https://orbit.dtu.dk/en/publications/flight-and-bounce-of-spinning-sports-balls/",
+        "supports": "Aerodynamics, Magnus force, flight and bounce of spinning sports balls."
+      },
+      {
+        "name": "Table Tennis and Physics",
+        "url": "https://doi.org/10.5772/intechopen.107026",
+        "supports": "Topspin and backspin forces and limits of simple Magnus models."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-why-the-moon-shows-up-before-bedtime",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why the Moon Shows Up Before Bedtime",
+    "hook": "The Moon does not wait for the Sun to set.",
+    "paragraphs": [
+      "Have you spotted a pale Moon against a bright blue afternoon sky? It can seem as if a nighttime object arrived early. But the Moon is not a lamp that switches on after sunset. It reflects sunlight and moves around Earth, appearing in different places in our sky as its orbit progresses. Depending on where the Moon is relative to Earth and the Sun, it can rise, cross the sky, and set while the Sun is still above the horizon. Its phase also changes which portion of the sunlit half we can see. A daytime crescent or half Moon may be easy to notice when the sky is clear enough.",
+      "A full Moon is visible mostly at night because it lies roughly opposite the Sun in our sky. A Moon near the new phase is much harder to see, both because its bright side faces mostly away from us and because it appears close to the Sun's direction. Between those extremes are many chances for daytime sightings. You can make a simple observation journal: record the Moon's shape and location at the same hour on several clear days, without ever looking directly at the Sun. The Moon will not stay in the same spot. That changing pattern is evidence of an orbit happening in real time, even when ordinary life makes the sky seem motionless."
+    ],
+    "word_count": 225,
+    "vocabulary": [
+      "lunar phase"
+    ],
+    "ticker_text": "The Moon does not wait for the Sun to set.",
+    "source_leads": [
+      {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/solar-system/why-can-you-see-the-moon-during-the-day-we-asked-a-nasa-scientist-episode-19/",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Confirm phase-specific daytime visibility, avoid viewing advice near the Sun, and distinguish lunar phase from lunar eclipse.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check remain pending."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 3 (2026-12-05)",
+      "alt": "An enlarged illustrated Moon above green hills in a blue sky.",
+      "note": "Moon size and phase are stylized; not a scale model or actual observation.",
+      "hero": "assets/heroes/daytime-moon.webp",
+      "thumbnail": "assets/thumbnails/daytime-moon.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-can-lightning-help-feed-a-forest",
+      "c03b01-why-the-second-rainbow-flips-its-colors",
+      "c03b02-the-mountain-range-that-steals-rain-from-clouds"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 3,
+    "tags": [
+      "Earth, Space & Weather",
+      "lunar phase"
+    ],
+    "ad_teaser": "The Moon does not wait for the Sun to set.",
+    "source_evidence": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/moon/top-moon-questions/",
+        "supports": "Reflected sunlight, phases and daytime visibility."
+      },
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/moon/moon-phases/",
+        "supports": "Relationship between phases and rise and set times."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-the-tiny-living-helpers-that-lift-bread",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "The Tiny Living Helpers That Lift Bread",
+    "hook": "A loaf of bread rises because microscopic organisms make gas.",
+    "paragraphs": [
+      "Bread dough can begin as a heavy lump and gradually puff into a soft, airy shape. In many recipes, the helpers are yeast: tiny single-celled fungi. As they use sugars in the dough, yeast cells release carbon dioxide during fermentation. The gas forms bubbles that can become trapped in the stretchy network of proteins created when wheat flour is mixed with water and worked into dough. As those bubbles expand, the dough gets bigger. Yeast also helps create flavors and aromas. It does not make every bread rise; some breads use baking powder, baking soda, or other methods. But in a yeast loaf, living cells are doing much of the early work.",
+      "Bakers pay attention to time and temperature because yeast activity changes with conditions. Too little time may give the dough inadequate lift, while too much can weaken its structure or change the flavor. During baking, heat expands gases, sets the bread's structure, and eventually stops the yeast from working. Food scientists can compare how dough rises under different controlled conditions, such as temperature or the amount of sugar. What looks like a simple kitchen transformation involves biology, chemistry, and physics. The next time you tear open a loaf and see hundreds of small holes, you are looking at the record of gas bubbles and a dough structure that managed to hold them."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "fermentation"
+    ],
+    "ticker_text": "A loaf of bread rises because microscopic organisms make gas.",
+    "source_leads": [
+      {
+        "name": "Institute of Food Science and Technology",
+        "url": "https://www.ifst.org/lovefoodlovescience/resources/raising-agents-biological-fermentation",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Check the balance between fermentation and dough structure; clarify that not all bread uses yeast.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check remain pending."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 3 (2026-12-05)",
+      "alt": "Rising bread dough with a stylized inset of yeast cells.",
+      "note": "Cell inset is a conceptual enlargement, not microscopy or a scale comparison.",
+      "hero": "assets/heroes/yeast.webp",
+      "thumbnail": "assets/thumbnails/yeast.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-cutting-an-onion-makes-your-eyes-water",
+      "c03b02-how-an-apple-stays-crisp-months-after-harvest",
+      "c03b01-can-lightning-help-feed-a-forest"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 3,
+    "tags": [
+      "Agriculture & Food",
+      "fermentation"
+    ],
+    "ad_teaser": "A loaf of bread rises because microscopic organisms make gas.",
+    "source_evidence": [
+      {
+        "name": "Institute of Food Science and Technology",
+        "url": "https://www.ifst.org/lovefoodlovescience/resources/raising-agents-biological-fermentation",
+        "supports": "Yeast as a fungus; sugar fermentation, carbon dioxide and dough rise."
+      },
+      {
+        "name": "Institute of Food Science and Technology",
+        "url": "https://www.ifst.org/lovefoodlovescience/resources/raising-agents-chemical",
+        "supports": "Chemical alternatives to yeast raising agents."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-the-problem-every-flat-world-map-must-solve",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "World Geography & Cultures",
+    "category": "World Geography & Cultures",
+    "title": "The Problem Every Flat World Map Must Solve",
+    "hook": "You cannot flatten a globe without changing something.",
+    "paragraphs": [
+      "Imagine peeling an orange and trying to press its skin into a perfectly flat rectangle without tearing, stretching, or wrinkling. A round Earth presents a similar challenge for mapmakers. A map projection is a mathematical method for representing locations from a curved surface on a flat display. Every projection makes compromises. Some preserve directions in useful ways, some preserve relative areas, and others are designed to keep certain distances or local shapes more accurate. A map cannot show every distance, area, angle, and shape perfectly over the entire globe at once. That is why different maps of the same world can look surprisingly different.",
+      "The familiar Mercator projection makes navigating by constant compass bearings easier, but it enlarges land areas greatly near the poles compared with regions near the equator. This can make Greenland appear far larger relative to Africa than it really is. An equal-area projection changes shapes in other ways while representing area more faithfully. Neither is a universal winner; their usefulness depends on the question being asked. A map for sea navigation and a map comparing population density might need different priorities. Before trusting a world map, ask what it was designed to show. The most accurate-looking picture may still be misleading for your particular purpose. Maps are powerful tools, but they are models that make choices."
+    ],
+    "word_count": 220,
+    "vocabulary": [
+      "map projection"
+    ],
+    "ticker_text": "You cannot flatten a globe without changing something.",
+    "source_leads": [
+      {
+        "name": "Esri ArcGIS Learn",
+        "url": "https://learn.arcgis.com/en/projects/choose-the-right-projection/",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Cartographic review: projection properties, phrasing of Mercator conformality, and avoid simplistic accusations that one map is categorically wrong.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check remain pending."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 3 (2026-12-05)",
+      "alt": "A globe beside several stylized flat world maps.",
+      "note": "Illustrative maps only; use authoritative maps for borders, geography and projection comparisons.",
+      "hero": "assets/heroes/map-projections.webp",
+      "thumbnail": "assets/thumbnails/map-projections.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-country-inside-another-country",
+      "c03b01-the-bay-where-the-ocean-rises-like-an-elevator",
+      "c03b01-can-lightning-help-feed-a-forest"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 3,
+    "tags": [
+      "World Geography & Cultures",
+      "map projection"
+    ],
+    "ad_teaser": "You cannot flatten a globe without changing something.",
+    "source_evidence": [
+      {
+        "name": "USGS",
+        "url": "https://www.usgs.gov/faqs/how-are-different-map-projections-used",
+        "supports": "Map projection tradeoffs and area, shape and scale distortion."
+      },
+      {
+        "name": "Esri",
+        "url": "https://learn.arcgis.com/en/projects/choose-the-right-projection/",
+        "supports": "Choosing a projection to suit a particular purpose."
+      }
+    ]
+  },
+  {
+    "id": "c03b02-the-country-inside-another-country",
+    "cycle": 3,
+    "batch": 2,
+    "intended_version": "1.14",
+    "family": "World Geography & Cultures",
+    "category": "World Geography & Cultures",
+    "title": "The Country Inside Another Country",
+    "hook": "Lesotho is completely surrounded by South Africa.",
+    "paragraphs": [
+      "Look at a map of southern Africa and you will find a country that does not touch any international border except one: Lesotho. It is surrounded entirely by South Africa. Geographers call a country with that arrangement an enclave, although the word also has other meanings in different contexts. Lesotho is a sovereign state with its own government, people, culture, and international relationships. Its boundaries were shaped by complicated political histories, not by a natural wall around the nation. The country is also known for its high terrain, with mountains and elevated landscapes that influence climate, travel, and communities.",
+      "Being surrounded by one neighbor does not mean a country is part of that neighbor. Lesotho has its own institutions and identity, and the two countries are connected through trade, travel, and regional relationships. Maps sometimes make small countries look like an empty shape inside a larger one, but that picture can hide the lives and histories of the people who live there. Geography becomes more meaningful when you ask more than where a border is drawn. What routes connect towns? How does terrain affect transportation? Why do political boundaries follow some rivers and mountain ranges but not others? Lesotho is a useful reminder that the shape of a country tells you only the beginning of its story."
+    ],
+    "word_count": 217,
+    "vocabulary": [
+      "enclave"
+    ],
+    "ticker_text": "Lesotho is completely surrounded by South Africa.",
+    "source_leads": [
+      {
+        "name": "Southern African Development Community",
+        "url": "https://www.sadc.int/member-states/kingdom-lesotho",
+        "status": "research_lead_not_claim_level_verified"
+      }
+    ],
+    "review_holds": [
+      "Check political history, wording of sovereignty, terrain characterization and avoid reductive cultural framing.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check remain pending."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 3 (2026-12-05)",
+      "alt": "A mountain landscape with stone and thatched buildings inspired by Lesotho.",
+      "note": "Illustrative highland scene, not a specific documented community or representation of all modern Lesotho.",
+      "hero": "assets/heroes/lesotho.webp",
+      "thumbnail": "assets/thumbnails/lesotho.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-problem-every-flat-world-map-must-solve",
+      "c03b01-the-bay-where-the-ocean-rises-like-an-elevator",
+      "c03b01-can-lightning-help-feed-a-forest"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 3,
+    "tags": [
+      "World Geography & Cultures",
+      "enclave"
+    ],
+    "ad_teaser": "Lesotho is completely surrounded by South Africa.",
+    "source_evidence": [
+      {
+        "name": "Southern African Development Community",
+        "url": "https://www.sadc.int/member-states/kingdom-lesotho",
+        "supports": "Lesotho as a member state entirely surrounded by South Africa, with elevated mountainous terrain."
+      }
+    ]
+  },
+  {
+    "id": "c03b01-when-the-storyteller-cannot-be-trusted",
+    "cycle": 3,
+    "batch": 1,
+    "intended_version": "1.13",
+    "family": "Books & Literature",
+    "category": "Books & Literature",
+    "title": "When the Storyteller Cannot Be Trusted",
+    "hook": "Sometimes a book gives you clues its narrator has missed.",
+    "paragraphs": [
+      "Most stories need somebody or something to tell us what is happening. But a narrator is not automatically a perfect reporter. A character might misunderstand an event, forget details, make excuses, or deliberately conceal information. Writers can use an unreliable narrator to create tension between the story being told and what readers suspect is true. Imagine a character insisting, “I was very calm,” while describing a scene full of shouting and broken objects. The words and actions disagree. Readers begin asking questions instead of accepting every statement. The trick works because we usually want to trust the voice guiding us through a story, especially when that voice speaks directly to us.",
+      "Unreliable does not always mean dishonest. A very young narrator may simply lack information, while a frightened narrator may mistake what they see. An author can place clues in dialogue, timing, or descriptions that reveal these limits. The reader then becomes an investigator, combining evidence instead of receiving one final answer. This also connects to nonfiction reading: knowing who is speaking, what they witnessed, and what they may not know improves critical thinking. To practice, tell a harmless school-day incident from two viewpoints, such as a student who arrived late and a teacher who saw only the end. Neither perspective contains every detail. Good reading asks not only what happened, but who is telling us."
+    ],
+    "word_count": 226,
+    "vocabulary": [
+      "unreliable narrator"
+    ],
+    "ticker_text": "Sometimes a book gives you clues its narrator has missed.",
+    "source_leads": [
+      {
+        "name": "liberalarts.oregonstate.edu",
+        "url": "https://liberalarts.oregonstate.edu/wlf/what-unreliable-narrator",
+        "status": "lead_not_independently_verified"
+      }
+    ],
+    "review_holds": [
+      "Literature specialist should validate examples and avoid spoilers from copyrighted books.",
+      "Teacher editorial approval, full sentence-level evidence review, and artwork accuracy/rights check remain pending."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Phase 3 (2026-12-05)",
+      "alt": "A fictional boy looking at an adventurous version of himself in a mirror.",
+      "note": "Metaphor for differing perspectives, not a scene from a published story.",
+      "hero": "assets/heroes/unreliable-narrator.webp",
+      "thumbnail": "assets/thumbnails/unreliable-narrator.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-silent-space-between-comic-panels",
+      "c03b01-can-lightning-help-feed-a-forest",
+      "c03b01-why-a-lake-can-have-invisible-layers"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-11-23",
+    "release_round": 3,
+    "tags": [
+      "Books & Literature",
+      "unreliable narrator"
+    ],
+    "ad_teaser": "Sometimes a book gives you clues its narrator has missed.",
+    "source_evidence": [
+      {
+        "name": "Oregon State University",
+        "url": "https://liberalarts.oregonstate.edu/wlf/what-unreliable-narrator",
+        "supports": "Unreliable narrative voices, interpretation and clues in a story."
+      }
+    ]
+  }
+]
