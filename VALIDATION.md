@@ -1,8 +1,8 @@
-# Phase 6 validation
+# Expansion 03 validation — 2026-12-05
 
-- 60 original Phase 5 records preserved byte-for-byte in five batch files.
-- All 120 WebP files preserved byte-for-byte and successfully decoded by Pillow.
-- Catalog rebuild passed, 60 unique IDs and titles, exact body uniqueness, required metadata and asset paths checked.
-- 0 editorially approved articles; all require final review before student publication.
-- Isolated Chromium test passed: 60 cards, article reader, mark as read, bookmarks, larger text, Passport, global search, 390px viewport, no JS exceptions. For this test catalog and images were embedded and localStorage simulated; hosted modular file fetching, real persistence, Chromebook behavior and URL deep links remain untested. Direct navigation blocked by environment.
-- PlayForge companion is additive; live root index is unchanged.
+- 96 records: 60 Founders + 36 expansion articles (12 per expansion); all editorial review flags retained.
+- 192 WebP files decoded; all 168 prior images and seven earlier batches preserved byte-for-byte. Application index.html unchanged.
+- 1,074 new-to-existing and within-batch five-word Jaccard comparisons; maximum 0.0022; no flags at 0.12. Lexical check, not proof of semantic uniqueness.
+- All related IDs resolve; 1,000 cap preserved. New article lengths: 234–250 words.
+- Core claims screened against retrieved source material; no independent full claim-level or final editorial approval. All new art is generated conceptual illustration, not documentary imagery. Historical and mechanism diagrams have review notes. Earlier review holds (including Mars illustration) remain unchanged.
+- Hosted operation and Chromebook persistence not retested. No GitHub or automation changes.
