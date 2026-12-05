@@ -1,0 +1,959 @@
+[
+  {
+    "id": "exp03-owl-flight",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "How an Owl Flies Without Giving Itself Away",
+    "hook": "An owl has a surprisingly sophisticated sound-control system built into its feathers.",
+    "paragraphs": [
+      "Imagine trying to listen for a mouse while riding a bicycle with a noisy chain. Every sound from your own movement makes the mouse harder to hear. A barn owl faces a similar problem when it hunts in darkness, except that its wings are the moving parts. Compared with many other birds, a barn owl can fly remarkably quietly. Its relatively broad wings help it travel slowly, and several unusual feather structures help reduce noise. Along the front edge of parts of the wing, tiny comb-like projections interact with moving air. Soft feather surfaces and fringed edges also contribute to its quiet flight. Researchers continue to investigate exactly how these features work together, so there is no single magical feather responsible for all the quietness.",
+      "Quiet flight can help an owl hear the rustle of an animal moving through grass, and it may also make the approaching owl harder for prey to detect. Notice that quiet does not mean completely silent. Scientists can measure differences in the sound produced by wings and investigate the flow of air around them. Engineers are interested in such discoveries because moving air also creates noise around machines. An owl's wing is not a blueprint that can simply be copied onto every aircraft, but its feather structures offer ideas for experiments with quieter equipment. The next time you see an owl illustration, look closely at its wings: their shape matters just as much as their size."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "serration"
+    ],
+    "ticker_text": "An owl has a surprisingly sophisticated sound-control system built into its feathers.",
+    "source_leads": [
+      {
+        "name": "Research on owl wings",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5206597/",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Texas Parks and Wildlife",
+        "url": "https://tpwd.texas.gov/publications/nonpwdpubs/introducing_birds/owls/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Barn owl spreading its wings over a meadow at dusk.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-owl-flight.webp",
+      "thumbnail": "assets/thumbnails/exp03-owl-flight.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "exp01-bat-echo",
+      "exp02-eagle-thermals"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Animals & Natural Life",
+      "serration",
+      "owl flight"
+    ],
+    "ad_teaser": "An owl has a surprisingly sophisticated sound-control system built into its feathers.",
+    "source_evidence": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5206597/",
+        "name": "Research on owl wings",
+        "supports": "Wing geometry, slow flight and feather features associated with reduced flight noise."
+      },
+      {
+        "url": "https://tpwd.texas.gov/publications/nonpwdpubs/introducing_birds/owls/",
+        "name": "Texas Parks and Wildlife",
+        "supports": "Quiet flight and the role of hearing in hunting."
+      }
+    ]
+  },
+  {
+    "id": "exp03-salmon-homing",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Naches, Yakima & Washington",
+    "category": "Naches, Yakima & Washington",
+    "title": "How Salmon Find Their Way Back Home",
+    "hook": "A salmon can learn the chemical signature of its childhood stream.",
+    "paragraphs": [
+      "A river is not marked with street signs, yet many Pacific salmon return to the waters where they began their lives. For salmon that migrate to the ocean, the journey can include years away from freshwater before they return to spawn, or reproduce. How can a fish recognize a particular stream after spending so much time elsewhere? One important part of the answer is its sense of smell. Water contains dissolved chemicals from the land, plants and other materials it passes. Young salmon can learn the odor patterns associated with their home waters. Scientists call this kind of learning imprinting. As adults approach freshwater, their memory of those smells helps them distinguish among possible routes through a river system.",
+      "Smell is not a complete explanation for navigation across the entire ocean, and not every returning salmon reaches its original stream. Researchers study different stages of migration and the conditions that influence where fish eventually spawn. This matters in Washington, where salmon connect rivers, the ocean, wildlife and human communities. A stream is not simply a pipe carrying water to the sea; it is also habitat that can provide the conditions young fish need to grow. Scientists who study salmon can investigate questions about water conditions, fish movement and migration success. Think of a familiar place whose smell you recognize, such as a bakery or a forest after rain. For a returning salmon, chemical clues can carry much more important information than a pleasant memory."
+    ],
+    "word_count": 244,
+    "vocabulary": [
+      "olfaction"
+    ],
+    "ticker_text": "A salmon can learn the chemical signature of its childhood stream.",
+    "source_leads": [
+      {
+        "name": "NOAA Fisheries fish olfaction research",
+        "url": "https://www.fisheries.noaa.gov/west-coast/science-data/fish-olfaction-and-homing-research",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "NOAA Fisheries Pacific salmon life history",
+        "url": "https://www.fisheries.noaa.gov/west-coast/science-data/pacific-salmon-life-history-research",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Red salmon swimming upstream over river stones.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-salmon-homing.webp",
+      "thumbnail": "assets/thumbnails/exp03-salmon-homing.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp02-turtle-navigation",
+      "c03b01-the-hidden-water-routes-of-the-yakima-valley",
+      "c03b01-the-shrub-steppe-is-not-empty-land"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Naches, Yakima & Washington",
+      "olfaction",
+      "salmon homing"
+    ],
+    "ad_teaser": "A salmon can learn the chemical signature of its childhood stream.",
+    "source_evidence": [
+      {
+        "url": "https://www.fisheries.noaa.gov/west-coast/science-data/fish-olfaction-and-homing-research",
+        "name": "NOAA Fisheries fish olfaction research",
+        "supports": "Juvenile salmon learn odors associated with their natal stream."
+      },
+      {
+        "url": "https://www.fisheries.noaa.gov/west-coast/science-data/pacific-salmon-life-history-research",
+        "name": "NOAA Fisheries Pacific salmon life history",
+        "supports": "Migration, odor memory and adult homing."
+      }
+    ]
+  },
+  {
+    "id": "exp03-cumulus",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why Clouds Have Flat Bottoms and Fluffy Tops",
+    "hook": "The shape of a fair-weather cloud reveals invisible movements in the air.",
+    "paragraphs": [
+      "Have you ever noticed a collection of clouds that look like scoops of whipped cream arranged on an invisible shelf? Those are often cumulus clouds. They are made of many tiny water droplets, not of cotton or steam you could hold in your hand. On a sunny day, the ground warms the air above it. A rising pocket of air expands as the surrounding pressure decreases, and it cools. If the air becomes cool enough for water vapor to condense, tiny droplets begin to form on particles in the air. When many droplets are gathered together, they scatter enough light for the cloud to become visible. The nearly flat base of a cumulus cloud often marks the approximate height at which this process begins.",
+      "Above that base, pockets of air continue rising and mixing with their surroundings. Different parts of the cloud can grow or evaporate at different rates, creating rounded bumps and changing shapes. This is why a cloud can look like a rabbit one moment and a mountain a few minutes later. Some cumulus clouds remain small, while others grow much taller when atmospheric conditions favor strong upward motion. The appearance of a single cloud cannot tell you everything about future weather. Meteorologists study clouds together with temperature, moisture and air movement to understand what is happening. Look at a group of clouds from a safe location and compare their bases: you may be looking at the visible boundary of an otherwise invisible process."
+    ],
+    "word_count": 246,
+    "vocabulary": [
+      "condensation"
+    ],
+    "ticker_text": "The shape of a fair-weather cloud reveals invisible movements in the air.",
+    "source_leads": [
+      {
+        "name": "NOAA cloud types",
+        "url": "https://www.noaa.gov/jetstream/clouds/four-core-types-of-clouds",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "NOAA cloud formation",
+        "url": "https://www.noaa.gov/jetstream/clouds/how-clouds-form",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Large white cumulus clouds with a flat base above a valley.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-cumulus.webp",
+      "thumbnail": "assets/thumbnails/exp03-cumulus.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-mountain-range-that-steals-rain-from-clouds",
+      "c03b01-can-lightning-help-feed-a-forest",
+      "c03b01-why-a-lake-can-have-invisible-layers"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Earth, Space & Weather",
+      "condensation",
+      "cumulus"
+    ],
+    "ad_teaser": "The shape of a fair-weather cloud reveals invisible movements in the air.",
+    "source_evidence": [
+      {
+        "url": "https://www.noaa.gov/jetstream/clouds/four-core-types-of-clouds",
+        "name": "NOAA cloud types",
+        "supports": "Cumulus shape and flat base at the height of condensation."
+      },
+      {
+        "url": "https://www.noaa.gov/jetstream/clouds/how-clouds-form",
+        "name": "NOAA cloud formation",
+        "supports": "Rising air cools, condensation and evaporation occur as air mixes."
+      }
+    ]
+  },
+  {
+    "id": "exp03-star-twinkle",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why Stars Seem to Flicker Like Tiny Candles",
+    "hook": "Most of the twinkling you see happens much closer to Earth than to the stars.",
+    "paragraphs": [
+      "Stars look like tiny lights that keep changing brightness, even when the sky is clear. Most of that rapid flickering is not caused by the stars repeatedly turning themselves brighter and darker. The light has traveled an enormous distance through space, but just before reaching your eyes it must pass through Earth's atmosphere. Air is always moving, and pockets of air can have different temperatures and densities. As the light passes through these changing regions, its direction is bent slightly. The changing paths of the light can make a distant star appear to wobble or change brightness. Astronomers call this effect atmospheric scintillation. From a location above Earth's atmosphere, this particular cause of twinkling would disappear.",
+      "Planets usually shine more steadily than stars when seen with the unaided eye. Although a distant planet may look like a point to us, it has a larger apparent disk than a typical star. Changes to light from different parts of that disk tend to average together, so the total brightness varies less. Strong atmospheric turbulence can still affect planets, especially near the horizon. The same moving air that makes a star twinkle can blur an image in a ground-based telescope. That is one reason studying the atmosphere is important to astronomers. A sparkling star can be a beautiful sight, but it also provides a small clue about the moving blanket of air between you and the universe."
+    ],
+    "word_count": 234,
+    "vocabulary": [
+      "scintillation"
+    ],
+    "ticker_text": "Most of the twinkling you see happens much closer to Earth than to the stars.",
+    "source_leads": [
+      {
+        "name": "NASA StarChild",
+        "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question26.html",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "University of Wisconsin Madison",
+        "url": "https://news.wisc.edu/curiosities-why-do-stars-appear-to-twinkle-in-the-night-sky/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "A star-filled sky above a dark mountain landscape.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-star-twinkle.webp",
+      "thumbnail": "assets/thumbnails/exp03-star-twinkle.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-why-the-moon-shows-up-before-bedtime",
+      "exp02-spiral-galaxy",
+      "founders-r05-aurora"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Earth, Space & Weather",
+      "scintillation",
+      "star twinkle"
+    ],
+    "ad_teaser": "Most of the twinkling you see happens much closer to Earth than to the stars.",
+    "source_evidence": [
+      {
+        "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question26.html",
+        "name": "NASA StarChild",
+        "supports": "Atmospheric turbulence bends starlight."
+      },
+      {
+        "url": "https://news.wisc.edu/curiosities-why-do-stars-appear-to-twinkle-in-the-night-sky/",
+        "name": "University of Wisconsin Madison",
+        "supports": "Stars seen through turbulent air twinkle; planetary disk averaging reduces the effect."
+      }
+    ]
+  },
+  {
+    "id": "exp03-elevator-balance",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "The Hidden Weight That Helps Lift an Elevator",
+    "hook": "A common elevator design uses a second moving mass to reduce the motor's work.",
+    "paragraphs": [
+      "When you press an elevator button, it is easy to imagine a motor simply pulling the entire elevator car upward. Many elevators in taller buildings use a clever balancing arrangement instead. In a common traction elevator, ropes or similar supporting members connect the car and a heavy counterweight through a motor-driven wheel. As the car goes up, the counterweight travels down. When the car descends, the weight rises. The motor does not have to lift the full mass of the loaded car without help from the other side. It controls the movement of the connected system. A counterweight is chosen to balance a typical load rather than magically matching the number of people who happen to be in the car.",
+      "A helpful way to picture this is a seesaw. Two people of similar weight can move a seesaw with relatively little effort, but an empty seat opposite a much heavier person is harder to move. In an elevator, the balancing arrangement reduces the force the drive system must provide for many trips. The motor must still overcome differences in weight, friction and the effort of accelerating the moving parts. This design also needs dedicated control and safety equipment; the counterweight alone is not a safety system. Other types of elevators use different mechanisms, such as hydraulic systems. The engineering idea worth remembering is that a machine can save effort by balancing forces, instead of simply installing a larger motor."
+    ],
+    "word_count": 239,
+    "vocabulary": [
+      "counterweight"
+    ],
+    "ticker_text": "A common elevator design uses a second moving mass to reduce the motor's work.",
+    "source_leads": [
+      {
+        "name": "APPA elevator systems",
+        "url": "https://www.appa.org/elevator-systems",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Otis elevator patent background",
+        "url": "https://patents.google.com/patent/US5788018A/en",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual image only; not a technical diagram, exact molecular model or operating/safety instruction."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Conceptual cutaway of an elevator car beside a suspended counterweight.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-elevator-balance.webp",
+      "thumbnail": "assets/thumbnails/exp03-elevator-balance.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-long-bridges-are-built-to-move",
+      "c03b02-how-a-car-can-recharge-while-slowing-down",
+      "c03b02-why-steel-hides-inside-concrete-bridges"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Engineering & Energy",
+      "counterweight",
+      "elevator balance"
+    ],
+    "ad_teaser": "A common elevator design uses a second moving mass to reduce the motor's work.",
+    "source_evidence": [
+      {
+        "url": "https://www.appa.org/elevator-systems",
+        "name": "APPA elevator systems",
+        "supports": "Traction car and counterweight connected by ropes over a drive sheave."
+      },
+      {
+        "url": "https://patents.google.com/patent/US5788018A/en",
+        "name": "Otis elevator patent background",
+        "supports": "Counterweight offsets typical car and passenger load, reducing required torque in a conventional traction system."
+      }
+    ]
+  },
+  {
+    "id": "exp03-fiber-optics",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "How a Glass Thread Carries an Internet Message",
+    "hook": "Light traveling through a tiny strand can deliver videos, games and conversations.",
+    "paragraphs": [
+      "When a friend sends you a message from far away, part of that message's trip might happen inside glass. An optical fiber is a thin strand with a central region called a core and an outer optical layer called cladding. The materials are selected so that light entering the fiber in the right way can remain guided along the core. One physical principle behind this is total internal reflection: under suitable conditions, light reaching the boundary between the two materials is redirected inward instead of escaping. A real optical fiber does not need to glow along its entire length like a science-fiction decoration. Its job is to carry light efficiently toward a receiver at the far end.",
+      "Communication equipment turns information into carefully controlled changes in light. One simple way to understand the idea is to imagine sending a message with a flashlight by switching it on and off in a pattern. Fiber optic equipment does this on a vastly faster and more precise scale, using technology that encodes and decodes signals. At the receiving end, equipment converts the optical signal into information that electronic systems can use. Fibers can be bundled into cables to connect buildings, cities and even continents. Your device might use Wi-Fi for the final part of the trip, while the wider network uses optical cables. When a video arrives on your screen, the invisible infrastructure behind it may be just as impressive as the video itself."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "total internal reflection"
+    ],
+    "ticker_text": "Light traveling through a tiny strand can deliver videos, games and conversations.",
+    "source_leads": [
+      {
+        "name": "Fiber Optic Association optical fiber",
+        "url": "https://www.foa.org/tech/ref/basic/fiber.html",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "University of Rochester fiber optics",
+        "url": "https://www.rochester.edu/newscenter/what-is-fiber-optics-how-fiber-optics-works-658492/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Glowing ends of thin optical fibers arranged in a bundle.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-fiber-optics.webp",
+      "thumbnail": "assets/thumbnails/exp03-fiber-optics.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-how-computers-notice-a-mistake-in-a-message",
+      "founders-r05-qr-codes",
+      "exp01-touchscreen"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Technology & Gaming",
+      "total internal reflection",
+      "fiber optics"
+    ],
+    "ad_teaser": "Light traveling through a tiny strand can deliver videos, games and conversations.",
+    "source_evidence": [
+      {
+        "url": "https://www.foa.org/tech/ref/basic/fiber.html",
+        "name": "Fiber Optic Association optical fiber",
+        "supports": "Core, cladding and light guidance through total internal reflection."
+      },
+      {
+        "url": "https://www.rochester.edu/newscenter/what-is-fiber-optics-how-fiber-optics-works-658492/",
+        "name": "University of Rochester fiber optics",
+        "supports": "Thin glass fibers carry data encoded as short light pulses."
+      }
+    ]
+  },
+  {
+    "id": "exp03-clay-writing",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "Before Paper, Messages Were Pressed Into Mud",
+    "hook": "Ancient clay tablets preserved written records for thousands of years.",
+    "paragraphs": [
+      "If you wanted to record a delivery of grain thousands of years ago in ancient Mesopotamia, you could not reach for a notebook or open a spreadsheet. One important writing technology was a clay tablet. Clay could be shaped while damp, and a writer could press marks into its surface with a tool called a stylus, often made from a reed. Over time, a writing system developed using combinations of wedge-shaped impressions. It is known as cuneiform. The term describes the appearance of the signs, not a single spoken language. Different peoples used cuneiform to write different languages. Early records included practical information, and later tablets recorded many other kinds of writing, including letters and religious texts.",
+      "A dried clay tablet can be much more durable than an ordinary piece of paper under some conditions, although tablets can also break or become difficult to read. Archaeologists and specialists examine surviving objects, compare signs and work to understand the languages and societies that produced them. A tablet containing a few lines of accounting may seem less exciting than an ancient treasure, but it can reveal what people traded, counted or needed to remember. Writing made it possible to preserve information beyond the memory of one person. Cuneiform is one example from the long history of writing, rather than the only way humans developed written communication. The next time you save a file, consider how different your storage medium is from a small piece of marked clay."
+    ],
+    "word_count": 245,
+    "vocabulary": [
+      "cuneiform"
+    ],
+    "ticker_text": "Ancient clay tablets preserved written records for thousands of years.",
+    "source_leads": [
+      {
+        "name": "Metropolitan Museum of Art origins of writing",
+        "url": "https://www.metmuseum.org/pt/essays/the-origins-of-writing",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Library of Congress cuneiform collection",
+        "url": "https://www.loc.gov/collections/cuneiform-tablets/about-this-collection/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Historical artwork is conceptual; not an authentic artifact or verified reconstruction. Tablet marks are decorative, not a transcription."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Conceptual clay tablet covered in wedge-like impressions with a reed stylus.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-clay-writing.webp",
+      "thumbnail": "assets/thumbnails/exp03-clay-writing.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-six-dots-that-changed-reading",
+      "c03b01-why-one-folktale-can-have-many-endings",
+      "exp02-clownfish-roommates"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "History & Remarkable People",
+      "cuneiform",
+      "clay writing"
+    ],
+    "ad_teaser": "Ancient clay tablets preserved written records for thousands of years.",
+    "source_evidence": [
+      {
+        "url": "https://www.metmuseum.org/pt/essays/the-origins-of-writing",
+        "name": "Metropolitan Museum of Art origins of writing",
+        "supports": "Development of early writing and wedge-shaped signs in ancient Mesopotamia."
+      },
+      {
+        "url": "https://www.loc.gov/collections/cuneiform-tablets/about-this-collection/",
+        "name": "Library of Congress cuneiform collection",
+        "supports": "Reed stylus impressions in clay and ancient written records."
+      }
+    ]
+  },
+  {
+    "id": "exp03-movable-type",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Tiny Reusable Letters That Changed Books",
+    "hook": "Printing with movable type transformed the effort needed to reproduce a page.",
+    "paragraphs": [
+      "Imagine creating thirty identical classroom handouts without a copier. If every page had to be written by hand, a single mistake might require extra work for each copy. Printing technologies offered ways to reproduce the same arrangement of marks repeatedly. With movable type, a printer can arrange individual reusable characters to form a page. Ink is applied to the raised printing surfaces, and an impression is transferred to paper. Once the needed copies are printed, those characters can be rearranged for a different page. Printing has a long history in East Asia: Chinese woodblock printing and earlier movable-type technologies preceded the work of Johannes Gutenberg in Europe. The Korean book Jikji, printed in 1377, is recognized as the oldest surviving book printed using movable metal type.",
+      "Around the middle of the fifteenth century, Gutenberg used a system of movable metal type and mechanical printing to produce his famous Bible in Mainz. The technology helped transform the production and circulation of books in Europe. It did not mean books instantly became free or that everyone suddenly learned to read. Printers still needed skilled workers, paper, ink and carefully arranged type. The reusable pieces nevertheless made repeated reproduction of a page more practical. Digital publishing now lets us change and duplicate text with a few commands, but we still make decisions about letters, spacing, layout and readability. Typography connects modern design tools with the long history of people finding ways to reproduce written information accurately."
+    ],
+    "word_count": 243,
+    "vocabulary": [
+      "movable type"
+    ],
+    "ticker_text": "Printing with movable type transformed the effort needed to reproduce a page.",
+    "source_leads": [
+      {
+        "name": "Library of Congress From Jikji to Gutenberg",
+        "url": "https://blogs.loc.gov/preservation/2023/05/jikji-gutenberg/",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Library of Congress Johannes Gutenberg",
+        "url": "https://guides.loc.gov/gutenberg/the-printer",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "European press illustration is conceptual; it does not depict the earlier Asian printing technologies discussed."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Conceptual wooden European printing press beside trays of reusable type.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-movable-type.webp",
+      "thumbnail": "assets/thumbnails/exp03-movable-type.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-clay-writing",
+      "c03b01-the-six-dots-that-changed-reading",
+      "c03b02-the-nurse-who-used-charts-to-change-minds"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "History & Remarkable People",
+      "movable type",
+      "movable type"
+    ],
+    "ad_teaser": "Printing with movable type transformed the effort needed to reproduce a page.",
+    "source_evidence": [
+      {
+        "url": "https://blogs.loc.gov/preservation/2023/05/jikji-gutenberg/",
+        "name": "Library of Congress From Jikji to Gutenberg",
+        "supports": "Chinese woodblock printing, Korean movable metal type and Gutenberg chronology."
+      },
+      {
+        "url": "https://guides.loc.gov/gutenberg/the-printer",
+        "name": "Library of Congress Johannes Gutenberg",
+        "supports": "Gutenberg's role in European printing and limits of the invention attribution."
+      }
+    ]
+  },
+  {
+    "id": "exp03-apple-browning",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "Why an Apple Slice Changes Color in Minutes",
+    "hook": "Cutting an apple brings ingredients for a chemical reaction together.",
+    "paragraphs": [
+      "A freshly cut apple has a pale interior, but leave the slice exposed to air and its surface can begin to turn brown. The color change is an example of chemistry happening in an everyday food. Inside the apple are substances called phenolic compounds and an enzyme called polyphenol oxidase. An enzyme is a biological catalyst, which means it helps certain chemical reactions happen. Cutting or bruising the fruit damages cells and allows ingredients that were separated inside the tissue to mix. Oxygen from the air also becomes available. The enzyme helps reactions involving oxygen and the phenolic compounds, leading to products that can form brown pigments. Different apples may brown at different rates, depending on the fruit and the conditions around it.",
+      "Changing the conditions can change how quickly the browning reaction proceeds. For instance, lemon juice can slow visible browning, in part because its acidity and other components interfere with the reaction. Limiting oxygen exposure can also affect the process. These ideas explain why food scientists study how fruit behaves after it has been cut, transported or processed. Browning itself is not a complete test of whether food is safe to eat; appearance alone cannot establish food safety. Think about how a researcher might compare two apple slices to learn which conditions influence their color. Keeping other conditions similar makes the comparison more useful. In the Yakima Valley, where apples are a familiar crop, this small chemical reaction provides a connection between a kitchen observation and agricultural science."
+    ],
+    "word_count": 250,
+    "vocabulary": [
+      "enzyme"
+    ],
+    "ticker_text": "Cutting an apple brings ingredients for a chemical reaction together.",
+    "source_leads": [
+      {
+        "name": "University of Maine Extension fruit science",
+        "url": "https://extension.umaine.edu/4h/stem-toolkits/fruit-science/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Fresh and browned apple slices shown side by side.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-apple-browning.webp",
+      "thumbnail": "assets/thumbnails/exp03-apple-browning.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-how-an-apple-stays-crisp-months-after-harvest",
+      "c03b01-why-cutting-an-onion-makes-your-eyes-water",
+      "c03b01-the-hidden-water-routes-of-the-yakima-valley"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Agriculture & Food",
+      "enzyme",
+      "apple browning"
+    ],
+    "ad_teaser": "Cutting an apple brings ingredients for a chemical reaction together.",
+    "source_evidence": [
+      {
+        "url": "https://extension.umaine.edu/4h/stem-toolkits/fruit-science/",
+        "name": "University of Maine Extension fruit science",
+        "supports": "Polyphenol oxidase, oxygen and enzymatic browning of cut fruit."
+      }
+    ]
+  },
+  {
+    "id": "exp03-soap-oil",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "How Soap Gives Water a Way to Grab Grease",
+    "hook": "One end of a soap molecule interacts with water and the other with oil.",
+    "paragraphs": [
+      "Water is excellent at carrying away many substances, but it does not mix easily with oil. Think about drops of cooking oil floating in a bowl of water: they tend to gather together rather than disappear evenly throughout the liquid. Soap helps solve this problem because its molecules have two very different regions. One end interacts favorably with water and is described as hydrophilic. The other end interacts more favorably with oily substances and is called hydrophobic. These different ends allow soap to act like a molecular bridge between materials that normally do not mix. A soap molecule is far too small to see with your eyes, but an enlarged model can help explain why its structure matters.",
+      "When soap and water encounter grease, soap molecules can help surround and disperse oily material. Groups of these molecules can form structures called micelles, with water-friendly regions facing outward and oil-friendly regions sheltered inside. This makes it easier for oily dirt to be carried away in the wash water. Real cleaning involves several processes, including movement of the water and the way the cleaning solution contacts a surface. Different soaps and detergents have different properties, so the same product is not ideal for every material. The important idea is that the shape and chemical properties of molecules can change what happens on a much larger scale. A substance you use almost every day depends on chemistry that is invisible without scientific models."
+    ],
+    "word_count": 240,
+    "vocabulary": [
+      "micelle"
+    ],
+    "ticker_text": "One end of a soap molecule interacts with water and the other with oil.",
+    "source_leads": [
+      {
+        "name": "OpenStax organic chemistry",
+        "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Yale National Initiative",
+        "url": "https://teachers.yale.edu/curriculum/units/2011/5/1/3",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual image only; not a technical diagram, exact molecular model or operating/safety instruction."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Conceptual enlarged soap molecules surrounding droplets of oil in water.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-soap-oil.webp",
+      "thumbnail": "assets/thumbnails/exp03-soap-oil.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-apple-browning",
+      "c03b01-why-cutting-an-onion-makes-your-eyes-water",
+      "exp01-road-salt"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Scientific Mysteries",
+      "micelle",
+      "soap oil"
+    ],
+    "ad_teaser": "One end of a soap molecule interacts with water and the other with oil.",
+    "source_evidence": [
+      {
+        "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+        "name": "OpenStax organic chemistry",
+        "supports": "Hydrophilic and hydrophobic ends of soap molecules; micelles and grease removal."
+      },
+      {
+        "url": "https://teachers.yale.edu/curriculum/units/2011/5/1/3",
+        "name": "Yale National Initiative",
+        "supports": "Soap helps suspend unwanted oil in water so it can be rinsed away."
+      }
+    ]
+  },
+  {
+    "id": "exp03-zipper",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "The Tiny Machine That Lives on Your Jacket",
+    "hook": "A zipper joins two rows of separate pieces using a surprisingly simple sliding part.",
+    "paragraphs": [
+      "A zipper can turn two separate pieces of fabric into one joined edge in a second or two. Look closely and you will see that it is not a single strip of metal glued together. A typical zipper has two flexible strips of tape, rows of small fastening elements and a sliding component that guides the elements. In a toothed zipper, those elements are shaped to mesh with one another when the rows are brought together correctly. As the slider travels in the closing direction, it guides the two rows into alignment so the elements engage. Moving the slider in the opposite direction guides them apart. The slider does not need an electric motor, glue or a new supply of fasteners each time it moves.",
+      "Making a reliable zipper requires more precision than its everyday appearance suggests. The size and spacing of the elements must work with the shape of the slider, so that the two sides line up repeatedly. Designers also choose materials and styles for different uses. Some zippers use metal teeth, some use molded plastic elements, and others use continuous coils. These different constructions accomplish a similar task with different shapes. A zipper is a good example of a mechanical system made from many small parts that work together. It also illustrates why product designers pay attention to things that seem ordinary: an object that opens easily and holds securely can make a large difference to how useful a backpack, jacket or tent becomes."
+    ],
+    "word_count": 247,
+    "vocabulary": [
+      "fastening element"
+    ],
+    "ticker_text": "A zipper joins two rows of separate pieces using a surprisingly simple sliding part.",
+    "source_leads": [
+      {
+        "name": "YKK zipper engineering",
+        "url": "https://www.ykk.com/english/ykk/tech/01.html",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Close-up of brass zipper teeth and slider on denim fabric.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-zipper.webp",
+      "thumbnail": "assets/thumbnails/exp03-zipper.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-long-bridges-are-built-to-move",
+      "c03b02-why-steel-hides-inside-concrete-bridges",
+      "exp01-graphite-pencil"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Engineering & Energy",
+      "fastening element",
+      "zipper"
+    ],
+    "ad_teaser": "A zipper joins two rows of separate pieces using a surprisingly simple sliding part.",
+    "source_evidence": [
+      {
+        "url": "https://www.ykk.com/english/ykk/tech/01.html",
+        "name": "YKK zipper engineering",
+        "supports": "Zipper elements, tape and slider; moving slider meshes or separates elements."
+      }
+    ]
+  },
+  {
+    "id": "exp03-noise-cancel",
+    "cycle": 4,
+    "batch": 3,
+    "intended_version": "1.0-expansion-03",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "How Headphones Fight Sound With More Sound",
+    "hook": "Noise-canceling headphones use waves that can reduce the effect of other waves.",
+    "paragraphs": [
+      "It sounds backward, but some headphones reduce unwanted noise by making an additional sound. Sound travels through air as changing pressure. When two sound waves meet, their pressure changes combine. If one wave raises the pressure at the same moment that another lowers it by a similar amount, the combined pressure change can be smaller. This is called destructive interference. Active noise-canceling headphones use small microphones to detect unwanted sound. Electronic equipment processes those measurements and directs the headphone speakers to produce a signal designed to reduce the unwanted pressure changes near the listener's ears. Rather than creating a perfectly silent room, the headphones attempt to reduce particular sounds at a particular location.",
+      "The process tends to work well on steady low sounds such as the rumbling of a vehicle. Sudden or irregular sounds can be more difficult to reduce because the system must respond accurately and quickly. Headphones may also use physical barriers around or inside the ears to reduce outside sound without electronics; that is called passive noise isolation. The two methods are different, even when they appear in the same product. Active noise cancellation does not remove every sound, nor does it automatically make every pair of headphones suitable as hearing protection in a loud workplace. It is an interesting example of how understanding waves allows engineers to design useful tools. The same physics that explains why sound waves can add together also explains how they can partly cancel each other."
+    ],
+    "word_count": 244,
+    "vocabulary": [
+      "destructive interference"
+    ],
+    "ticker_text": "Noise-canceling headphones use waves that can reduce the effect of other waves.",
+    "source_leads": [
+      {
+        "name": "OpenStax University Physics",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Simon Fraser University sound handbook",
+        "url": "https://www.sfu.ca/sonic-studio-webdav/cmns/Handbook%20Tutorial/Sound-Sound.html",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual image only; not a technical diagram, exact molecular model or operating/safety instruction."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 03 (2026-12-05)",
+      "alt": "Over-ear headphones with conceptual blue and orange sound waves.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp03-noise-cancel.webp",
+      "thumbnail": "assets/thumbnails/exp03-noise-cancel.webp",
+      "hero_dimensions": [
+        448,
+        252
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-when-a-sand-dune-becomes-a-musical-instrument",
+      "c03b01-why-passkeys-are-different-from-passwords",
+      "c03b01-words-that-try-to-sound-like-what-they-mean"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 8,
+    "tags": [
+      "Technology & Gaming",
+      "destructive interference",
+      "noise cancel"
+    ],
+    "ad_teaser": "Noise-canceling headphones use waves that can reduce the effect of other waves.",
+    "source_evidence": [
+      {
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave",
+        "name": "OpenStax University Physics",
+        "supports": "Active noise cancellation through destructive interference and opposite sound waves."
+      },
+      {
+        "url": "https://www.sfu.ca/sonic-studio-webdav/cmns/Handbook%20Tutorial/Sound-Sound.html",
+        "name": "Simon Fraser University sound handbook",
+        "supports": "Active headphones work best with low-frequency steady noise."
+      }
+    ]
+  }
+]

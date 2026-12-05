@@ -1,0 +1,926 @@
+[
+  {
+    "id": "exp01-gecko-feet",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Lizard That Can Walk Across a Ceiling",
+    "hook": "A gecko can climb smooth glass without glue, suction cups or sticky slime.",
+    "paragraphs": [
+      "Imagine being able to run up a window, stop upside down, and walk back to the floor without leaving a trail of glue. Many climbing geckos do exactly that. Their broad toe pads are covered with hairlike structures called setae. Each one branches into even smaller tips, which can get extremely close to a surface. At that tiny distance, weak attractions between molecules, called van der Waals forces, help the foot grip. One attraction is very small, but an enormous number of contacts work together. A climbing gecko is not using tiny suction cups, and it does not need to squeeze a rough edge with its claws every time it takes a step.",
+      "The clever part is that the animal must also release its feet. A foot that stuck permanently would make a terrible climbing tool. Changing the angle of the tiny hairs changes how they contact a surface, allowing the gecko to detach its toes. Engineers study these feet for ideas about reusable adhesives and climbing robots. A robot that can grip a wall and release it again might be useful for inspecting places that are difficult to reach. This is an example of learning from a design already found in nature, rather than copying the entire animal. The next time you see a photograph of a gecko on glass, look closely at the enormous toe pads: the real magic happens on a scale too small for your eyes to see."
+    ],
+    "word_count": 242,
+    "vocabulary": [
+      "van der Waals forces"
+    ],
+    "ticker_text": "A gecko can climb smooth glass without glue, suction cups or sticky slime.",
+    "source_leads": [
+      {
+        "name": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/geckos-change-angles-their-toe-hairs-cling-walls-let-go-180952427/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Conceptual artwork; confirm toe anatomy before publication.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "An illustrated gecko clinging to a vertical glass surface with its broad toes visible.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-gecko-feet.webp",
+      "thumbnail": "assets/thumbnails/exp01-gecko-feet.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-frog-that-can-survive-a-frozen-winter",
+      "founders-r05-octopus",
+      "exp01-tardigrade"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Animals & Natural Life",
+      "van der Waals forces",
+      "gecko feet"
+    ],
+    "ad_teaser": "A gecko can climb smooth glass without glue, suction cups or sticky slime.",
+    "source_evidence": [
+      {
+        "name": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/geckos-change-angles-their-toe-hairs-cling-walls-let-go-180952427/",
+        "supports": "Toe microstructures, intermolecular adhesion, directional detachment and engineering inspiration."
+      }
+    ]
+  },
+  {
+    "id": "exp01-tardigrade",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Tiny Water Bear That Can Put Life on Pause",
+    "hook": "What happens when the water surrounding a microscopic animal disappears?",
+    "paragraphs": [
+      "A tardigrade, sometimes called a water bear, looks like a miniature creature from a science-fiction game. It has eight short legs and lives in watery environments, including the thin films of water around moss. Many tardigrades have an unusual response when those surroundings dry out. Instead of continuing to crawl and feed, they pull in their legs and shrink into a compact shape known as a tun. Their body loses much of its water, and ordinary life processes slow dramatically. This remarkable state belongs to a broader survival strategy called cryptobiosis. When suitable conditions return, some of these tiny animals can absorb water and become active again.",
+      "That does not make a tardigrade immortal. Different species have different tolerances, and surviving a particular condition depends on its severity, duration and the animal's state. A dried tun and an active, feeding tardigrade are not equally resistant to every danger. Scientists have investigated special proteins that can help protect cell components during dehydration. Studying such protection may inspire new ways to preserve fragile biological materials, although an idea inspired by a water bear is not automatically a working technology. Imagine trying to protect a delicate machine by putting it into a safe storage mode until it can operate again. A tardigrade's ability to stop and restart much of its activity is a biological solution to a similar problem."
+    ],
+    "word_count": 226,
+    "vocabulary": [
+      "cryptobiosis"
+    ],
+    "ticker_text": "What happens when the water surrounding a microscopic animal disappears?",
+    "source_leads": [
+      {
+        "name": "Marine Biological Laboratory",
+        "url": "https://www.mbl.edu/news/living-life-extremes-how-water-bear-survives-without-water",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "UC Davis Bohart Museum",
+        "url": "https://bohart.ucdavis.edu/tardigradewater-bear",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Not a microscope photograph; verify the eight-legged anatomy and avoid claims of invulnerability.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "Magnified artist’s impression of a water bear crawling among moss.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-tardigrade.webp",
+      "thumbnail": "assets/thumbnails/exp01-tardigrade.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-frog-that-can-survive-a-frozen-winter",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "exp01-gecko-feet"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Animals & Natural Life",
+      "cryptobiosis",
+      "tardigrade"
+    ],
+    "ad_teaser": "What happens when the water surrounding a microscopic animal disappears?",
+    "source_evidence": [
+      {
+        "name": "Marine Biological Laboratory",
+        "url": "https://www.mbl.edu/news/living-life-extremes-how-water-bear-survives-without-water",
+        "supports": "Tun formation, species differences and protective proteins."
+      },
+      {
+        "name": "UC Davis Bohart Museum",
+        "url": "https://bohart.ucdavis.edu/tardigradewater-bear",
+        "supports": "Cryptobiosis, drying and return to activity after rehydration."
+      }
+    ]
+  },
+  {
+    "id": "exp01-glacier-blue",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why Glaciers Can Look Like Frozen Blue Glass",
+    "hook": "Ice can appear brilliant blue without containing blue dye.",
+    "paragraphs": [
+      "Put an ordinary ice cube next to a photograph of a glacier and the colors might seem completely different. The cube often looks clear or cloudy white, while a deep crack in a glacier can glow a rich blue. Both are made mostly of the same substance: frozen water. The difference has much to do with what happens to light as it travels through the ice. White sunlight contains a range of colors, each associated with a different wavelength. Ice absorbs more of the red part of visible light than the blue part. When light has traveled through a sufficiently long stretch of ice, more of the red has been removed, leaving the light that reaches your eyes looking blue.",
+      "The thickness of the ice matters because a short trip through ice gives light less opportunity to be absorbed. A small ice cube can therefore seem almost colorless even though it has similar light-absorbing properties. Snow, with many surfaces between ice grains and air, scatters light strongly and commonly appears white. A glacier can display many different colors because its structure, surface snow, lighting and the path light takes are not the same everywhere. This is one reason scientists and photographers pay attention to how light interacts with materials. A blue patch is not necessarily made from a blue chemical pigment. The appearance of a familiar material can change dramatically depending on the journey light makes before it reaches an observer."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "wavelength"
+    ],
+    "ticker_text": "Ice can appear brilliant blue without containing blue dye.",
+    "source_leads": [
+      {
+        "name": "US Geological Survey",
+        "url": "https://www.usgs.gov/faqs/why-glacier-ice-blue",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "USGS Water Science School",
+        "url": "https://www.usgs.gov/water-science-school/science/glaciers-things-know",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Illustrative landscape, not a specific glacier; never imply entering a crevasse is safe.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "A blue crevasse cutting through a large glacier surrounded by snowy mountains.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-glacier-blue.webp",
+      "thumbnail": "assets/thumbnails/exp01-glacier-blue.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "founders-r05-ice-floats",
+      "c03b01-the-ancient-air-hidden-inside-ice",
+      "c03b01-why-the-second-rainbow-flips-its-colors"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Earth, Space & Weather",
+      "wavelength",
+      "glacier blue"
+    ],
+    "ad_teaser": "Ice can appear brilliant blue without containing blue dye.",
+    "source_evidence": [
+      {
+        "name": "US Geological Survey",
+        "url": "https://www.usgs.gov/faqs/why-glacier-ice-blue",
+        "supports": "Preferential absorption of red light and greater blue appearance with longer paths through ice."
+      },
+      {
+        "name": "USGS Water Science School",
+        "url": "https://www.usgs.gov/water-science-school/science/glaciers-things-know",
+        "supports": "Physical properties of glacier ice and common ice."
+      }
+    ]
+  },
+  {
+    "id": "exp01-basalt-columns",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Naches, Yakima & Washington",
+    "category": "Naches, Yakima & Washington",
+    "title": "How Lava Builds Cliffs Out of Stone Columns",
+    "hook": "Those giant stone pillars can form without a single builder or chisel.",
+    "paragraphs": [
+      "Drive through parts of central Washington and you may notice rock cliffs that look as though someone stacked enormous stone posts next to one another. Some of these formations belong to the Columbia River Basalt Group, the remains of ancient lava flows. The posts are not separate pieces that people placed in rows. They formed through a process called columnar jointing. When a mass of hot rock cools, it contracts. That shrinking creates stress, and eventually the rock breaks along a network of cracks. The cracks can extend inward from cooling surfaces and divide the solidifying flow into long columns.",
+      "Many columns have a roughly six-sided cross section. A network of cracks meeting at angles close to 120 degrees helps relieve the stress of contraction. That is why a cliff may resemble a giant honeycomb when the ends of its columns are exposed. But nature does not work from an exact geometric blueprint: other shapes and irregular arrangements occur, especially where the cooling conditions differ. Geologists can study the direction and pattern of these joints to learn about how a lava flow cooled. The columns are therefore more than spectacular scenery. They preserve a record of a physical process that took place long before the roads, orchards and communities in the region existed. Next time a roadside cliff looks like a wall made from giant pencils, you may be looking at an example of cooling rock organizing its own fractures."
+    ],
+    "word_count": 240,
+    "vocabulary": [
+      "columnar jointing"
+    ],
+    "ticker_text": "Those giant stone pillars can form without a single builder or chisel.",
+    "source_leads": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/subjects/volcanoes/columnar-jointing.htm",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Conceptual regional landscape; not a photograph of a named site.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "An imagined Columbia Plateau canyon with exposed vertical basalt columns.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-basalt-columns.webp",
+      "thumbnail": "assets/thumbnails/exp01-basalt-columns.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-day-a-washington-mountain-lost-its-summit",
+      "c03b01-the-shrub-steppe-is-not-empty-land",
+      "exp01-tree-rings"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Naches, Yakima & Washington",
+      "columnar jointing",
+      "basalt columns"
+    ],
+    "ad_teaser": "Those giant stone pillars can form without a single builder or chisel.",
+    "source_evidence": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/subjects/volcanoes/columnar-jointing.htm",
+        "supports": "Contraction fractures, hexagonal patterns, cooling direction and Columbia River Basalts."
+      }
+    ]
+  },
+  {
+    "id": "exp01-roman-concrete",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Ancient Concrete That Can Repair Tiny Cracks",
+    "hook": "Some Roman building materials contain a chemical repair system hidden in plain sight.",
+    "paragraphs": [
+      "A ruined Roman building can look as though it is simply waiting for the next century to pass. Some ancient Roman concrete has remained durable for an astonishing length of time, and scientists want to understand why. One research team examined small white pieces of lime-rich material, known as lime clasts, in samples of Roman mortar. Rather than dismissing these pieces as imperfect mixing, the researchers investigated whether they could be useful. Their evidence pointed to a manufacturing technique involving quicklime and hot mixing. This process could leave reactive calcium-rich pieces distributed throughout the hardened material.",
+      "When a tiny crack reaches such a piece and water enters, calcium can dissolve and later form solid minerals in the opening. That may help seal some small cracks. Researchers tested newly made concrete mixtures inspired by ancient examples and observed cracks sealing in their experiments. This is not a claim that every Roman building used an identical recipe, that ancient concrete never fails, or that a damaged bridge can be trusted to fix itself. It is evidence for a particular material mechanism that engineers may be able to use in new designs. A building material that needs fewer repairs might last longer and reduce the need for replacement. Studying an ancient construction site is therefore not just a history lesson; it can be part of inventing better materials for the future."
+    ],
+    "word_count": 228,
+    "vocabulary": [
+      "lime clast"
+    ],
+    "ticker_text": "Some Roman building materials contain a chemical repair system hidden in plain sight.",
+    "source_leads": [
+      {
+        "name": "MIT News",
+        "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "MIT research repository",
+        "url": "https://dspace.mit.edu/entities/publication/d114c164-bdc9-4faf-8cd2-bb5075acfc0e",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Inset is illustrative, not a micrograph; no claim that this specific structure used the studied mortar.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "An imagined Roman aqueduct with a conceptual inset showing mineral material in a small crack.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-roman-concrete.webp",
+      "thumbnail": "assets/thumbnails/exp01-roman-concrete.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-why-steel-hides-inside-concrete-bridges",
+      "c03b01-why-long-bridges-are-built-to-move",
+      "exp01-basalt-columns"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "History & Remarkable People",
+      "lime clast",
+      "roman concrete"
+    ],
+    "ad_teaser": "Some Roman building materials contain a chemical repair system hidden in plain sight.",
+    "source_evidence": [
+      {
+        "name": "MIT News",
+        "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106",
+        "supports": "Hot mixing, reactive lime clasts, calcium carbonate precipitation and laboratory crack sealing."
+      },
+      {
+        "name": "MIT research repository",
+        "url": "https://dspace.mit.edu/entities/publication/d114c164-bdc9-4faf-8cd2-bb5075acfc0e",
+        "supports": "2023 peer-reviewed study of Roman mortar and tested modern mixtures."
+      }
+    ]
+  },
+  {
+    "id": "exp01-maglev",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Vehicles & Transportation",
+    "category": "Vehicles & Transportation",
+    "title": "The Train That Floats Above Its Track",
+    "hook": "What if a train did not need its wheels to touch the rails at high speed?",
+    "paragraphs": [
+      "A conventional train rolls along steel rails. A magnetic levitation train, usually shortened to maglev, can travel without its main running surfaces touching the guideway during normal levitated operation. Magnetic forces do the supporting work. In one design described by the US Department of Energy, powerful magnets interact with electrical coils in the guideway to lift and center the train. Another set of coils produces changing magnetic fields that move it along the route. Think of the guideway as part of an electric motor stretched out into a long line instead of arranged around a spinning shaft. Different maglev designs use different methods of creating lift and keeping the vehicle stable.",
+      "Avoiding ordinary wheel-to-rail contact removes an important source of rolling resistance and mechanical wear, but it does not remove air resistance or the need for energy. At high speed, moving air out of the way is still a major challenge. Maglev systems also need specially designed infrastructure, power equipment and controls, so building a route involves much more than purchasing a futuristic train. A transportation engineer must weigh travel time, cost, energy, terrain and passenger needs before deciding which technology makes sense. The important discovery is that wheels are not the only way to support and move a vehicle. Electricity and magnetism can perform tasks that people usually associate with physical contact between solid objects."
+    ],
+    "word_count": 226,
+    "vocabulary": [
+      "magnetic levitation"
+    ],
+    "ticker_text": "What if a train did not need its wheels to touch the rails at high speed?",
+    "source_leads": [
+      {
+        "name": "US Department of Energy",
+        "url": "https://www.energy.gov/articles/how-maglev-works",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Blue light is a stylized visual effect, not actual visible magnetic fields; no specific model claimed.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "Futuristic magnetic levitation train gliding over an elevated guideway.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-maglev.webp",
+      "thumbnail": "assets/thumbnails/exp01-maglev.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-why-a-freight-train-cannot-stop-like-a-bicycle",
+      "c03b02-how-a-car-can-recharge-while-slowing-down",
+      "exp01-touchscreen"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Vehicles & Transportation",
+      "magnetic levitation",
+      "maglev"
+    ],
+    "ad_teaser": "What if a train did not need its wheels to touch the rails at high speed?",
+    "source_evidence": [
+      {
+        "name": "US Department of Energy",
+        "url": "https://www.energy.gov/articles/how-maglev-works",
+        "supports": "Magnetic lifting, guidance, linear propulsion and reduced wheel contact."
+      }
+    ]
+  },
+  {
+    "id": "exp01-touchscreen",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "How Your Screen Knows Where Your Finger Is",
+    "hook": "A phone can detect a gentle touch without a button moving underneath it.",
+    "paragraphs": [
+      "Tap a game icon on a phone and something surprisingly complicated happens almost instantly. Many modern phones use a capacitive touchscreen. Beneath the protective surface is a patterned network of electrically conducting material. The electronics can measure how the electrodes store or couple electrical charge, a property called capacitance. When your finger approaches or touches the screen, it changes the local electrical conditions. The touchscreen controller can measure that change at different locations and estimate where your finger is. In a common design, a grid of electrodes allows the controller to measure many positions rather than treating the whole glass surface as one giant button.",
+      "That grid also helps explain how a tablet can recognize a gesture made with two fingers. A controller designed for multi-touch can track multiple contact locations and send the information to the software. The game or app then decides what the input means: perhaps zoom in, drag an object or press a virtual control. Touch detection and drawing the picture are separate jobs, even when they happen together so quickly that they feel like one action. Not every touchscreen uses this technology; some use pressure, light or other sensing methods. The next time you play a game with a touchscreen, remember that your finger is not directly pressing a character inside the display. It is changing a small electrical measurement, and software is translating that measurement into an action."
+    ],
+    "word_count": 234,
+    "vocabulary": [
+      "capacitance"
+    ],
+    "ticker_text": "A phone can detect a gentle touch without a button moving underneath it.",
+    "source_leads": [
+      {
+        "name": "Sensors — touchscreen technology review",
+        "url": "https://doi.org/10.3390/s21144776",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Grid and glowing lines are conceptual, not a wiring diagram; publisher search excerpt checked, full-text access via PMC was blocked.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "A finger touching a tablet with a stylized luminous sensor grid beneath the surface.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-touchscreen.webp",
+      "thumbnail": "assets/thumbnails/exp01-touchscreen.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-invisible-shapes-behind-video-game-hits",
+      "c03b01-why-passkeys-are-different-from-passwords",
+      "founders-r05-qr-codes"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Technology & Gaming",
+      "capacitance",
+      "touchscreen"
+    ],
+    "ad_teaser": "A phone can detect a gentle touch without a button moving underneath it.",
+    "source_evidence": [
+      {
+        "name": "Sensors — touchscreen technology review",
+        "url": "https://doi.org/10.3390/s21144776",
+        "supports": "Capacitive touch sensing, electrode schemes, position estimation, multi-touch and alternative touchscreen technologies."
+      }
+    ]
+  },
+  {
+    "id": "exp01-bat-echo",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Animal That Builds a Picture With Sound",
+    "hook": "A bat hunting at night can find a tiny insect by listening to returning echoes.",
+    "paragraphs": [
+      "Imagine calling out inside a large empty room and hearing your own voice return from the far wall. An echo is sound that has traveled away from its source and reflected back. Many bats use a much more finely controlled version of this idea. A bat makes short sounds, often at frequencies too high for people to hear, and listens for echoes from objects around it. The time between the sound and its echo helps reveal distance, while differences in the returning signals provide clues about the surroundings. A little brown bat can use this information to find flying insects even when the light is too dim for a human observer to see them clearly.",
+      "Echolocation is not evidence that bats are blind. They are animals with multiple senses, and many use both vision and sound in different ways. Their insect prey have also developed interesting responses: some insects can detect the approaching calls, and others produce sounds that interfere with the bat's search. Engineers use related principles in sonar equipment, which sends out sound and interprets echoes to learn about objects or distances. The details of a bat's hearing are much more complex than a simple echo in a hallway, but the basic idea is familiar. A silent-looking night sky can actually contain an extraordinary amount of information carried by sound, much of it outside the range of human hearing."
+    ],
+    "word_count": 231,
+    "vocabulary": [
+      "echolocation"
+    ],
+    "ticker_text": "A bat hunting at night can find a tiny insect by listening to returning echoes.",
+    "source_leads": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/articles/netn-species-spotlight-little-brown-bat.htm",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/subjects/bats/echolocation.htm",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Sound waves are illustrative; not all bats echolocate in the same way.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "A bat flying at dusk with stylized arcs representing outgoing sound.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-bat-echo.webp",
+      "thumbnail": "assets/thumbnails/exp01-bat-echo.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-why-some-birds-sleep-with-one-eye-open",
+      "c03b02-who-turned-on-the-lights-in-the-deep-ocean",
+      "exp01-gecko-feet"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Animals & Natural Life",
+      "echolocation",
+      "bat echo"
+    ],
+    "ad_teaser": "A bat hunting at night can find a tiny insect by listening to returning echoes.",
+    "source_evidence": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/articles/netn-species-spotlight-little-brown-bat.htm",
+        "supports": "Ultrasonic calls, prey detection and insect counterstrategies."
+      },
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/subjects/bats/echolocation.htm",
+        "supports": "Echolocation and recordings of bat calls."
+      }
+    ]
+  },
+  {
+    "id": "exp01-graphite-pencil",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "Why a Pencil Writes Without Any Lead",
+    "hook": "The ordinary yellow pencil in your desk contains a surprisingly slippery form of carbon.",
+    "paragraphs": [
+      "A pencil leaves behind a dark line, but its core is not a piece of the metal lead. A typical writing pencil contains a mixture of graphite and clay. Graphite is a form of carbon arranged in layers. When the pencil moves across a piece of paper, small pieces of graphite can transfer from the core to the paper's rough surface. That is why you can make a mark without melting anything or releasing liquid ink. The arrangement of the carbon atoms matters: graphite behaves very differently from diamond, another form of carbon. A familiar pencil is a good reminder that materials made of the same element can have very different properties when their structures are different.",
+      "Manufacturers adjust the mixture of graphite and clay to give pencils different writing characteristics. More clay generally produces a harder core that leaves a lighter line, while softer cores are useful for dark shading. An artist can take advantage of those differences by selecting pencils for outlines, shadows and broad areas of texture. An eraser works by removing graphite from the paper, which is why the mark can fade or disappear without needing a chemical reaction that changes the paper's color. The next time you sketch an object, look at the marks you make with different pencils. You are not just drawing a picture; you are seeing how the design of a material changes the way it interacts with another surface."
+    ],
+    "word_count": 238,
+    "vocabulary": [
+      "graphite"
+    ],
+    "ticker_text": "The ordinary yellow pencil in your desk contains a surprisingly slippery form of carbon.",
+    "source_leads": [
+      {
+        "name": "American Chemical Society",
+        "url": "https://www.acs.org/education/whatischemistry/adventures-in-chemistry/secret-science-stuff/pencil.html",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Inset is a stylized material illustration, not an atomic-scale diagram.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "A pencil drawing a line with a conceptual magnified inset of layered graphite.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-graphite-pencil.webp",
+      "thumbnail": "assets/thumbnails/exp01-graphite-pencil.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-six-dots-that-changed-reading",
+      "c03b02-the-silent-space-between-comic-panels",
+      "exp01-touchscreen"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Scientific Mysteries",
+      "graphite",
+      "graphite pencil"
+    ],
+    "ad_teaser": "The ordinary yellow pencil in your desk contains a surprisingly slippery form of carbon.",
+    "source_evidence": [
+      {
+        "name": "American Chemical Society",
+        "url": "https://www.acs.org/education/whatischemistry/adventures-in-chemistry/secret-science-stuff/pencil.html",
+        "supports": "Graphite-and-clay pencil cores, hardness and erasing."
+      }
+    ]
+  },
+  {
+    "id": "exp01-soccer-curve",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Sports & Competition",
+    "category": "Sports & Competition",
+    "title": "How a Soccer Ball Bends Around a Wall",
+    "hook": "A ball can turn in midair even after the player’s foot has stopped touching it.",
+    "paragraphs": [
+      "A soccer free kick can seem to break the rules of straight-line motion. A player sends the ball around a wall of defenders, and the ball changes direction as it flies toward the goal. The foot is no longer touching the ball, so what produces the turn? Spin and moving air can create an aerodynamic force that acts sideways on the ball. As the spinning surface interacts with the airflow, the path of the air changes. The resulting sideways force, commonly associated with the Magnus effect, can gradually change the ball's direction. This is related to the way spin affects balls in other sports, but the size, speed and shape of a soccer ball make its flight a problem of its own.",
+      "Several factors affect the curve, including the ball's speed, spin rate and the properties of the surrounding air. Gravity pulls the ball downward, and drag resists its forward motion. The visible flight is the combined result of these forces, not a single invisible hand steering the ball. A game developer designing a soccer simulation can use a simplified model of this behavior, while a scientist can study the airflow around a real ball. Neither model needs to assume that the ball always follows a perfect circular path. A successful curved shot is a demonstration of how motion can change after an object leaves the person who launched it, because the environment continues to exert forces during the journey."
+    ],
+    "word_count": 240,
+    "vocabulary": [
+      "Magnus effect"
+    ],
+    "ticker_text": "A ball can turn in midair even after the player’s foot has stopped touching it.",
+    "source_leads": [
+      {
+        "name": "NASA Glenn Research Center",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bending-a-soccer-ball/",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "NASA Glenn Research Center",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/forces-on-a-soccer-ball/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Trajectory is illustrative, not a measured path; cross-reference table-tennis spin as related rather than identical.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "A soccer player taking a free kick with a stylized curved trajectory toward the goal.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-soccer-curve.webp",
+      "thumbnail": "assets/thumbnails/exp01-soccer-curve.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-spin-changes-a-table-tennis-rally",
+      "c03b01-what-sweeping-really-does-in-curling",
+      "c03b02-how-sailboats-travel-toward-the-wind"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Sports & Competition",
+      "Magnus effect",
+      "soccer curve"
+    ],
+    "ad_teaser": "A ball can turn in midair even after the player’s foot has stopped touching it.",
+    "source_evidence": [
+      {
+        "name": "NASA Glenn Research Center",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bending-a-soccer-ball/",
+        "supports": "Spin-induced aerodynamic force, flight curvature, air density and speed."
+      },
+      {
+        "name": "NASA Glenn Research Center",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/forces-on-a-soccer-ball/",
+        "supports": "Gravity, drag and lift forces on a soccer ball."
+      }
+    ]
+  },
+  {
+    "id": "exp01-road-salt",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "Why Salt Can Melt Ice on a Cold Road",
+    "hook": "Adding salt can change the temperature at which water freezes.",
+    "paragraphs": [
+      "A winter road may be covered with ice even though the air is cold enough to keep pure water frozen. Road crews sometimes apply a salt to change the way water behaves. Pure water freezes at about zero degrees Celsius, or 32 degrees Fahrenheit, under ordinary pressure. When sodium chloride dissolves in water, the resulting solution can remain liquid at a lower temperature. This is called freezing-point depression. As salt meets moisture on an icy surface, it can form salty water, or brine. Under suitable temperature and concentration conditions, the brine helps more ice melt and makes it harder for the water to freeze again.",
+      "Salt is not a tiny heater that makes the ice hot. In fact, an ice-and-salt mixture can become colder while ice melts. The process requires energy, and the temperature at which the water and ice reach a balance has changed. That same principle explains why salt mixed with ice can help cool a container of ice cream ingredients. Road salt also has limits: it is less useful at very low temperatures, and the choice of deicing material depends on conditions. Salt can affect the environment, so simply applying more is not always the best approach. A familiar winter maintenance problem is really a lesson about mixtures. Changing what is dissolved in water can change an important property of the entire solution."
+    ],
+    "word_count": 226,
+    "vocabulary": [
+      "freezing-point depression"
+    ],
+    "ticker_text": "Adding salt can change the temperature at which water freezes.",
+    "source_leads": [
+      {
+        "name": "University of Washington Chemistry",
+        "url": "https://chem.washington.edu/lecture-demos/freezing-point-depression",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Lunar and Planetary Institute",
+        "url": "https://www.lpi.usra.edu/education/explore/ice/activities/investigations/melting_point/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Educational chemistry only, not road-treatment or winter-driving instructions.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "Crystalline road salt scattered beside melting ice on dark pavement.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-road-salt.webp",
+      "thumbnail": "assets/thumbnails/exp01-road-salt.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "founders-r05-ice-floats",
+      "exp01-glacier-blue",
+      "c03b01-why-airplanes-get-sprayed-before-takeoff"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Scientific Mysteries",
+      "freezing-point depression",
+      "road salt"
+    ],
+    "ad_teaser": "Adding salt can change the temperature at which water freezes.",
+    "source_evidence": [
+      {
+        "name": "University of Washington Chemistry",
+        "url": "https://chem.washington.edu/lecture-demos/freezing-point-depression",
+        "supports": "Salt lowers freezing point and can melt ice on roads."
+      },
+      {
+        "name": "Lunar and Planetary Institute",
+        "url": "https://www.lpi.usra.edu/education/explore/ice/activities/investigations/melting_point/",
+        "supports": "Brine formation, concentration limits, deicing and ice-cream cooling."
+      }
+    ]
+  },
+  {
+    "id": "exp01-tree-rings",
+    "cycle": 4,
+    "batch": 1,
+    "intended_version": "1.0-expansion-01",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Weather Records Hidden Inside Trees",
+    "hook": "A tree can preserve clues about weather long before modern instruments existed.",
+    "paragraphs": [
+      "Cut across the trunk of many trees that grow in seasonal climates and you will see a pattern of growth rings. These bands can reveal more than the age of the tree. Growth depends on conditions such as temperature and available moisture, so the width and density of the wood can vary from year to year. A tree growing in a place where water is often scarce may form a wider ring during a favorable wet growing season and a narrower one during a dry season. Another tree in a colder environment may respond more strongly to temperature. The same ring pattern does not mean exactly the same thing in every location, which is why scientists study the species and its surroundings.",
+      "The study of dating and interpreting tree rings is called dendrochronology. Researchers can compare patterns across several trees and match overlapping sequences from living trees and older wood. This approach, called crossdating, helps build a timeline that reaches farther back than the life of a single tree. They can compare the ring measurements with modern weather records to see whether the patterns reliably reflect past climate. Ring widths are clues rather than direct readings from an ancient thermometer, and other influences on growth must be considered. Together with evidence such as ice cores, these clues help reconstruct conditions before modern weather stations existed. A slice of wood can be part of a much larger environmental history, written in the changing growth of living things."
+    ],
+    "word_count": 246,
+    "vocabulary": [
+      "dendrochronology"
+    ],
+    "ticker_text": "A tree can preserve clues about weather long before modern instruments existed.",
+    "source_leads": [
+      {
+        "name": "NOAA National Centers for Environmental Information",
+        "url": "https://www.ncei.noaa.gov/news/how-can-tree-rings-teach-us-about-climate",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Conceptual cross section; avoid implying every ring in every tree equals exactly one year.",
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 01 (2026-12-05)",
+      "alt": "A tree trunk cross section with concentric growth rings visible.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp01-tree-rings.webp",
+      "thumbnail": "assets/thumbnails/exp01-tree-rings.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-ancient-air-hidden-inside-ice",
+      "c03b02-the-mountain-range-that-steals-rain-from-clouds",
+      "exp01-basalt-columns"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 6,
+    "tags": [
+      "Earth, Space & Weather",
+      "dendrochronology",
+      "tree rings"
+    ],
+    "ad_teaser": "A tree can preserve clues about weather long before modern instruments existed.",
+    "source_evidence": [
+      {
+        "name": "NOAA National Centers for Environmental Information",
+        "url": "https://www.ncei.noaa.gov/news/how-can-tree-rings-teach-us-about-climate",
+        "supports": "Growth-ring measurements, crossdating, climate relationships and calibration."
+      }
+    ]
+  }
+]

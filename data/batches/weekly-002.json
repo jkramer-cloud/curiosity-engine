@@ -1,0 +1,860 @@
+[
+  {
+    "id": "exp02-mars-samples",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why a Robot on Mars Collects Rocks",
+    "hook": "A tiny tube of Martian rock could help answer one of science’s biggest questions.",
+    "paragraphs": [
+      "Imagine being a detective who cannot bring a suspect back to the laboratory. That is something like the challenge facing scientists who study Mars. NASA designed its Perseverance rover to explore Jezero Crater, where an ancient river once carried sediment into a lake. Rocks from that environment may contain information about the planet's past, including whether it once offered conditions suitable for microscopic life. The rover uses scientific instruments to investigate rocks before its team chooses which ones to collect. Its drill can remove a narrow core, preserving material that scientists might otherwise have to study only through measurements transmitted across space.",
+      "A sample is useful not just because it comes from another planet, but because researchers can connect it to the place where it was found. A rock from an ancient lake deposit might tell a different story from one formed by cooling molten material. Perseverance stores selected samples in sealed tubes intended for possible future collection. Returning them to Earth would allow researchers to use laboratory instruments too large or complicated to put on a rover. Such a return is a separate mission challenge, not something already accomplished. Astrobiology, the study of life in the universe, includes searching for evidence of past life as well as investigating environments where life could have existed."
+    ],
+    "word_count": 215,
+    "vocabulary": [
+      "astrobiology"
+    ],
+    "ticker_text": "A tiny tube of Martian rock could help answer one of science’s biggest questions.",
+    "source_leads": [
+      {
+        "name": "NASA Mars 2020",
+        "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Artwork is imaginary; prominent planet in sky is not a scientifically accurate view from Mars. Replace with accurate rover scene before student release."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "Conceptual illustration of a robotic rover exploring a rocky red landscape.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-mars-samples.webp",
+      "thumbnail": "assets/thumbnails/exp02-mars-samples.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "founders-r05-venus",
+      "c03b02-the-day-a-washington-mountain-lost-its-summit",
+      "exp01-tree-rings"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Earth, Space & Weather",
+      "astrobiology",
+      "mars samples"
+    ],
+    "ad_teaser": "A tiny tube of Martian rock could help answer one of science’s biggest questions.",
+    "source_evidence": [
+      {
+        "name": "NASA Mars 2020",
+        "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+        "supports": "Mission objectives, Jezero Crater delta, rock sampling and caching."
+      }
+    ]
+  },
+  {
+    "id": "exp02-turtle-navigation",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Turtle With a Map Inside Its Head",
+    "hook": "Sea turtles can travel across open ocean using clues that people cannot directly sense.",
+    "paragraphs": [
+      "The ocean does not come with road signs. Yet a sea turtle can cross enormous stretches of water and some adult females return to nest near the region where they hatched. One clue to this ability is the magnetic field surrounding Earth. Its properties change from place to place, so an animal able to sense those differences may obtain information about its position. Experiments have found that young sea turtles change their swimming direction when exposed to magnetic fields resembling those found in different parts of the ocean. The response can help keep them on a useful migration route even before they have traveled it themselves.",
+      "Scientists call this kind of positional information a magnetic map. It is not a little picture of the planet inside the animal's brain, and researchers are still studying how the sense works. Older turtles can also learn magnetic information associated with particular locations. Studies of nesting patterns provide evidence that magnetic signatures help guide some turtles back toward their natal beaches. Other cues can matter too, especially when an animal is close to its destination. Unlike a phone that receives navigation signals from satellites, the turtle uses biological senses and environmental information. Studying these remarkable journeys can help researchers understand how migration depends on ocean conditions and why protecting animals may require cooperation across many countries."
+    ],
+    "word_count": 222,
+    "vocabulary": [
+      "magnetic field"
+    ],
+    "ticker_text": "Sea turtles can travel across open ocean using clues that people cannot directly sense.",
+    "source_leads": [
+      {
+        "name": "Magnetic maps in animal navigation, peer-reviewed review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8918461/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "A sea turtle swimming in clear tropical water above a reef.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-turtle-navigation.webp",
+      "thumbnail": "assets/thumbnails/exp02-turtle-navigation.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-who-turned-on-the-lights-in-the-deep-ocean",
+      "founders-r05-octopus",
+      "exp01-bat-echo"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Animals & Natural Life",
+      "magnetic field",
+      "turtle navigation"
+    ],
+    "ad_teaser": "Sea turtles can travel across open ocean using clues that people cannot directly sense.",
+    "source_evidence": [
+      {
+        "name": "Magnetic maps in animal navigation, peer-reviewed review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8918461/",
+        "supports": "Magnetic positional cues, experiments in young turtles and natal homing evidence."
+      }
+    ]
+  },
+  {
+    "id": "exp02-panda-bamboo",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "Why a Giant Panda Spends So Much Time Eating",
+    "hook": "A bear with a mostly bamboo diet faces an unusual energy challenge.",
+    "paragraphs": [
+      "A giant panda looks like a bear, and it belongs to the bear family. Its usual food, however, is very different from what many people expect a bear to eat. Bamboo makes up almost all of a wild giant panda's diet. The leaves, shoots and stems provide food, but the animal's digestive system is not especially efficient at extracting nutrients from this tough plant material. Unlike specialized plant-eating animals with digestive systems adapted to breaking down large amounts of fibrous food, the panda has a digestive tract that retains many features associated with its meat-eating ancestors. As a result, much of the bamboo it consumes passes through without being fully digested.",
+      "Eating large quantities helps compensate for that limitation. Pandas also have useful physical adaptations for collecting and chewing their food. An enlarged wrist bone acts like an extra thumb, allowing the panda to grip bamboo while it eats. Its powerful jaws help process the plant. Different parts of bamboo can be available or more desirable at different times of the year, so a panda needs access to a suitable food supply throughout the seasons. This connection explains why protecting panda habitat means more than protecting individual animals: it also means maintaining the forests and plants that support them. Evolution can produce a workable combination of adaptations without making every part of an animal perfectly suited to its lifestyle."
+    ],
+    "word_count": 229,
+    "vocabulary": [
+      "digestion"
+    ],
+    "ticker_text": "A bear with a mostly bamboo diet faces an unusual energy challenge.",
+    "source_leads": [
+      {
+        "name": "Smithsonian National Zoo",
+        "url": "https://nationalzoo.si.edu/animals/giant-panda",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "A giant panda chewing green bamboo in a forest.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-panda-bamboo.webp",
+      "thumbnail": "assets/thumbnails/exp02-panda-bamboo.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "exp01-tardigrade",
+      "c03b01-how-languages-borrow-words-from-one-another"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Animals & Natural Life",
+      "digestion",
+      "panda bamboo"
+    ],
+    "ad_teaser": "A bear with a mostly bamboo diet faces an unusual energy challenge.",
+    "source_evidence": [
+      {
+        "name": "Smithsonian National Zoo",
+        "url": "https://nationalzoo.si.edu/animals/giant-panda",
+        "supports": "Bamboo-based diet, carnivore-like digestive system, food intake and habitat."
+      }
+    ]
+  },
+  {
+    "id": "exp02-monarch-relay",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Butterfly Migration That Takes Several Generations",
+    "hook": "The monarchs that head south in fall are not the same butterflies that started north in spring.",
+    "paragraphs": [
+      "Imagine a relay race in which each runner is the next generation of a family. That is a useful way to picture the annual migration of many North American monarch butterflies. In the eastern population, monarchs travel south in autumn to mountain forests in central Mexico. They spend the winter there and begin moving north as warmer conditions return. The butterflies that leave those forests lay eggs along the journey. Their offspring continue the cycle of moving, feeding and reproducing. Several generations may pass during spring and summer before the next southbound generation emerges, so no single butterfly normally completes the entire annual round trip.",
+      "The autumn generation has a different schedule from the short-lived generations that reproduce during warmer months. These butterflies postpone reproduction while undertaking their long journey and surviving the winter. They need nectar from flowering plants to fuel their flight, and their caterpillars depend on milkweed as a food source. Migration therefore connects many different habitats rather than just two distant endpoints. Western North American monarchs can follow different routes, including journeys to coastal California. Scientists continue to investigate how butterflies navigate and how changes in weather and habitat affect the journey. A patch of suitable flowers along a migration route might look ordinary to us, but it can be part of an important network of places that makes a remarkable seasonal movement possible."
+    ],
+    "word_count": 228,
+    "vocabulary": [
+      "migration"
+    ],
+    "ticker_text": "The monarchs that head south in fall are not the same butterflies that started north in spring.",
+    "source_leads": [
+      {
+        "name": "US Fish & Wildlife Service",
+        "url": "https://www.fws.gov/species/monarch-danaus-plexippus",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "An orange and black monarch butterfly feeding on a pink flower.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-monarch-relay.webp",
+      "thumbnail": "assets/thumbnails/exp02-monarch-relay.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-how-honeybees-give-directions-without-words",
+      "c03b01-why-a-lake-can-have-invisible-layers",
+      "exp01-tree-rings"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Animals & Natural Life",
+      "migration",
+      "monarch relay"
+    ],
+    "ad_teaser": "The monarchs that head south in fall are not the same butterflies that started north in spring.",
+    "source_evidence": [
+      {
+        "name": "US Fish & Wildlife Service",
+        "url": "https://www.fws.gov/species/monarch-danaus-plexippus",
+        "supports": "Long-distance eastern migration, successive generations and seasonal breeding."
+      }
+    ]
+  },
+  {
+    "id": "exp02-giza-builders",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The People Behind the Great Pyramids",
+    "hook": "Archaeology reveals the lives of the workers who made ancient Egypt’s enormous monuments possible.",
+    "paragraphs": [
+      "The pyramids at Giza are often presented as mysterious objects standing alone in the desert. But building them was a vast human project involving many different kinds of work. Ancient Egyptian kings commissioned these monuments as part of royal burial complexes. To shape and transport the stone, workers needed tools, food, places to live and a system for coordinating their tasks. Archaeological investigations near the pyramids have revealed remains of a settlement associated with the builders. Their living spaces and nearby burials offer clues that help historians understand the communities behind the impressive structures. The evidence points to organized Egyptian labor rather than the popular fantasy that some mysterious outside civilization built the pyramids.",
+      "A project of this scale requires much more than people moving blocks of stone. Skilled craftspeople, planners, supervisors and people supplying food all contribute to the result. Archaeologists study evidence such as buildings, tools, inscriptions and the remains of meals to piece together this organization. They do not have a complete record of every construction technique, and some details of how the largest stones were moved and positioned remain debated. That uncertainty is part of historical research, not a reason to abandon the evidence. The next time you see a pyramid, consider the thousands of individual decisions and ordinary jobs that made its construction possible. The monument tells a story about people as much as it tells one about architecture."
+    ],
+    "word_count": 234,
+    "vocabulary": [
+      "archaeology"
+    ],
+    "ticker_text": "Archaeology reveals the lives of the workers who made ancient Egypt’s enormous monuments possible.",
+    "source_leads": [
+      {
+        "name": "Harvard Digital Giza",
+        "url": "https://giza.fas.harvard.edu/faq/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual historical architecture; not an exact site reconstruction. Historical specialist review recommended."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "Illustrated view of the Great Sphinx and pyramids on the Giza plateau.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-giza-builders.webp",
+      "thumbnail": "assets/thumbnails/exp02-giza-builders.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-mary-anning-and-the-creatures-hidden-in-stone",
+      "exp01-roman-concrete",
+      "c03b02-sign-languages-have-grammar-you-can-see"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "History & Remarkable People",
+      "archaeology",
+      "giza builders"
+    ],
+    "ad_teaser": "Archaeology reveals the lives of the workers who made ancient Egypt’s enormous monuments possible.",
+    "source_evidence": [
+      {
+        "name": "Harvard Digital Giza",
+        "url": "https://giza.fas.harvard.edu/faq/",
+        "supports": "Royal cemetery, workers’ settlement and tombs, skilled crafts and labor organization."
+      }
+    ]
+  },
+  {
+    "id": "exp02-learning-breaks",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Why Your Brain Keeps Practicing During a Break",
+    "hook": "A short pause can be part of learning, not just time away from it.",
+    "paragraphs": [
+      "Learning to play a difficult rhythm or type a new pattern can feel like a process of repeating the same action until it becomes easier. But what happens between attempts might also matter. In a study described by the National Institutes of Health, adults practiced typing a short sequence of numbers with their nondominant hand. Their practice was divided into brief periods of activity and rest. Researchers measured brain activity as the participants alternated between the two. They found evidence that patterns associated with the practiced sequence were rapidly replayed during the pauses. The amount of this replay was related to improvements in performance during the early learning period.",
+      "Consolidation is a term researchers use for processes that help stabilize a memory or newly learned skill. The study suggests that some of this work can occur during quiet moments when a person is awake, rather than only during sleep. That does not mean breaks alone can teach someone a new skill, or that the same timing is best for every subject and every learner. The experiment tested a particular motor task under controlled conditions. Still, the findings offer a useful way to think about practice: a person can try a task, take a brief pause and return to it with another attempt. Learning is not just a matter of how many seconds your hands are moving. Scientists are investigating how the brain changes throughout the entire experience."
+    ],
+    "word_count": 237,
+    "vocabulary": [
+      "consolidation"
+    ],
+    "ticker_text": "A short pause can be part of learning, not just time away from it.",
+    "source_leads": [
+      {
+        "name": "National Institutes of Health",
+        "url": "https://www.nih.gov/news-events/nih-research-matters/how-short-breaks-help-brain-learn-new-skills",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Study concerns a specific adult motor-learning task; do not generalize results to every student or subject."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "Conceptual glowing network of connections inside a human brain.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-learning-breaks.webp",
+      "thumbnail": "assets/thumbnails/exp02-learning-breaks.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b02-how-tournament-rules-change-who-gets-a-trophy",
+      "c03b01-when-the-storyteller-cannot-be-trusted"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Careers & Life Skills",
+      "consolidation",
+      "learning breaks"
+    ],
+    "ad_teaser": "A short pause can be part of learning, not just time away from it.",
+    "source_evidence": [
+      {
+        "name": "National Institutes of Health",
+        "url": "https://www.nih.gov/news-events/nih-research-matters/how-short-breaks-help-brain-learn-new-skills",
+        "supports": "Finger-sequence practice experiment and rapid neural replay during rest."
+      }
+    ]
+  },
+  {
+    "id": "exp02-clownfish-roommates",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Fish That Lives Among Stinging Tentacles",
+    "hook": "Clownfish and sea anemones share a surprisingly useful partnership.",
+    "paragraphs": [
+      "A sea anemone may look like a colorful underwater flower, but it is an animal with tentacles equipped to capture prey. Those tentacles can sting many small creatures that swim too close. A clownfish, however, can shelter among the tentacles of a suitable host anemone. A protective mucus coating helps the fish avoid being stung, allowing it to occupy a place that many of its predators cannot safely enter. Clownfish are adapted to particular kinds of host anemones, so the relationship is more specific than simply moving into any colorful tentacled animal on a reef. From the fish's point of view, its host provides both shelter and opportunities to find food.",
+      "The anemone can benefit from this arrangement as well. Nutrients from the fish's waste can help the host, and the fish's activity may bring additional opportunities for the anemone to capture food. Biologists call a relationship in which both partners benefit mutualism. The partners do not need to understand the arrangement or consciously agree to cooperate. Their behaviors and physical adaptations can make the relationship useful to both species. A coral reef contains many such connections, and the survival of one organism can depend on the presence of another. Studying these relationships helps explain why an ecosystem is more than a collection of individual species. Protecting the habitat and the interactions among its residents can be just as important as protecting a particularly famous animal."
+    ],
+    "word_count": 236,
+    "vocabulary": [
+      "mutualism"
+    ],
+    "ticker_text": "Clownfish and sea anemones share a surprisingly useful partnership.",
+    "source_leads": [
+      {
+        "name": "Seattle Aquarium",
+        "url": "https://www.seattleaquarium.org/animal/clownfish/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "Orange clownfish swimming among the tentacles of a sea anemone.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-clownfish-roommates.webp",
+      "thumbnail": "assets/thumbnails/exp02-clownfish-roommates.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-who-turned-on-the-lights-in-the-deep-ocean",
+      "founders-r05-octopus",
+      "exp01-gecko-feet"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Animals & Natural Life",
+      "mutualism",
+      "clownfish roommates"
+    ],
+    "ad_teaser": "Clownfish and sea anemones share a surprisingly useful partnership.",
+    "source_evidence": [
+      {
+        "name": "Seattle Aquarium",
+        "url": "https://www.seattleaquarium.org/animal/clownfish/",
+        "supports": "Anemone protection, protective mucus and mutual benefits."
+      }
+    ]
+  },
+  {
+    "id": "exp02-wing-lift",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Vehicles & Transportation",
+    "category": "Vehicles & Transportation",
+    "title": "How an Airplane Wing Pushes Back Against Gravity",
+    "hook": "An airplane wing changes the motion of air to create an upward force.",
+    "paragraphs": [
+      "A heavy airplane stays airborne because its wings interact with the air around them. As a wing travels forward, the shape of its cross section and its angle to the incoming air influence how the air flows. The pressure on different parts of the wing changes. In ordinary lifting conditions, the pressure above a wing is generally lower than the pressure below it, creating a net upward force. The wing also directs air downward as it moves forward. These are connected ways of describing the same interaction: the air changes its motion and exerts a force back on the wing. Engineers call the component of aerodynamic force perpendicular to the incoming airflow lift.",
+      "The amount of lift depends on several things, including the speed and density of the air, the wing's size and shape, and its angle to the airflow. Changing that angle can change lift, but increasing it too far can cause airflow to separate from the wing and produce a stall. This is one reason an airplane cannot simply point its nose higher and higher to keep climbing. Designers balance lift with drag, stability and other demands, and different aircraft have different wing shapes depending on their intended jobs. The same underlying physics helps explain why a glider can stay airborne without a running engine and why a powered aircraft still needs suitable airflow over its wings. Flight is a carefully managed interaction between a machine and the atmosphere."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "lift"
+    ],
+    "ticker_text": "An airplane wing changes the motion of air to create an upward force.",
+    "source_leads": [
+      {
+        "name": "NASA Glenn Research Center",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/downwash-effects-on-lift/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "General physics, not flight instruction; review technical accuracy."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "A conceptual jet aircraft flying above a layer of white clouds.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-wing-lift.webp",
+      "thumbnail": "assets/thumbnails/exp02-wing-lift.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-how-a-helicopter-stays-in-one-spot",
+      "c03b01-why-airplanes-get-sprayed-before-takeoff",
+      "c03b02-how-sailboats-travel-toward-the-wind"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Vehicles & Transportation",
+      "lift",
+      "wing lift"
+    ],
+    "ad_teaser": "An airplane wing changes the motion of air to create an upward force.",
+    "source_evidence": [
+      {
+        "name": "NASA Glenn Research Center",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/downwash-effects-on-lift/",
+        "supports": "Pressure differences, airflow deflection and dependence of lift on wing geometry and angle."
+      }
+    ]
+  },
+  {
+    "id": "exp02-greek-columns",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "How to Read the Columns of an Ancient Greek Temple",
+    "hook": "Even a broken piece of stone can reveal the design rules of a whole building.",
+    "paragraphs": [
+      "If you look closely at a photograph of an ancient Greek temple, its columns may reveal more than the height of the roof. Greek builders developed design systems known as architectural orders. These systems described how parts of a building related to one another, including columns and the horizontal structures above them. The Doric order typically uses columns with vertical grooves and simple capitals, the parts at the top of each column. In Greek Doric architecture, the columns generally have no separate base. Ionic columns usually stand on bases and can be recognized by capitals with curled shapes. The Corinthian order is often associated with more elaborate leaf decoration at the top.",
+      "The differences are not just a choice between three decorative patterns. Each order organizes proportions and details across a building, so recognizing one piece can give archaeologists clues about other pieces that are missing. A fragment of a carved band or a capital might help them reconstruct how a damaged temple originally appeared. Ancient builders also adapted their designs over time and across regions, so not every building fits a single neat pattern. Later architects, including Roman builders and designers in much more recent centuries, adapted classical ideas for new purposes. When you see a column on a courthouse or museum, you may be looking at a design tradition that connects modern architecture with buildings made thousands of years ago. Architectural history can begin with noticing a single detail."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "architectural order"
+    ],
+    "ticker_text": "Even a broken piece of stone can reveal the design rules of a whole building.",
+    "source_leads": [
+      {
+        "name": "Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/it/essays/architecture-in-ancient-greece",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual historical architecture; not an exact site reconstruction. Historical specialist review recommended."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "Conceptual classical Greek temple with tall stone columns at sunset.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-greek-columns.webp",
+      "thumbnail": "assets/thumbnails/exp02-greek-columns.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp01-roman-concrete",
+      "c03b02-why-steel-hides-inside-concrete-bridges",
+      "c03b01-why-long-bridges-are-built-to-move"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "History & Remarkable People",
+      "architectural order",
+      "greek columns"
+    ],
+    "ad_teaser": "Even a broken piece of stone can reveal the design rules of a whole building.",
+    "source_evidence": [
+      {
+        "name": "Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/it/essays/architecture-in-ancient-greece",
+        "supports": "Doric, Ionic and Corinthian orders; relationships among building components."
+      }
+    ]
+  },
+  {
+    "id": "exp02-pipette",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "The Tiny Tool That Measures a Fraction of a Drop",
+    "hook": "A laboratory pipette can measure liquid in amounts much smaller than a teaspoon.",
+    "paragraphs": [
+      "A recipe might call for a cup of water, but a laboratory experiment might need only a few microliters of liquid. One microliter is one millionth of a liter. At that scale, guessing the size of a droplet would introduce too much variation. Scientists use instruments called pipettes to transfer carefully measured amounts of liquid. Many common laboratory pipettes contain a piston that moves through a cylinder. In an air displacement pipette, a small cushion of air separates the piston from the liquid. Moving the piston changes the pressure inside the tip, allowing liquid to be drawn into it and later dispensed. The instrument is designed to control the volume moved by the piston.",
+      "Different liquids can behave differently, however. Temperature, thickness and other physical properties may affect the accuracy of an air displacement instrument. Some specialized pipettes instead place a piston directly against the liquid, a design called positive displacement. Laboratory workers select instruments suitable for the amounts and materials involved, and instruments need calibration to check whether they deliver the intended volume. Precision means getting consistent results, while accuracy means getting close to the intended measurement. Both matter when an experiment depends on tiny amounts. Pipettes are useful in many fields, from biology to environmental testing, because they make small-scale measurements more repeatable. The tool shows how a seemingly ordinary task, moving a little liquid from one place to another, becomes an important engineering problem when the quantities are extremely small."
+    ],
+    "word_count": 243,
+    "vocabulary": [
+      "microliter"
+    ],
+    "ticker_text": "A laboratory pipette can measure liquid in amounts much smaller than a teaspoon.",
+    "source_leads": [
+      {
+        "name": "Thermo Fisher Scientific",
+        "url": "https://www.thermofisher.com/us/en/home/life-science/lab-plasticware-supplies/lab-plasticware-supplies-learning-center/lab-plasticware-supplies-resource-library/fundamentals-of-pipetting/liquid-handling-selection/air-vs-positive-displacement-pipettes.html",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Illustration is conceptual; no procedural lab instruction intended."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "A pipette tip holding a small droplet above laboratory test tubes.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-pipette.webp",
+      "thumbnail": "assets/thumbnails/exp02-pipette.webp",
+      "hero_dimensions": [
+        480,
+        270
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-cutting-an-onion-makes-your-eyes-water",
+      "c03b02-can-you-really-use-that-picture-in-your-project",
+      "founders-r05-aurora"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Scientific Mysteries",
+      "microliter",
+      "pipette"
+    ],
+    "ad_teaser": "A laboratory pipette can measure liquid in amounts much smaller than a teaspoon.",
+    "source_evidence": [
+      {
+        "name": "Thermo Fisher Scientific",
+        "url": "https://www.thermofisher.com/us/en/home/life-science/lab-plasticware-supplies/lab-plasticware-supplies-learning-center/lab-plasticware-supplies-resource-library/fundamentals-of-pipetting/liquid-handling-selection/air-vs-positive-displacement-pipettes.html",
+        "supports": "Piston mechanisms, air and positive displacement, variables affecting accuracy."
+      }
+    ]
+  },
+  {
+    "id": "exp02-eagle-thermals",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "How an Eagle Rides an Invisible Elevator",
+    "hook": "Rising warm air can help a soaring bird gain height without constant wingbeats.",
+    "paragraphs": [
+      "A bald eagle circling high overhead may appear to be flying without effort. Its wings remain spread while it turns slowly above the ground. One way soaring birds can gain altitude is by using rising currents of air called thermals. Sunlight warms different parts of the landscape at different rates. Air near a warmer surface can become warmer and less dense than nearby air, causing it to rise. A bird flying within a rising current can gain height when the air rises faster than the bird would otherwise sink while gliding. Circling helps the bird remain in the useful region of rising air rather than quickly leaving it behind.",
+      "After gaining altitude, the bird can glide toward another area. This creates a pattern of climbing and traveling that can reduce the amount of continuous flapping needed on a long trip. Bald eagles often migrate during the middle of the day, when thermals tend to be stronger. But rising air is not equally available everywhere or at every moment. Conditions depend on sunlight, wind and the landscape, and birds can also flap or use air pushed upward by terrain. Pilots of unpowered gliders take advantage of similar atmospheric processes. Watching a soaring bird can therefore become a way to observe air movement that is otherwise invisible. The bird is not escaping gravity; it is finding a moving part of the atmosphere that helps it manage the energy required to stay aloft."
+    ],
+    "word_count": 240,
+    "vocabulary": [
+      "thermal"
+    ],
+    "ticker_text": "Rising warm air can help a soaring bird gain height without constant wingbeats.",
+    "source_leads": [
+      {
+        "name": "U.S. Fish & Wildlife Service",
+        "url": "https://www.fws.gov/node/30159",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "A bald eagle with spread wings above a mountainous landscape.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-eagle-thermals.webp",
+      "thumbnail": "assets/thumbnails/exp02-eagle-thermals.webp",
+      "hero_dimensions": [
+        378,
+        213
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-how-a-helicopter-stays-in-one-spot",
+      "c03b02-how-sailboats-travel-toward-the-wind",
+      "exp01-bat-echo"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Animals & Natural Life",
+      "thermal",
+      "eagle thermals"
+    ],
+    "ad_teaser": "Rising warm air can help a soaring bird gain height without constant wingbeats.",
+    "source_evidence": [
+      {
+        "name": "U.S. Fish & Wildlife Service",
+        "url": "https://www.fws.gov/node/30159",
+        "supports": "Bald eagle flight behavior and migration when thermals are strongest."
+      }
+    ]
+  },
+  {
+    "id": "exp02-spiral-galaxy",
+    "cycle": 4,
+    "batch": 2,
+    "intended_version": "1.0-expansion-02",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why Some Galaxies Look Like Giant Pinwheels",
+    "hook": "Our own galaxy belongs to a family of vast spinning systems with curved arms.",
+    "paragraphs": [
+      "A photograph of a spiral galaxy can look like a glowing pinwheel suspended in darkness. A galaxy is an enormous system containing stars, gas, dust and other matter held together by gravity. In a spiral galaxy, much of the visible material lies in a rotating disk around a central region. Curving arms are especially noticeable in images because they can contain bright young stars and gas clouds where new stars are forming. Dust can make dark lanes that trace parts of the same structure. Older stars also populate the galaxy, including regions where the spiral pattern is less obvious. The result is not a solid object with fixed blades, but a vast system of moving material.",
+      "Our solar system belongs to the Milky Way, which astronomers classify as a barred spiral galaxy. A bar is an elongated concentration of stars through the central region, and spiral arms extend outward from the inner part of the galaxy. Because we are located inside its disk, we cannot take an ordinary photograph of the entire Milky Way from above. Scientists instead use observations of stars, gas and dust, including wavelengths of light that can reveal structures hidden from visible-light telescopes. They combine these measurements to build and revise models of our galaxy. Other galaxies offer views from outside that help astronomers study different shapes. Seeing a spiral galaxy is a reminder that the familiar stars in our night sky belong to a much larger structure."
+    ],
+    "word_count": 242,
+    "vocabulary": [
+      "galaxy"
+    ],
+    "ticker_text": "Our own galaxy belongs to a family of vast spinning systems with curved arms.",
+    "source_leads": [
+      {
+        "name": "NASA Hubble galaxies",
+        "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-galaxies/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 02 (2026-12-05)",
+      "alt": "Conceptual spiral galaxy with bright center and curved blue and orange arms.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp02-spiral-galaxy.webp",
+      "thumbnail": "assets/thumbnails/exp02-spiral-galaxy.webp",
+      "hero_dimensions": [
+        378,
+        213
+      ],
+      "thumbnail_dimensions": [
+        320,
+        180
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "founders-r05-venus",
+      "c03b02-why-the-moon-shows-up-before-bedtime",
+      "founders-r05-aurora"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 7,
+    "tags": [
+      "Earth, Space & Weather",
+      "galaxy",
+      "spiral galaxy"
+    ],
+    "ad_teaser": "Our own galaxy belongs to a family of vast spinning systems with curved arms.",
+    "source_evidence": [
+      {
+        "name": "NASA Hubble galaxies",
+        "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-galaxies/",
+        "supports": "Spiral and barred spiral structure, star-forming regions and Milky Way classification."
+      }
+    ]
+  }
+]
