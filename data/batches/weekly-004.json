@@ -1,0 +1,1012 @@
+[
+  {
+    "id": "exp04-beaver-dams",
+    "cycle": 4,
+    "batch": 4,
+    "intended_version": "1.0-expansion-04",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Animal That Builds Its Own Wetland",
+    "hook": "A beaver can change a stream into a home for many other creatures.",
+    "paragraphs": [
+      "Imagine moving into a neighborhood and building your own lake. North American beavers can transform sections of streams by arranging branches, sticks and mud into dams. A dam slows the flow of water and raises the water level upstream. The resulting pond can give beavers a relatively protected place to swim, reach food and approach their shelter. A dam and a lodge are not the same structure: the dam holds water back, while the lodge is a shelter where beavers can rest. Some beavers occupy burrows in riverbanks instead, and they do not need to build dams everywhere they live. The depth and speed of nearby water help determine which construction is useful.",
+      "The changes do not end with the beaver family. A pond and its surrounding wet ground can become habitat for aquatic insects, birds, amphibians and other wildlife. When a dam is abandoned or fails, the landscape can change again as water drains and plants grow in the exposed area. Ecologists call organisms that physically reshape their surroundings ecosystem engineers. Beavers are a particularly visible example because their effects can extend beyond their own shelter. Their activities can also flood roads or land used by people, which creates challenges for wildlife managers. A beaver pond shows that the shape of a landscape depends on living creatures as well as weather and geology."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "ecosystem engineer"
+    ],
+    "ticker_text": "A beaver can change a stream into a home for many other creatures.",
+    "source_leads": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/mnrr/learn/nature/beaver.htm",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/bela/learn/nature/beaver.htm",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual illustration, not a documentary photograph or exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 04 (2026-12-05)",
+      "alt": "A beaver on a woody dam beside flowing water.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp04-beaver-dams.webp",
+      "thumbnail": "assets/thumbnails/exp04-beaver-dams.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-salmon-homing",
+      "c03b01-the-shrub-steppe-is-not-empty-land",
+      "c03b01-why-a-lake-can-have-invisible-layers"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 9,
+    "tags": [
+      "Animals & Natural Life",
+      "ecosystem engineer",
+      "beaver dams"
+    ],
+    "ad_teaser": "A beaver can change a stream into a home for many other creatures.",
+    "source_evidence": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/mnrr/learn/nature/beaver.htm",
+        "supports": "Dams, ponds and diverse habitat."
+      },
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/bela/learn/nature/beaver.htm",
+        "supports": "Lodges, winter food and infrastructure conflicts."
+      }
+    ]
+  },
+  {
+    "id": "exp04-spider-silk",
+    "cycle": 4,
+    "batch": 4,
+    "intended_version": "1.0-expansion-04",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "Why a Spider Needs More Than One Kind of Thread",
+    "hook": "A web is a collection of materials with different jobs, not just one stretchy string.",
+    "paragraphs": [
+      "Look closely at an orb-shaped spiderweb and you may notice that the threads do not all perform the same job. Some create the outer framework, while others form the spiral that helps catch insects. Many web-building spiders produce several kinds of silk using specialized glands in their bodies. Silk leaves the body through structures called spinnerets. The strong supporting strands can help hold the web together, while the more flexible capture threads can stretch when an insect strikes them. In many orb webs, a sticky coating helps keep prey from escaping. Using a combination of materials lets the web respond to impacts without requiring every strand to behave in the same way.",
+      "Spiders also use silk for jobs that have nothing to do with catching insects in a web. A dragline can serve as a safety tether, and other types of silk help protect eggs or wrap food. Some spiders hunt without building a capture web at all. Scientists study silk because a material can be strong, stretchy or tough in different ways. For example, toughness describes how much energy a material can absorb before it breaks, not simply how much weight a strand can hold. Researchers interested in designing new fibers look at how silk proteins and spinning processes work together. The next time you notice a web, think of it as a tiny structure made from specialized building materials."
+    ],
+    "word_count": 231,
+    "vocabulary": [
+      "dragline silk"
+    ],
+    "ticker_text": "A web is a collection of materials with different jobs, not just one stretchy string.",
+    "source_leads": [
+      {
+        "name": "Australian Museum",
+        "url": "https://australian.museum/learn/animals/spiders/silk-the-spiders-success-story/",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Scientific review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11388149/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual illustration, not a documentary photograph or exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 04 (2026-12-05)",
+      "alt": "An orb-weaving spider on a dew-covered web.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp04-spider-silk.webp",
+      "thumbnail": "assets/thumbnails/exp04-spider-silk.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp01-gecko-feet",
+      "c03b02-the-frog-that-can-survive-a-frozen-winter",
+      "exp01-graphite-pencil"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 9,
+    "tags": [
+      "Animals & Natural Life",
+      "dragline silk",
+      "spider silk"
+    ],
+    "ad_teaser": "A web is a collection of materials with different jobs, not just one stretchy string.",
+    "source_evidence": [
+      {
+        "name": "Australian Museum",
+        "url": "https://australian.museum/learn/animals/spiders/silk-the-spiders-success-story/",
+        "supports": "Silk glands, draglines and different web functions."
+      },
+      {
+        "name": "Scientific review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11388149/",
+        "supports": "Elastic capture silk, sticky coatings, structural silk and other uses."
+      }
+    ]
+  },
+  {
+    "id": "exp04-autumn-leaves",
+    "cycle": 4,
+    "batch": 4,
+    "intended_version": "1.0-expansion-04",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Colors a Green Leaf Has Been Hiding",
+    "hook": "Some autumn colors were there all summer, while others appear as the leaf changes.",
+    "paragraphs": [
+      "A tree can look completely green in July and bright orange in October without receiving a drop of paint. Much of the change begins with chlorophyll, the green pigment plants use to capture light for photosynthesis. During the growing season, chlorophyll is abundant enough to hide some of the other colors in a leaf. As many deciduous trees prepare for winter, the leaf breaks down chlorophyll and recovers useful materials before it falls. Yellow and orange pigments called carotenoids can then become easier to see. These pigments were already present while the leaf was green. Not all trees lose their leaves in autumn, and the timing of this change depends on the species and its surroundings.",
+      "Red leaves can tell a slightly different story. Many plants make pigments called anthocyanins during autumn, producing shades of red and purple. The color of a hillside therefore depends on the kinds of trees growing there and how the leaves respond to seasonal conditions. Weather can influence the intensity and timing of the display. Leaves on two trees growing close together may change at different rates, and even branches of a single tree may not match perfectly. Brown leaves often remain after other pigments have faded. Comparing the same tree over several weeks could reveal patterns that are easy to miss on a single walk. Autumn is not merely the end of summer; it is a visible example of plant chemistry and seasonal adaptation."
+    ],
+    "word_count": 240,
+    "vocabulary": [
+      "pigment"
+    ],
+    "ticker_text": "Some autumn colors were there all summer, while others appear as the leaf changes.",
+    "source_leads": [
+      {
+        "name": "NOAA",
+        "url": "https://www.noaa.gov/stories/cool-autumn-weather-reveals-nature-s-true-hues",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Arizona State University",
+        "url": "https://askabiologist.asu.edu/questions/why-do-leaves-change-color",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual illustration, not a documentary photograph or exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 04 (2026-12-05)",
+      "alt": "Red and gold maple leaves lit by autumn sunlight.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp04-autumn-leaves.webp",
+      "thumbnail": "assets/thumbnails/exp04-autumn-leaves.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp01-tree-rings",
+      "c03b01-can-lightning-help-feed-a-forest",
+      "exp03-apple-browning"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 9,
+    "tags": [
+      "Animals & Natural Life",
+      "pigment",
+      "autumn leaves"
+    ],
+    "ad_teaser": "Some autumn colors were there all summer, while others appear as the leaf changes.",
+    "source_evidence": [
+      {
+        "name": "NOAA",
+        "url": "https://www.noaa.gov/stories/cool-autumn-weather-reveals-nature-s-true-hues",
+        "supports": "Pigments and weather influences on autumn color."
+      },
+      {
+        "name": "Arizona State University",
+        "url": "https://askabiologist.asu.edu/questions/why-do-leaves-change-color",
+        "supports": "Chlorophyll breakdown and visible carotenoids."
+      }
+    ]
+  },
+  {
+    "id": "exp04-ocean-salt",
+    "cycle": 4,
+    "batch": 4,
+    "intended_version": "1.0-expansion-04",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why Rivers Keep Delivering Salt to the Ocean",
+    "hook": "Rain and rivers can carry invisible pieces of rock all the way to the sea.",
+    "paragraphs": [
+      "If a river flows into the ocean, why does it not taste as salty as the ocean itself? River water contains small quantities of dissolved substances even when it looks clear. Rain and flowing water interact with rocks on land, releasing dissolved ions that travel through streams and rivers. Sodium and chloride are among the most abundant dissolved ions in seawater, and together they are the components of ordinary table salt. Rivers are one route by which dissolved materials reach the sea. Chemical reactions involving seawater and hot rock beneath the ocean floor also influence the mixture. The ocean has acquired its dissolved substances through many processes acting over long periods of geological time.",
+      "When water evaporates from the ocean, most of the dissolved salts stay behind. That does not mean the ocean becomes saltier forever at the same rate. Other processes remove dissolved substances, including their incorporation into minerals and sediments. Ocean salinity, which describes the amount of dissolved salt in seawater, also varies from place to place. Rainfall, river inflow and evaporation can change the local balance of water and salt. A coastal area near a large river can have less salty water than the open ocean. This makes the sea more than a giant bowl of saltwater: it is part of a moving system connecting rain, rocks, rivers, underground heat and living organisms. The water cycle carries water around Earth while leaving many dissolved materials to follow different paths."
+    ],
+    "word_count": 242,
+    "vocabulary": [
+      "dissolved ion"
+    ],
+    "ticker_text": "Rain and rivers can carry invisible pieces of rock all the way to the sea.",
+    "source_leads": [
+      {
+        "name": "NOAA Ocean Service",
+        "url": "https://oceanservice.noaa.gov/facts/whysalty.html",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "NOAA Ocean Service",
+        "url": "https://oceanservice.noaa.gov/facts/riversnotsalty.html",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual illustration, not a documentary photograph or exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 04 (2026-12-05)",
+      "alt": "Sea salt crystals on coastal rocks beside a breaking wave.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp04-ocean-salt.webp",
+      "thumbnail": "assets/thumbnails/exp04-ocean-salt.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "founders-r05-ice-floats",
+      "exp01-glacier-blue",
+      "c03b01-why-a-lake-can-have-invisible-layers"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 9,
+    "tags": [
+      "Earth, Space & Weather",
+      "dissolved ion",
+      "ocean salt"
+    ],
+    "ad_teaser": "Rain and rivers can carry invisible pieces of rock all the way to the sea.",
+    "source_evidence": [
+      {
+        "name": "NOAA Ocean Service",
+        "url": "https://oceanservice.noaa.gov/facts/whysalty.html",
+        "supports": "Weathering, dissolved ions, seafloor reactions and salt removal."
+      },
+      {
+        "name": "NOAA Ocean Service",
+        "url": "https://oceanservice.noaa.gov/facts/riversnotsalty.html",
+        "supports": "River input and other processes influencing seawater salinity."
+      }
+    ]
+  },
+  {
+    "id": "exp04-lunar-eclipse",
+    "cycle": 4,
+    "batch": 4,
+    "intended_version": "1.0-expansion-04",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "When Earth's Shadow Turns the Moon Red",
+    "hook": "During a total lunar eclipse, Earth's atmosphere can paint the Moon with sunset colors.",
+    "paragraphs": [
+      "Imagine that Earth is blocking the Sun from reaching the Moon. You might expect the Moon to disappear into complete darkness, yet during a total lunar eclipse it often glows a deep red or copper color. A lunar eclipse happens when the Sun, Earth and Moon line up closely enough for the Moon to pass through Earth's shadow. The darkest central region of that shadow is called the umbra. During totality, the entire Moon enters this region. Direct sunlight is blocked by the solid Earth, but some light travels through the atmosphere around our planet and bends into the shadow. That light can still reach the lunar surface and reflect back toward observers on Earth.",
+      "The atmosphere scatters shorter wavelengths of visible light more strongly than longer ones. After sunlight travels through a long path of air, much of the remaining light is reddish, similar to the light you see near the horizon at sunset. Clouds and dust can affect how bright or dark an eclipse appears. A lunar eclipse does not happen at every full Moon, because the Moon's orbit is tilted relative to Earth's path around the Sun. Usually the full Moon passes above or below the central shadow. When the paths line up correctly, observers on the nighttime side of Earth with a clear view of the Moon can watch the changing colors. Unlike a solar eclipse, a lunar eclipse is safe to watch with unaided eyes."
+    ],
+    "word_count": 240,
+    "vocabulary": [
+      "umbra"
+    ],
+    "ticker_text": "During a total lunar eclipse, Earth's atmosphere can paint the Moon with sunset colors.",
+    "source_leads": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/moon/eclipses/",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "NASA Goddard",
+        "url": "https://eclipse.gsfc.nasa.gov/LEcat5/appearance.html",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual illustration, not a documentary photograph or exact scientific or engineering diagram.",
+      "Moon size is exaggerated for composition; do not use the artwork to teach angular size."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 04 (2026-12-05)",
+      "alt": "A red eclipsed Moon above a mountain skyline, with exaggerated apparent size.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp04-lunar-eclipse.webp",
+      "thumbnail": "assets/thumbnails/exp04-lunar-eclipse.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-why-the-moon-shows-up-before-bedtime",
+      "founders-r05-aurora",
+      "c03b01-why-the-second-rainbow-flips-its-colors"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 9,
+    "tags": [
+      "Earth, Space & Weather",
+      "umbra",
+      "lunar eclipse"
+    ],
+    "ad_teaser": "During a total lunar eclipse, Earth's atmosphere can paint the Moon with sunset colors.",
+    "source_evidence": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/moon/eclipses/",
+        "supports": "Lunar eclipse geometry, atmospheric filtering and orbital tilt."
+      },
+      {
+        "name": "NASA Goddard",
+        "url": "https://eclipse.gsfc.nasa.gov/LEcat5/appearance.html",
+        "supports": "Scattering and variations in eclipse appearance."
+      }
+    ]
+  },
+  {
+    "id": "exp04-gps-satellites",
+    "cycle": 4,
+    "batch": 4,
+    "intended_version": "1.0-expansion-04",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "How a Pocket Receiver Finds Itself From Space",
+    "hook": "A GPS receiver solves a geometry problem using extremely precise radio signals.",
+    "paragraphs": [
+      "A navigation device can estimate where you are even when it has never visited your neighborhood before. The Global Positioning System, or GPS, uses satellites that travel around Earth and broadcast radio signals containing timing and position information. A receiver listens to several satellites and compares the arrival times of their signals with the times those signals were sent. Because radio waves travel at the speed of light in a vacuum, a difference in travel time provides a way to estimate distance. Each distance measurement limits where the receiver could be. Combining measurements from multiple satellites allows the receiver to narrow down its possible position using geometry.",
+      "A typical three-dimensional GPS solution requires signals from at least four satellites because the receiver also needs to estimate the error in its own clock. Satellites carry extremely accurate atomic clocks, but a small timing error at the receiver can translate into a substantial distance error. Buildings and other obstacles can block or reflect signals, so a position estimate is not always perfectly accurate. A map application then uses the estimated coordinates to show the position on a map; the map itself is a separate source of information. GPS satellites do not need to receive a message from the phone to calculate its ordinary location. Their broadcasts provide a shared reference that many receivers can use at once. Every moving dot on a GPS map represents the results of timing, geometry and electronics working together."
+    ],
+    "word_count": 242,
+    "vocabulary": [
+      "trilateration"
+    ],
+    "ticker_text": "A GPS receiver solves a geometry problem using extremely precise radio signals.",
+    "source_leads": [
+      {
+        "name": "GPS.gov",
+        "url": "https://www.gps.gov/trilateration",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "GPS.gov",
+        "url": "https://www.gps.gov/gps",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "GPS.gov",
+        "url": "https://www.gps.gov/gps-and-telling-time",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual illustration, not a documentary photograph or exact scientific or engineering diagram.",
+      "Satellite spacing and receiver graphic are not to scale; verify four-satellite clock-bias explanation against an additional technical source."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 04 (2026-12-05)",
+      "alt": "Conceptual satellites above Earth and a handheld GPS receiver showing a map.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp04-gps-satellites.webp",
+      "thumbnail": "assets/thumbnails/exp04-gps-satellites.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp02-turtle-navigation",
+      "c03b01-why-time-zones-make-jagged-lines-on-maps",
+      "exp03-fiber-optics"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 9,
+    "tags": [
+      "Technology & Gaming",
+      "trilateration",
+      "gps satellites"
+    ],
+    "ad_teaser": "A GPS receiver solves a geometry problem using extremely precise radio signals.",
+    "source_evidence": [
+      {
+        "name": "GPS.gov",
+        "url": "https://www.gps.gov/trilateration",
+        "supports": "Travel time, distance and geometry."
+      },
+      {
+        "name": "GPS.gov",
+        "url": "https://www.gps.gov/gps",
+        "supports": "One-way signals carrying position and timing."
+      },
+      {
+        "name": "GPS.gov",
+        "url": "https://www.gps.gov/gps-and-telling-time",
+        "supports": "Atomic clocks and precise timing."
+      }
+    ]
+  },
+  {
+    "id": "exp04-wind-turbines",
+    "cycle": 4,
+    "batch": 4,
+    "intended_version": "1.0-expansion-04",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "How a Giant Spinning Blade Makes Electricity",
+    "hook": "A wind turbine turns moving air into electrical energy through a carefully designed rotor.",
+    "paragraphs": [
+      "Wind turbines look like enormous fans, but they work in the opposite direction from the fan you might use on a hot day. A household fan takes electrical energy and uses a motor to move air. A wind turbine takes energy from moving air and uses the rotation of its blades to help generate electricity. The blades have curved profiles that interact with the air, creating aerodynamic forces as wind flows past them. Part of that force turns the rotor. The rotor is connected to a generator through a mechanical system. Some designs use a gearbox to increase the rotational speed reaching the generator, while other designs connect the generator directly to the rotor.",
+      "Turning a generator produces electricity through electromagnetic effects. The resulting electrical output can be processed and sent into a power system. A turbine cannot deliver the same amount of electricity under every wind condition because the available energy changes as the wind speed changes. Modern turbines use controls to adjust the orientation of their blades, and designs can limit production or shut down when conditions become unsuitable. Where turbines are placed matters, too: the airflow across open hills or plains differs from the disturbed airflow near buildings and other obstacles. Engineers must consider wind resources, equipment limits, environmental effects and connections to the electrical grid. A turbine is therefore not just a spinning object but a system designed to capture, control and transfer energy from one form to another."
+    ],
+    "word_count": 243,
+    "vocabulary": [
+      "rotor"
+    ],
+    "ticker_text": "A wind turbine turns moving air into electrical energy through a carefully designed rotor.",
+    "source_leads": [
+      {
+        "name": "U.S. Department of Energy",
+        "url": "https://www.energy.gov/cmei/systems/how-do-wind-turbines-work",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "U.S. Department of Energy",
+        "url": "https://www.energy.gov/cmei/systems/explore-wind-turbine-text-version",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual illustration, not a documentary photograph or exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 04 (2026-12-05)",
+      "alt": "A row of tall wind turbines on rolling hills at sunset.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp04-wind-turbines.webp",
+      "thumbnail": "assets/thumbnails/exp04-wind-turbines.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp02-wing-lift",
+      "c03b02-how-a-car-can-recharge-while-slowing-down",
+      "c03b01-how-a-heat-pump-moves-warmth-the-wrong-way"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 9,
+    "tags": [
+      "Engineering & Energy",
+      "rotor",
+      "wind turbines"
+    ],
+    "ad_teaser": "A wind turbine turns moving air into electrical energy through a carefully designed rotor.",
+    "source_evidence": [
+      {
+        "name": "U.S. Department of Energy",
+        "url": "https://www.energy.gov/cmei/systems/how-do-wind-turbines-work",
+        "supports": "Aerodynamic rotor, generator, direct drive and gearing."
+      },
+      {
+        "name": "U.S. Department of Energy",
+        "url": "https://www.energy.gov/cmei/systems/explore-wind-turbine-text-version",
+        "supports": "Pitch controls and limiting blade forces."
+      }
+    ]
+  },
+  {
+    "id": "exp04-bicycle-gears",
+    "cycle": 4,
+    "batch": 4,
+    "intended_version": "1.0-expansion-04",
+    "family": "Vehicles & Transportation",
+    "category": "Vehicles & Transportation",
+    "title": "Why a Bigger Rear Gear Makes Hills Easier",
+    "hook": "Bicycle gears trade distance per pedal turn for the force you can deliver at the wheel.",
+    "paragraphs": [
+      "A bicycle can make the same hill feel very different just by moving its chain onto another gear. On a typical chain-driven bike, the pedals rotate a front chainring. The chain carries that motion to a toothed rear sprocket, which drives the rear wheel when the drivetrain is engaged. The gear ratio is the number of teeth on the front chainring divided by the number of teeth on the rear sprocket. Suppose the chainring has 36 teeth and the rear sprocket has 36 teeth. One full turn of the pedals produces one turn of the rear sprocket. With a 12-tooth rear sprocket instead, the same pedal turn produces three turns of the rear sprocket.",
+      "That extra rotation does not come for free. A smaller rear sprocket generally requires more pedal torque to create the same driving force at the wheel. A larger rear sprocket gives the rider more mechanical advantage, so climbing can feel easier even though the bike covers less distance with each pedal revolution. On level ground, a higher gear can help a rider travel faster at the same pedaling rate. The best choice depends on how quickly the rider can turn the pedals comfortably and how much force the terrain requires. Gears do not create energy; they change the relationship between force and movement. The numbers on a gear calculator can explain why two riders traveling at the same speed might be turning their pedals at very different rates."
+    ],
+    "word_count": 242,
+    "vocabulary": [
+      "gear ratio"
+    ],
+    "ticker_text": "Bicycle gears trade distance per pedal turn for the force you can deliver at the wheel.",
+    "source_leads": [
+      {
+        "name": "West Virginia University",
+        "url": "https://sciencebehindthesport.wvu.edu/cycling/drivetrain",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Exploratorium",
+        "url": "https://annex.exploratorium.edu/cycling/gears1.html",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual illustration, not a documentary photograph or exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 04 (2026-12-05)",
+      "alt": "A close-up of a bicycle chain and rear cassette sprockets.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp04-bicycle-gears.webp",
+      "thumbnail": "assets/thumbnails/exp04-bicycle-gears.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-why-a-freight-train-cannot-stop-like-a-bicycle",
+      "c03b01-the-bay-where-the-ocean-rises-like-an-elevator",
+      "exp01-soccer-curve"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 9,
+    "tags": [
+      "Vehicles & Transportation",
+      "gear ratio",
+      "bicycle gears"
+    ],
+    "ad_teaser": "Bicycle gears trade distance per pedal turn for the force you can deliver at the wheel.",
+    "source_evidence": [
+      {
+        "name": "West Virginia University",
+        "url": "https://sciencebehindthesport.wvu.edu/cycling/drivetrain",
+        "supports": "Gear-ratio definition and climbing mechanical advantage."
+      },
+      {
+        "name": "Exploratorium",
+        "url": "https://annex.exploratorium.edu/cycling/gears1.html",
+        "supports": "How chainring and rear gear teeth affect wheel rotation."
+      }
+    ]
+  },
+  {
+    "id": "exp04-sundial",
+    "cycle": 4,
+    "batch": 4,
+    "intended_version": "1.0-expansion-04",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Clock That Runs on a Shadow",
+    "hook": "A sundial uses Earth's rotation to reveal the local solar time.",
+    "paragraphs": [
+      "Long before people carried phones, a shadow could help them estimate the time of day. A sundial uses a part called a gnomon to cast a shadow onto a surface marked with hours. As Earth turns, the Sun appears to move across the sky, causing the shadow to change direction and length. A common design uses a slanted gnomon aligned parallel to Earth's rotation axis. For a horizontal sundial, the arrangement of its hour marks depends on the latitude where it is intended to work. A dial made for one location may need adjustments to work properly at a very different latitude. The markings are a form of applied geometry rather than simply decorative numbers.",
+      "A sundial tells apparent solar time, which is not always the same as the time displayed on a modern clock. Solar noon is when the Sun crosses the local meridian, while a time zone uses a shared clock setting across a broad region. Your location within that zone affects the difference. Earth's tilted axis and changing orbital speed also produce seasonal differences between apparent solar time and the steady average time used by clocks. Some historic sundials even included tables to help users correct their readings. Clouds or darkness can prevent a traditional sundial from working at all. Despite those limitations, the instrument remains a clever way to use predictable astronomical motion. It connects the passage of hours to our position on a rotating planet."
+    ],
+    "word_count": 240,
+    "vocabulary": [
+      "gnomon"
+    ],
+    "ticker_text": "A sundial uses Earth's rotation to reveal the local solar time.",
+    "source_leads": [
+      {
+        "name": "Smithsonian National Museum of American History",
+        "url": "https://americanhistory.si.edu/collections/object/nmah_856464",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "NASA archived educational resource",
+        "url": "https://pwg.gsfc.nasa.gov/stargaze/Sundial.htm",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual illustration, not a documentary photograph or exact scientific or engineering diagram.",
+      "Dial markings are illustrative, not an authentic historical artifact or a calibrated working instrument."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 04 (2026-12-05)",
+      "alt": "A weathered stone sundial casting a shadow; markings are illustrative.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp04-sundial.webp",
+      "thumbnail": "assets/thumbnails/exp04-sundial.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-time-zones-make-jagged-lines-on-maps",
+      "c03b02-the-problem-every-flat-world-map-must-solve",
+      "c03b02-why-the-moon-shows-up-before-bedtime"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 9,
+    "tags": [
+      "History & Remarkable People",
+      "gnomon",
+      "sundial"
+    ],
+    "ad_teaser": "A sundial uses Earth's rotation to reveal the local solar time.",
+    "source_evidence": [
+      {
+        "name": "Smithsonian National Museum of American History",
+        "url": "https://americanhistory.si.edu/collections/object/nmah_856464",
+        "supports": "Historical dial, gnomon, location markings and clock corrections."
+      },
+      {
+        "name": "NASA archived educational resource",
+        "url": "https://pwg.gsfc.nasa.gov/stargaze/Sundial.htm",
+        "supports": "Latitude, gnomon orientation and time-zone differences."
+      }
+    ]
+  },
+  {
+    "id": "exp04-camera-obscura",
+    "cycle": 4,
+    "batch": 4,
+    "intended_version": "1.0-expansion-04",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "The Room That Becomes a Camera",
+    "hook": "A tiny opening can project an upside-down view of the world onto a wall.",
+    "paragraphs": [
+      "Picture a dark room with a tiny opening in one wall. Outside, there is a brightly lit landscape. If enough light passes through the opening, an image of that landscape can appear on the opposite wall, even without a glass lens. This is a camera obscura, a name meaning dark chamber. Light reflected from the upper part of an object travels through the small opening and reaches the lower part of the image surface. Light from the lower part travels upward across the opening. The rays crossing near the hole produce an inverted picture, turned upside down and reversed from side to side. The image is not stored anywhere; it is simply a pattern of light reaching the wall.",
+      "A pinhole limits which rays can reach each point on the projection surface. A large opening admits more light but can allow rays from nearby points to overlap, making the image blurry. A very small opening admits less light, and diffraction can also limit sharpness. The design therefore involves a trade-off between brightness and detail. Later camera systems commonly use lenses to gather more light and form images efficiently, and a sensor or film can record the image. The camera obscura has also been used as an aid for studying perspective and drawing scenes. Its basic idea helps explain how cameras transform a three-dimensional world into a two-dimensional picture, a concept that matters in photography, animation and video-game graphics."
+    ],
+    "word_count": 238,
+    "vocabulary": [
+      "camera obscura"
+    ],
+    "ticker_text": "A tiny opening can project an upside-down view of the world onto a wall.",
+    "source_leads": [
+      {
+        "name": "MIT computational photography",
+        "url": "https://people.csail.mit.edu/fredo/comp-photo-book/02-fundamentals-02-pinhole-image-formation-and-linear-perspective.html",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "University of Wisconsin–Madison",
+        "url": "https://wonders.physics.wisc.edu/make-a-pinhole-camera/",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual illustration, not a documentary photograph or exact scientific or engineering diagram.",
+      "Rendered beam is illustrative and does not precisely trace all light paths."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 04 (2026-12-05)",
+      "alt": "A dark room with a pinhole and inverted outdoor scene projected on a wall.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp04-camera-obscura.webp",
+      "thumbnail": "assets/thumbnails/exp04-camera-obscura.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-fiber-optics",
+      "c03b01-why-the-second-rainbow-flips-its-colors",
+      "c03b02-the-silent-space-between-comic-panels"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 9,
+    "tags": [
+      "Scientific Mysteries",
+      "camera obscura",
+      "camera obscura"
+    ],
+    "ad_teaser": "A tiny opening can project an upside-down view of the world onto a wall.",
+    "source_evidence": [
+      {
+        "name": "MIT computational photography",
+        "url": "https://people.csail.mit.edu/fredo/comp-photo-book/02-fundamentals-02-pinhole-image-formation-and-linear-perspective.html",
+        "supports": "Inverted images, pinhole geometry and historical drawing applications."
+      },
+      {
+        "name": "University of Wisconsin–Madison",
+        "url": "https://wonders.physics.wisc.edu/make-a-pinhole-camera/",
+        "supports": "Pinhole imaging and diffraction."
+      }
+    ]
+  },
+  {
+    "id": "exp04-chocolate-crystals",
+    "cycle": 4,
+    "batch": 4,
+    "intended_version": "1.0-expansion-04",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "Why Chocolate Has a Satisfying Snap",
+    "hook": "The invisible arrangement of cocoa butter can change how a chocolate bar feels.",
+    "paragraphs": [
+      "Two pieces of chocolate can contain similar ingredients and still behave differently when you break them. The explanation is hidden in the cocoa butter, the fat found in cacao beans. When melted cocoa butter solidifies, its molecules can arrange themselves in several different crystal structures. Scientists call these different forms polymorphs. The arrangement changes the physical properties of the solid fat, even though the basic molecules have not become a different ingredient. Chocolatiers try to encourage a particular crystal structure known as Form V because it helps chocolate develop the smooth surface and clean snap associated with a well-made bar. The microscopic crystals are much too small to see directly when you examine a piece of chocolate.",
+      "The process used to guide this arrangement is called tempering. Chocolate makers carefully control heating, cooling and mixing to encourage desirable crystal formation. Poorly controlled crystallization can leave chocolate with a softer texture or an uneven-looking surface. Even well-made chocolate may change during storage as its internal structure changes. Food scientists study these materials using specialized instruments rather than relying only on appearance. The same general idea, that molecular arrangement can affect a material's properties, appears in other areas of chemistry and engineering. When a chocolate bar breaks with a crisp sound, you are experiencing the result of ingredients, temperature history and microscopic organization working together. Making chocolate is a good example of why cooking and materials science have more in common than they might seem."
+    ],
+    "word_count": 243,
+    "vocabulary": [
+      "crystal structure"
+    ],
+    "ticker_text": "The invisible arrangement of cocoa butter can change how a chocolate bar feels.",
+    "source_leads": [
+      {
+        "name": "Scientific review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12063059/",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-021-25206-1",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual illustration, not a documentary photograph or exact scientific or engineering diagram.",
+      "Crystal inset is artistic and not a micrograph or an accurate molecular structure."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 04 (2026-12-05)",
+      "alt": "Broken pieces of chocolate with a conceptual magnified crystal inset.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp04-chocolate-crystals.webp",
+      "thumbnail": "assets/thumbnails/exp04-chocolate-crystals.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "founders-r05-popcorn",
+      "exp03-apple-browning",
+      "c03b02-the-tiny-living-helpers-that-lift-bread"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 9,
+    "tags": [
+      "Agriculture & Food",
+      "crystal structure",
+      "chocolate crystals"
+    ],
+    "ad_teaser": "The invisible arrangement of cocoa butter can change how a chocolate bar feels.",
+    "source_evidence": [
+      {
+        "name": "Scientific review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12063059/",
+        "supports": "Tempering, crystal forms, texture and snap."
+      },
+      {
+        "name": "Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-021-25206-1",
+        "supports": "Form V, microstructure, surface gloss and mechanical properties."
+      }
+    ]
+  },
+  {
+    "id": "exp04-keyboard-switches",
+    "cycle": 4,
+    "batch": 4,
+    "intended_version": "1.0-expansion-04",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "The Tiny Switch Beneath a Gaming Keyboard",
+    "hook": "Different mechanisms can make two keyboards feel remarkably different.",
+    "paragraphs": [
+      "Press a key on a mechanical keyboard and a tiny mechanism under the keycap moves. In a common mechanical switch design, the moving part is called a stem, and a spring helps return it to its resting position. As the stem travels downward, the switch changes its electrical state at a particular point in its movement. This is the actuation point, which is not necessarily the bottom of the key's travel. The keyboard's electronics detect the change and report the keystroke to the computer. Different switch designs can require different amounts of force or different amounts of movement before registering a press. The small parts inside the switch therefore have a surprisingly large effect on the way typing feels.",
+      "Mechanical switches are often grouped into three broad categories. A linear switch moves without a deliberately designed tactile bump. A tactile switch provides a noticeable change in resistance as it moves, while a clicky switch adds a distinct click sound to the experience. The categories describe feedback, not guaranteed speed or quality. Different models can have different spring forces, travel distances and sound characteristics, and the keyboard case and keycaps can also affect the sound. Other keyboard technologies may use optical or magnetic sensing rather than the ordinary metal contacts found in many traditional switches. Choosing a switch can involve balancing comfort, feedback and the amount of noise appropriate for a shared room. For game designers and computer engineers, a keyboard is one example of how a physical interface connects a person's movement to digital information."
+    ],
+    "word_count": 255,
+    "vocabulary": [
+      "actuation point"
+    ],
+    "ticker_text": "Different mechanisms can make two keyboards feel remarkably different.",
+    "source_leads": [
+      {
+        "name": "Cherry technical documentation",
+        "url": "https://www.cherry.de/en-us/company/cherry-technologies/mechanical-technology",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Cherry switch overview",
+        "url": "https://www.cherry.de/en-us/products/switches/mx-standard",
+        "status": "core_claims_screened"
+      },
+      {
+        "name": "Corsair technical support",
+        "url": "https://help.corsair.com/hc/en-us/articles/12833125006477-Keyboard-Switches-An-Introduction",
+        "status": "core_claims_screened"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual illustration, not a documentary photograph or exact scientific or engineering diagram.",
+      "Illustration is conceptual, not an exact switch assembly; technical sources are manufacturer documentation."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 04 (2026-12-05)",
+      "alt": "An exploded conceptual view of a mechanical keyboard switch with spring and keycap.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp04-keyboard-switches.webp",
+      "thumbnail": "assets/thumbnails/exp04-keyboard-switches.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-invisible-shapes-behind-video-game-hits",
+      "exp01-touchscreen",
+      "exp03-noise-cancel"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 9,
+    "tags": [
+      "Technology & Gaming",
+      "actuation point",
+      "keyboard switches"
+    ],
+    "ad_teaser": "Different mechanisms can make two keyboards feel remarkably different.",
+    "source_evidence": [
+      {
+        "name": "Cherry technical documentation",
+        "url": "https://www.cherry.de/en-us/company/cherry-technologies/mechanical-technology",
+        "supports": "Stem, spring, electrical contacts and actuation mechanism."
+      },
+      {
+        "name": "Cherry switch overview",
+        "url": "https://www.cherry.de/en-us/products/switches/mx-standard",
+        "supports": "Linear, tactile and clicky designs."
+      },
+      {
+        "name": "Corsair technical support",
+        "url": "https://help.corsair.com/hc/en-us/articles/12833125006477-Keyboard-Switches-An-Introduction",
+        "supports": "Switch actuation, travel and force differences."
+      }
+    ]
+  }
+]

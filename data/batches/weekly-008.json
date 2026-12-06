@@ -1,0 +1,1005 @@
+[
+  {
+    "id": "exp08-kingfisher-dive",
+    "cycle": 4,
+    "batch": 8,
+    "intended_version": "1.0-expansion-08",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Bird That Catches Fish Through an Optical Illusion",
+    "hook": "A diving kingfisher must deal with a tricky change in how light travels.",
+    "paragraphs": [
+      "Imagine looking into a clear stream and trying to grab a fish with your hand. The fish might not be quite where it appears to be. Light changes direction when it passes between water and air, so the image reaching your eyes can give you a misleading idea of the fish's depth. This bending of light is called refraction. Fish-eating kingfishers deal with that problem whenever they hunt from a perch above water. A common kingfisher can watch for prey, plunge beneath the surface, and catch a small fish with its pointed bill. Its visual abilities help it account for the difference between looking through air and looking through water.",
+      "The challenge does not end when the bird begins its dive. Once its head enters the water, the optical conditions change again. Researchers and wildlife specialists describe special features of kingfisher eyes that help the birds see effectively in both environments. Watching a successful hunt is a reminder that eyesight is not just about recognizing a sharp picture. An animal must also judge distance and coordinate its movements. A camera designer faces a related challenge when making equipment that works above and below the surface. A lens designed for one environment may behave differently in another. The kingfisher's world offers a fascinating connection between animal behavior and the physics of light."
+    ],
+    "word_count": 221,
+    "vocabulary": [
+      "refraction"
+    ],
+    "ticker_text": "A diving kingfisher must deal with a tricky change in how light travels.",
+    "source_leads": [
+      {
+        "name": "San Diego Zoo",
+        "url": "https://animals.sandiegozoo.org/animals/kingfisher",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Alaska Department of Fish and Game",
+        "url": "https://www.adfg.alaska.gov/index.cfm?adfg=soundswild.episode&id=kingfisher-eyes",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 08 (2026-12-05)",
+      "alt": "A blue and orange kingfisher diving toward a fish near the water surface.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp08-kingfisher-dive.webp",
+      "thumbnail": "assets/thumbnails/exp08-kingfisher-dive.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp07-archerfish",
+      "exp04-camera-obscura",
+      "exp03-owl-flight",
+      "exp02-eagle-thermals"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 13,
+    "tags": [
+      "Animals & Natural Life",
+      "refraction",
+      "kingfisher dive"
+    ],
+    "ad_teaser": "A diving kingfisher must deal with a tricky change in how light travels.",
+    "source_evidence": [
+      {
+        "name": "San Diego Zoo",
+        "url": "https://animals.sandiegozoo.org/animals/kingfisher",
+        "supports": "Diving behavior and adjustment for refraction."
+      },
+      {
+        "name": "Alaska Department of Fish and Game",
+        "url": "https://www.adfg.alaska.gov/index.cfm?adfg=soundswild.episode&id=kingfisher-eyes",
+        "supports": "Eye adaptations and the transition between air and water."
+      }
+    ]
+  },
+  {
+    "id": "exp08-prairie-dog-alarms",
+    "cycle": 4,
+    "batch": 8,
+    "intended_version": "1.0-expansion-08",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Warning Calls That Other Animals Listen To",
+    "hook": "A prairie dog alarm can be useful even to a bird that is not part of the colony.",
+    "paragraphs": [
+      "On an open grassland, it can be difficult for a small animal to keep track of danger from every direction. Prairie dogs live in colonies where they can use sounds to alert one another when a possible predator appears. These warning sounds are called alarm calls. A nearby prairie dog may become more alert or retreat toward a burrow after hearing a warning. Scientists study how different calls are connected to different threats and situations. An alarm does not need to be understood as a human sentence to carry useful information. The sound can change what another animal does, which is an important part of communication in the natural world.",
+      "What makes these warnings especially interesting is that the listeners are not always prairie dogs. Researchers associated with the Smithsonian studied long-billed curlews, grassland birds that can encounter some of the same predators. Their work found that the birds responded to black-tailed prairie dog alarm calls by changing their own behavior. A bird listening to a different species is sometimes described as eavesdropping. This is different from two species deliberately agreeing on a shared language. The bird can benefit simply by recognizing a sound that is connected with danger. Imagine hearing a warning shouted on a crowded sports field and deciding to look around, even if it was intended for someone else. In a grassland, useful information can travel between species."
+    ],
+    "word_count": 231,
+    "vocabulary": [
+      "alarm call"
+    ],
+    "ticker_text": "A prairie dog alarm can be useful even to a bird that is not part of the colony.",
+    "source_leads": [
+      {
+        "name": "Smithsonian National Zoo",
+        "url": "https://nationalzoo.si.edu/news/predator-alerts-bring-together-prairie-dogs-and-grassland-birds",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "University of Wyoming Extension",
+        "url": "https://wyoextension.org/publications/html/B1346/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 08 (2026-12-05)",
+      "alt": "Prairie dogs standing near their burrows while a bird of prey flies overhead.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp08-prairie-dog-alarms.webp",
+      "thumbnail": "assets/thumbnails/exp08-prairie-dog-alarms.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-how-honeybees-give-directions-without-words",
+      "exp01-bat-echo",
+      "exp07-sea-otter-tools",
+      "c03b01-the-shrub-steppe-is-not-empty-land"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 13,
+    "tags": [
+      "Animals & Natural Life",
+      "alarm call",
+      "prairie dog alarms"
+    ],
+    "ad_teaser": "A prairie dog alarm can be useful even to a bird that is not part of the colony.",
+    "source_evidence": [
+      {
+        "name": "Smithsonian National Zoo",
+        "url": "https://nationalzoo.si.edu/news/predator-alerts-bring-together-prairie-dogs-and-grassland-birds",
+        "supports": "Curlews respond to black-tailed prairie dog alarm calls."
+      },
+      {
+        "name": "University of Wyoming Extension",
+        "url": "https://wyoextension.org/publications/html/B1346/",
+        "supports": "Prairie dog colony alarms and predator warnings."
+      }
+    ]
+  },
+  {
+    "id": "exp08-kelp-forest",
+    "cycle": 4,
+    "batch": 8,
+    "intended_version": "1.0-expansion-08",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Underwater Forest Held Up by Tiny Balloons",
+    "hook": "Giant kelp uses gas-filled structures to reach sunlight near the ocean surface.",
+    "paragraphs": [
+      "A forest can exist where no tree could grow. Along some rocky ocean coastlines, enormous brown algae grow upward from the seafloor and create a habitat with many of the features of a forest on land. Giant kelp is not a tree, and its leaflike blades are not ordinary plant leaves. A structure called a holdfast attaches it to rocks. Flexible stems support its blades, while small gas-filled structures called pneumatocysts provide buoyancy. They help lift parts of the kelp toward brighter water near the surface. There, the blades can capture sunlight for photosynthesis. A kelp forest is therefore shaped partly by the same physical principle that makes a floating object rise in water.",
+      "Look closely at the different levels of a kelp forest and you can find more than one kind of habitat. Fish move between the long strands, small organisms live around the holdfasts, and animals gather near the leafy canopy. The kelp supplies food and places to hide, making it important to many other organisms. Conditions in the ocean can influence how well these forests grow, so scientists monitor changes in kelp habitats. For a designer, giant kelp also suggests an interesting question: how could a long flexible structure stay upright without a rigid trunk? Instead of building a stiff support, kelp takes advantage of the water around it. Its design is a living demonstration of buoyancy and adaptation."
+    ],
+    "word_count": 232,
+    "vocabulary": [
+      "pneumatocyst"
+    ],
+    "ticker_text": "Giant kelp uses gas-filled structures to reach sunlight near the ocean surface.",
+    "source_leads": [
+      {
+        "name": "Monterey Bay Aquarium",
+        "url": "https://www.montereybayaquarium.org/animals-the-ocean/ecosystems/kelp-forest",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Monterey Bay Aquarium",
+        "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/giant-kelp",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 08 (2026-12-05)",
+      "alt": "Sunlight shining through a tall kelp forest with fish swimming among the fronds.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp08-kelp-forest.webp",
+      "thumbnail": "assets/thumbnails/exp08-kelp-forest.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "founders-r05-ice-floats",
+      "exp07-sea-otter-tools",
+      "exp04-beaver-dams",
+      "exp06-hydrothermal-vents"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 13,
+    "tags": [
+      "Animals & Natural Life",
+      "pneumatocyst",
+      "kelp forest"
+    ],
+    "ad_teaser": "Giant kelp uses gas-filled structures to reach sunlight near the ocean surface.",
+    "source_evidence": [
+      {
+        "name": "Monterey Bay Aquarium",
+        "url": "https://www.montereybayaquarium.org/animals-the-ocean/ecosystems/kelp-forest",
+        "supports": "Holdfast, stipe, gas bladders and different forest habitats."
+      },
+      {
+        "name": "Monterey Bay Aquarium",
+        "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/giant-kelp",
+        "supports": "Buoyancy, canopy growth and organisms using kelp."
+      }
+    ]
+  },
+  {
+    "id": "exp08-petrified-wood",
+    "cycle": 4,
+    "batch": 8,
+    "intended_version": "1.0-expansion-08",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "When a Tree Becomes a Rock Without Losing Its Shape",
+    "hook": "Minerals can preserve the structure of wood long after the tree dies.",
+    "paragraphs": [
+      "At first glance, a piece of petrified wood might look like a log that has been painted with bright colors. Pick up an ordinary piece of wood and compare its texture with a photograph of a petrified log: you may recognize similar grain patterns even though the fossil contains a great deal of mineral material. One process that helps explain this is permineralization. Water carrying dissolved minerals moves through spaces in buried wood. Minerals can form solid crystals inside the original structure. In some cases, parts of the original wood are also replaced by minerals as the organic material breaks down. Under suitable conditions, tiny details of the original tree can survive in the resulting fossil.",
+      "Petrified Forest National Park in Arizona contains remarkable examples of wood rich in silica minerals, including quartz. Ancient volcanic ash helped provide silica that could be transported by water into buried wood. This did not happen during a single rainstorm. Fossilization depends on the conditions that surround the remains over long periods. A fossil log can tell scientists something about both the organism that once lived and the geological events that affected it after burial. The grain of a tree is therefore more than a pattern on a surface. When that structure survives inside a mineral fossil, it provides a connection to a landscape that no longer exists in the same form."
+    ],
+    "word_count": 228,
+    "vocabulary": [
+      "permineralization"
+    ],
+    "ticker_text": "Minerals can preserve the structure of wood long after the tree dies.",
+    "source_leads": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/articles/000/permineralization-and-replacement.htm",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Petrified Forest National Park",
+        "url": "https://www.nps.gov/pefo/learn/nature/petrified-wood.htm",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 08 (2026-12-05)",
+      "alt": "A colorful mineral-filled cross section of a petrified log in a dry rocky landscape.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp08-petrified-wood.webp",
+      "thumbnail": "assets/thumbnails/exp08-petrified-wood.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp01-tree-rings",
+      "exp01-basalt-columns",
+      "c03b01-mary-anning-and-the-creatures-hidden-in-stone",
+      "exp05-snow-crystals"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 13,
+    "tags": [
+      "Earth, Space & Weather",
+      "permineralization",
+      "petrified wood"
+    ],
+    "ad_teaser": "Minerals can preserve the structure of wood long after the tree dies.",
+    "source_evidence": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/articles/000/permineralization-and-replacement.htm",
+        "supports": "Distinction between mineral infilling and replacement."
+      },
+      {
+        "name": "Petrified Forest National Park",
+        "url": "https://www.nps.gov/pefo/learn/nature/petrified-wood.htm",
+        "supports": "Silica, quartz and preservation of wood structure."
+      }
+    ]
+  },
+  {
+    "id": "exp08-comet-tails",
+    "cycle": 4,
+    "batch": 8,
+    "intended_version": "1.0-expansion-08",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why a Comet Can Travel With Its Tail in Front",
+    "hook": "A comet’s tail direction depends on the Sun, not just its direction of travel.",
+    "paragraphs": [
+      "Imagine running across a field with a ribbon tied to your backpack. You would expect the ribbon to trail behind you. A comet does not always behave like that ribbon. Its central body, called a nucleus, contains frozen material, dust and rock. When a comet passes close enough to the Sun, some of its frozen material changes into gas and escapes, carrying dust outward. The cloud around the nucleus is called the coma. Light from the Sun and a stream of charged particles from the Sun affect that escaping material. This can create two long, differently shaped tails that make an otherwise small object visible from a great distance.",
+      "The ion tail consists of charged gas particles influenced by the solar wind. It generally extends directly away from the Sun. The dust tail is affected by sunlight and the motion of the dust particles, so it often curves. A comet moving away from the Sun can consequently have a tail extending partly ahead of its movement. Its tails are not simple indicators of which direction it is traveling. Astronomers can learn about the environment around the Sun by examining these glowing features. Think of the comet as a natural experiment: invisible forces change where visible material goes. By observing those changes, scientists can study processes happening in space that are difficult to see directly."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "solar wind"
+    ],
+    "ticker_text": "A comet’s tail direction depends on the Sun, not just its direction of travel.",
+    "source_leads": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/comets/facts/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "NASA Space Place",
+        "url": "https://spaceplace.nasa.gov/comets/en/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Artwork tail geometry is stylized and may misrepresent the Sun-relative orientation; replace or correct before student release."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 08 (2026-12-05)",
+      "alt": "A stylized comet with a blue ion tail and a pale dust tail near the Sun.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp08-comet-tails.webp",
+      "thumbnail": "assets/thumbnails/exp08-comet-tails.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp06-meteor-showers",
+      "founders-r05-aurora",
+      "exp05-saturn-rings",
+      "exp07-black-hole"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 13,
+    "tags": [
+      "Earth, Space & Weather",
+      "solar wind",
+      "comet tails"
+    ],
+    "ad_teaser": "A comet’s tail direction depends on the Sun, not just its direction of travel.",
+    "source_evidence": [
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/comets/facts/",
+        "supports": "Comet composition, coma, sunlight, solar wind and two tails."
+      },
+      {
+        "name": "NASA Space Place",
+        "url": "https://spaceplace.nasa.gov/comets/en/",
+        "supports": "Ion tail direction and differing dust tail orientation."
+      }
+    ]
+  },
+  {
+    "id": "exp08-lunar-footprints",
+    "cycle": 4,
+    "batch": 8,
+    "intended_version": "1.0-expansion-08",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Footprints That Do Not Wash Away in the Rain",
+    "hook": "The Moon preserves tracks because it has almost no atmosphere, but impacts still change its surface.",
+    "paragraphs": [
+      "If you walk across a sandy beach, your footprints might disappear during the next wave. A footprint left on a dusty trail can also be erased by wind, rain or another passing person. On the Moon, the conditions are very different. There is no substantial atmosphere to create ordinary weather, and there are no rivers or rainstorms washing across the surface. Astronauts who explored the Moon during the Apollo missions left boot prints in a loose layer of broken rock and fine particles known as regolith. NASA's Lunar Reconnaissance Orbiter has photographed the larger trails and other evidence of these visits from orbit many years after the astronauts left.",
+      "That does not mean the Moon is a perfectly preserved museum where nothing ever changes. Space rocks strike its surface, creating craters and sending pieces of material outward. Even tiny impacts can disturb and rearrange particles over time. Observations from the lunar orbiter have helped researchers measure how quickly this process affects the ground. A footprint may therefore survive much longer than a similar mark on Earth without lasting forever. These differences make the Moon a useful place to study how planetary surfaces change. A small impression in dust can also remind us that exploration leaves physical traces. Preserving scientifically and historically important sites will matter as more missions travel to the lunar surface."
+    ],
+    "word_count": 223,
+    "vocabulary": [
+      "regolith"
+    ],
+    "ticker_text": "The Moon preserves tracks because it has almost no atmosphere, but impacts still change its surface.",
+    "source_leads": [
+      {
+        "name": "NASA Lunar Reconnaissance Orbiter",
+        "url": "https://science.nasa.gov/solar-system/moon/10-cool-things-nasas-lunar-reconnaissance-orbiter-is-teaching-us-about-the-moon/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/news-release/earths-moon-hit-by-surprising-number-of-meteoroids/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Image is an imagined lunar scene, not a photograph of an Apollo footprint."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 08 (2026-12-05)",
+      "alt": "An illustrative astronaut boot print in gray lunar dust with Earth visible in the sky.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp08-lunar-footprints.webp",
+      "thumbnail": "assets/thumbnails/exp08-lunar-footprints.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp02-mars-samples",
+      "exp06-meteor-showers",
+      "c03b02-why-the-moon-shows-up-before-bedtime",
+      "exp04-lunar-eclipse"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 13,
+    "tags": [
+      "Earth, Space & Weather",
+      "regolith",
+      "lunar footprints"
+    ],
+    "ad_teaser": "The Moon preserves tracks because it has almost no atmosphere, but impacts still change its surface.",
+    "source_evidence": [
+      {
+        "name": "NASA Lunar Reconnaissance Orbiter",
+        "url": "https://science.nasa.gov/solar-system/moon/10-cool-things-nasas-lunar-reconnaissance-orbiter-is-teaching-us-about-the-moon/",
+        "supports": "Apollo tracks preserved in regolith; absence of wind and rain."
+      },
+      {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/news-release/earths-moon-hit-by-surprising-number-of-meteoroids/",
+        "supports": "Impacts and secondary ejecta churn lunar surface material."
+      }
+    ]
+  },
+  {
+    "id": "exp08-car-differential",
+    "cycle": 4,
+    "batch": 8,
+    "intended_version": "1.0-expansion-08",
+    "family": "Vehicles & Transportation",
+    "category": "Vehicles & Transportation",
+    "title": "Why Two Wheels Need Different Speeds in a Turn",
+    "hook": "A set of gears lets driven wheels travel different distances around a corner.",
+    "paragraphs": [
+      "Picture two students running side by side around a curved track, each staying in a different lane. The runner in the outside lane must cover more distance to reach the end of the curve. Car wheels face the same geometry when a vehicle turns. The outside wheel travels along a larger arc than the inside wheel. If two wheels of the same diameter were forced to rotate at exactly the same speed, at least one might scrub or slip against the road during a turn. Many vehicles solve this problem with a mechanical device called a differential, which allows the two driven wheels on an axle to rotate at different speeds while receiving torque.",
+      "Inside a common open differential, several small gears connect the two output shafts to a rotating carrier. As the vehicle turns, these gears allow the difference in wheel speeds needed by the two paths. On slippery ground, however, an open differential can have limitations: the amount of useful torque may be restricted by the wheel with less grip. Engineers use different designs to address those challenges. This is one reason off-road vehicles and racing vehicles may have different driveline arrangements. A differential is also a practical example of mathematics inside a machine. The length of each wheel's path affects how fast that wheel should rotate, and the gears allow those differences without needing two separate engines."
+    ],
+    "word_count": 230,
+    "vocabulary": [
+      "differential"
+    ],
+    "ticker_text": "A set of gears lets driven wheels travel different distances around a corner.",
+    "source_leads": [
+      {
+        "name": "Jönköping University Applied Mechanics",
+        "url": "https://mechanics.ju.se/MachineElements/transmissions.html",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "HSM University",
+        "url": "https://www.hsmuniversity.org/us/course/auto-310-drivetrains-and-transmissions/lesson-10-differentials-and-final-drives",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Cutaway is conceptual; gear engagement and construction are not a service diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 08 (2026-12-05)",
+      "alt": "A conceptual cutaway of an automobile axle with differential gears.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp08-car-differential.webp",
+      "thumbnail": "assets/thumbnails/exp08-car-differential.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp04-bicycle-gears",
+      "exp07-bike-suspension",
+      "c03b02-how-a-car-can-recharge-while-slowing-down",
+      "exp05-excavator"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 13,
+    "tags": [
+      "Vehicles & Transportation",
+      "differential",
+      "car differential"
+    ],
+    "ad_teaser": "A set of gears lets driven wheels travel different distances around a corner.",
+    "source_evidence": [
+      {
+        "name": "Jönköping University Applied Mechanics",
+        "url": "https://mechanics.ju.se/MachineElements/transmissions.html",
+        "supports": "Differential gear geometry and average output speeds."
+      },
+      {
+        "name": "HSM University",
+        "url": "https://www.hsmuniversity.org/us/course/auto-310-drivetrains-and-transmissions/lesson-10-differentials-and-final-drives",
+        "supports": "Wheel speed differences and open differential operation."
+      }
+    ]
+  },
+  {
+    "id": "exp08-vacuum-flask",
+    "cycle": 4,
+    "batch": 8,
+    "intended_version": "1.0-expansion-08",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "The Bottle That Uses Almost Nothing to Keep Things Warm",
+    "hook": "An insulating flask uses a space with very little matter to slow heat transfer.",
+    "paragraphs": [
+      "Imagine taking a warm drink into a snowy forest. An ordinary cup quickly loses heat to the surrounding air, but a well-insulated bottle can keep its contents warm for much longer. The secret is not a hidden heater. Many insulated bottles use two walls with a nearly empty space between them. This space is called a vacuum. Heat can travel through matter by conduction, and moving liquids or gases can carry heat by convection. With very little gas between the walls, those ways of transferring heat are greatly reduced. A vacuum does not stop all heat transfer, though, because energy can also travel across empty space as radiation.",
+      "Vacuum flasks often use reflective surfaces to reduce the transfer of thermal radiation. The cap and places where the walls connect also matter, because they can provide paths for heat to move. Eventually a warm drink will still cool down. The same design can help a cold drink stay cold, because insulation slows heat flow in either direction. It does not create coldness or warmth; it reduces the exchange of energy between the contents and the environment. Engineers use similar ideas in buildings, scientific instruments and equipment that must store materials at carefully controlled temperatures. The everyday insulated bottle is a useful reminder that sometimes the best material for a job is not another solid layer, but a carefully designed gap."
+    ],
+    "word_count": 229,
+    "vocabulary": [
+      "thermal insulation"
+    ],
+    "ticker_text": "An insulating flask uses a space with very little matter to slow heat transfer.",
+    "source_leads": [
+      {
+        "name": "University of Queensland Physics Museum",
+        "url": "https://physicsmuseum.uq.edu.au/vacuum-flask",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "University of Hong Kong Physics",
+        "url": "https://www.physics.hku.hk/~phys1055/lectures/chap01.html",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Cutaway is illustrative; glowing colors do not represent an actual internal heat source."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 08 (2026-12-05)",
+      "alt": "A conceptual cutaway of an insulated bottle next to a cold glass and a steaming mug.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp08-vacuum-flask.webp",
+      "thumbnail": "assets/thumbnails/exp08-vacuum-flask.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-how-a-heat-pump-moves-warmth-the-wrong-way",
+      "exp05-penguin-insulation",
+      "exp07-ice-cream-crystals",
+      "exp05-water-tower"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 13,
+    "tags": [
+      "Scientific Mysteries",
+      "thermal insulation",
+      "vacuum flask"
+    ],
+    "ad_teaser": "An insulating flask uses a space with very little matter to slow heat transfer.",
+    "source_evidence": [
+      {
+        "name": "University of Queensland Physics Museum",
+        "url": "https://physicsmuseum.uq.edu.au/vacuum-flask",
+        "supports": "Double walls, vacuum and reflective surfaces reduce heat transfer."
+      },
+      {
+        "name": "University of Hong Kong Physics",
+        "url": "https://www.physics.hku.hk/~phys1055/lectures/chap01.html",
+        "supports": "Conduction, convection and radiation in vacuum bottles."
+      }
+    ]
+  },
+  {
+    "id": "exp08-roman-roads",
+    "cycle": 4,
+    "batch": 8,
+    "intended_version": "1.0-expansion-08",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Roads That Connected an Ancient Empire",
+    "hook": "Roman roads reveal how a transportation network can change the way people and goods move.",
+    "paragraphs": [
+      "Think about a trip across a landscape with no paved highway, no modern bridge and no navigation app. A route that is easy to follow and usable in wet weather can make a huge difference. The Roman Empire developed networks of roads to connect important places, move soldiers and support travel. In Roman Britain, the army oversaw much of the early network after the invasion in the first century CE. Archaeologists study surviving road surfaces and the surrounding ground to understand how those routes were built. Some roads used layers of stones or gravel, and builders could shape the surface so that rainwater flowed away from the middle instead of collecting in puddles.",
+      "The raised or sloped shape of a road surface is known as camber. Ditches beside a road can also carry water away. These engineering choices help explain how certain routes remained important for long periods. Not every Roman road had the same construction, and many surviving roads have been altered by people in later centuries. The network also served the needs of an expanding empire, rather than benefiting everyone equally. Studying its design therefore involves history as well as civil engineering. A map of ancient roads can reveal which places were connected and which journeys mattered to the people who controlled the region. Roads are more than strips of ground: they influence trade, travel, communication and the organization of societies."
+    ],
+    "word_count": 233,
+    "vocabulary": [
+      "camber"
+    ],
+    "ticker_text": "Roman roads reveal how a transportation network can change the way people and goods move.",
+    "source_leads": [
+      {
+        "name": "English Heritage",
+        "url": "https://www.english-heritage.org.uk/learn/story-of-england/romans/roman-roads/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "MyLearning museum education",
+        "url": "https://www.mylearning.org/stories/roman-roads/how-the-romans-plotted-and-built-their-roads",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Historical reconstruction is not a documented specific road or period scene."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 08 (2026-12-05)",
+      "alt": "An imagined stone-paved Roman road with drainage alongside it and an aqueduct in the distance.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp08-roman-roads.webp",
+      "thumbnail": "assets/thumbnails/exp08-roman-roads.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp01-roman-concrete",
+      "exp02-greek-columns",
+      "c03b01-why-long-bridges-are-built-to-move",
+      "exp05-water-tower"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 13,
+    "tags": [
+      "History & Remarkable People",
+      "camber",
+      "roman roads"
+    ],
+    "ad_teaser": "Roman roads reveal how a transportation network can change the way people and goods move.",
+    "source_evidence": [
+      {
+        "name": "English Heritage",
+        "url": "https://www.english-heritage.org.uk/learn/story-of-england/romans/roman-roads/",
+        "supports": "Roman Britain road network and drainage ditches."
+      },
+      {
+        "name": "MyLearning museum education",
+        "url": "https://www.mylearning.org/stories/roman-roads/how-the-romans-plotted-and-built-their-roads",
+        "supports": "Road camber, drainage and construction."
+      }
+    ]
+  },
+  {
+    "id": "exp08-jacquard-loom",
+    "cycle": 4,
+    "batch": 8,
+    "intended_version": "1.0-expansion-08",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Machine That Read a Pattern From Holes in Cardboard",
+    "hook": "Long before digital computers, punched cards could instruct a loom to weave complex patterns.",
+    "paragraphs": [
+      "A woven picture might seem to be the result of hundreds of tiny decisions made by a person. Which thread should appear on top? Which should be hidden underneath? In a Jacquard-equipped loom, a mechanism helps control those decisions by reading holes in a sequence of cards. Each card contains a pattern of openings that influences which lengthwise threads are lifted for a particular stage of weaving. When the cards are arranged in a suitable order, the loom can repeat the pattern across the fabric. Changing the sequence of cards changes the instructions without requiring the same mechanism to be redesigned from scratch. This approach made complicated textile patterns easier to reproduce.",
+      "The idea is interesting to computer scientists as well as textile historians. A physical card can contain information that controls what a machine does. A hole and a solid area produce different mechanical responses, somewhat like a two-state signal. Later computing devices also used punched cards to represent instructions or data, although the machines and the meanings of the holes were different. The Jacquard mechanism was not a modern general-purpose computer, but it illustrates a key idea behind programmable equipment. Imagine designing a repeating pattern in a digital art program and asking the software to reproduce it. The loom demonstrates an earlier way to separate a creative design from the machinery that carries out the pattern."
+    ],
+    "word_count": 228,
+    "vocabulary": [
+      "punched card"
+    ],
+    "ticker_text": "Long before digital computers, punched cards could instruct a loom to weave complex patterns.",
+    "source_leads": [
+      {
+        "name": "Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8404795/ribbon-loom-with-jacquard-head",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Computer History Museum",
+        "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Loom artwork is conceptual and not a detailed historical mechanism reference."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 08 (2026-12-05)",
+      "alt": "A historical-style weaving loom with linked punched cards and patterned cloth.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp08-jacquard-loom.webp",
+      "thumbnail": "assets/thumbnails/exp08-jacquard-loom.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-ada-lovelace-saw-more-than-a-calculator",
+      "exp03-movable-type",
+      "exp06-retail-barcodes",
+      "exp07-antikythera"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 13,
+    "tags": [
+      "History & Remarkable People",
+      "punched card",
+      "jacquard loom"
+    ],
+    "ad_teaser": "Long before digital computers, punched cards could instruct a loom to weave complex patterns.",
+    "source_evidence": [
+      {
+        "name": "Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8404795/ribbon-loom-with-jacquard-head",
+        "supports": "Cards control hooks and warp threads."
+      },
+      {
+        "name": "Computer History Museum",
+        "url": "https://www.computerhistory.org/storageengine/punched-cards-control-jacquard-loom/",
+        "supports": "Jacquard punched cards and their place in computing history."
+      }
+    ]
+  },
+  {
+    "id": "exp08-vector-graphics",
+    "cycle": 4,
+    "batch": 8,
+    "intended_version": "1.0-expansion-08",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "The Picture You Can Enlarge Without Making It Blocky",
+    "hook": "A vector image stores shapes and paths instead of a fixed grid of colored squares.",
+    "paragraphs": [
+      "A photograph can look crisp when it is small and become blurry or blocky when you enlarge it far beyond its original size. That happens because a raster image contains a fixed grid of colored picture elements called pixels. A vector graphic stores a different kind of information. Instead of recording the color of every tiny square, it describes shapes, lines and curves using mathematical relationships. A computer can calculate where the edges should appear whenever the image is drawn at a new size. This makes vector graphics especially useful for logos, lettering, icons and illustrations that need to appear on everything from a tiny phone display to a large printed banner.",
+      "There is an important difference between the original vector artwork and a raster copy exported from it. Even a vector design eventually needs to be represented by the pixels of a screen or marks made by a printer. If you export it as a small raster image and later enlarge that file, it can lose detail just like any other small raster graphic. Keeping the editable vector original allows a designer to generate a new version at the size needed. Raster images remain excellent for detailed photographs, while vector tools are powerful for clean shapes and flexible design. Choosing between them is not about finding one format that always wins. It is about understanding the kind of information each image stores and matching that choice to the project."
+    ],
+    "word_count": 240,
+    "vocabulary": [
+      "vector graphic"
+    ],
+    "ticker_text": "A vector image stores shapes and paths instead of a fixed grid of colored squares.",
+    "source_leads": [
+      {
+        "name": "Adobe Photoshop documentation",
+        "url": "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/import-files/use-raster-and-vector-files.html",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Adobe",
+        "url": "https://www.adobe.com/creativecloud/file-types/image/comparison/raster-vs-vector.html",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 08 (2026-12-05)",
+      "alt": "The same mountain illustration shown as smooth vector shapes and enlarged blocky raster pixels.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp08-vector-graphics.webp",
+      "thumbnail": "assets/thumbnails/exp08-vector-graphics.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp07-rgb-pixels",
+      "exp05-animation-frames",
+      "exp04-camera-obscura",
+      "c03b02-can-you-really-use-that-picture-in-your-project"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 13,
+    "tags": [
+      "Technology & Gaming",
+      "vector graphic",
+      "vector graphics"
+    ],
+    "ad_teaser": "A vector image stores shapes and paths instead of a fixed grid of colored squares.",
+    "source_evidence": [
+      {
+        "name": "Adobe Photoshop documentation",
+        "url": "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/import-files/use-raster-and-vector-files.html",
+        "supports": "Raster pixel grid and scalable equation-defined vector graphics."
+      },
+      {
+        "name": "Adobe",
+        "url": "https://www.adobe.com/creativecloud/file-types/image/comparison/raster-vs-vector.html",
+        "supports": "Common use cases for photographs and vector logos."
+      }
+    ]
+  },
+  {
+    "id": "exp08-mayonnaise-emulsion",
+    "cycle": 4,
+    "batch": 8,
+    "intended_version": "1.0-expansion-08",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "How Mayonnaise Keeps Oil and Water Together",
+    "hook": "Tiny droplets and special molecules help create a creamy mixture from ingredients that usually separate.",
+    "paragraphs": [
+      "If you look at a bottle containing oil and water, you will usually see two separate layers. Mixing the liquids can briefly break one into small droplets, but those droplets tend to join together again. Mayonnaise demonstrates a way to make a mixture of these liquids that stays combined much more effectively. In traditional mayonnaise, tiny oil droplets are dispersed through a water-containing mixture. Egg yolk contains substances, including lecithin and proteins, that can help stabilize the droplets. These substances interact with both water and oil, making it harder for the small droplets to merge into a separate layer. A mixture like this is called an emulsion.",
+      "The size and arrangement of the droplets affect how the finished food feels. A spoonful of mayonnaise behaves differently from a cup of liquid oil because its internal structure is different. Food scientists study emulsions to understand how ingredients, processing and storage influence texture and stability. Similar principles appear in other products, including certain sauces and cosmetic creams. They also connect to the chemistry of soap, which involves molecules that interact with oil and water. The next time you see a smooth mixture of ingredients that normally separate, imagine looking at it with a powerful microscope. You might discover a complex arrangement of tiny droplets rather than one completely uniform substance. Everyday food can provide an example of sophisticated materials science."
+    ],
+    "word_count": 228,
+    "vocabulary": [
+      "emulsion"
+    ],
+    "ticker_text": "Tiny droplets and special molecules help create a creamy mixture from ingredients that usually separate.",
+    "source_leads": [
+      {
+        "name": "Mississippi State University Extension",
+        "url": "https://cto.extension.msstate.edu/publications/experiments-food-science-laboratory-manual-volume-2",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Oklahoma State University Extension",
+        "url": "https://extension.okstate.edu/fact-sheets/food-emulsifiers",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Food science explanation only, not a raw-egg recipe or food safety instruction; inset is conceptual."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 08 (2026-12-05)",
+      "alt": "A bowl of mayonnaise beside oil and egg yolk with a conceptual magnified view of droplets.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp08-mayonnaise-emulsion.webp",
+      "thumbnail": "assets/thumbnails/exp08-mayonnaise-emulsion.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-soap-oil",
+      "exp07-ice-cream-crystals",
+      "exp04-chocolate-crystals",
+      "exp06-sourdough-acids"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 13,
+    "tags": [
+      "Agriculture & Food",
+      "emulsion",
+      "mayonnaise emulsion"
+    ],
+    "ad_teaser": "Tiny droplets and special molecules help create a creamy mixture from ingredients that usually separate.",
+    "source_evidence": [
+      {
+        "name": "Mississippi State University Extension",
+        "url": "https://cto.extension.msstate.edu/publications/experiments-food-science-laboratory-manual-volume-2",
+        "supports": "Mayonnaise emulsion and egg yolk emulsifiers."
+      },
+      {
+        "name": "Oklahoma State University Extension",
+        "url": "https://extension.okstate.edu/fact-sheets/food-emulsifiers",
+        "supports": "Lecithin and proteins stabilize oil-water interfaces."
+      }
+    ]
+  }
+]

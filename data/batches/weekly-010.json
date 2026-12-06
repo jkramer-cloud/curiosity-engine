@@ -1,0 +1,980 @@
+[
+  {
+    "id": "exp10-chameleon-color",
+    "cycle": 4,
+    "batch": 10,
+    "intended_version": "1.0-expansion-10",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Lizard That Rearranges Its Own Colors",
+    "hook": "A panther chameleon can change how its skin reflects light without adding new paint.",
+    "paragraphs": [
+      "A panther chameleon can switch from a relatively quiet color pattern to a much brighter display. It is tempting to imagine the animal mixing different paints beneath its skin, but some of its most impressive changes involve the way light behaves. Scientists studying male panther chameleons found that certain skin cells contain extremely small crystals made of a substance called guanine. These crystals are arranged in a pattern. When the spacing between them changes, different wavelengths of light are reflected more strongly. The changing arrangement helps produce a shift in the visible color. Pigments and other skin layers contribute to the final appearance too, so the animal's colors are the result of several features working together.",
+      "This kind of color is called structural color because the physical structure of a material affects the light that reaches our eyes. It is different from simply adding a new pigment to the surface. The bright display of a panther chameleon can be part of communication with other chameleons. Color changes can also have other functions depending on the species and situation. A chameleon is not a magical copying machine that can instantly match every object or background it touches. Researchers study living skin to understand how tiny structures can control visible light. Engineers can take inspiration from natural materials when thinking about future displays and other optical technologies. The next time you see an animal with a brilliant color, consider whether its appearance comes from pigments, physical structure, or a combination of both."
+    ],
+    "word_count": 250,
+    "vocabulary": [
+      "structural color"
+    ],
+    "ticker_text": "A panther chameleon can change how its skin reflects light without adding new paint.",
+    "source_leads": [
+      {
+        "name": "University of Geneva",
+        "url": "https://www.unige.ch/medias/en/2015/cdp150310-en",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Nature Communications",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4366488/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 10 (2026-12-05)",
+      "alt": "A colorful chameleon on a branch, with patterned skin and independently positioned eyes.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp10-chameleon-color.webp",
+      "thumbnail": "assets/thumbnails/exp10-chameleon-color.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "founders-r05-octopus",
+      "exp07-rgb-pixels",
+      "exp05-mantis-shrimp"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 15,
+    "tags": [
+      "Animals & Natural Life",
+      "structural color",
+      "chameleon color"
+    ],
+    "ad_teaser": "A panther chameleon can change how its skin reflects light without adding new paint.",
+    "source_evidence": [
+      {
+        "name": "University of Geneva",
+        "url": "https://www.unige.ch/medias/en/2015/cdp150310-en",
+        "supports": "Guanine nanocrystal spacing and color changes in panther chameleons."
+      },
+      {
+        "name": "Nature Communications",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4366488/",
+        "supports": "Structural and pigment contributions and experimentally studied male panther chameleons."
+      }
+    ]
+  },
+  {
+    "id": "exp10-dung-beetle-stars",
+    "cycle": 4,
+    "batch": 10,
+    "intended_version": "1.0-expansion-10",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Beetle That Uses the Milky Way as a Compass",
+    "hook": "Some tiny travelers can keep a straight course using the glow of our galaxy.",
+    "paragraphs": [
+      "For a dung beetle that rolls a ball away from a pile of dung, getting away in a straight line can be useful. A winding trip might bring it back toward competitors instead of toward a quiet place. Researchers studying a nocturnal African dung beetle discovered a surprising way it maintains a direction at night. The animal can use the broad pattern of light from the Milky Way as a guide. It does not need to recognize individual stars or learn human constellations. Instead, the band of light across the sky provides a visual reference that can help the beetle keep its heading as it moves. Other celestial cues, such as sunlight or moonlight patterns, can also help different dung beetles orient themselves.",
+      "Scientists investigate this ability by comparing how beetles travel under different viewing conditions. A beetle that moves in a straight line when a celestial cue is visible but wanders when the cue is blocked provides evidence about the information it uses. Such experiments are especially interesting because insects have very small nervous systems compared with humans. Their navigation does not require a printed map, a satellite receiver, or a complicated understanding of astronomy. The beetle only needs information that helps solve its particular problem. Traveling steadily away from a crowded location is different from finding a specific address. Studying this distinction helps engineers think about what information a tiny autonomous robot might need to move efficiently through an unfamiliar environment."
+    ],
+    "word_count": 243,
+    "vocabulary": [
+      "orientation"
+    ],
+    "ticker_text": "Some tiny travelers can keep a straight course using the glow of our galaxy.",
+    "source_leads": [
+      {
+        "name": "Lund University",
+        "url": "https://www.lunduniversity.lu.se/publication/6e6b0a11-b2b5-4d8b-b37d-2a1a7e675149",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Current Biology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23352694/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Lund University",
+        "url": "https://portal.research.lu.se/en/publications/how-dung-beetles-steer-straight/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 10 (2026-12-05)",
+      "alt": "A dung beetle pushing a ball beneath a stylized starry night sky.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp10-dung-beetle-stars.webp",
+      "thumbnail": "assets/thumbnails/exp10-dung-beetle-stars.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp02-turtle-navigation",
+      "exp03-salmon-homing",
+      "exp04-gps-satellites"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 15,
+    "tags": [
+      "Animals & Natural Life",
+      "orientation",
+      "dung beetle stars"
+    ],
+    "ad_teaser": "Some tiny travelers can keep a straight course using the glow of our galaxy.",
+    "source_evidence": [
+      {
+        "name": "Lund University",
+        "url": "https://www.lunduniversity.lu.se/publication/6e6b0a11-b2b5-4d8b-b37d-2a1a7e675149",
+        "supports": "Milky Way orientation study."
+      },
+      {
+        "name": "Current Biology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23352694/",
+        "supports": "Evidence of celestial orientation by nocturnal dung beetles."
+      },
+      {
+        "name": "Lund University",
+        "url": "https://portal.research.lu.se/en/publications/how-dung-beetles-steer-straight/",
+        "supports": "Different celestial compass cues."
+      }
+    ]
+  },
+  {
+    "id": "exp10-flytrap-signals",
+    "cycle": 4,
+    "batch": 10,
+    "intended_version": "1.0-expansion-10",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Plant That Waits for a Second Signal",
+    "hook": "A Venus flytrap uses electrical activity to decide when its leaf should snap shut.",
+    "paragraphs": [
+      "Most leaves do not move quickly enough to capture an insect, but the Venus flytrap has a remarkable exception. Its trap is a modified leaf with two lobes and sensitive hairs on the inner surfaces. When something bends one of those hairs, the plant can produce an electrical signal called an action potential. A typical brief touch is not enough to close the trap. Two signals occurring close together in time can trigger the rapid movement. The exact timing and response depend on conditions and the way a hair is stimulated. Experiments have even shown that a single suitable movement of a hair can produce enough electrical activity to close the trap. The familiar two-touch rule is therefore a useful description, rather than an exceptionless law.",
+      "Waiting for sufficient stimulation helps reduce unnecessary trap closures. A passing disturbance may not be worth the effort of closing a leaf, while a moving insect can generate repeated signals. After capture, continued stimulation can contribute to the processes that allow the plant to digest its prey. Like other green plants, the Venus flytrap obtains energy from sunlight through photosynthesis. Captured insects supply nutrients that can be difficult to obtain from its natural soil. The trap is not a mouth in the animal sense, and the plant does not have a brain. Its cells can nevertheless detect information and respond to it. Studying these biological signals shows how surprisingly complex behavior can arise from the properties of living tissues."
+    ],
+    "word_count": 245,
+    "vocabulary": [
+      "action potential"
+    ],
+    "ticker_text": "A Venus flytrap uses electrical activity to decide when its leaf should snap shut.",
+    "source_leads": [
+      {
+        "name": "Journal of Experimental Botany",
+        "url": "https://academic.oup.com/jxb/article/62/6/1991/596441",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "PLOS Biology",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7351144/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Plant Physiology",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9478607/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 10 (2026-12-05)",
+      "alt": "A fly resting inside the open red and green lobes of a Venus flytrap.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp10-flytrap-signals.webp",
+      "thumbnail": "assets/thumbnails/exp10-flytrap-signals.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp06-pitcher-plants",
+      "exp09-leafcutter-ants",
+      "c03b01-can-lightning-help-feed-a-forest"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 15,
+    "tags": [
+      "Animals & Natural Life",
+      "action potential",
+      "flytrap signals"
+    ],
+    "ad_teaser": "A Venus flytrap uses electrical activity to decide when its leaf should snap shut.",
+    "source_evidence": [
+      {
+        "name": "Journal of Experimental Botany",
+        "url": "https://academic.oup.com/jxb/article/62/6/1991/596441",
+        "supports": "Electrical signals, sensory hairs, photosynthesis and rapid closure."
+      },
+      {
+        "name": "PLOS Biology",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7351144/",
+        "supports": "Exceptions to a simple two-touch rule."
+      },
+      {
+        "name": "Plant Physiology",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9478607/",
+        "supports": "Mechanical stimulation and closure thresholds."
+      }
+    ]
+  },
+  {
+    "id": "exp10-glacial-erratics",
+    "cycle": 4,
+    "batch": 10,
+    "intended_version": "1.0-expansion-10",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Giant Rock That Took a Ride on Ice",
+    "hook": "An out-of-place boulder can reveal the path of a vanished glacier.",
+    "paragraphs": [
+      "Imagine walking through a meadow and discovering an enormous boulder that looks different from the rock around it. There may be no cliff nearby from which it could have fallen. One possible explanation is a glacier. A glacier is a large mass of ice that moves slowly under the influence of gravity. As it travels, it can carry rocks that become trapped within or beneath the ice, or that fall onto its surface. When the glacier eventually melts, the rocks can be left behind in a new location. A rock transported and deposited by glacial ice is called a glacial erratic. Some erratics are small enough to overlook, while others stand out as striking features of a landscape.",
+      "Geologists can examine the mineral content and texture of a boulder and compare it with the rocks found elsewhere in a region. A match may help them identify a possible source and reconstruct the direction in which the glacier moved. Other evidence, including scratches in bedrock and deposits of mixed sediment, can strengthen the explanation. An isolated rock is not automatic proof of glacial transport, since landslides and other processes also move rocks. In Washington's Olympic National Park, glacial erratics are among the features that record past movement of ice. These clues help scientists picture an earlier landscape that no person living today could have directly observed. A boulder can be a piece of evidence in a much larger geological puzzle."
+    ],
+    "word_count": 239,
+    "vocabulary": [
+      "glacial erratic"
+    ],
+    "ticker_text": "An out-of-place boulder can reveal the path of a vanished glacier.",
+    "source_leads": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/articles/erratics.htm",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Olympic National Park",
+        "url": "https://www.nps.gov/olym/learn/nature/geology.htm",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 10 (2026-12-05)",
+      "alt": "A huge isolated boulder in a mountain meadow.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp10-glacial-erratics.webp",
+      "thumbnail": "assets/thumbnails/exp10-glacial-erratics.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp01-glacier-blue",
+      "c03b01-the-ancient-air-hidden-inside-ice",
+      "exp01-basalt-columns"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 15,
+    "tags": [
+      "Earth, Space & Weather",
+      "glacial erratic",
+      "glacial erratics"
+    ],
+    "ad_teaser": "An out-of-place boulder can reveal the path of a vanished glacier.",
+    "source_evidence": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/articles/erratics.htm",
+        "supports": "Glacial rock transport and deposition."
+      },
+      {
+        "name": "Olympic National Park",
+        "url": "https://www.nps.gov/olym/learn/nature/geology.htm",
+        "supports": "Washington glacial erratics and ice movement."
+      }
+    ]
+  },
+  {
+    "id": "exp10-exoplanet-transit",
+    "cycle": 4,
+    "batch": 10,
+    "intended_version": "1.0-expansion-10",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "How a Tiny Shadow Can Reveal Another World",
+    "hook": "Astronomers can find planets by watching distant stars grow slightly dimmer.",
+    "paragraphs": [
+      "Finding a planet around a distant star can be surprisingly difficult. The planet is usually much fainter than the star, and the two objects may appear extremely close together from Earth. Instead of trying to take a direct photograph of every planet, astronomers can look for changes in the star's brightness. If a planet passes between its star and our telescope, it blocks a small fraction of the light. This event is called a transit. Instruments measure the brightness repeatedly and record the results in a graph called a light curve. A small dip that repeats at regular intervals can be evidence of an orbiting planet. Larger planets generally block more of their star's visible surface, although other factors matter too.",
+      "Not every planet can be discovered with this method. Its orbit must be aligned so that it crosses the star's face from our point of view. Other events, including eclipses involving stars, can sometimes create signals that resemble a planetary transit. Astronomers use additional observations and careful analysis to check promising candidates. The spacing between repeated transits can reveal how long the planet takes to orbit its star. The depth of the dip, combined with information about the star, can help estimate the planet's size. In favorable cases, researchers can also study light that passes through a planet's atmosphere. This method turns an almost invisible shadow into measurements that can help scientists investigate worlds far beyond our own solar system."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "transit"
+    ],
+    "ticker_text": "Astronomers can find planets by watching distant stars grow slightly dimmer.",
+    "source_leads": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/exoplanets/whats-a-transit/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Planet and star sizes exaggerated; not to scale."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 10 (2026-12-05)",
+      "alt": "An exaggerated dark planet silhouette crossing a bright orange star.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp10-exoplanet-transit.webp",
+      "thumbnail": "assets/thumbnails/exp10-exoplanet-transit.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp06-solar-eclipse",
+      "exp02-spiral-galaxy",
+      "exp05-saturn-rings"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 15,
+    "tags": [
+      "Earth, Space & Weather",
+      "transit",
+      "exoplanet transit"
+    ],
+    "ad_teaser": "Astronomers can find planets by watching distant stars grow slightly dimmer.",
+    "source_evidence": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/exoplanets/whats-a-transit/",
+        "supports": "Transit light curves, detection and atmospheric observations."
+      }
+    ]
+  },
+  {
+    "id": "exp10-solar-sails",
+    "cycle": 4,
+    "batch": 10,
+    "intended_version": "1.0-expansion-10",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "The Spacecraft That Sails on Sunlight",
+    "hook": "A large, lightweight mirror can turn the pressure of light into motion through space.",
+    "paragraphs": [
+      "A sailboat uses moving air to help it travel across water. A solar sail spacecraft uses something much less familiar: the pressure of light. Light carries momentum even though its particles, called photons, have no rest mass. When sunlight strikes a reflective surface and changes direction, it transfers some momentum to that surface. The force is extremely small compared with the forces that push an ordinary sailboat, but space has very little drag. A lightweight spacecraft attached to a large reflective sail can gradually change its motion while sunlight continues to act on it. The sail is made from thin material supported by a structure that can unfold after launch, allowing a compact spacecraft to deploy a surprisingly large surface.",
+      "A solar sail does not need to expel a supply of rocket propellant to generate this particular force. Its direction and acceleration depend on the orientation of the sail, the spacecraft's mass, and the amount of sunlight available. Engineers can change the sail's angle to influence how the force acts on the spacecraft and alter its orbit over time. This does not mean that a solar sail can instantly fly anywhere or that it produces unlimited acceleration. Sunlight becomes weaker farther from the Sun, and operating the sail requires careful planning. NASA has tested technologies for deploying and controlling such structures. Solar sailing is an example of engineers using a small but continuous natural force to solve a transportation problem in an environment very different from Earth."
+    ],
+    "word_count": 247,
+    "vocabulary": [
+      "radiation pressure"
+    ],
+    "ticker_text": "A large, lightweight mirror can turn the pressure of light into motion through space.",
+    "source_leads": [
+      {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/smallspacecraft/what-is-acs3/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/solar-sail-propulsion-enabling-new-destinations-for-science-missions/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 10 (2026-12-05)",
+      "alt": "A conceptual spacecraft with a reflective square sail above Earth.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp10-solar-sails.webp",
+      "thumbnail": "assets/thumbnails/exp10-solar-sails.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-how-sailboats-travel-toward-the-wind",
+      "exp02-mars-samples",
+      "exp04-gps-satellites"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 15,
+    "tags": [
+      "Engineering & Energy",
+      "radiation pressure",
+      "solar sails"
+    ],
+    "ad_teaser": "A large, lightweight mirror can turn the pressure of light into motion through space.",
+    "source_evidence": [
+      {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/smallspacecraft/what-is-acs3/",
+        "supports": "Solar radiation pressure and deployable sails."
+      },
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/solar-sail-propulsion-enabling-new-destinations-for-science-missions/",
+        "supports": "Continuous photon pressure and propulsion tradeoffs."
+      }
+    ]
+  },
+  {
+    "id": "exp10-gyroscopes",
+    "cycle": 4,
+    "batch": 10,
+    "intended_version": "1.0-expansion-10",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "The Spinning Wheel That Resists Changing Direction",
+    "hook": "A gyroscope reveals a surprising property of rotating objects.",
+    "paragraphs": [
+      "A gyroscope can look like a toy made from a wheel and a few metal rings. Its behavior becomes surprising once the wheel is spinning. A rotating object has angular momentum, a quantity that describes its rotational motion and the direction of its spin axis. Changing that motion requires a torque, which is a turning effect produced by a force. If a spinning gyroscope is supported at one end of its axle, gravity produces a torque that can change the direction of its angular momentum. Under suitable conditions, instead of simply falling immediately, the axis moves around in a slower circular motion. This motion is called precession. It is not evidence that the spinning wheel has become lighter or that gravity has stopped working.",
+      "The interesting part is that the response depends on the direction of the applied torque as well as how much angular momentum the wheel has. As friction slows the wheel, its behavior changes. The rings surrounding some demonstration gyroscopes allow the spin axis to move in different directions, making these effects easier to observe. Engineers use rotational measurements in navigation and stabilization systems. Many modern electronic gyroscope sensors do not contain a large spinning wheel; they use other physical effects to detect rotation. Nevertheless, they serve a related purpose by providing information about how an object is turning. Understanding this information is valuable when designing aircraft, robots and controllers that need to respond to changing orientation."
+    ],
+    "word_count": 240,
+    "vocabulary": [
+      "angular momentum"
+    ],
+    "ticker_text": "A gyroscope reveals a surprising property of rotating objects.",
+    "source_leads": [
+      {
+        "name": "OpenStax University Physics",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/11-4-precession-of-a-gyroscope",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Modern sensor comparison requires additional source verification."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 10 (2026-12-05)",
+      "alt": "A brass demonstration gyroscope with a spinning central disk held in rings.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp10-gyroscopes.webp",
+      "thumbnail": "assets/thumbnails/exp10-gyroscopes.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-how-a-helicopter-stays-in-one-spot",
+      "exp09-ball-bearings",
+      "c03b01-why-spin-changes-a-table-tennis-rally"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 15,
+    "tags": [
+      "Engineering & Energy",
+      "angular momentum",
+      "gyroscopes"
+    ],
+    "ad_teaser": "A gyroscope reveals a surprising property of rotating objects.",
+    "source_evidence": [
+      {
+        "name": "OpenStax University Physics",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/11-4-precession-of-a-gyroscope",
+        "supports": "Angular momentum, torque and precession."
+      }
+    ]
+  },
+  {
+    "id": "exp10-pneumatic-tubes",
+    "cycle": 4,
+    "batch": 10,
+    "intended_version": "1.0-expansion-10",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "The Delivery System That Uses Air Instead of Wheels",
+    "hook": "A capsule can travel through a building inside a network of tubes powered by moving air.",
+    "paragraphs": [
+      "A hospital may have a transportation network that most visitors never notice. Instead of sending someone down a long hallway to deliver every small item, staff can use a pneumatic tube system. A container called a carrier fits inside a tube connecting different parts of the building. Equipment moves air through the network, creating pressure differences that push or draw the carrier along the pipe. The container can travel between stations without having its own motor or wheels. Some systems have branches and switching equipment that help route carriers toward their destinations. The idea is similar to using moving air to carry a lightweight object, but a building-sized network must be carefully designed to control the motion.",
+      "Hospitals use these systems to transport appropriate small items, such as certain laboratory specimens and medications. Not everything is suitable for this method. A carrier must protect its contents, and the system needs procedures that account for the item's fragility, handling requirements and destination. Equipment must also manage changes in direction and bring the container to a stop at the receiving station. Engineers plan the routes, airflow, and station locations to suit the building and the expected number of deliveries. The word pneumatic describes technology that uses air or another gas under pressure. It is related to hydraulics, which uses liquids to transmit forces, but these systems have different operating characteristics. Both show how a fluid can help move something without a direct mechanical connection."
+    ],
+    "word_count": 242,
+    "vocabulary": [
+      "pneumatic"
+    ],
+    "ticker_text": "A capsule can travel through a building inside a network of tubes powered by moving air.",
+    "source_leads": [
+      {
+        "name": "Swisslog Healthcare",
+        "url": "https://www.swisslog-healthcare.com/en-gb/products-and-services/transport-automation/transponet-pneumatic-tube-system",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "TransLogic",
+        "url": "https://www.translogic.com/en/thought-center/translogic-blog/how-a-pneumatic-tube-system-works",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 10 (2026-12-05)",
+      "alt": "A sealed red and white capsule traveling inside a clear conceptual tube.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp10-pneumatic-tubes.webp",
+      "thumbnail": "assets/thumbnails/exp10-pneumatic-tubes.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp05-excavator",
+      "exp06-navigation-locks",
+      "exp05-water-tower"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 15,
+    "tags": [
+      "Engineering & Energy",
+      "pneumatic",
+      "pneumatic tubes"
+    ],
+    "ad_teaser": "A capsule can travel through a building inside a network of tubes powered by moving air.",
+    "source_evidence": [
+      {
+        "name": "Swisslog Healthcare",
+        "url": "https://www.swisslog-healthcare.com/en-gb/products-and-services/transport-automation/transponet-pneumatic-tube-system",
+        "supports": "Carriers, pressure and suction, hospital transport."
+      },
+      {
+        "name": "TransLogic",
+        "url": "https://www.translogic.com/en/thought-center/translogic-blog/how-a-pneumatic-tube-system-works",
+        "supports": "Air valves and routing."
+      }
+    ]
+  },
+  {
+    "id": "exp10-roman-mosaics",
+    "cycle": 4,
+    "batch": 10,
+    "intended_version": "1.0-expansion-10",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Ancient Pictures Made From Thousands of Tiny Pieces",
+    "hook": "Roman mosaic artists used colored fragments to build elaborate pictures across floors and walls.",
+    "paragraphs": [
+      "Imagine designing a picture without a brush, a pencil, or a computer screen. Instead, you have a collection of small pieces of colored stone and glass. Ancient Roman mosaic makers arranged such pieces, called tesserae, into patterns and pictures. They could create repeating geometric shapes, animals, people and complicated scenes by choosing the color and position of each fragment. Mosaics decorated many kinds of buildings throughout the Roman world, including villas and baths. Some artists produced extremely detailed picture panels, while others created bold patterns that were meant to work across broad surfaces. The finished work depended not only on artistic design but also on careful preparation of the surface and placement of the pieces.",
+      "From a distance, a mosaic's individual pieces may seem to blend into a single image. Close up, the viewer can examine how the artist built curves, outlines and shading from small fragments. This is a useful comparison with modern digital pictures made from pixels, although tesserae are physical objects rather than lights on a display. The mosaic maker can choose different sizes and shapes for the pieces, whereas most digital screens use a regular grid. Archaeologists and conservators study surviving mosaics to learn about artistic choices, building practices, and the settings in which the objects were found. Preserving a mosaic can be especially complicated if its supporting surface has been damaged. An ancient floor is therefore both a work of art and an important source of historical evidence."
+    ],
+    "word_count": 243,
+    "vocabulary": [
+      "tesserae"
+    ],
+    "ticker_text": "Roman mosaic artists used colored fragments to build elaborate pictures across floors and walls.",
+    "source_leads": [
+      {
+        "name": "Getty Museum",
+        "url": "https://www.getty.edu/publications/romanmosaics/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Getty Museum",
+        "url": "https://www.getty.edu/publications/romanmosaics/introduction/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 10 (2026-12-05)",
+      "alt": "A fictional Roman-style mosaic portrait made of small colored tiles.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp10-roman-mosaics.webp",
+      "thumbnail": "assets/thumbnails/exp10-roman-mosaics.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp07-rgb-pixels",
+      "exp07-stained-glass",
+      "exp08-roman-roads"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 15,
+    "tags": [
+      "History & Remarkable People",
+      "tesserae",
+      "roman mosaics"
+    ],
+    "ad_teaser": "Roman mosaic artists used colored fragments to build elaborate pictures across floors and walls.",
+    "source_evidence": [
+      {
+        "name": "Getty Museum",
+        "url": "https://www.getty.edu/publications/romanmosaics/",
+        "supports": "Tesserae, materials, composition and architectural contexts."
+      },
+      {
+        "name": "Getty Museum",
+        "url": "https://www.getty.edu/publications/romanmosaics/introduction/",
+        "supports": "Construction, pavement preparation and detailed panels."
+      }
+    ]
+  },
+  {
+    "id": "exp10-anamorphic-art",
+    "cycle": 4,
+    "batch": 10,
+    "intended_version": "1.0-expansion-10",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Picture That Only Looks Right From One Spot",
+    "hook": "Artists can stretch an image so it becomes recognizable from a carefully chosen viewpoint.",
+    "paragraphs": [
+      "A sidewalk painting may look like a giant hole in the ground when photographed from one particular location. If you walk around to the side, the same image can appear stretched and distorted. This kind of visual trick is an example of anamorphosis, in which an image is deliberately transformed so that it appears correctly from a chosen angle or with a particular viewing device. The artist must consider the way a flat surface appears from the viewer's position. Portions of the picture that are farther from the intended viewpoint may need to be stretched on the surface so they look the right size from that spot. The effect depends on geometry and perspective, not on the pavement physically changing shape.",
+      "Artists were using related techniques centuries before digital image editing. In Hans Holbein the Younger's painting The Ambassadors, a strange elongated shape near the bottom becomes recognizable as a skull when viewed from the side. The unusual viewpoint changes the apparent proportions of the painted shape. Contemporary street artists can use perspective distortion to suggest three-dimensional objects on flat ground. A designer working on a computer can also investigate how transforming a grid changes the appearance of an image. Anamorphic artwork is a reminder that the picture reaching our eyes depends on both the object and where we are standing. It can be an interesting bridge between mathematics, art, photography and the visual illusions used in games and films."
+    ],
+    "word_count": 240,
+    "vocabulary": [
+      "anamorphosis"
+    ],
+    "ticker_text": "Artists can stretch an image so it becomes recognizable from a carefully chosen viewpoint.",
+    "source_leads": [
+      {
+        "name": "National Gallery, London",
+        "url": "https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "National Gallery, London",
+        "url": "https://www.nationalgallery.org.uk/paintings/catalogues/foister-2024/the-ambassadors",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Image is a conceptual illusion, not proof of a geometrically accurate pavement projection."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 10 (2026-12-05)",
+      "alt": "A conceptual pavement artwork creating the illusion of a waterfall and bridge.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp10-anamorphic-art.webp",
+      "thumbnail": "assets/thumbnails/exp10-anamorphic-art.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp09-stereoscopic-3d",
+      "exp08-vector-graphics",
+      "exp04-camera-obscura"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 15,
+    "tags": [
+      "History & Remarkable People",
+      "anamorphosis",
+      "anamorphic art"
+    ],
+    "ad_teaser": "Artists can stretch an image so it becomes recognizable from a carefully chosen viewpoint.",
+    "source_evidence": [
+      {
+        "name": "National Gallery, London",
+        "url": "https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors",
+        "supports": "Holbein’s anamorphic skull and side-view effect."
+      },
+      {
+        "name": "National Gallery, London",
+        "url": "https://www.nationalgallery.org.uk/paintings/catalogues/foister-2024/the-ambassadors",
+        "supports": "Perspective distortion and viewpoint."
+      }
+    ]
+  },
+  {
+    "id": "exp10-isbn-check-digit",
+    "cycle": 4,
+    "batch": 10,
+    "intended_version": "1.0-expansion-10",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "The Last Digit That Helps Catch a Book Number Mistake",
+    "hook": "A small arithmetic rule helps computers notice mistakes in an ISBN.",
+    "paragraphs": [
+      "The number printed near a book's barcode is often an International Standard Book Number, or ISBN. It identifies a particular publication and format so that bookstores, libraries, and publishers can keep track of books. A modern ISBN contains thirteen digits, but the final digit has a special job. It is a check digit, calculated from the preceding twelve digits. To calculate it, multiply the first digit by one, the second by three, the third by one, and continue alternating these weights. Add the twelve results. The check digit is the number from zero to nine that makes the total, including that last digit, a multiple of ten. If the first twelve weighted digits add to ninety-three, the correct check digit is seven.",
+      "A computer can repeat this calculation when someone enters an ISBN. If one digit has accidentally been changed, the total will no longer pass the check. The system can detect all single-digit substitutions, but it cannot catch every possible rearrangement or multiple-digit mistake. For example, some swaps of neighboring digits can leave the weighted total valid. A correct check digit also does not prove that a book exists or that an ISBN was officially assigned. It only establishes that the number satisfies this arithmetic rule. This simple system is a practical example of modular arithmetic, which focuses on remainders after division. A few multiplications and additions can help protect everyday information from common typing and scanning mistakes."
+    ],
+    "word_count": 239,
+    "vocabulary": [
+      "check digit"
+    ],
+    "ticker_text": "A small arithmetic rule helps computers notice mistakes in an ISBN.",
+    "source_leads": [
+      {
+        "name": "International ISBN Agency",
+        "url": "https://www.isbn-international.org/content/what-isbn/10",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Illustrated barcode is not a verified ISBN or scannable example; arithmetic in text is the example."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 10 (2026-12-05)",
+      "alt": "A conceptual book barcode with a magnified section; numbers are illustrative.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp10-isbn-check-digit.webp",
+      "thumbnail": "assets/thumbnails/exp10-isbn-check-digit.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-how-computers-notice-a-mistake-in-a-message",
+      "exp06-retail-barcodes",
+      "founders-r05-qr-codes"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 15,
+    "tags": [
+      "Technology & Gaming",
+      "check digit",
+      "isbn check digit"
+    ],
+    "ad_teaser": "A small arithmetic rule helps computers notice mistakes in an ISBN.",
+    "source_evidence": [
+      {
+        "name": "International ISBN Agency",
+        "url": "https://www.isbn-international.org/content/what-isbn/10",
+        "supports": "ISBN structure and modulus ten check digit with alternating weights 1 and 3."
+      }
+    ]
+  },
+  {
+    "id": "exp10-tea-oxidation",
+    "cycle": 4,
+    "batch": 10,
+    "intended_version": "1.0-expansion-10",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "How One Plant Makes Green, Oolong and Black Tea",
+    "hook": "The differences between several familiar teas begin with changes inside the harvested leaves.",
+    "paragraphs": [
+      "Green tea, oolong tea, and black tea can all come from the same species of plant, Camellia sinensis. The leaves do not need to begin as completely different colors. After harvest, tea producers use different processing methods to influence the chemical changes that take place inside them. One important process is oxidation, in which substances in the leaf react through chemical reactions involving oxygen. When leaf tissue is disturbed during processing, enzymes can help produce reactions that change the color, flavor, and aroma of the tea. Black tea is generally processed to allow extensive oxidation, while green tea is heated early in production to greatly reduce the activity of the enzymes involved. Oolong tea is typically processed to achieve an intermediate degree of oxidation.",
+      "The differences between teas are not explained by oxidation alone. The plant variety, growing environment, time of harvest, shaping, heating and drying all contribute to the finished product. Producers make decisions about these stages to create different aromas, textures and appearances. This is why two teas of the same broad type can taste quite different. Tea oxidation is also not the same as microbial fermentation, even though people sometimes use that word when describing traditional tea processing. Some other tea styles do involve microorganisms during production. Researchers and growers in Washington study tea cultivation and processing, making this familiar beverage a connection between agriculture, chemistry and food science. Processing helps determine the qualities of the finished tea."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "oxidation"
+    ],
+    "ticker_text": "The differences between several familiar teas begin with changes inside the harvested leaves.",
+    "source_leads": [
+      {
+        "name": "Washington State University Extension",
+        "url": "https://vegetables.wsu.edu/tea-types-and-home-processing/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Oregon State University",
+        "url": "https://lpi.oregonstate.edu/mic/food-beverages/tea",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 10 (2026-12-05)",
+      "alt": "Fresh green tea leaves beside darker processed tea leaves.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp10-tea-oxidation.webp",
+      "thumbnail": "assets/thumbnails/exp10-tea-oxidation.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-apple-browning",
+      "exp04-chocolate-crystals",
+      "exp06-sourdough-acids"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 15,
+    "tags": [
+      "Agriculture & Food",
+      "oxidation",
+      "tea oxidation"
+    ],
+    "ad_teaser": "The differences between several familiar teas begin with changes inside the harvested leaves.",
+    "source_evidence": [
+      {
+        "name": "Washington State University Extension",
+        "url": "https://vegetables.wsu.edu/tea-types-and-home-processing/",
+        "supports": "Tea types, early heat treatment and oxidation differences."
+      },
+      {
+        "name": "Oregon State University",
+        "url": "https://lpi.oregonstate.edu/mic/food-beverages/tea",
+        "supports": "Common plant species and different degrees of oxidation."
+      }
+    ]
+  }
+]

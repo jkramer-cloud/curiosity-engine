@@ -1,0 +1,1064 @@
+[
+  {
+    "id": "exp09-electric-eel",
+    "cycle": 4,
+    "batch": 9,
+    "intended_version": "1.0-expansion-09",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Fish That Carries Its Own Electric Power Supply",
+    "hook": "An electric eel can turn thousands of tiny biological cells into a powerful electrical signal.",
+    "paragraphs": [
+      "An electric eel does not need a wall outlet or a rechargeable battery to make electricity. It has special organs containing thousands of cells called electrocytes. Each cell can produce a small electrical difference when activated by the nervous system. Working together, the cells can generate a much larger electrical discharge than any one cell could produce alone. Think about how a string of small batteries can provide a larger voltage than a single battery. The comparison helps explain the fish's remarkable ability, although a living electric organ is not literally a collection of manufactured batteries. Electric eels are freshwater fish from South America, despite their name suggesting that they are ordinary eels.",
+      "Electrical signals serve more than one purpose. Weak signals help the fish explore its surroundings and communicate, while strong discharges can help it capture prey or defend itself. In murky water, information that does not depend entirely on sight can be especially valuable. Electricity is not exclusive to animals like the electric eel: nerves and muscles in your own body also depend on tiny electrical differences across cell membranes. What makes this fish unusual is the way it specializes and coordinates cells to produce an external discharge. The animal is a striking example of how evolution can turn an ordinary biological process into an extraordinary survival tool. The glowing arcs in the illustration are an artistic way to represent electricity, not what an observer should expect to see."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "electrocyte"
+    ],
+    "ticker_text": "An electric eel can turn thousands of tiny biological cells into a powerful electrical signal.",
+    "source_leads": [
+      {
+        "name": "Smithsonian National Zoo",
+        "url": "https://nationalzoo.si.edu/animals/electric-eel",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "American Museum of Natural History",
+        "url": "https://www.amnh.org/explore/ology/ology-cards/121-electric-eel?view=modal",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Illustrated electrical arcs are symbolic; do not depict a literal visible discharge."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 09 (2026-12-05)",
+      "alt": "An electric eel underwater with stylized blue electrical lines around its body.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp09-electric-eel.webp",
+      "thumbnail": "assets/thumbnails/exp09-electric-eel.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp01-bat-echo",
+      "exp08-kingfisher-dive",
+      "exp07-archerfish"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 14,
+    "tags": [
+      "Animals & Natural Life",
+      "electrocyte",
+      "electric eel"
+    ],
+    "ad_teaser": "An electric eel can turn thousands of tiny biological cells into a powerful electrical signal.",
+    "source_evidence": [
+      {
+        "name": "Smithsonian National Zoo",
+        "url": "https://nationalzoo.si.edu/animals/electric-eel",
+        "supports": "Electrical organs and weak and strong signals used in navigation, hunting and defense."
+      },
+      {
+        "name": "American Museum of Natural History",
+        "url": "https://www.amnh.org/explore/ology/ology-cards/121-electric-eel?view=modal",
+        "supports": "Electrocytes and their small individual electrical discharges."
+      }
+    ]
+  },
+  {
+    "id": "exp09-leafcutter-ants",
+    "cycle": 4,
+    "batch": 9,
+    "intended_version": "1.0-expansion-09",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Ants That Grow Their Own Food Underground",
+    "hook": "The leaves these insects carry are supplies for a hidden fungal garden.",
+    "paragraphs": [
+      "Imagine seeing a trail of tiny green umbrellas moving along the ground. Look more closely, and you might discover that each umbrella is a piece of a leaf carried by an ant. Leafcutter ants use their jaws to remove pieces of plants and transport them back to their colony. But the fresh leaves are not the main meal the workers are collecting. Instead, the insects use the plant material to support the growth of a fungus inside their nest. This living garden provides important food for the colony, especially its developing larvae. A leaf that begins its journey in the sunshine becomes part of a farming system that operates largely out of sight.",
+      "Different workers contribute to the survival of this underground community. Some gather plant material outside the nest, while others tend the fungus or care for the young. The colony depends on many small activities fitting together, much like a team running a large kitchen or greenhouse. The fungus benefits from the supplies and care it receives from the ants, and the ants gain a dependable source of food. This relationship is an example of mutualism, an interaction in which both partners benefit. Human farming and insect farming are not identical, but they share an interesting idea: instead of finding every meal ready to eat, a living system can be managed to produce food. The next time you see a trail of insects, consider what complicated work might be taking place somewhere you cannot see."
+    ],
+    "word_count": 247,
+    "vocabulary": [
+      "fungus garden"
+    ],
+    "ticker_text": "The leaves these insects carry are supplies for a hidden fungal garden.",
+    "source_leads": [
+      {
+        "name": "Arizona State University Ask A Biologist",
+        "url": "https://askabiologist.asu.edu/leafcutter-ant-colony",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Natural History Museum of Utah",
+        "url": "https://nhmu.utah.edu/articles/why-do-ants-farm",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Arizona State University",
+        "url": "https://askabiologist.asu.edu/leafcutter-castes",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 09 (2026-12-05)",
+      "alt": "Leafcutter ants carrying green leaf pieces along a branch.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp09-leafcutter-ants.webp",
+      "thumbnail": "assets/thumbnails/exp09-leafcutter-ants.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp07-lichen-partners",
+      "exp04-beaver-dams",
+      "exp06-pitcher-plants"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 14,
+    "tags": [
+      "Animals & Natural Life",
+      "fungus garden",
+      "leafcutter ants"
+    ],
+    "ad_teaser": "The leaves these insects carry are supplies for a hidden fungal garden.",
+    "source_evidence": [
+      {
+        "name": "Arizona State University Ask A Biologist",
+        "url": "https://askabiologist.asu.edu/leafcutter-ant-colony",
+        "supports": "Fungal food gardens and larval development."
+      },
+      {
+        "name": "Natural History Museum of Utah",
+        "url": "https://nhmu.utah.edu/articles/why-do-ants-farm",
+        "supports": "Leaf gathering, cultivation of fungi, and food for larvae."
+      },
+      {
+        "name": "Arizona State University",
+        "url": "https://askabiologist.asu.edu/leafcutter-castes",
+        "supports": "Different worker activities and colony care."
+      }
+    ]
+  },
+  {
+    "id": "exp09-mangrove-roots",
+    "cycle": 4,
+    "batch": 9,
+    "intended_version": "1.0-expansion-09",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Forest That Has Its Feet in the Ocean",
+    "hook": "Mangrove trees thrive where salt, tides and muddy soil make life difficult for most trees.",
+    "paragraphs": [
+      "A tree growing at the edge of the sea faces several problems at once. The ground may be soft, the water salty, and the mud short of oxygen. Mangroves are a group of trees and shrubs adapted to such coastal conditions. Different kinds use different solutions. Some keep much of the salt from entering through their roots, while others can release excess salt through special structures in their leaves. Certain mangrove roots rise above the sediment, allowing gases to move into parts of the plant that would otherwise have difficulty obtaining oxygen. Other roots spread outward from the trunk like supports beneath a tent, helping anchor the tree in unstable ground. Not every mangrove species has the same root shape or salt strategy.",
+      "A tangled mangrove shoreline is more than a collection of unusual trees. Beneath the water, spaces between roots provide shelter for young fish and other aquatic animals. The root network can trap sediment and reduce the force of waves, helping protect shorelines from erosion. Above the water, leaves and branches create places for other organisms to live. This is why losing a mangrove forest can affect more than the plants themselves. Imagine removing the walls and hiding places from an entire neighborhood: the residents would need somewhere else to survive. Mangroves show how the shape of a plant can influence an ecosystem. Their ability to survive difficult conditions also creates useful habitat for many species that could not build such a structure on their own."
+    ],
+    "word_count": 248,
+    "vocabulary": [
+      "intertidal"
+    ],
+    "ticker_text": "Mangrove trees thrive where salt, tides and muddy soil make life difficult for most trees.",
+    "source_leads": [
+      {
+        "name": "Smithsonian Ocean",
+        "url": "https://ocean.si.edu/ocean-life/plants-algae/mangroves",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "NOAA Fisheries",
+        "url": "https://www.fisheries.noaa.gov/news/july-26-international-mangrove-conservation-day",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "FAO",
+        "url": "https://www.fao.org/forestry/mangrove/ecology/en",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 09 (2026-12-05)",
+      "alt": "Mangrove trees with tangled roots extending into clear coastal water.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp09-mangrove-roots.webp",
+      "thumbnail": "assets/thumbnails/exp09-mangrove-roots.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp08-kelp-forest",
+      "exp04-beaver-dams",
+      "exp07-lichen-partners"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 14,
+    "tags": [
+      "Animals & Natural Life",
+      "intertidal",
+      "mangrove roots"
+    ],
+    "ad_teaser": "Mangrove trees thrive where salt, tides and muddy soil make life difficult for most trees.",
+    "source_evidence": [
+      {
+        "name": "Smithsonian Ocean",
+        "url": "https://ocean.si.edu/ocean-life/plants-algae/mangroves",
+        "supports": "Salt strategies, root structures and nursery habitats."
+      },
+      {
+        "name": "NOAA Fisheries",
+        "url": "https://www.fisheries.noaa.gov/news/july-26-international-mangrove-conservation-day",
+        "supports": "Shoreline stabilization and coastal protection."
+      },
+      {
+        "name": "FAO",
+        "url": "https://www.fao.org/forestry/mangrove/ecology/en",
+        "supports": "Intertidal adaptations and habitat functions."
+      }
+    ]
+  },
+  {
+    "id": "exp09-geyser-plumbing",
+    "cycle": 4,
+    "batch": 9,
+    "intended_version": "1.0-expansion-09",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Underground Plumbing That Makes a Geyser Erupt",
+    "hook": "Heat, water and a narrow natural passage create a spectacular eruption.",
+    "paragraphs": [
+      "A geyser can look like a fountain someone forgot to turn off, except that its power comes from deep underground. At Yellowstone National Park, water from rain and snow enters cracks in rock and encounters heat from the volcanic system below. In a geyser, the passages through which the water travels have restrictions that allow pressure and heat to build. Water under pressure can remain liquid at temperatures above its usual boiling point at the surface. When conditions allow some water to escape and pressure falls, more hot water can rapidly turn into steam. The expanding steam helps drive water out of the opening, producing a dramatic eruption. The geyser eventually loses enough heat and water for the eruption to end.",
+      "After an eruption, water can collect in the underground system again and begin heating. The timing depends on the particular arrangement of cracks, chambers and narrow passages, as well as how water and heat move through them. Not all hot springs become geysers: some let hot water circulate and release heat without building the pressure needed for an eruption. Scientists study the timing of eruptions and the changing behavior of these features to learn about hidden geology. Even familiar geysers can change their patterns as underground conditions change. Yellowstone's hot water can be extremely dangerous, so visitors must stay on designated trails and boardwalks. A geyser is a natural reminder that the ground beneath a quiet landscape may contain a complicated network of moving water and energy."
+    ],
+    "word_count": 248,
+    "vocabulary": [
+      "hydrothermal"
+    ],
+    "ticker_text": "Heat, water and a narrow natural passage create a spectacular eruption.",
+    "source_leads": [
+      {
+        "name": "USGS",
+        "url": "https://www.usgs.gov/volcanoes/yellowstone/science/yellowstones-active-hydrothermal-system",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "National Park Service",
+        "url": "https://home.nps.gov/teachers/classrooms/how-geysers-erupt.htm",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Park safety guidance and geothermal explanation require final specialist review."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 09 (2026-12-05)",
+      "alt": "A geyser shooting a tall white column of hot water and steam into the sky.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp09-geyser-plumbing.webp",
+      "thumbnail": "assets/thumbnails/exp09-geyser-plumbing.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp06-hydrothermal-vents",
+      "exp05-seismic-waves",
+      "exp05-water-tower"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 14,
+    "tags": [
+      "Earth, Space & Weather",
+      "hydrothermal",
+      "geyser plumbing"
+    ],
+    "ad_teaser": "Heat, water and a narrow natural passage create a spectacular eruption.",
+    "source_evidence": [
+      {
+        "name": "USGS",
+        "url": "https://www.usgs.gov/volcanoes/yellowstone/science/yellowstones-active-hydrothermal-system",
+        "supports": "Water origin, pressure, boiling and changing eruption intervals."
+      },
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+        "supports": "Constrictions, eruption and decrease in pressure."
+      },
+      {
+        "name": "National Park Service",
+        "url": "https://home.nps.gov/teachers/classrooms/how-geysers-erupt.htm",
+        "supports": "Pressure allows liquid water to exceed its usual boiling temperature."
+      }
+    ]
+  },
+  {
+    "id": "exp09-pulsar-beacon",
+    "cycle": 4,
+    "batch": 9,
+    "intended_version": "1.0-expansion-09",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Star That Acts Like a Cosmic Lighthouse",
+    "hook": "A rapidly spinning stellar remnant can send remarkably regular signals toward Earth.",
+    "paragraphs": [
+      "Imagine a lighthouse rotating on a dark coastline. From a distance, its beam appears as a flash each time the light points toward you. Something similar happens in space with an object called a pulsar. A pulsar is a rotating neutron star that astronomers observe through repeating pulses of radiation. A neutron star can form when the core of a massive star collapses during a stellar explosion. Despite containing enormous mass, the remnant is packed into an extremely small space compared with an ordinary star. It can also possess a powerful magnetic field. Radiation may be directed into beams that sweep through space as the star turns. If a beam crosses our line of sight, an instrument can detect a pulse.",
+      "The apparent blinking does not mean the entire star turns off and on. The repeating pattern comes from the geometry of the beam and the rotation of the star. Some pulsars rotate many times in a single second, giving astronomers an exceptionally regular sequence of signals to measure. They can be detected with instruments that observe forms of radiation beyond visible light, including radio waves. Studying the timing of their pulses provides a way to investigate extraordinary objects that are far too distant to visit. The glowing blue lines in the illustration are a visualization of a complex physical system, not a photograph of a star with visible light beams."
+    ],
+    "word_count": 231,
+    "vocabulary": [
+      "pulsar"
+    ],
+    "ticker_text": "A rapidly spinning stellar remnant can send remarkably regular signals toward Earth.",
+    "source_leads": [
+      {
+        "name": "NASA Hubble",
+        "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-pulsars/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "NASA Goddard",
+        "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Radiation beams and magnetic field lines are conceptual; not all radiation is visible."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 09 (2026-12-05)",
+      "alt": "A conceptual glowing neutron star with opposing radiation beams and magnetic field lines.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp09-pulsar-beacon.webp",
+      "thumbnail": "assets/thumbnails/exp09-pulsar-beacon.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp07-black-hole",
+      "exp02-spiral-galaxy",
+      "exp05-saturn-rings"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 14,
+    "tags": [
+      "Earth, Space & Weather",
+      "pulsar",
+      "pulsar beacon"
+    ],
+    "ad_teaser": "A rapidly spinning stellar remnant can send remarkably regular signals toward Earth.",
+    "source_evidence": [
+      {
+        "name": "NASA Hubble",
+        "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-pulsars/",
+        "supports": "Rotating radiation beams, neutron stars and lighthouse analogy."
+      },
+      {
+        "name": "NASA Goddard",
+        "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+        "supports": "Regular pulse intervals, magnetic fields and radiation."
+      }
+    ]
+  },
+  {
+    "id": "exp09-jupiter-red-spot",
+    "cycle": 4,
+    "batch": 9,
+    "intended_version": "1.0-expansion-09",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Storm That Outlasts Generations",
+    "hook": "Jupiter’s Great Red Spot is an enormous changing storm, not a mark on solid ground.",
+    "paragraphs": [
+      "If you look at a picture of Jupiter, you may notice a large reddish oval surrounded by bands of swirling clouds. This feature is called the Great Red Spot. It is a giant rotating storm in the atmosphere of Jupiter, not a crater or a red island on a solid surface. Jupiter is a gas giant, and its visible cloud patterns are part of a deep atmosphere. The Great Red Spot is an anticyclone, a rotating weather system associated with high pressure. Astronomers have watched it for many generations. Images taken at different times reveal that its shape, color and size do not stay exactly the same, even though the storm itself has endured for an extraordinarily long time.",
+      "Scientists can learn about Jupiter's winds by following cloud features as they move between images. Researchers using the Hubble Space Telescope have measured winds above four hundred miles per hour near the outer portion of the Great Red Spot. The spot also raises interesting questions about how a large storm can persist in a planet's atmosphere for so long. A changing size is not a contradiction: a feature can last for a long time while its shape and behavior continue to evolve. Watching Jupiter over many years helps researchers understand weather on a world very different from Earth. A single photograph might show an impressive swirl, but a collection of photographs taken over time tells the much more interesting story of an active atmosphere."
+    ],
+    "word_count": 243,
+    "vocabulary": [
+      "anticyclone"
+    ],
+    "ticker_text": "Jupiter’s Great Red Spot is an enormous changing storm, not a mark on solid ground.",
+    "source_leads": [
+      {
+        "name": "NASA Hubble",
+        "url": "https://science.nasa.gov/asset/hubble/the-great-red-spot-an-ancient-storm-in-jupiters-atmosphere/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "NASA Hubble",
+        "url": "https://science.nasa.gov/asset/hubble/winds-in-jupiters-great-red-spot/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/asset/hubble/jupiter-and-the-great-red-spot/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 09 (2026-12-05)",
+      "alt": "A close view of Jupiter’s colored cloud bands and a large reddish oval storm.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp09-jupiter-red-spot.webp",
+      "thumbnail": "assets/thumbnails/exp09-jupiter-red-spot.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp05-saturn-rings",
+      "exp03-cumulus",
+      "exp04-lunar-eclipse"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 14,
+    "tags": [
+      "Earth, Space & Weather",
+      "anticyclone",
+      "jupiter red spot"
+    ],
+    "ad_teaser": "Jupiter’s Great Red Spot is an enormous changing storm, not a mark on solid ground.",
+    "source_evidence": [
+      {
+        "name": "NASA Hubble",
+        "url": "https://science.nasa.gov/asset/hubble/the-great-red-spot-an-ancient-storm-in-jupiters-atmosphere/",
+        "supports": "Long-lived storm and changing color, size and shape."
+      },
+      {
+        "name": "NASA Hubble",
+        "url": "https://science.nasa.gov/asset/hubble/winds-in-jupiters-great-red-spot/",
+        "supports": "Wind speeds measured using images from 2009–2020."
+      },
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/asset/hubble/jupiter-and-the-great-red-spot/",
+        "supports": "Anticyclonic storm identification."
+      }
+    ]
+  },
+  {
+    "id": "exp09-ball-bearings",
+    "cycle": 4,
+    "batch": 9,
+    "intended_version": "1.0-expansion-09",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "The Tiny Steel Balls That Keep Machines Spinning",
+    "hook": "A bearing helps moving parts carry loads without scraping heavily against each other.",
+    "paragraphs": [
+      "A skateboard wheel, a small electric motor and many other rotating machines rely on a part that is easy to overlook: the bearing. Imagine a shaft turning inside a stationary housing. If the surfaces simply scrape against each other, friction can waste energy and wear away material. In a common ball bearing, small hard balls roll between an inner ring and an outer ring. The curved paths the balls travel along are called raceways. A cage usually keeps the balls spaced apart so they can move smoothly. The balls also carry forces between the rings, helping keep the rotating shaft in its intended position.",
+      "Rolling contact generally creates less friction than rubbing surfaces in this kind of arrangement, but a bearing is not perfectly frictionless. Its shape, materials, lubrication and cleanliness all affect how well it works. Engineers choose among different types according to the speed, size and direction of the forces a machine must handle. Roller bearings, for instance, use rolling elements with a different shape and contact area from balls. This matters because a tiny motor and a heavy industrial machine face very different demands. The shiny steel balls inside a bearing may seem simple, yet making their surfaces and surrounding rings accurately is essential for smooth motion. A bearing demonstrates an important engineering lesson: sometimes a machine works better because its designers change the way its parts touch, rather than merely supplying more power."
+    ],
+    "word_count": 237,
+    "vocabulary": [
+      "raceway"
+    ],
+    "ticker_text": "A bearing helps moving parts carry loads without scraping heavily against each other.",
+    "source_leads": [
+      {
+        "name": "NSK",
+        "url": "https://www.nsk.com/tools-resources/abc-bearings/bearing-basics/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "SKF",
+        "url": "https://www.skf.com/group/products/rolling-bearings/principles-of-rolling-bearing-selection/general-bearing-knowledge/bearing-basics?Information=true",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Bearing illustration is conceptual, not a service or assembly diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 09 (2026-12-05)",
+      "alt": "A close-up of polished steel balls sitting between the rings of a ball bearing.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp09-ball-bearings.webp",
+      "thumbnail": "assets/thumbnails/exp09-ball-bearings.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp04-bicycle-gears",
+      "exp08-car-differential",
+      "exp07-bike-suspension"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 14,
+    "tags": [
+      "Engineering & Energy",
+      "raceway",
+      "ball bearings"
+    ],
+    "ad_teaser": "A bearing helps moving parts carry loads without scraping heavily against each other.",
+    "source_evidence": [
+      {
+        "name": "NSK",
+        "url": "https://www.nsk.com/tools-resources/abc-bearings/bearing-basics/",
+        "supports": "Bearing rings, rolling elements, cages and lubrication."
+      },
+      {
+        "name": "SKF",
+        "url": "https://www.skf.com/group/products/rolling-bearings/principles-of-rolling-bearing-selection/general-bearing-knowledge/bearing-basics?Information=true",
+        "supports": "Rolling friction, contact area, speed and load tradeoffs."
+      }
+    ]
+  },
+  {
+    "id": "exp09-fresnel-lens",
+    "cycle": 4,
+    "batch": 9,
+    "intended_version": "1.0-expansion-09",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "The Lighthouse Lens That Makes a Small Lamp Go Far",
+    "hook": "A clever arrangement of glass can concentrate light without requiring a giant solid lens.",
+    "paragraphs": [
+      "A lighthouse needs to send a useful signal across a large stretch of water. A lamp alone spreads light in many directions, including directions that sailors do not need. A lens can redirect some of that light into a more concentrated beam, but making a very large conventional glass lens can require a thick, heavy piece of glass. In the nineteenth century, French physicist Augustin Fresnel developed a system that used carefully shaped sections of glass and prisms instead. These sections bend or redirect light from the lamp toward the desired direction. The stepped arrangement uses less glass than an equivalent large solid lens and can create a powerful beam that is visible much farther away than an unassisted lamp.",
+      "The lens does not create extra energy. Instead, it changes where the existing light goes, much as a flashlight reflector directs light forward rather than letting it spread freely around the bulb. Some lighthouse systems rotate their lenses to produce recognizable patterns of flashes. The pattern helps distinguish one lighthouse from another. Fresnel's idea also illustrates a broader lesson about design: a useful surface does not always need to be part of one massive object. By breaking the shape into smaller sections that redirect light in carefully chosen directions, engineers can make an optical device much more practical. Next time you see a lighthouse or a beam of light, think about how controlling direction can be as valuable as increasing power."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "Fresnel lens"
+    ],
+    "ticker_text": "A clever arrangement of glass can concentrate light without requiring a giant solid lens.",
+    "source_leads": [
+      {
+        "name": "California State Parks",
+        "url": "https://parks.ca.gov/?page_id=22009",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Library of Congress",
+        "url": "https://www.loc.gov/everyday-mysteries/categories/technology/item/how-is-lighthouse-light-magnified/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/articles/fresnel-lens.htm?trk=public_post_comment-text",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Historical lens is illustrative rather than an exact reconstruction."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 09 (2026-12-05)",
+      "alt": "Concentric glass rings in a lighthouse lens glowing around a central light.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp09-fresnel-lens.webp",
+      "thumbnail": "assets/thumbnails/exp09-fresnel-lens.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp04-camera-obscura",
+      "exp03-fiber-optics",
+      "exp09-pulsar-beacon"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 14,
+    "tags": [
+      "Engineering & Energy",
+      "Fresnel lens",
+      "fresnel lens"
+    ],
+    "ad_teaser": "A clever arrangement of glass can concentrate light without requiring a giant solid lens.",
+    "source_evidence": [
+      {
+        "name": "California State Parks",
+        "url": "https://parks.ca.gov/?page_id=22009",
+        "supports": "Stepped lens and prism arrangement."
+      },
+      {
+        "name": "Library of Congress",
+        "url": "https://www.loc.gov/everyday-mysteries/categories/technology/item/how-is-lighthouse-light-magnified/",
+        "supports": "Concentrating lighthouse illumination and lens design."
+      },
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/articles/fresnel-lens.htm?trk=public_post_comment-text",
+        "supports": "Fresnel lenses in historic lighthouses."
+      }
+    ]
+  },
+  {
+    "id": "exp09-water-clock",
+    "cycle": 4,
+    "batch": 9,
+    "intended_version": "1.0-expansion-09",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Clock That Tells Time by Losing Water",
+    "hook": "Ancient Egyptian timekeepers could measure passing time without a ticking mechanism.",
+    "paragraphs": [
+      "Before electric clocks or mechanical watches, people still needed ways to measure passing time. A sundial uses the position of a shadow, but that method does not work at night or whenever sunlight is missing. A water clock, sometimes called a clepsydra, offers a different solution. In one kind of clock, water flows slowly out of a vessel through a small opening. As the water level falls past marked positions inside the container, an observer can estimate the time that has passed. An important surviving Egyptian example is associated with the reign of Amenhotep III and was discovered at the Karnak temple complex. Its shape and markings are evidence that ancient timekeeping involved careful observation and design.",
+      "Building a useful water clock requires more than drilling a hole in a cup. Water can flow faster when the level is high than when it is low, so equal changes in water height do not automatically represent equal amounts of time. The shape of the vessel and the placement of its markings can help account for this problem. People in ancient Egypt also used systems in which the hours of the night varied with the season, adding another complication to measuring time. Modern clocks use different mechanisms, but they still depend on a process that changes in a predictable way. Water clocks remind us that mathematics, measurement and clever craftsmanship were important long before electronic devices existed."
+    ],
+    "word_count": 235,
+    "vocabulary": [
+      "clepsydra"
+    ],
+    "ticker_text": "Ancient Egyptian timekeepers could measure passing time without a ticking mechanism.",
+    "source_leads": [
+      {
+        "name": "McMaster University",
+        "url": "https://aea.mcmaster.ca/index.php/en/database/water-clocks",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co454/egyptian-water-clock",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Smithsonian Museum Conservation Institute",
+        "url": "https://mci.si.edu/node/1259383",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Generated vessel inscriptions are decorative, not readable ancient writing or an exact artifact."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 09 (2026-12-05)",
+      "alt": "A conceptual carved Egyptian water-clock vessel with interior measuring marks.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp09-water-clock.webp",
+      "thumbnail": "assets/thumbnails/exp09-water-clock.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp04-sundial",
+      "exp05-astrolabe",
+      "exp06-rosetta-stone"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 14,
+    "tags": [
+      "History & Remarkable People",
+      "clepsydra",
+      "water clock"
+    ],
+    "ad_teaser": "Ancient Egyptian timekeepers could measure passing time without a ticking mechanism.",
+    "source_evidence": [
+      {
+        "name": "McMaster University",
+        "url": "https://aea.mcmaster.ca/index.php/en/database/water-clocks",
+        "supports": "Outflow and inflow clocks, interior scale marks and ancient Egyptian use."
+      },
+      {
+        "name": "Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co454/egyptian-water-clock",
+        "supports": "Karnak example and vessel shape designed to regulate change in water level."
+      },
+      {
+        "name": "Smithsonian Museum Conservation Institute",
+        "url": "https://mci.si.edu/node/1259383",
+        "supports": "Seasonal variation in Egyptian night hours."
+      }
+    ]
+  },
+  {
+    "id": "exp09-cyanotype",
+    "cycle": 4,
+    "batch": 9,
+    "intended_version": "1.0-expansion-09",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Photographer Who Made Blue Pictures Without a Camera",
+    "hook": "Light-sensitive paper helped Anna Atkins turn plant specimens into remarkable images.",
+    "paragraphs": [
+      "A photograph does not always need a camera. In the nineteenth century, a process called cyanotype made it possible to create striking blue-and-white images with light-sensitive materials. The process was introduced by John Herschel in 1842 and relies on iron compounds that react when exposed to light. An object placed on sensitized paper can block some of the light, leaving a pale shape against a blue background after the image is processed. The British botanist Anna Atkins used this technique to record algae and other plants. In 1843, she began publishing a collection of cyanotype photographs of British algae. The detailed silhouettes allowed readers to examine the shapes and branching patterns of specimens that might otherwise be difficult to draw accurately.",
+      "Atkins's work is fascinating because it combines artistic composition with careful scientific documentation. A picture of a plant can be attractive while also recording information about its structure. The blue background and pale silhouette give each specimen a visual style that is still recognizable today. Unlike a photograph taken with a lens from a distance, a contact image records the way an object blocks or transmits light directly above the sensitive surface. In a technology class, this historical process offers another way to think about positive and negative space: sometimes the part of the image that appears empty is just as useful as the colored part. The illustrated fern is a new conceptual example of the appearance of a cyanotype, not an original print made by Atkins."
+    ],
+    "word_count": 248,
+    "vocabulary": [
+      "cyanotype"
+    ],
+    "ticker_text": "Light-sensitive paper helped Anna Atkins turn plant specimens into remarkable images.",
+    "source_leads": [
+      {
+        "name": "Victoria and Albert Museum",
+        "url": "https://www.vam.ac.uk/articles/cameraless-photography",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Natural History Museum",
+        "url": "https://www.nhm.ac.uk/discover/anna-atkins-cyanotypes-the-first-book-of-photographs.html",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Generated print is not an archival Atkins specimen; chemistry discussion is not a lab procedure."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 09 (2026-12-05)",
+      "alt": "A white fern silhouette on a textured deep-blue cyanotype-style print.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp09-cyanotype.webp",
+      "thumbnail": "assets/thumbnails/exp09-cyanotype.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp04-camera-obscura",
+      "exp08-vector-graphics",
+      "exp03-movable-type"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 14,
+    "tags": [
+      "History & Remarkable People",
+      "cyanotype",
+      "cyanotype"
+    ],
+    "ad_teaser": "Light-sensitive paper helped Anna Atkins turn plant specimens into remarkable images.",
+    "source_evidence": [
+      {
+        "name": "Victoria and Albert Museum",
+        "url": "https://www.vam.ac.uk/articles/cameraless-photography",
+        "supports": "Cyanotype process, iron salts, Herschel and Atkins."
+      },
+      {
+        "name": "Natural History Museum",
+        "url": "https://www.nhm.ac.uk/discover/anna-atkins-cyanotypes-the-first-book-of-photographs.html",
+        "supports": "Atkins’s 1843 botanical publication and connection between art and science."
+      }
+    ]
+  },
+  {
+    "id": "exp09-stereoscopic-3d",
+    "cycle": 4,
+    "batch": 9,
+    "intended_version": "1.0-expansion-09",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "How a Flat Screen Can Make a Mountain Look Far Away",
+    "hook": "Two slightly different images can help the brain perceive depth where the screen itself is flat.",
+    "paragraphs": [
+      "Hold a finger in front of your face and look at it with one eye closed, then switch eyes. The finger appears to shift against the background because your eyes view it from slightly different positions. This difference between the two images is called binocular disparity. The visual system can use it as a clue to how far away objects are. A stereoscopic movie or photograph uses the same general idea: it provides two views of a scene, one intended for the left eye and one for the right. Older red-and-cyan 3D glasses use colored filters to separate the views. Other systems use different techniques to deliver the appropriate image to each eye. The screen itself has not become a physical mountain or a deep room.",
+      "A single image can also suggest depth through perspective, shadows, overlapping objects and changes in apparent size. Artists use these clues to make a flat drawing feel like a place you could step inside. Stereoscopic imagery adds another kind of information, but it does not replace those other clues. Not everyone experiences stereoscopic depth in the same way, so a picture should still communicate clearly without special glasses. Game and movie designers need to consider how the two views work together, particularly when objects are intended to appear near the viewer. The red-and-cyan glasses in the illustration are an example of a viewing method; the illustration itself is not a tested stereoscopic image."
+    ],
+    "word_count": 239,
+    "vocabulary": [
+      "binocular disparity"
+    ],
+    "ticker_text": "Two slightly different images can help the brain perceive depth where the screen itself is flat.",
+    "source_leads": [
+      {
+        "name": "NASA STEREO",
+        "url": "https://stereo-ssc.nascom.nasa.gov/classroom/how.shtml",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Vision science review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3490636/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Illustration is not a functional anaglyph; accessibility and visual comfort remain review items."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 09 (2026-12-05)",
+      "alt": "Red and cyan 3D glasses in front of two slightly different mountain pictures.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp09-stereoscopic-3d.webp",
+      "thumbnail": "assets/thumbnails/exp09-stereoscopic-3d.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp08-vector-graphics",
+      "exp07-rgb-pixels",
+      "exp04-camera-obscura"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 14,
+    "tags": [
+      "Technology & Gaming",
+      "binocular disparity",
+      "stereoscopic 3d"
+    ],
+    "ad_teaser": "Two slightly different images can help the brain perceive depth where the screen itself is flat.",
+    "source_evidence": [
+      {
+        "name": "NASA STEREO",
+        "url": "https://stereo-ssc.nascom.nasa.gov/classroom/how.shtml",
+        "supports": "Binocular vision and separate left and right views."
+      },
+      {
+        "name": "Vision science review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3490636/",
+        "supports": "Binocular disparity and interactions with other depth cues."
+      }
+    ]
+  },
+  {
+    "id": "exp09-carbonation",
+    "cycle": 4,
+    "batch": 9,
+    "intended_version": "1.0-expansion-09",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "Where the Bubbles in Sparkling Water Were Hiding",
+    "hook": "A clear drink can hold invisible dissolved gas until a change in pressure releases it.",
+    "paragraphs": [
+      "Open a bottle of sparkling water and you hear a hiss. The liquid may look almost unchanged at first, but tiny bubbles soon begin rising through it. Those bubbles are mainly carbon dioxide, a gas that was dissolved in the drink. During commercial carbonation, carbon dioxide is introduced under pressure, which helps more of the gas remain dissolved in the water. Opening the container reduces the pressure above the liquid. Some of the dissolved gas can then leave the solution and form bubbles. This is a useful example of a solution that contains a gas rather than the solid substances people often think of when they hear the word dissolved. The carbon dioxide was present before the bubbles became visible.",
+      "Bubbles often begin at tiny imperfections on the inside of a glass or at small particles in the liquid. These places are called nucleation sites because they make it easier for a bubble to start growing. Once a bubble forms, it can rise and release gas at the surface. Temperature matters as well: carbon dioxide generally remains dissolved more readily in colder water than in warmer water under comparable conditions. Over time, an open drink loses much of its extra dissolved carbon dioxide and becomes flat. The change is not caused by all the water disappearing; it is a shift in how much gas stays in solution. A glass of sparkling water offers a small window into the chemistry of gases, pressure and temperature."
+    ],
+    "word_count": 244,
+    "vocabulary": [
+      "nucleation"
+    ],
+    "ticker_text": "A clear drink can hold invisible dissolved gas until a change in pressure releases it.",
+    "source_leads": [
+      {
+        "name": "American Chemical Society",
+        "url": "https://www.acs.org/education/activities/unleashing-carbon-dioxide.html",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "American Chemical Society",
+        "url": "https://www.acs.org/middleschoolchemistry/lessonplans/chapter5/lesson8.html",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Royal Society of Chemistry",
+        "url": "https://edu.rsc.org/experiments/equilibria-involving-carbon-dioxide-in-aqueous-solution/1728.article",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 09 (2026-12-05)",
+      "alt": "A close view of bubbles rising through a glass of sparkling water.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp09-carbonation.webp",
+      "thumbnail": "assets/thumbnails/exp09-carbonation.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-soap-oil",
+      "exp08-mayonnaise-emulsion",
+      "founders-r05-popcorn"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 14,
+    "tags": [
+      "Agriculture & Food",
+      "nucleation",
+      "carbonation"
+    ],
+    "ad_teaser": "A clear drink can hold invisible dissolved gas until a change in pressure releases it.",
+    "source_evidence": [
+      {
+        "name": "American Chemical Society",
+        "url": "https://www.acs.org/education/activities/unleashing-carbon-dioxide.html",
+        "supports": "Pressure, dissolved gas and nucleation sites."
+      },
+      {
+        "name": "American Chemical Society",
+        "url": "https://www.acs.org/middleschoolchemistry/lessonplans/chapter5/lesson8.html",
+        "supports": "Carbonation under pressure and temperature dependence."
+      },
+      {
+        "name": "Royal Society of Chemistry",
+        "url": "https://edu.rsc.org/experiments/equilibria-involving-carbon-dioxide-in-aqueous-solution/1728.article",
+        "supports": "Outgassing as pressure is reduced."
+      }
+    ]
+  }
+]

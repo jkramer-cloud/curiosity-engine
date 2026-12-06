@@ -1,0 +1,1024 @@
+[
+  {
+    "id": "exp07-archerfish",
+    "cycle": 4,
+    "batch": 7,
+    "intended_version": "1.0-expansion-07",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Fish That Shoots Its Dinner Out of a Tree",
+    "hook": "An archerfish turns a mouthful of water into a surprisingly accurate hunting tool.",
+    "paragraphs": [
+      "Imagine trying to knock a bug off a branch while looking up through the surface of a swimming pool. Archerfish face a similar challenge when they hunt insects above water. Instead of chasing every insect through the air, they can send a directed jet of water from their mouths. If the insect falls, it becomes a possible meal. The trick involves more than simply squirting water upward. Light changes direction as it crosses the boundary between air and water, a phenomenon called refraction. This means a target viewed through the surface may appear in a different position from the one you would expect. The fish must aim its water jet despite that optical complication.",
+      "Researchers have studied how archerfish adjust their shots when the size or distance of a target changes. Other experiments have explored how the fish respond when airflow alters the path of a water jet. These studies help scientists understand how an animal coordinates information from its eyes with the movements of its body. Imagine a video game in which the position of a target on your screen is slightly different from its actual location in the game world. Simply pointing at the picture might not be enough to score. The archerfish faces a real biological version of that problem, making it an unusually interesting subject for research into vision, movement and learning."
+    ],
+    "word_count": 226,
+    "vocabulary": [
+      "refraction"
+    ],
+    "ticker_text": "An archerfish turns a mouthful of water into a surprisingly accurate hunting tool.",
+    "source_leads": [
+      {
+        "name": "eLife research article",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11147504/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Journal of Experimental Biology",
+        "url": "https://doi.org/10.1242/jeb.233718",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 07 (2026-12-05)",
+      "alt": "An archerfish sends a stream of water toward an insect on a leaf above a stream.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp07-archerfish.webp",
+      "thumbnail": "assets/thumbnails/exp07-archerfish.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp06-pufferfish-circles",
+      "exp01-bat-echo",
+      "exp05-mantis-shrimp",
+      "exp04-camera-obscura"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 12,
+    "tags": [
+      "Animals & Natural Life",
+      "refraction",
+      "archerfish"
+    ],
+    "ad_teaser": "An archerfish turns a mouthful of water into a surprisingly accurate hunting tool.",
+    "source_evidence": [
+      {
+        "name": "eLife research article",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11147504/",
+        "supports": "Water-jet hunting, optical challenge, and adaptation to airflow."
+      },
+      {
+        "name": "Journal of Experimental Biology",
+        "url": "https://doi.org/10.1242/jeb.233718",
+        "supports": "Adjustment of jets for prey size and distance; coordinated fin movements."
+      }
+    ]
+  },
+  {
+    "id": "exp07-sea-otter-tools",
+    "cycle": 4,
+    "batch": 7,
+    "intended_version": "1.0-expansion-07",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Sea Otter That Brings a Rock to Lunch",
+    "hook": "A tough shell is less of a problem when you have a tool.",
+    "paragraphs": [
+      "A sea otter floating on its back may look as if it is taking a break, but it could be working on its next meal. Some sea otters use rocks or other hard objects to open animals with protective shells. A rock can act as a hammer or as a hard surface against which prey is struck. Instead of depending entirely on its teeth, an otter can use an object from its surroundings to help solve a difficult problem. Scientists call this tool use. The behavior is particularly interesting because the object is not part of the otter's body, unlike its paws or teeth, yet it can change which foods are accessible to the animal.",
+      "Not every otter uses tools equally often. Researchers have compared sea otters living in different parts of the Pacific coast and found considerable differences in their tool use. The kinds of prey available in a particular habitat help explain why tools may be more useful in some situations than others. Researchers have also investigated how tool use relates to the condition of otters' teeth and the foods they eat. The same basic idea appears in human engineering: choosing an appropriate tool can change the amount of effort a task requires and protect the person doing it. Observing sea otters helps scientists ask how animals respond to the resources and challenges of their environment."
+    ],
+    "word_count": 228,
+    "vocabulary": [
+      "tool use"
+    ],
+    "ticker_text": "A tough shell is less of a problem when you have a tool.",
+    "source_leads": [
+      {
+        "name": "USGS",
+        "url": "https://www.usgs.gov/publications/ecological-drivers-variation-tool-use-frequency-across-sea-otter-populations",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "UC Santa Cruz",
+        "url": "https://news.ucsc.edu/2024/05/sea-otters-tools/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 07 (2026-12-05)",
+      "alt": "A floating sea otter holds a stone beside a shell.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp07-sea-otter-tools.webp",
+      "thumbnail": "assets/thumbnails/exp07-sea-otter-tools.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp01-gecko-feet",
+      "exp06-pufferfish-circles",
+      "exp05-axolotl",
+      "exp02-clownfish-roommates"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 12,
+    "tags": [
+      "Animals & Natural Life",
+      "tool use",
+      "sea otter tools"
+    ],
+    "ad_teaser": "A tough shell is less of a problem when you have a tool.",
+    "source_evidence": [
+      {
+        "name": "USGS",
+        "url": "https://www.usgs.gov/publications/ecological-drivers-variation-tool-use-frequency-across-sea-otter-populations",
+        "supports": "Rock and shell tools, differences in tool use between populations."
+      },
+      {
+        "name": "UC Santa Cruz",
+        "url": "https://news.ucsc.edu/2024/05/sea-otters-tools/",
+        "supports": "Links between tools, prey choices and dental health."
+      }
+    ]
+  },
+  {
+    "id": "exp07-lichen-partners",
+    "cycle": 4,
+    "batch": 7,
+    "intended_version": "1.0-expansion-07",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Colorful Crust That Is Really a Partnership",
+    "hook": "Those patches on rocks and trees are living communities, not paint.",
+    "paragraphs": [
+      "A rock in the mountains may seem like a very unlikely place to find a living community. Look carefully, though, and you might see colorful patches that resemble paint, tiny leaves or crusts. Many of those growths are lichens. A lichen is formed through an association between a fungus and a partner that can capture energy from sunlight, usually an alga or a cyanobacterium. Through photosynthesis, the light capturing partner produces sugars that the fungus can use. The fungal partner provides much of the structure of the visible lichen. These partners form an association with properties that are different from those of either organism growing on its own.",
+      "The word symbiosis describes organisms of different kinds living in close association. It does not mean that every partnership is equally beneficial to every participant under every condition. Researchers continue investigating the complex relationships that allow lichens to survive, including additional organisms associated with some lichens. When looking at lichens outdoors, it is better to observe their colors and forms without scraping them away. Their variety offers a useful introduction to the idea that living things do not always fit into simple categories. The next time you see a colorful patch on a stone, consider how much biology could be happening within that small area and how different organisms can contribute to a shared structure."
+    ],
+    "word_count": 223,
+    "vocabulary": [
+      "symbiosis"
+    ],
+    "ticker_text": "Those patches on rocks and trees are living communities, not paint.",
+    "source_leads": [
+      {
+        "name": "US Fish and Wildlife Service",
+        "url": "https://www.fws.gov/story/2023-12/lichen-what-fungus-it",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 07 (2026-12-05)",
+      "alt": "Orange, pale green and yellow lichens grow across a rough stone surface.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp07-lichen-partners.webp",
+      "thumbnail": "assets/thumbnails/exp07-lichen-partners.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-shrub-steppe-is-not-empty-land",
+      "exp04-autumn-leaves",
+      "exp06-pitcher-plants",
+      "exp06-hydrothermal-vents"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 12,
+    "tags": [
+      "Animals & Natural Life",
+      "symbiosis",
+      "lichen partners"
+    ],
+    "ad_teaser": "Those patches on rocks and trees are living communities, not paint.",
+    "source_evidence": [
+      {
+        "name": "US Fish and Wildlife Service",
+        "url": "https://www.fws.gov/story/2023-12/lichen-what-fungus-it",
+        "supports": "Fungal partnership with photosynthetic algae or cyanobacteria and production of sugars."
+      }
+    ]
+  },
+  {
+    "id": "exp07-permafrost",
+    "cycle": 4,
+    "batch": 7,
+    "intended_version": "1.0-expansion-07",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Ground That Can Stay Frozen for Centuries",
+    "hook": "Beneath a summer landscape, some ground may never have thawed in your lifetime.",
+    "paragraphs": [
+      "Imagine standing on a grassy landscape during a warm summer day and discovering that the ground a short distance below your feet is still frozen. Permafrost is ground that stays at or below the freezing temperature of water for at least two consecutive years. It can consist of soil, sediment or rock, and it does not have to contain large quantities of visible ice. Some permafrost has remained cold for much longer than two years. Much of it occurs in the Arctic, although it also exists in some high mountain environments. The upper ground above permafrost can thaw during warm months and freeze again when winter returns. Scientists call this seasonally changing region the active layer.",
+      "The difference between a frozen surface and permanently cold ground matters when people build roads, houses or other structures in northern regions. In places where the ground contains a great deal of ice, thawing can cause the surface to settle or change shape. Researchers study temperature measurements and changes to the landscape to learn how frozen ground responds to changing conditions. Some frozen layers also preserve old organic material, making them useful records of past environments. Permafrost demonstrates that the weather we experience above ground is only part of the story. The ground beneath a landscape has its own temperature history, which can extend far beyond a single season."
+    ],
+    "word_count": 225,
+    "vocabulary": [
+      "permafrost"
+    ],
+    "ticker_text": "Beneath a summer landscape, some ground may never have thawed in your lifetime.",
+    "source_leads": [
+      {
+        "name": "National Snow and Ice Data Center",
+        "url": "https://nsidc.org/learn/parts-cryosphere/frozen-ground-permafrost",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "National Snow and Ice Data Center",
+        "url": "https://nsidc.org/learn/parts-cryosphere/frozen-ground-permafrost/science-frozen-ground",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 07 (2026-12-05)",
+      "alt": "A conceptual tundra cutaway reveals ice-rich ground beneath summer vegetation.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp07-permafrost.webp",
+      "thumbnail": "assets/thumbnails/exp07-permafrost.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-ancient-air-hidden-inside-ice",
+      "exp01-glacier-blue",
+      "exp05-seismic-waves",
+      "founders-r05-ice-floats"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 12,
+    "tags": [
+      "Earth, Space & Weather",
+      "permafrost",
+      "permafrost"
+    ],
+    "ad_teaser": "Beneath a summer landscape, some ground may never have thawed in your lifetime.",
+    "source_evidence": [
+      {
+        "name": "National Snow and Ice Data Center",
+        "url": "https://nsidc.org/learn/parts-cryosphere/frozen-ground-permafrost",
+        "supports": "Two-year temperature definition, geographic distribution and active layer."
+      },
+      {
+        "name": "National Snow and Ice Data Center",
+        "url": "https://nsidc.org/learn/parts-cryosphere/frozen-ground-permafrost/science-frozen-ground",
+        "supports": "Seasonal ground temperatures, ancient frozen material and signs of thaw."
+      }
+    ]
+  },
+  {
+    "id": "exp07-black-hole",
+    "cycle": 4,
+    "batch": 7,
+    "intended_version": "1.0-expansion-07",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "How Can You See Something That Traps Light?",
+    "hook": "Astronomers find black holes by studying what happens around them.",
+    "paragraphs": [
+      "If light cannot escape a black hole, how can astronomers learn anything about one? The answer begins with the difference between the black hole itself and its surroundings. The boundary beyond which light cannot escape is called the event horizon. Outside that boundary, nearby material can still produce light. Gas moving around some black holes becomes extremely hot and can form a glowing structure known as an accretion disk. Telescopes may detect radiation from that material. Scientists also investigate how a black hole's gravity affects the motion of nearby objects, because an object does not have to shine in order to exert gravity. A black hole is not simply an empty region of space.",
+      "A bright ring in an illustration of a black hole is not a picture of light escaping from inside the event horizon. Instead, such images often represent radiation produced by material outside it and the bending of light by strong gravity. Not every black hole has a bright disk of material surrounding it. Astronomers therefore use different methods to study different black holes, including observations of nearby gas and stars. This is an example of indirect evidence, a powerful idea in science. You might not see the wind itself, but you can observe leaves moving in response to it. In a similar way, astronomers investigate an invisible object by studying its effects on the visible universe."
+    ],
+    "word_count": 230,
+    "vocabulary": [
+      "event horizon"
+    ],
+    "ticker_text": "Astronomers find black holes by studying what happens around them.",
+    "source_leads": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/universe/black-holes/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/universe/black-holes/anatomy/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 07 (2026-12-05)",
+      "alt": "A conceptual black hole is surrounded by a luminous disk of hot material.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp07-black-hole.webp",
+      "thumbnail": "assets/thumbnails/exp07-black-hole.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp02-spiral-galaxy",
+      "exp05-saturn-rings",
+      "exp02-mars-samples",
+      "exp03-star-twinkle"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 12,
+    "tags": [
+      "Earth, Space & Weather",
+      "event horizon",
+      "black hole"
+    ],
+    "ad_teaser": "Astronomers find black holes by studying what happens around them.",
+    "source_evidence": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/universe/black-holes/",
+        "supports": "Black-hole gravity and the event horizon; black hole examples."
+      },
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/universe/black-holes/anatomy/",
+        "supports": "Accretion disk and observations of light from surrounding material."
+      }
+    ]
+  },
+  {
+    "id": "exp07-red-sunset",
+    "cycle": 4,
+    "batch": 7,
+    "intended_version": "1.0-expansion-07",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why the Sky Turns Into a Giant Orange Canvas",
+    "hook": "Sunlight travels through a longer path of air near the horizon.",
+    "paragraphs": [
+      "The same Sun that illuminates a blue afternoon sky can make the horizon look orange or red in the evening. The change happens because sunlight must travel through Earth's atmosphere before reaching our eyes. Sunlight contains a mixture of visible wavelengths that we perceive as different colors. Small molecules in the atmosphere scatter shorter visible wavelengths more strongly than longer ones. When the Sun is high in the sky, scattered blue light reaches us from many directions, helping create the familiar blue appearance of the daytime sky. When the Sun approaches the horizon, its direct light travels through a much longer path of atmosphere, so more of the shorter wavelengths are scattered away from that path.",
+      "The remaining direct light can appear warmer in color, and clouds illuminated by that light may reflect or scatter it toward an observer. Different clouds, airborne particles and viewing conditions can change the appearance of a sunset, which is why two evenings rarely look exactly alike. The effect offers a useful connection between atmospheric science and visual design. A photographer may notice that the colors of a landscape change dramatically even though the objects in the landscape stay the same. The color of the light falling on a surface is part of what determines the color we see. Enjoy the colors from a safe viewpoint without staring directly at the Sun."
+    ],
+    "word_count": 227,
+    "vocabulary": [
+      "scattering"
+    ],
+    "ticker_text": "Sunlight travels through a longer path of air near the horizon.",
+    "source_leads": [
+      {
+        "name": "National Weather Service",
+        "url": "https://www.weather.gov/fgz/SkyBlue",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "NOAA",
+        "url": "https://www.noaa.gov/jetstream/clouds/color-of-clouds",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Safety wording and technical accuracy require additional review; no operating or maintenance procedure supplied."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 07 (2026-12-05)",
+      "alt": "Red and orange sunset clouds glow over a mountain valley.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp07-red-sunset.webp",
+      "thumbnail": "assets/thumbnails/exp07-red-sunset.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-the-second-rainbow-flips-its-colors",
+      "exp03-star-twinkle",
+      "exp03-cumulus",
+      "founders-r05-aurora"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 12,
+    "tags": [
+      "Earth, Space & Weather",
+      "scattering",
+      "red sunset"
+    ],
+    "ad_teaser": "Sunlight travels through a longer path of air near the horizon.",
+    "source_evidence": [
+      {
+        "name": "National Weather Service",
+        "url": "https://www.weather.gov/fgz/SkyBlue",
+        "supports": "Longer atmospheric path at sunrise and sunset and wavelength-dependent scattering."
+      },
+      {
+        "name": "NOAA",
+        "url": "https://www.noaa.gov/jetstream/clouds/color-of-clouds",
+        "supports": "Color of sunlight illuminating clouds and Rayleigh scattering."
+      }
+    ]
+  },
+  {
+    "id": "exp07-bike-suspension",
+    "cycle": 4,
+    "batch": 7,
+    "intended_version": "1.0-expansion-07",
+    "family": "Vehicles & Transportation",
+    "category": "Vehicles & Transportation",
+    "title": "Why a Mountain Bike Needs More Than a Spring",
+    "hook": "A spring and a damper do different jobs over a rough trail.",
+    "paragraphs": [
+      "A mountain bike traveling over a bumpy trail would be uncomfortable if every rock forced the entire bicycle and rider to move upward together. Suspension allows parts of the bike to move relative to its frame. A spring, which may be made of metal or use compressed air, resists being compressed as the wheel moves over an obstacle. The spring can store energy and then release it as the suspension extends again. But a spring alone has a drawback. If it releases energy too quickly, the bicycle can continue bouncing after the original bump has passed. That is where a second part of the suspension becomes important.",
+      "A damper controls the speed of suspension motion. In many mountain bike systems, oil moves through carefully designed internal passages as the suspension compresses or extends. This resistance helps manage energy and reduces unwanted oscillation. Engineers balance spring behavior and damping so the bicycle can respond to bumps without simply bouncing like a toy on a spring. The amount of suspension movement also varies with the design of the bicycle and its intended terrain. Game designers can use the same concepts when simulating off-road vehicles: a spring can absorb a bump, while a damper can help keep repeated bouncing under control. Actual bicycle adjustments and maintenance should follow the manufacturer's guidance with appropriate adult or professional assistance."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "damping"
+    ],
+    "ticker_text": "A spring and a damper do different jobs over a rough trail.",
+    "source_leads": [
+      {
+        "name": "REI technical guide",
+        "url": "https://www.rei.com/learn/expert-advice/suspension.html",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "RockShox",
+        "url": "https://www.sram.com/en/rockshox/learn/suspension-fine-tuning",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Safety wording and technical accuracy require additional review; no operating or maintenance procedure supplied."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 07 (2026-12-05)",
+      "alt": "A close-up of a mountain bike's suspension fork and rear shock.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp07-bike-suspension.webp",
+      "thumbnail": "assets/thumbnails/exp07-bike-suspension.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp04-bicycle-gears",
+      "exp05-excavator",
+      "c03b02-how-a-car-can-recharge-while-slowing-down",
+      "exp01-soccer-curve"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 12,
+    "tags": [
+      "Vehicles & Transportation",
+      "damping",
+      "bike suspension"
+    ],
+    "ad_teaser": "A spring and a damper do different jobs over a rough trail.",
+    "source_evidence": [
+      {
+        "name": "REI technical guide",
+        "url": "https://www.rei.com/learn/expert-advice/suspension.html",
+        "supports": "Spring and oil damping in forks and rear suspension."
+      },
+      {
+        "name": "RockShox",
+        "url": "https://www.sram.com/en/rockshox/learn/suspension-fine-tuning",
+        "supports": "Air spring and damper roles and rebound behavior."
+      }
+    ]
+  },
+  {
+    "id": "exp07-induction-cooking",
+    "cycle": 4,
+    "batch": 7,
+    "intended_version": "1.0-expansion-07",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "The Stove That Makes the Pan Do the Heating",
+    "hook": "A changing magnetic field transfers energy directly into compatible cookware.",
+    "paragraphs": [
+      "A conventional electric stove heats a cooking surface, and energy then travels from that surface into the pot. An induction cooktop works differently. Beneath its glass surface is equipment that creates a rapidly changing magnetic field. When suitable cookware is placed above it, the field produces electrical currents in the metal. The metal's resistance to those currents helps turn electrical energy into heat inside the cookware itself. This process is an application of electromagnetic induction, the idea that changing magnetic conditions can produce electrical effects. Not every cooking pot works with an induction cooktop, because the materials and construction of the cookware matter.",
+      "The difference between heating a pot directly and heating a separate surface first illustrates how engineers can change the path that energy takes through a machine. The cooktop still requires electricity; it is not generating energy from nothing. Its glass surface can also become hot because heat transfers back from the heated cookware. A diagram showing magnetic field lines is a model of an invisible effect, not a photograph of glowing lines under the pot. In other technologies, changing magnetic fields can also be used to transfer or transform energy. An induction cooktop offers a familiar example of the connection between electricity, magnetism and heat. This is a science explanation rather than operating instructions: hot cookware and cooking surfaces can cause burns."
+    ],
+    "word_count": 225,
+    "vocabulary": [
+      "electromagnetic induction"
+    ],
+    "ticker_text": "A changing magnetic field transfers energy directly into compatible cookware.",
+    "source_leads": [
+      {
+        "name": "US Department of Energy",
+        "url": "https://www.energy.gov/articles/making-switch-induction-stoves-or-cooktops",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Cornell Cooperative Extension",
+        "url": "https://ccetompkins.org/energy/induction-cooking",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Safety wording and technical accuracy require additional review; no operating or maintenance procedure supplied."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 07 (2026-12-05)",
+      "alt": "A pot on an induction cooktop with conceptual blue magnetic-field lines.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp07-induction-cooking.webp",
+      "thumbnail": "assets/thumbnails/exp07-induction-cooking.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-how-a-heat-pump-moves-warmth-the-wrong-way",
+      "exp04-wind-turbines",
+      "exp06-microphone",
+      "exp01-maglev"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 12,
+    "tags": [
+      "Engineering & Energy",
+      "electromagnetic induction",
+      "induction cooking"
+    ],
+    "ad_teaser": "A changing magnetic field transfers energy directly into compatible cookware.",
+    "source_evidence": [
+      {
+        "name": "US Department of Energy",
+        "url": "https://www.energy.gov/articles/making-switch-induction-stoves-or-cooktops",
+        "supports": "Electromagnetic field and currents generated directly in cookware."
+      },
+      {
+        "name": "Cornell Cooperative Extension",
+        "url": "https://ccetompkins.org/energy/induction-cooking",
+        "supports": "Heating of compatible metal cookware and residual surface heat."
+      }
+    ]
+  },
+  {
+    "id": "exp07-antikythera",
+    "cycle": 4,
+    "batch": 7,
+    "intended_version": "1.0-expansion-07",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Ancient Machine That Predicted the Sky",
+    "hook": "A shipwreck preserved fragments of an astonishing geared astronomical calculator.",
+    "paragraphs": [
+      "Long before electronic computers existed, people built machines that could represent mathematical relationships using moving parts. The Antikythera mechanism is an ancient Greek astronomical calculator recovered in fragments from a shipwreck near the Greek island of Antikythera. Its surviving pieces contain bronze gears and inscriptions. Researchers have studied these remains to understand how the machine represented repeating patterns in the sky, including cycles involving the Sun and Moon. In reconstructions, turning an input moves connected gears and pointers. A gear train can make one part turn at a different rate from another, allowing a single movement to represent several repeating cycles at once.",
+      "Because the object survives in damaged pieces rather than as a complete working instrument, scientists must distinguish what they can observe directly from what they reconstruct. Modern imaging has helped researchers examine details hidden inside the corroded fragments. Different proposed reconstructions may explain missing parts in different ways, and the full original arrangement is not certain. Studying the mechanism brings together archaeology, mathematics, astronomy and mechanical engineering. Imagine building a device in which one dial moves quickly while another moves slowly to show different repeating events. A carefully selected collection of gears can perform that kind of calculation without a battery or a computer chip. The ancient artifact reminds us that sophisticated technology can take forms very different from those familiar today."
+    ],
+    "word_count": 225,
+    "vocabulary": [
+      "gear train"
+    ],
+    "ticker_text": "A shipwreck preserved fragments of an astonishing geared astronomical calculator.",
+    "source_leads": [
+      {
+        "name": "Hellenic Ministry of Culture",
+        "url": "https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Nature Astronomy",
+        "url": "https://www.nature.com/articles/s41550-017-0347-2",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Max Planck Institute for the History of Science",
+        "url": "https://antikythera.mpiwg-berlin.mpg.de/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Historical illustration is an imagined reconstruction, not a photograph of a specific surviving artifact."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 07 (2026-12-05)",
+      "alt": "An imagined corroded bronze gear mechanism displayed in a museum setting.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp07-antikythera.webp",
+      "thumbnail": "assets/thumbnails/exp07-antikythera.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp05-astrolabe",
+      "c03b02-ada-lovelace-saw-more-than-a-calculator",
+      "exp04-sundial",
+      "exp06-rosetta-stone"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 12,
+    "tags": [
+      "History & Remarkable People",
+      "gear train",
+      "antikythera"
+    ],
+    "ad_teaser": "A shipwreck preserved fragments of an astonishing geared astronomical calculator.",
+    "source_evidence": [
+      {
+        "name": "Hellenic Ministry of Culture",
+        "url": "https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html",
+        "supports": "Ancient portable astronomical calculator and surviving artifact."
+      },
+      {
+        "name": "Nature Astronomy",
+        "url": "https://www.nature.com/articles/s41550-017-0347-2",
+        "supports": "Imaging surviving fragments and solar and lunar astronomical functions."
+      },
+      {
+        "name": "Max Planck Institute for the History of Science",
+        "url": "https://antikythera.mpiwg-berlin.mpg.de/",
+        "supports": "Shipwreck discovery and reconstructed mechanism using connected gears."
+      }
+    ]
+  },
+  {
+    "id": "exp07-stained-glass",
+    "cycle": 4,
+    "batch": 7,
+    "intended_version": "1.0-expansion-07",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "How Artists Put Color Inside a Piece of Glass",
+    "hook": "The chemistry of colored glass helps turn sunlight into art.",
+    "paragraphs": [
+      "A stained-glass window can transform ordinary sunlight into a brilliant picture made of colored light. In many historic windows, the color was not simply painted onto a transparent piece of glass. Glassmakers could mix compounds containing metals into the materials being melted to form the glass itself. Different compounds and conditions could produce different colors. For example, cobalt compounds were used to create blue glass in many historical traditions. Other colors required different materials or more complicated techniques. Glassmakers sometimes combined a thin layer of intensely colored glass with a clearer layer to allow enough light to pass through. The finished appearance depended on both the material and the way it was made.",
+      "Window artists arranged pieces of colored glass into designs and could add painted details to create lines, faces or patterns. Dark dividing lines between pieces also became part of the artwork. Conservation scientists can study the chemical composition of old windows to understand how their makers achieved particular colors and to support preservation decisions. This makes stained glass a meeting point between artistic design, chemistry and history. An artist choosing colors for a digital illustration faces a related visual question: how will neighboring colors and the brightness behind them affect the finished image? The materials are quite different, but both artists use color and light to guide the viewer's attention."
+    ],
+    "word_count": 223,
+    "vocabulary": [
+      "metal oxide"
+    ],
+    "ticker_text": "The chemistry of colored glass helps turn sunlight into art.",
+    "source_leads": [
+      {
+        "name": "Victoria and Albert Museum",
+        "url": "https://www.vam.ac.uk/articles/stained-glass-an-introduction/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Analytical Chemistry",
+        "url": "https://doi.org/10.1021/acs.analchem.7b01452",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Historical illustration is an imagined reconstruction, not a photograph of a specific surviving artifact."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 07 (2026-12-05)",
+      "alt": "Bright colored stained-glass panels glow in sunlight inside a historic-style building.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp07-stained-glass.webp",
+      "thumbnail": "assets/thumbnails/exp07-stained-glass.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp04-camera-obscura",
+      "exp07-red-sunset",
+      "exp07-rgb-pixels",
+      "exp02-greek-columns"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 12,
+    "tags": [
+      "History & Remarkable People",
+      "metal oxide",
+      "stained glass"
+    ],
+    "ad_teaser": "The chemistry of colored glass helps turn sunlight into art.",
+    "source_evidence": [
+      {
+        "name": "Victoria and Albert Museum",
+        "url": "https://www.vam.ac.uk/articles/stained-glass-an-introduction/",
+        "supports": "Metal compounds in colored glass, painted glass and layered ruby glass techniques."
+      },
+      {
+        "name": "Analytical Chemistry",
+        "url": "https://doi.org/10.1021/acs.analchem.7b01452",
+        "supports": "Chemical characterization of historical glass colors using metal compounds."
+      }
+    ]
+  },
+  {
+    "id": "exp07-rgb-pixels",
+    "cycle": 4,
+    "batch": 7,
+    "intended_version": "1.0-expansion-07",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "How Three Tiny Lights Create Millions of Colors",
+    "hook": "A screen mixes different amounts of red, green and blue light.",
+    "paragraphs": [
+      "A photograph on your screen may contain a forest, a blue river and an orange sunset, but the display does not need a separate type of light for every color in the picture. Many digital displays use tiny components associated with red, green and blue light. By controlling the brightness of these components, the display can produce a wide variety of perceived colors. When the components are small enough and close together, your eyes normally see their combined effect rather than three separate dots. This process is called additive color mixing because the different contributions of light are added together. Combining red and green light in suitable proportions can create the appearance of yellow.",
+      "In a common digital image format, each of the three color channels has 256 possible numerical values. Multiplying 256 by itself three times gives 16,777,216 possible RGB number combinations, although different displays cannot necessarily reproduce every color in the same way. The numerical values in an image tell the display how to represent the colors rather than specifying three paint mixtures. Mixing physical paints behaves differently because pigments absorb some of the light falling on them. Knowing the difference can help a digital artist understand why a printed design and a screen preview may look different. The images you create in a graphics program are built from mathematical information that a display transforms into visible light."
+    ],
+    "word_count": 230,
+    "vocabulary": [
+      "additive color"
+    ],
+    "ticker_text": "A screen mixes different amounts of red, green and blue light.",
+    "source_leads": [
+      {
+        "name": "University of Arizona College of Optical Sciences",
+        "url": "https://wp.optics.arizona.edu/oscoutreach/color-mixing/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Seattle Universal Math Museum",
+        "url": "https://seattlemathmuseum.org/resources-content/math-in-colors",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/windows/desktop/wic/-wic-codec-native-pixel-formats",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 07 (2026-12-05)",
+      "alt": "A magnified repeating arrangement of red, green and blue display elements.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp07-rgb-pixels.webp",
+      "thumbnail": "assets/thumbnails/exp07-rgb-pixels.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp01-touchscreen",
+      "exp03-fiber-optics",
+      "exp07-stained-glass",
+      "exp05-animation-frames"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 12,
+    "tags": [
+      "Technology & Gaming",
+      "additive color",
+      "rgb pixels"
+    ],
+    "ad_teaser": "A screen mixes different amounts of red, green and blue light.",
+    "source_evidence": [
+      {
+        "name": "University of Arizona College of Optical Sciences",
+        "url": "https://wp.optics.arizona.edu/oscoutreach/color-mixing/",
+        "supports": "Additive RGB mixing in screens and white light."
+      },
+      {
+        "name": "Seattle Universal Math Museum",
+        "url": "https://seattlemathmuseum.org/resources-content/math-in-colors",
+        "supports": "RGB subpixels and mathematical representation of colors."
+      },
+      {
+        "name": "Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/windows/desktop/wic/-wic-codec-native-pixel-formats",
+        "supports": "Eight-bit RGB channels and 16,777,216 numerical combinations."
+      }
+    ]
+  },
+  {
+    "id": "exp07-ice-cream-crystals",
+    "cycle": 4,
+    "batch": 7,
+    "intended_version": "1.0-expansion-07",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "Why Smooth Ice Cream Depends on Tiny Crystals",
+    "hook": "The size of frozen water crystals changes how a scoop feels.",
+    "paragraphs": [
+      "Two scoops of ice cream may contain similar ingredients but feel quite different when you eat them. One can seem smooth and creamy, while another feels as if it contains tiny pieces of ice. Water in ice cream forms ice crystals during freezing, and the size of those crystals is an important part of the texture. Very small crystals help create a smoother sensation, while larger crystals can make the product feel coarse. Ice cream also contains other ingredients and usually air, so crystal size is only one part of the complete explanation. Food scientists study how the ingredients and freezing process work together to produce a texture people enjoy.",
+      "Even after ice cream has been frozen, its internal structure can change over time. Temperature fluctuations during storage can encourage small crystals to disappear and larger ones to grow. These changes are part of a process called recrystallization. That helps explain why ice cream that has experienced repeated warming during storage may develop a less pleasant texture, even when it looks frozen again. Food scientists investigate ways to preserve small crystals and a consistent texture during transportation and storage. Their work shows how an invisible difference at the scale of tiny particles can affect an everyday experience. The next time you notice a difference between a smooth frozen dessert and an icy one, you are noticing a result of materials science."
+    ],
+    "word_count": 231,
+    "vocabulary": [
+      "recrystallization"
+    ],
+    "ticker_text": "The size of frozen water crystals changes how a scoop feels.",
+    "source_leads": [
+      {
+        "name": "Comprehensive Reviews in Food Science and Food Safety",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1541-4337.2009.00101.x",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "University of Guelph",
+        "url": "https://books.lib.uoguelph.ca/icecreamtechnologyebook/chapter/ice-cream-shelf-life/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "University of Guelph",
+        "url": "https://books.lib.uoguelph.ca/icecreamtechnologyebook/chapter/theoretical-aspects-of-the-freezing-process/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or a measured scientific diagram.",
+      "Magnified ice crystals are illustrative, not measured micrographs."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 07 (2026-12-05)",
+      "alt": "A scoop of ice cream with an illustrative magnified view of ice crystals.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp07-ice-cream-crystals.webp",
+      "thumbnail": "assets/thumbnails/exp07-ice-cream-crystals.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp04-chocolate-crystals",
+      "exp05-snow-crystals",
+      "exp06-sourdough-acids",
+      "founders-r05-ice-floats"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 12,
+    "tags": [
+      "Agriculture & Food",
+      "recrystallization",
+      "ice cream crystals"
+    ],
+    "ad_teaser": "The size of frozen water crystals changes how a scoop feels.",
+    "source_evidence": [
+      {
+        "name": "Comprehensive Reviews in Food Science and Food Safety",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1541-4337.2009.00101.x",
+        "supports": "Small ice crystals contribute to smooth ice cream texture."
+      },
+      {
+        "name": "University of Guelph",
+        "url": "https://books.lib.uoguelph.ca/icecreamtechnologyebook/chapter/ice-cream-shelf-life/",
+        "supports": "Storage temperature fluctuations and growth of crystals through recrystallization."
+      },
+      {
+        "name": "University of Guelph",
+        "url": "https://books.lib.uoguelph.ca/icecreamtechnologyebook/chapter/theoretical-aspects-of-the-freezing-process/",
+        "supports": "Crystal growth, disappearance and fusion during frozen storage."
+      }
+    ]
+  }
+]

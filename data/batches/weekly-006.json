@@ -1,0 +1,1064 @@
+[
+  {
+    "id": "exp06-pufferfish-circles",
+    "cycle": 4,
+    "batch": 6,
+    "intended_version": "1.0-expansion-06",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Fish That Builds a Giant Sand Sculpture",
+    "hook": "A tiny fish makes an enormous geometric nest without a ruler or a blueprint.",
+    "paragraphs": [
+      "Imagine swimming above the seafloor and finding a circle of sand that looks as though someone designed it with a compass. Off Japan, researchers discovered that male white-spotted pufferfish construct elaborate round nests. A fish only about ten centimeters long can make a structure around two meters across. The fish repeatedly moves sand with its fins and body, producing a pattern of ridges and channels that radiate away from the center. It also gathers finer sand near the middle. The finished nest is part of courtship, the behavior animals use when seeking a mate. Females examine these structures before spawning, so the arrangement is more than an accidental trail left by a swimming animal.",
+      "Scientists have studied videos of the construction process to understand how such a small builder makes a large pattern. They found repeated movements that gradually change the shape of the sand. Imagine walking toward the center of a circle from many different starting points, leaving a small groove on each trip. Over time, those tracks could produce a surprisingly organized result. The fish does not need to draw a complete map before beginning. Researchers can use mathematical models to investigate how simple repeated actions produce complicated forms. The nest also provides a useful comparison with other animal constructions, such as bird nests or spider webs. Looking closely at a pattern can reveal the actions that created it."
+    ],
+    "word_count": 231,
+    "vocabulary": [
+      "courtship"
+    ],
+    "ticker_text": "A tiny fish makes an enormous geometric nest without a ruler or a blueprint.",
+    "source_leads": [
+      {
+        "name": "Scientific Reports",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3696902/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Scientific Reports",
+        "url": "https://www.nature.com/articles/s41598-018-30857-0",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram.",
+      "Illustration is conceptual; confirm species appearance and proportions against documented photographs."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 06 (2026-12-05)",
+      "alt": "A spotted pufferfish beside a circular ridged pattern on the sandy seafloor.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp06-pufferfish-circles.webp",
+      "thumbnail": "assets/thumbnails/exp06-pufferfish-circles.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-how-honeybees-give-directions-without-words",
+      "exp01-gecko-feet",
+      "exp04-spider-silk",
+      "exp05-mantis-shrimp"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 11,
+    "tags": [
+      "Animals & Natural Life",
+      "courtship",
+      "pufferfish circles"
+    ],
+    "ad_teaser": "A tiny fish makes an enormous geometric nest without a ruler or a blueprint.",
+    "source_evidence": [
+      {
+        "name": "Scientific Reports",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3696902/",
+        "supports": "Male construction, size, mate choice and fine sand."
+      },
+      {
+        "name": "Scientific Reports",
+        "url": "https://www.nature.com/articles/s41598-018-30857-0",
+        "supports": "Repeated excavation and development of geometric nests."
+      }
+    ]
+  },
+  {
+    "id": "exp06-pitcher-plants",
+    "cycle": 4,
+    "batch": 6,
+    "intended_version": "1.0-expansion-06",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Leaf That Became an Insect Trap",
+    "hook": "A plant can collect nutrients from insects while still making its food using sunlight.",
+    "paragraphs": [
+      "Most leaves look like flat solar panels, but some plants grow leaves shaped like little cups. Pitcher plants are carnivorous plants, meaning they obtain some of their nutrients from captured animals. Many species live in habitats where the soil supplies relatively little nitrogen and other important minerals. A pitcher can collect insects that enter it and have difficulty climbing back out. Different species use different combinations of slippery surfaces, downward-pointing hairs, nectar and liquid. The captured material breaks down, releasing nutrients that the plant can absorb. Some pitcher plants make digestive enzymes, while others rely partly on microorganisms living inside the pitcher. The trap is a modified leaf, not a mouth like an animal's.",
+      "Even a plant that captures insects needs sunlight. It uses photosynthesis to make sugars, and the nutrients supplied by prey help it grow. This distinction matters because food energy and mineral nutrition are not the same thing. A plant in a nutrient-poor habitat may have plenty of light but still struggle to obtain the materials needed to build new tissues. Pitcher plants offer one solution to that problem. They also show that similar challenges can lead to similar structures in different groups of plants. Not every pitcher has the same shape or trapping method. Botanists compare these adaptations to learn how living things respond to their surroundings. A leaf can be much more than a flat green surface."
+    ],
+    "word_count": 232,
+    "vocabulary": [
+      "carnivorous"
+    ],
+    "ticker_text": "A plant can collect nutrients from insects while still making its food using sunlight.",
+    "source_leads": [
+      {
+        "name": "UC Davis Botanical Conservatory",
+        "url": "https://conservatory.ucdavis.edu/collections/carnivorous/pitcher",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/bith/learn/nature/carnivorous-plants.htm",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Penn State Extension",
+        "url": "https://extension.psu.edu/carnivorous-plants",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 06 (2026-12-05)",
+      "alt": "Colorful pitcher-shaped leaves growing in a lush, moist habitat.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp06-pitcher-plants.webp",
+      "thumbnail": "assets/thumbnails/exp06-pitcher-plants.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp04-autumn-leaves",
+      "c03b01-how-honeybees-give-directions-without-words",
+      "c03b01-the-shrub-steppe-is-not-empty-land",
+      "exp04-spider-silk"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 11,
+    "tags": [
+      "Animals & Natural Life",
+      "carnivorous",
+      "pitcher plants"
+    ],
+    "ad_teaser": "A plant can collect nutrients from insects while still making its food using sunlight.",
+    "source_evidence": [
+      {
+        "name": "UC Davis Botanical Conservatory",
+        "url": "https://conservatory.ucdavis.edu/collections/carnivorous/pitcher",
+        "supports": "Pitcher diversity and microbial digestion."
+      },
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/bith/learn/nature/carnivorous-plants.htm",
+        "supports": "Carnivorous plant nutrition and passive traps."
+      },
+      {
+        "name": "Penn State Extension",
+        "url": "https://extension.psu.edu/carnivorous-plants",
+        "supports": "Photosynthesis and prey-derived nutrients."
+      }
+    ]
+  },
+  {
+    "id": "exp06-flamingo-pigment",
+    "cycle": 4,
+    "batch": 6,
+    "intended_version": "1.0-expansion-06",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "Why Flamingos Wear the Colors of Their Food",
+    "hook": "The striking pink feathers of flamingos come from pigments in their diet.",
+    "paragraphs": [
+      "A flamingo does not begin life wearing its famous bright pink feathers. Young birds generally have grayish or whitish plumage, and their characteristic colors develop as they grow. The source is a group of natural pigments called carotenoids. These compounds are found in foods such as algae and small aquatic animals that flamingos eat. The bird processes the pigments, and compounds derived from them become part of its feathers and other tissues. Carotenoids also help give carrots and ripe tomatoes their familiar colors. A flamingo's appearance therefore tells us something about its biology and diet, although its exact shade varies with species and other factors. The color is not simply a stain on the outside of its feathers.",
+      "A feather is produced by living tissue, but once it has finished growing, the bird cannot continually rebuild the entire feather. Birds replace worn feathers through a process called molting. Diet can influence the color of newly grown feathers, so a flamingo's appearance can change over time. Zoo specialists take the needs of flamingos into account when planning their diets. This is an example of why animal care requires knowledge of natural history: giving an animal enough calories is not the whole job. The food must also provide appropriate nutrients. Other animals use pigments in different ways, and not every bright color comes directly from food. Some colors result from tiny structures that interact with light. Flamingos are a memorable example of the connection between what animals eat and how they look."
+    ],
+    "word_count": 250,
+    "vocabulary": [
+      "carotenoids"
+    ],
+    "ticker_text": "The striking pink feathers of flamingos come from pigments in their diet.",
+    "source_leads": [
+      {
+        "name": "Smithsonian National Zoo",
+        "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Smithsonian National Zoo",
+        "url": "https://www.nationalzoo.si.edu/animals/american-flamingo",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 06 (2026-12-05)",
+      "alt": "Pink flamingos standing and feeding in shallow water.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp06-flamingo-pigment.webp",
+      "thumbnail": "assets/thumbnails/exp06-flamingo-pigment.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp04-autumn-leaves",
+      "exp05-mantis-shrimp",
+      "exp05-penguin-insulation",
+      "exp02-panda-bamboo"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 11,
+    "tags": [
+      "Animals & Natural Life",
+      "carotenoids",
+      "flamingo pigment"
+    ],
+    "ad_teaser": "The striking pink feathers of flamingos come from pigments in their diet.",
+    "source_evidence": [
+      {
+        "name": "Smithsonian National Zoo",
+        "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+        "supports": "Dietary carotenoids and developing pink coloration."
+      },
+      {
+        "name": "Smithsonian National Zoo",
+        "url": "https://www.nationalzoo.si.edu/animals/american-flamingo",
+        "supports": "Feather pigmentation, diet and biology."
+      }
+    ]
+  },
+  {
+    "id": "exp06-hydrothermal-vents",
+    "cycle": 4,
+    "batch": 6,
+    "intended_version": "1.0-expansion-06",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "The Deep-Sea Neighborhood That Runs Without Sunlight",
+    "hook": "At ocean vents, chemical energy supports life where sunlight never reaches.",
+    "paragraphs": [
+      "Far below the sunlit surface of the ocean, strange towers release dark clouds into the water. These are some of the structures found around hydrothermal vents. Seawater can enter cracks in the ocean crust, become heated underground, and react with surrounding rocks. When the hot fluid emerges and mixes with cold seawater, dissolved minerals can form particles and build chimney-like deposits. It is an extreme environment, yet communities of living things can thrive nearby. Large tube worms, for example, are found at certain vent sites. Their surroundings demonstrate that life can use sources of energy very different from the sunlight that powers most familiar food webs.",
+      "Many vent communities depend on microorganisms that carry out chemosynthesis. Instead of capturing light, these organisms obtain energy from chemical reactions, which they use to build organic matter. Some animals obtain food from these microbes, while others have close partnerships with them inside their bodies. This creates a food web in darkness. The animals still need suitable conditions, so they are not necessarily living in the hottest fluid itself. Scientists use specialized underwater vehicles to study the chemistry, geology and living communities at these sites. The discovery of such ecosystems expanded our understanding of where life can thrive. It also offers a useful way to think about other worlds: when searching for environments that might support life, researchers consider available energy as well as temperature and water."
+    ],
+    "word_count": 233,
+    "vocabulary": [
+      "chemosynthesis"
+    ],
+    "ticker_text": "At ocean vents, chemical energy supports life where sunlight never reaches.",
+    "source_leads": [
+      {
+        "name": "NOAA Ocean Exploration",
+        "url": "https://oceanexplorer.noaa.gov/education/hydrothermal-vents-volcanoes/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "NOAA Ocean Exploration",
+        "url": "https://oceanexplorer.noaa.gov/ocean-fact/photochemo/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "NOAA Ocean Exploration",
+        "url": "https://origin.oceanexplorer.noaa.gov/ocean-fact/seeps-vents/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 06 (2026-12-05)",
+      "alt": "A dark ocean vent releasing a mineral plume beside clusters of tube worms.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp06-hydrothermal-vents.webp",
+      "thumbnail": "assets/thumbnails/exp06-hydrothermal-vents.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-who-turned-on-the-lights-in-the-deep-ocean",
+      "exp05-mantis-shrimp",
+      "exp02-giza-builders",
+      "exp01-basalt-columns"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 11,
+    "tags": [
+      "Scientific Mysteries",
+      "chemosynthesis",
+      "hydrothermal vents"
+    ],
+    "ad_teaser": "At ocean vents, chemical energy supports life where sunlight never reaches.",
+    "source_evidence": [
+      {
+        "name": "NOAA Ocean Exploration",
+        "url": "https://oceanexplorer.noaa.gov/education/hydrothermal-vents-volcanoes/",
+        "supports": "Vent formation and ecosystems."
+      },
+      {
+        "name": "NOAA Ocean Exploration",
+        "url": "https://oceanexplorer.noaa.gov/ocean-fact/photochemo/",
+        "supports": "Chemosynthesis and chemical energy."
+      },
+      {
+        "name": "NOAA Ocean Exploration",
+        "url": "https://origin.oceanexplorer.noaa.gov/ocean-fact/seeps-vents/",
+        "supports": "Vent organisms and food webs."
+      }
+    ]
+  },
+  {
+    "id": "exp06-solar-eclipse",
+    "cycle": 4,
+    "batch": 6,
+    "intended_version": "1.0-expansion-06",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "How the Moon Can Hide the Sun",
+    "hook": "A rare alignment casts the Moon’s shadow across part of Earth.",
+    "paragraphs": [
+      "The Sun is enormously larger than the Moon, yet from Earth the two objects can appear similar in width. The Moon is much closer to us, so during a particular alignment it can pass in front of the Sun and cast a shadow on Earth. This is a solar eclipse. An observer in the central shadow of a total eclipse can experience a brief period when the bright solar disk is hidden. The Sun's outer atmosphere, called the corona, becomes much easier to study during totality. Other observers may see only part of the Sun covered. The exact experience depends on where a person stands in relation to the moving shadow, not simply on whether an eclipse occurs somewhere on Earth.",
+      "Solar eclipses do not occur every time the Moon passes through its new-moon phase. The Moon's orbit is tilted relative to Earth's path around the Sun, so most new moons pass above or below the necessary alignment. Astronomers can predict eclipses by calculating these movements. A lunar eclipse is a different event: Earth blocks sunlight from reaching the Moon. Together these events provide a remarkable demonstration of geometry in space. A solar eclipse must never be treated as an invitation to stare at the Sun. Follow NASA's eclipse-viewing safety guidance and use appropriate specialized solar protection under adult supervision; ordinary sunglasses are not sufficient. The image for this article is an illustration, not a guide to safe viewing."
+    ],
+    "word_count": 239,
+    "vocabulary": [
+      "corona"
+    ],
+    "ticker_text": "A rare alignment casts the Moon’s shadow across part of Earth.",
+    "source_leads": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/moon/eclipses/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/eclipses/safety/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram.",
+      "Teacher safety review required; illustration is not a viewing-safety guide."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 06 (2026-12-05)",
+      "alt": "A conceptual view of a total solar eclipse with the glowing solar corona.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp06-solar-eclipse.webp",
+      "thumbnail": "assets/thumbnails/exp06-solar-eclipse.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp04-lunar-eclipse",
+      "c03b02-why-the-moon-shows-up-before-bedtime",
+      "founders-r05-venus",
+      "exp05-astrolabe"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 11,
+    "tags": [
+      "Earth, Space & Weather",
+      "corona",
+      "solar eclipse"
+    ],
+    "ad_teaser": "A rare alignment casts the Moon’s shadow across part of Earth.",
+    "source_evidence": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/moon/eclipses/",
+        "supports": "Solar and lunar eclipse geometry and Moon orbit."
+      },
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/eclipses/safety/",
+        "supports": "Specialized solar viewing protection and safety."
+      }
+    ]
+  },
+  {
+    "id": "exp06-meteor-showers",
+    "cycle": 4,
+    "batch": 6,
+    "intended_version": "1.0-expansion-06",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Space Dust That Makes the Sky Sparkle",
+    "hook": "Earth sometimes travels through trails of debris left by comets or asteroids.",
+    "paragraphs": [
+      "A streak of light crossing the night sky is often called a shooting star, but it is not a star falling toward Earth. A small piece of material from space can create a bright trail as it travels through the atmosphere. The luminous event is called a meteor. A meteor shower happens when Earth passes through a stream of debris, often left along the orbit of a comet. Some showers are associated with asteroids instead. Because Earth returns to similar places in its orbit each year, many showers occur around the same dates annually. A bright streak may be produced by a surprisingly small particle, moving extremely fast compared with vehicles on the ground.",
+      "During a shower, the paths of many meteors appear to point back toward a region of the sky called the radiant. This is a perspective effect, rather like the way parallel railroad tracks appear to meet in the distance. Meteors can actually appear across a large part of the sky. The names of showers often refer to the constellation near the radiant, not to the physical source of the debris. Scientists observe meteors to learn about the small objects moving through the solar system. They also distinguish a meteoroid, the object in space, from a meteor, the visible event, and a meteorite, material that survives to reach the ground. These similar words describe different stages of an extraordinary journey."
+    ],
+    "word_count": 233,
+    "vocabulary": [
+      "radiant"
+    ],
+    "ticker_text": "Earth sometimes travels through trails of debris left by comets or asteroids.",
+    "source_leads": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/solar-system/meteors-meteorites/meteor-showers/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter1-3/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram.",
+      "Illustration exaggerates simultaneous meteor visibility; not a forecast or realistic rate depiction."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 06 (2026-12-05)",
+      "alt": "Illustrated meteor streaks crossing a starry sky over a mountain range.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp06-meteor-showers.webp",
+      "thumbnail": "assets/thumbnails/exp06-meteor-showers.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-star-twinkle",
+      "exp02-mars-samples",
+      "exp05-saturn-rings",
+      "founders-r05-aurora"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 11,
+    "tags": [
+      "Earth, Space & Weather",
+      "radiant",
+      "meteor showers"
+    ],
+    "ad_teaser": "Earth sometimes travels through trails of debris left by comets or asteroids.",
+    "source_evidence": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/solar-system/meteors-meteorites/meteor-showers/",
+        "supports": "Annual debris streams and showers."
+      },
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/",
+        "supports": "Meteor terminology and origins."
+      },
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter1-3/",
+        "supports": "Apparent radiant and perspective."
+      }
+    ]
+  },
+  {
+    "id": "exp06-navigation-locks",
+    "cycle": 4,
+    "batch": 6,
+    "intended_version": "1.0-expansion-06",
+    "family": "Vehicles & Transportation",
+    "category": "Vehicles & Transportation",
+    "title": "The Elevator That Lifts a Boat Using Water",
+    "hook": "A navigation lock raises or lowers a floating vessel without picking it up.",
+    "paragraphs": [
+      "Imagine piloting a boat toward a section of river where the water ahead is several meters higher than the water beneath you. Boats cannot simply climb a staircase. Engineers solve this problem at many waterways with navigation locks. A lock is a chamber with gates at each end. Once a vessel has entered and the appropriate gates close, the water level inside the chamber can be raised or lowered through controlled openings. Because the boat floats, it rises and falls along with the surface. After the water inside the chamber matches the level of the next section, the corresponding gate can open so the boat can continue. In many designs, gravity supplies the energy that moves water between levels.",
+      "The same basic principle can help large cargo vessels travel past dams or along canals that cross changes in elevation. Think of the chamber as a temporary pool whose surface can be adjusted to match either side. The engineers must consider the size of vessels, the strength of gates, water availability and the flow created when a chamber fills or empties. Locks are also operated using established procedures because moving water and heavy machinery create hazards. This is a useful example of engineering that works with natural forces instead of trying to overcome them with a giant crane. It connects the simple idea of flotation with the much larger challenge of moving goods across a landscape. A change in water level becomes a practical transportation tool."
+    ],
+    "word_count": 245,
+    "vocabulary": [
+      "navigation lock"
+    ],
+    "ticker_text": "A navigation lock raises or lowers a floating vessel without picking it up.",
+    "source_leads": [
+      {
+        "name": "US Army Corps of Engineers",
+        "url": "https://www.swt.usace.army.mil/Missions/Navigation/Locking.aspx",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "US Army Corps of Engineers",
+        "url": "https://www.usace.army.mil/Missions/Civil-Works/Navigation-Locks/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 06 (2026-12-05)",
+      "alt": "A boat floating in a concrete canal lock between large gates.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp06-navigation-locks.webp",
+      "thumbnail": "assets/thumbnails/exp06-navigation-locks.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-elevator-balance",
+      "exp05-water-tower",
+      "c03b02-how-sailboats-travel-toward-the-wind",
+      "c03b01-why-passkeys-are-different-from-passwords"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 11,
+    "tags": [
+      "Vehicles & Transportation",
+      "navigation lock",
+      "navigation locks"
+    ],
+    "ad_teaser": "A navigation lock raises or lowers a floating vessel without picking it up.",
+    "source_evidence": [
+      {
+        "name": "US Army Corps of Engineers",
+        "url": "https://www.swt.usace.army.mil/Missions/Navigation/Locking.aspx",
+        "supports": "Lock filling and emptying sequence."
+      },
+      {
+        "name": "US Army Corps of Engineers",
+        "url": "https://www.usace.army.mil/Missions/Civil-Works/Navigation-Locks/",
+        "supports": "Navigation lock chambers and changing water levels."
+      }
+    ]
+  },
+  {
+    "id": "exp06-microphone",
+    "cycle": 4,
+    "batch": 6,
+    "intended_version": "1.0-expansion-06",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "How a Microphone Turns Your Voice Into Electricity",
+    "hook": "A tiny moving part can convert sound vibrations into an electrical signal.",
+    "paragraphs": [
+      "When you speak into a microphone, the air near your mouth moves in tiny patterns of pressure. Those vibrations travel outward as sound waves. Inside a common moving-coil dynamic microphone is a lightweight surface called a diaphragm. Sound makes it vibrate. A small coil of wire attached to it moves within a magnetic field, producing a changing electrical voltage. The pattern of the voltage corresponds to the motion created by the sound. The microphone is therefore a transducer, a device that converts one form of energy or signal into another. It does not need to understand any words in order to capture them. Its job is to turn a physical vibration into a signal that other equipment can process.",
+      "Different microphone designs use different mechanisms. A condenser microphone, for instance, detects changes in an electrical property called capacitance as a diaphragm moves. A recording system can amplify the resulting signal or convert it into digital samples for storage. Later, a speaker can transform electrical signals back into movements that create sound waves in the air. That chain of transformations is behind many ordinary activities, from esports voice chat to making music and recording a video. Microphones also differ in how they respond to sounds coming from different directions. Choosing one for an interview or a concert involves understanding how the sound will reach it. A simple conversation becomes an example of physics, electronics and communication working together."
+    ],
+    "word_count": 237,
+    "vocabulary": [
+      "transducer"
+    ],
+    "ticker_text": "A tiny moving part can convert sound vibrations into an electrical signal.",
+    "source_leads": [
+      {
+        "name": "Shure educational guide",
+        "url": "https://www.shure.com/en-US/docs/education/microphone-techniques-for-recording",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Shure",
+        "url": "https://www.shure.com/en-US/insights/microphone-basics-transducers-polar-patterns-frequency-response",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 06 (2026-12-05)",
+      "alt": "A handheld microphone surrounded by illustrated colored sound waves.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp06-microphone.webp",
+      "thumbnail": "assets/thumbnails/exp06-microphone.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-noise-cancel",
+      "exp03-fiber-optics",
+      "exp05-morse-telegraph",
+      "exp04-keyboard-switches"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 11,
+    "tags": [
+      "Technology & Gaming",
+      "transducer",
+      "microphone"
+    ],
+    "ad_teaser": "A tiny moving part can convert sound vibrations into an electrical signal.",
+    "source_evidence": [
+      {
+        "name": "Shure educational guide",
+        "url": "https://www.shure.com/en-US/docs/education/microphone-techniques-for-recording",
+        "supports": "Dynamic microphones, condenser designs and recording."
+      },
+      {
+        "name": "Shure",
+        "url": "https://www.shure.com/en-US/insights/microphone-basics-transducers-polar-patterns-frequency-response",
+        "supports": "Transducers and directional response."
+      }
+    ]
+  },
+  {
+    "id": "exp06-rosetta-stone",
+    "cycle": 4,
+    "batch": 6,
+    "intended_version": "1.0-expansion-06",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Broken Stone That Helped People Read Ancient Egypt",
+    "hook": "A single decree preserved in three scripts helped scholars decipher hieroglyphs.",
+    "paragraphs": [
+      "Imagine finding an old message written in symbols you cannot read, then discovering that someone recorded the same announcement in a language you do understand. That was the opportunity presented by the Rosetta Stone, an ancient Egyptian stone fragment bearing a decree from 196 BCE. It carries the message in three scripts: Egyptian hieroglyphs, Egyptian Demotic, and Greek. The Greek text could be read by scholars, giving them clues about the Egyptian writing. The stone is not a complete dictionary, and matching the scripts was not as simple as replacing each Greek letter with a picture. Hieroglyphic writing includes signs with different functions, including ones that represent sounds. Understanding the system required careful comparison and evidence.",
+      "Researchers including Jean-François Champollion helped advance the decipherment of Egyptian hieroglyphs by studying signs, names and other evidence. Their work made it possible to investigate many ancient Egyptian texts that had previously been difficult for modern scholars to read. The achievement demonstrates why historians and linguists value multiple sources: a familiar inscription can help explain an unfamiliar one. A similar idea appears when comparing translations of a book, although the details of ancient writing are much more complicated. The stone is now held by the British Museum, and its ownership is a subject of debate. The illustrated stone in this article is a visual recreation, not a readable copy of the original inscription. Real historical evidence should be studied through museum photographs and scholarly references."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "decipherment"
+    ],
+    "ticker_text": "A single decree preserved in three scripts helped scholars decipher hieroglyphs.",
+    "source_leads": [
+      {
+        "name": "Smarthistory",
+        "url": "https://smarthistory.org/the-rosetta-stone/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Khan Academy",
+        "url": "https://www.khanacademy.org/humanities/ancient-art-civilizations/egyptian-art/beginners-guide-egyptian-art/a/the-rosetta-stone",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram.",
+      "Generated inscription is not authentic or readable historical evidence; review historical and ownership context."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 06 (2026-12-05)",
+      "alt": "A conceptual stone fragment bearing three bands of ancient writing.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp06-rosetta-stone.webp",
+      "thumbnail": "assets/thumbnails/exp06-rosetta-stone.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-clay-writing",
+      "exp03-movable-type",
+      "c03b02-the-words-that-fool-bilingual-readers",
+      "exp05-astrolabe"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 11,
+    "tags": [
+      "History & Remarkable People",
+      "decipherment",
+      "rosetta stone"
+    ],
+    "ad_teaser": "A single decree preserved in three scripts helped scholars decipher hieroglyphs.",
+    "source_evidence": [
+      {
+        "name": "Smarthistory",
+        "url": "https://smarthistory.org/the-rosetta-stone/",
+        "supports": "Date, decree, scripts and decipherment context."
+      },
+      {
+        "name": "Khan Academy",
+        "url": "https://www.khanacademy.org/humanities/ancient-art-civilizations/egyptian-art/beginners-guide-egyptian-art/a/the-rosetta-stone",
+        "supports": "Three scripts and significance to reading hieroglyphs."
+      }
+    ]
+  },
+  {
+    "id": "exp06-paper-fibers",
+    "cycle": 4,
+    "batch": 6,
+    "intended_version": "1.0-expansion-06",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "How Tiny Plant Fibers Became a Page",
+    "hook": "The ordinary sheet of paper is a remarkable material made by joining countless fibers.",
+    "paragraphs": [
+      "Look closely at the torn edge of a sheet of paper and you may see tiny strands. Paper is made from a network of fibers, often obtained from plants. Ancient China was an important center of early papermaking, and evidence of paper exists from before the date traditionally associated with Cai Lun in 105 CE. Over time, makers developed and refined ways of preparing fibrous materials, mixing the fibers with water, and collecting a thin layer on a screen. The water drains away while the fibers remain. Pressing and drying help turn that wet layer into a useful sheet. Unlike writing on a carved block of stone, a sheet of paper can be light, flexible and easy to carry.",
+      "Papermaking eventually spread and changed as people developed new materials and tools. Today, industrial machines can produce long continuous sheets instead of making one page at a time. Paper properties depend on the type of fibers, how they are processed and the intended use. A sheet for a notebook has different requirements from cardboard used to protect a package. This makes paper an interesting example of materials engineering as well as history. A pile of plant fibers can become a surface for drawings, maps, books and countless other objects. Printing technology later took advantage of the ability to make many consistent sheets. The history of paper reminds us that the materials we take for granted can reshape how people share and preserve information."
+    ],
+    "word_count": 242,
+    "vocabulary": [
+      "pulp"
+    ],
+    "ticker_text": "The ordinary sheet of paper is a remarkable material made by joining countless fibers.",
+    "source_leads": [
+      {
+        "name": "University of Oxford",
+        "url": "https://www.cabinet.ox.ac.uk/ancient-papermaking-process",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Deutsches Technikmuseum",
+        "url": "https://technikmuseum.berlin/en/program/permanent-exhibitions/papermaking",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Heritage Science",
+        "url": "https://www.nature.com/articles/s40494-020-00366-3",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 06 (2026-12-05)",
+      "alt": "A papermaker lifts a rectangular screen of wet fibers from a vat.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp06-paper-fibers.webp",
+      "thumbnail": "assets/thumbnails/exp06-paper-fibers.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-clay-writing",
+      "exp03-movable-type",
+      "exp01-graphite-pencil",
+      "c03b01-how-languages-borrow-words-from-one-another"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 11,
+    "tags": [
+      "History & Remarkable People",
+      "pulp",
+      "paper fibers"
+    ],
+    "ad_teaser": "The ordinary sheet of paper is a remarkable material made by joining countless fibers.",
+    "source_evidence": [
+      {
+        "name": "University of Oxford",
+        "url": "https://www.cabinet.ox.ac.uk/ancient-papermaking-process",
+        "supports": "Historical screen formation, drainage, pressing and spreading papermaking."
+      },
+      {
+        "name": "Deutsches Technikmuseum",
+        "url": "https://technikmuseum.berlin/en/program/permanent-exhibitions/papermaking",
+        "supports": "Paper fibers, pressing and drying."
+      },
+      {
+        "name": "Heritage Science",
+        "url": "https://www.nature.com/articles/s40494-020-00366-3",
+        "supports": "Early Chinese papermaking and later widespread use."
+      }
+    ]
+  },
+  {
+    "id": "exp06-retail-barcodes",
+    "cycle": 4,
+    "batch": 6,
+    "intended_version": "1.0-expansion-06",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "The Stripes That Tell a Store Which Product You Picked",
+    "hook": "A barcode usually points to a product record instead of containing its current price.",
+    "paragraphs": [
+      "When a cashier scans an item, the computer often displays its description and price almost immediately. The familiar black-and-white stripes on many packages are a machine-readable way of encoding a product identifier. A common retail barcode, UPC-A, carries a Global Trade Item Number, or GTIN. Its pattern can be read by a scanner, which translates it back into digits. The store's system uses that identifier to find a record in a database. This is why the same package can have a different price at two stores without changing the printed code. The product identifier and the current selling price serve different purposes. The code is a compact way for a computer to identify which record it needs.",
+      "Many retail identifiers also include a check digit calculated from the other digits. It helps a system recognize certain mistakes, although it cannot detect every possible error or prove a product is genuine. Two-dimensional codes, such as QR codes, use a different kind of pattern and can hold other kinds of information. Both illustrate how a visual design can represent data in a form that machines can interpret. The same basic distinction between an identifier and a database record is useful when designing a game inventory or a classroom library. A short ID can point to a record containing a title, image and other details, allowing those details to change without changing the ID. This is one reason consistent identification matters in software."
+    ],
+    "word_count": 240,
+    "vocabulary": [
+      "identifier"
+    ],
+    "ticker_text": "A barcode usually points to a product record instead of containing its current price.",
+    "source_leads": [
+      {
+        "name": "GS1 US",
+        "url": "https://www.gs1us.org/faqs/gs1-company-prefix-barcodes-and-indentification",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "GS1 US",
+        "url": "https://www.help.preview.gs1us.org/barcodes-available-in-gs1-us-data-hub",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "GS1 US",
+        "url": "https://www.gs1us.org/tools/check-digit-calculator",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram.",
+      "Illustrated barcode is not intended to be scanned or interpreted as a valid identifier."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 06 (2026-12-05)",
+      "alt": "A scanner shining a red light across a barcode on a package.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp06-retail-barcodes.webp",
+      "thumbnail": "assets/thumbnails/exp06-retail-barcodes.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "founders-r05-qr-codes",
+      "c03b02-how-computers-notice-a-mistake-in-a-message",
+      "exp04-keyboard-switches",
+      "c03b01-why-passkeys-are-different-from-passwords"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 11,
+    "tags": [
+      "Technology & Gaming",
+      "identifier",
+      "retail barcodes"
+    ],
+    "ad_teaser": "A barcode usually points to a product record instead of containing its current price.",
+    "source_evidence": [
+      {
+        "name": "GS1 US",
+        "url": "https://www.gs1us.org/faqs/gs1-company-prefix-barcodes-and-indentification",
+        "supports": "GTIN definition and UPC product identification."
+      },
+      {
+        "name": "GS1 US",
+        "url": "https://www.help.preview.gs1us.org/barcodes-available-in-gs1-us-data-hub",
+        "supports": "UPC-A encodes GTIN; retail systems retrieve database product data."
+      },
+      {
+        "name": "GS1 US",
+        "url": "https://www.gs1us.org/tools/check-digit-calculator",
+        "supports": "Check digit calculation and error detection."
+      }
+    ]
+  },
+  {
+    "id": "exp06-sourdough-acids",
+    "cycle": 4,
+    "batch": 6,
+    "intended_version": "1.0-expansion-06",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "Why Sourdough Bread Has Its Own Tangy Flavor",
+    "hook": "A community of yeast and bacteria transforms flour into a flavorful dough.",
+    "paragraphs": [
+      "The tangy flavor of sourdough bread comes from more than ordinary bread yeast. A sourdough starter contains a community of microorganisms living in a mixture made from flour and water. Yeasts produce carbon dioxide as they use available sugars, and the gas contributes to the bubbles that help dough rise. Lactic acid bacteria also transform sugars and produce acids, including lactic acid and, depending on the organisms and conditions, acetic acid. These compounds contribute to the characteristic sour flavor. The microorganisms share a small environment, and the flour and surrounding conditions influence which members of that community grow well. A starter is therefore an example of an ecosystem that can be studied in a kitchen as well as in a laboratory.",
+      "Scientists investigate sourdough communities by identifying microorganisms and measuring the compounds produced during fermentation. Different flours, temperatures and other conditions can change microbial activity and the resulting bread. This helps explain why two starters do not necessarily produce identical flavors. The word fermentation describes a range of biological processes that humans have used for centuries to transform foods. In bread, the changes in flavor and gas production are particularly easy to appreciate after baking. Sourdough is a useful reminder that microorganisms are not all harmful: many play important roles in food production. This article explains the biology rather than providing a food preparation procedure. Raw flour and uncooked dough should not be eaten, and any home baking should follow reliable food safety guidance."
+    ],
+    "word_count": 244,
+    "vocabulary": [
+      "fermentation"
+    ],
+    "ticker_text": "A community of yeast and bacteria transforms flour into a flavorful dough.",
+    "source_leads": [
+      {
+        "name": "American Society for Microbiology",
+        "url": "https://asm.org/articles/2020/june/the-sourdough-microbiome",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Colorado State University Extension",
+        "url": "https://extension.colostate.edu/resource/sourdough-starter-best-practices/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "ASM Spectrum",
+        "url": "https://journals.asm.org/doi/full/10.1128/spectrum.02380-25",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram.",
+      "Food safety specialist review before student publication; no preparation procedure supplied."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 06 (2026-12-05)",
+      "alt": "A crusty sourdough loaf beside a jar of bubbly starter.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp06-sourdough-acids.webp",
+      "thumbnail": "assets/thumbnails/exp06-sourdough-acids.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-tiny-living-helpers-that-lift-bread",
+      "exp04-chocolate-crystals",
+      "founders-r05-popcorn",
+      "exp03-apple-browning"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 11,
+    "tags": [
+      "Agriculture & Food",
+      "fermentation",
+      "sourdough acids"
+    ],
+    "ad_teaser": "A community of yeast and bacteria transforms flour into a flavorful dough.",
+    "source_evidence": [
+      {
+        "name": "American Society for Microbiology",
+        "url": "https://asm.org/articles/2020/june/the-sourdough-microbiome",
+        "supports": "Yeast gas production and bacteria-derived flavor acids."
+      },
+      {
+        "name": "Colorado State University Extension",
+        "url": "https://extension.colostate.edu/resource/sourdough-starter-best-practices/",
+        "supports": "Starter microbial ecosystem and safe handling."
+      },
+      {
+        "name": "ASM Spectrum",
+        "url": "https://journals.asm.org/doi/full/10.1128/spectrum.02380-25",
+        "supports": "Flour type influences bacterial community."
+      }
+    ]
+  }
+]

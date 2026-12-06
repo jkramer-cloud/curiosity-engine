@@ -1,0 +1,1025 @@
+[
+  {
+    "id": "exp05-mantis-shrimp",
+    "cycle": 4,
+    "batch": 5,
+    "intended_version": "1.0-expansion-05",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Shrimp With a Completely Different Way to See Color",
+    "hook": "Having more kinds of color sensors does not necessarily mean seeing colors more accurately.",
+    "paragraphs": [
+      "Imagine looking at a coral reef through eyes that work very differently from yours. A mantis shrimp is a marine crustacean with two prominent eyes, and some species have as many as twelve classes of light-sensitive cells involved in color vision. These cells are called photoreceptors. Most humans have three types of cone cells for color vision, which respond to different overlapping ranges of light. Mantis shrimp can also detect ultraviolet light, a range that human eyes cannot normally see. It might sound as though a mantis shrimp must be able to distinguish thousands of colors that all look the same to us. However, the number of different sensors is only one part of the story.",
+      "Researchers tested how accurately mantis shrimp could tell different wavelengths of light apart. The animals in the experiment actually had more difficulty distinguishing close colors than humans typically do. Scientists are investigating how their visual systems process the many kinds of information arriving from their eyes. Think of a computer with twelve inputs: its performance still depends on the program that interprets those inputs. Likewise, an animal's brain and eyes work together, rather than the eyes alone determining what it can see. Different species have visual systems adapted to different environments and tasks. A shrimp that lives among colorful marine animals does not need to experience the reef in the same way a human diver does. Its unusual eyes remind us that evolution does not produce one universally best design."
+    ],
+    "word_count": 246,
+    "vocabulary": [
+      "photoreceptor"
+    ],
+    "ticker_text": "Having more kinds of color sensors does not necessarily mean seeing colors more accurately.",
+    "source_leads": [
+      {
+        "name": "University of Queensland",
+        "url": "https://qbi.uq.edu.au/article/2014/01/discovery-gives-new-insight-colour-vision",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Peer-reviewed review",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36058241/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 05 (2026-12-05)",
+      "alt": "A colorful mantis shrimp underwater with prominent eyes.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp05-mantis-shrimp.webp",
+      "thumbnail": "assets/thumbnails/exp05-mantis-shrimp.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "founders-r05-octopus",
+      "c03b02-who-turned-on-the-lights-in-the-deep-ocean",
+      "exp01-bat-echo",
+      "c03b01-why-the-second-rainbow-flips-its-colors"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 10,
+    "tags": [
+      "Animals & Natural Life",
+      "photoreceptor",
+      "mantis shrimp"
+    ],
+    "ad_teaser": "Having more kinds of color sensors does not necessarily mean seeing colors more accurately.",
+    "source_evidence": [
+      {
+        "name": "University of Queensland",
+        "url": "https://qbi.uq.edu.au/article/2014/01/discovery-gives-new-insight-colour-vision",
+        "supports": "Twelve color channels in the studied species; experiments found relatively poor color discrimination."
+      },
+      {
+        "name": "Peer-reviewed review",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36058241/",
+        "supports": "Variation among mantis shrimp, ultraviolet sensitivity and limitations of color discrimination."
+      }
+    ]
+  },
+  {
+    "id": "exp05-axolotl",
+    "cycle": 4,
+    "batch": 5,
+    "intended_version": "1.0-expansion-05",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Salamander That Can Grow a Missing Limb Again",
+    "hook": "An axolotl rebuilds lost body structures rather than simply closing a wound.",
+    "paragraphs": [
+      "An axolotl looks a little like a smiling underwater dragon, with feathery gills sticking out from the sides of its head. But this salamander has a remarkable biological ability that scientists study for reasons beyond its appearance. When an axolotl loses a limb, it can regenerate that limb. Regeneration means rebuilding missing or damaged parts of a living body. Humans can heal many cuts and broken bones, but cannot ordinarily grow an entire missing arm or leg. The axolotl's response to limb loss includes the formation of a special group of cells near the injury, known as a blastema. Cells in this group multiply and participate in the rebuilding process.",
+      "The challenge is not simply producing more cells. A useful new limb needs structures arranged in the correct places, including bones, muscles and other tissues. Scientists investigate how cells receive information about their locations and how they coordinate growth into a functioning structure. Studying the axolotl helps researchers explore basic questions about development and healing. It does not mean that people can already regenerate missing limbs, or that a treatment is just around the corner. There are major differences between animals, and discoveries in one species must be carefully tested before they can be applied to another. This research is one reason biologists are interested in the extraordinary variety of life on Earth. A creature that looks like a fantasy character can teach scientists something about the rules that living bodies follow."
+    ],
+    "word_count": 242,
+    "vocabulary": [
+      "regeneration"
+    ],
+    "ticker_text": "An axolotl rebuilds lost body structures rather than simply closing a wound.",
+    "source_leads": [
+      {
+        "name": "Harvard Whited Lab",
+        "url": "https://hscrb.harvard.edu/labs/whited-lab/research/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Scientific Reports",
+        "url": "https://www.nature.com/articles/s41598-025-10527-8",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram.",
+      "Regeneration research is not a claim of available human treatment; specialist biology review requested."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 05 (2026-12-05)",
+      "alt": "A pink axolotl with external feathery gills resting underwater.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp05-axolotl.webp",
+      "thumbnail": "assets/thumbnails/exp05-axolotl.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-frog-that-can-survive-a-frozen-winter",
+      "exp01-tardigrade",
+      "exp01-gecko-feet",
+      "founders-r05-octopus"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 10,
+    "tags": [
+      "Animals & Natural Life",
+      "regeneration",
+      "axolotl"
+    ],
+    "ad_teaser": "An axolotl rebuilds lost body structures rather than simply closing a wound.",
+    "source_evidence": [
+      {
+        "name": "Harvard Whited Lab",
+        "url": "https://hscrb.harvard.edu/labs/whited-lab/research/",
+        "supports": "Blastema and cells involved in axolotl limb regeneration."
+      },
+      {
+        "name": "Scientific Reports",
+        "url": "https://www.nature.com/articles/s41598-025-10527-8",
+        "supports": "Regeneration after limb loss; formation of the blastema and contributing cell types."
+      }
+    ]
+  },
+  {
+    "id": "exp05-penguin-insulation",
+    "cycle": 4,
+    "batch": 5,
+    "intended_version": "1.0-expansion-05",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "How Penguins Wear Their Own Winter Coats",
+    "hook": "A penguin survives Antarctic cold with a carefully layered natural insulation system.",
+    "paragraphs": [
+      "Imagine wearing a coat outside that must keep you warm not only in freezing wind, but also when you dive into icy seawater. Emperor penguins face both challenges. Their bodies have several layers of feathers that provide insulation, meaning they slow down the transfer of heat from the warmer body to the colder surroundings. Small fluffy structures beneath the outer feather layer help trap air. The outer feathers help keep water away from the skin, and fat underneath the skin provides another layer of insulation. This combination matters because a bird cannot simply put on an extra jacket whenever the weather gets worse. Its body must handle changing conditions while it swims, rests and searches for food.",
+      "Emperor penguins also use behavior to help manage the cold. Groups can huddle together, reducing the area exposed to wind and cold air. That is a different kind of protection from the feathers themselves, and the two strategies work together. People use related ideas when designing winter clothing: a layer that traps air can slow heat loss, while an outer layer can help block wind or rain. The comparison is not exact, since penguins have specialized biological structures that human jackets do not copy perfectly. Still, the same problem connects an Antarctic bird and a person getting ready for a winter walk: keeping warmth from escaping too quickly. A penguin's coat is not something it takes out of a closet. It is part of a whole system adapted for life in one of Earth's harshest environments."
+    ],
+    "word_count": 253,
+    "vocabulary": [
+      "insulation"
+    ],
+    "ticker_text": "A penguin survives Antarctic cold with a carefully layered natural insulation system.",
+    "source_leads": [
+      {
+        "name": "Australian Antarctic Program",
+        "url": "https://www.antarctica.gov.au/about-antarctica/animals/adapting-to-the-cold/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "American Museum of Natural History",
+        "url": "https://www.amnh.org/learn-teach/resources-for-learning/hall-of-ocean-life/ecosystems/antarctic-adaptations",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 05 (2026-12-05)",
+      "alt": "Emperor penguins and a fluffy chick standing on Antarctic ice.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp05-penguin-insulation.webp",
+      "thumbnail": "assets/thumbnails/exp05-penguin-insulation.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-frog-that-can-survive-a-frozen-winter",
+      "c03b01-the-hummingbird-s-overnight-power-saving-mode",
+      "c03b02-why-some-birds-sleep-with-one-eye-open",
+      "exp03-owl-flight"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 10,
+    "tags": [
+      "Animals & Natural Life",
+      "insulation",
+      "penguin insulation"
+    ],
+    "ad_teaser": "A penguin survives Antarctic cold with a carefully layered natural insulation system.",
+    "source_evidence": [
+      {
+        "name": "Australian Antarctic Program",
+        "url": "https://www.antarctica.gov.au/about-antarctica/animals/adapting-to-the-cold/",
+        "supports": "Layered feathers, fat, heat conservation adaptations."
+      },
+      {
+        "name": "American Museum of Natural History",
+        "url": "https://www.amnh.org/learn-teach/resources-for-learning/hall-of-ocean-life/ecosystems/antarctic-adaptations",
+        "supports": "Waterproofing, trapped air, fat and group behavior."
+      }
+    ]
+  },
+  {
+    "id": "exp05-snow-crystals",
+    "cycle": 4,
+    "batch": 5,
+    "intended_version": "1.0-expansion-05",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why Snowflakes Keep Coming Back to Six",
+    "hook": "A microscopic rule creates the familiar six-pointed designs of winter.",
+    "paragraphs": [
+      "A snowflake can look like a tiny piece of artwork, with branches that seem to repeat around a center. That pattern begins in the way water molecules arrange themselves as ice forms. In ordinary snow crystals, the arrangement produces a basic six-sided structure. Snow crystals grow when water vapor in a cold cloud joins an existing ice crystal. This process adds more molecules to its surface, creating new layers and sometimes elaborate branches. The shape depends on conditions such as the air temperature and the amount of water vapor available. A small change in those conditions can alter the way a crystal grows, even while it keeps the underlying structure of ice.",
+      "Not every snowflake is a perfect six-pointed star. Some snow crystals look like flat plates, slender columns or needles, while others form more complicated patterns. Multiple crystals can also stick together into a larger flake as they fall. Imagine two crystals moving along slightly different paths through the same cloud. Each path can expose the growing crystal to a different sequence of conditions, changing its final appearance. The relationship between the microscopic structure and the visible shape is what makes snow such a useful example of crystallization. A simple rule about how molecules fit together can produce a large variety of designs. The next time you notice snow on a dark surface, look at the tiny shapes rather than only the white covering. Some of nature's most interesting patterns are small enough to disappear when they land on a warm hand."
+    ],
+    "word_count": 253,
+    "vocabulary": [
+      "crystallization"
+    ],
+    "ticker_text": "A microscopic rule creates the familiar six-pointed designs of winter.",
+    "source_leads": [
+      {
+        "name": "NOAA NESDIS",
+        "url": "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/how-do-snowflakes-form",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "UCAR Center for Science Education",
+        "url": "https://scied.ucar.edu/learning-zone/storms/snowflakes",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 05 (2026-12-05)",
+      "alt": "A branching six-armed snow crystal against a blue background.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp05-snow-crystals.webp",
+      "thumbnail": "assets/thumbnails/exp05-snow-crystals.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-cumulus",
+      "founders-r05-ice-floats",
+      "exp01-glacier-blue",
+      "c03b01-the-ancient-air-hidden-inside-ice"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 10,
+    "tags": [
+      "Earth, Space & Weather",
+      "crystallization",
+      "snow crystals"
+    ],
+    "ad_teaser": "A microscopic rule creates the familiar six-pointed designs of winter.",
+    "source_evidence": [
+      {
+        "name": "NOAA NESDIS",
+        "url": "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/how-do-snowflakes-form",
+        "supports": "Ice formation from water vapor, six-sided crystal structure and changing growth conditions."
+      },
+      {
+        "name": "UCAR Center for Science Education",
+        "url": "https://scied.ucar.edu/learning-zone/storms/snowflakes",
+        "supports": "Variation in snow crystal forms and aggregation."
+      }
+    ]
+  },
+  {
+    "id": "exp05-saturn-rings",
+    "cycle": 4,
+    "batch": 5,
+    "intended_version": "1.0-expansion-05",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Saturn’s Rings Are Not Solid Highways",
+    "hook": "Billions of separate orbiting pieces create what looks like a smooth band around a planet.",
+    "paragraphs": [
+      "From far away, Saturn's rings look like smooth circles wrapped around the planet. A science-fiction spaceship might seem able to land on one, as though it were a giant flat road. In reality, the rings consist of enormous numbers of separate pieces of material, made largely of water ice along with rock and dust. The pieces vary in size, and each follows its own orbit around Saturn. An orbit is a path followed by an object moving under the influence of gravity. Particles closer to the planet generally travel around it faster than particles farther away. The bright ring pattern we see is therefore made by a moving collection, rather than a rigid object that turns all at once.",
+      "The rings also contain gaps and bands with different appearances, which scientists study to learn about the interactions between ring material, gravity and nearby moons. Despite their impressive width, much of the main ring system is extremely thin in comparison. Think of looking at a wide sheet of paper edge-on, although Saturn's rings are not actually a sheet. Spacecraft such as Cassini have helped researchers investigate these structures at distances impossible for ordinary Earth-based observation. Studying the rings gives scientists a natural example of what can happen when large numbers of orbiting objects interact. The result is a spectacular pattern that has fascinated people for centuries. The next time you see Saturn in a picture, remember that those seemingly smooth bands are really a gigantic collection of individual objects moving through space."
+    ],
+    "word_count": 251,
+    "vocabulary": [
+      "orbit"
+    ],
+    "ticker_text": "Billions of separate orbiting pieces create what looks like a smooth band around a planet.",
+    "source_leads": [
+      {
+        "name": "NASA Saturn Facts",
+        "url": "https://science.nasa.gov/saturn/facts/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "NASA Cassini FAQ",
+        "url": "https://science.nasa.gov/mission/cassini/faq/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram.",
+      "Illustration is conceptual; geometry, markings, wave depiction or mechanism are not validated instructional diagrams."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 05 (2026-12-05)",
+      "alt": "An artistic view of Saturn and its broad rings against a starfield.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp05-saturn-rings.webp",
+      "thumbnail": "assets/thumbnails/exp05-saturn-rings.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "founders-r05-venus",
+      "exp02-spiral-galaxy",
+      "exp03-star-twinkle",
+      "exp04-lunar-eclipse"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 10,
+    "tags": [
+      "Earth, Space & Weather",
+      "orbit",
+      "saturn rings"
+    ],
+    "ad_teaser": "Billions of separate orbiting pieces create what looks like a smooth band around a planet.",
+    "source_evidence": [
+      {
+        "name": "NASA Saturn Facts",
+        "url": "https://science.nasa.gov/saturn/facts/",
+        "supports": "Ring composition and differences in orbital speeds."
+      },
+      {
+        "name": "NASA Cassini FAQ",
+        "url": "https://science.nasa.gov/mission/cassini/faq/",
+        "supports": "Individual ring particles orbit independently; main rings are thin."
+      }
+    ]
+  },
+  {
+    "id": "exp05-seismic-waves",
+    "cycle": 4,
+    "batch": 5,
+    "intended_version": "1.0-expansion-05",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "How Scientists Listen to an Earthquake Underground",
+    "hook": "Different kinds of vibrations reveal information about where a quake started.",
+    "paragraphs": [
+      "An earthquake sends vibrations through Earth in several different forms. These vibrations are called seismic waves. One type, known as a P wave, compresses and stretches material in the direction the wave travels. Another type, an S wave, moves material sideways relative to the direction of travel. P waves usually arrive at a measuring station before S waves because they travel faster through the same solid rock. Other kinds of waves travel along Earth's surface. Scientists record ground movements using sensitive instruments, producing traces that show when the different waves arrive. The pattern can reveal information about an earthquake even when the event occurs far away from the measuring station.",
+      "Suppose two runners start a race at the same place but move at different speeds. The farther they run, the greater the difference in their arrival times becomes, assuming their speeds stay constant. Scientists use a related idea to estimate the distance from a recording station to an earthquake. Real seismic calculations are more complicated, because wave speeds vary with the materials inside Earth. By comparing records from several stations, researchers can estimate the location where the earthquake began. The point underground is called the hypocenter, and the point directly above it at the surface is the epicenter. Seismic recordings also help scientists study Earth's interior. Instead of being able to dig all the way down to the planet's center, they can learn from the behavior of waves passing through different materials. An earthquake recording can reveal a hidden world."
+    ],
+    "word_count": 250,
+    "vocabulary": [
+      "seismic wave"
+    ],
+    "ticker_text": "Different kinds of vibrations reveal information about where a quake started.",
+    "source_leads": [
+      {
+        "name": "USGS Seismographs",
+        "url": "https://www.usgs.gov/programs/earthquake-hazards/seismographs-keeping-track-earthquakes",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "USGS Science of Earthquakes",
+        "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram.",
+      "Illustration is conceptual; geometry, markings, wave depiction or mechanism are not validated instructional diagrams."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 05 (2026-12-05)",
+      "alt": "A conceptual cutaway of a fault with glowing rings representing seismic energy.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp05-seismic-waves.webp",
+      "thumbnail": "assets/thumbnails/exp05-seismic-waves.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-the-day-a-washington-mountain-lost-its-summit",
+      "exp01-basalt-columns",
+      "c03b02-when-a-sand-dune-becomes-a-musical-instrument",
+      "exp03-noise-cancel"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 10,
+    "tags": [
+      "Earth, Space & Weather",
+      "seismic wave",
+      "seismic waves"
+    ],
+    "ad_teaser": "Different kinds of vibrations reveal information about where a quake started.",
+    "source_evidence": [
+      {
+        "name": "USGS Seismographs",
+        "url": "https://www.usgs.gov/programs/earthquake-hazards/seismographs-keeping-track-earthquakes",
+        "supports": "P and S waves and locating earthquakes with arrival time differences."
+      },
+      {
+        "name": "USGS Science of Earthquakes",
+        "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+        "supports": "Hypocenter, epicenter, fault movement and waves."
+      }
+    ]
+  },
+  {
+    "id": "exp05-water-tower",
+    "cycle": 4,
+    "batch": 5,
+    "intended_version": "1.0-expansion-05",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "Why a Town Keeps Its Water High Above the Ground",
+    "hook": "A tall water tank uses gravity to help supply pressure to homes.",
+    "paragraphs": [
+      "A water tower may look like an enormous metal container balancing on stilts. Its height is not just a way to keep the tank out of the way of traffic or buildings. Water stored above the houses and businesses in a town can help create pressure in the pipes below it. Pumps move water into the elevated tank, and gravity helps move it down through the distribution system as people use it. The greater the vertical distance between the water surface in the tank and an outlet below it, the greater the pressure created by that height, other conditions being equal. Engineers must consider terrain, pipe networks and the needs of the community when designing the system.",
+      "A tower also stores water so that the system has a reserve when demand changes. Imagine many households using water at around the same time before school or dinner. A storage tank can help a system respond to those changes, while pumps replenish the supply. Not every community relies on a visible water tower. Some use reservoirs on naturally high ground or systems with pumps to maintain pressure. The equipment must also be monitored and maintained to keep the water supply reliable. This makes water towers an interesting example of practical engineering: a simple physical principle is combined with carefully designed infrastructure to meet everyday needs. A water tower that seems to sit quietly above a town is actually part of a much larger network. Each time a faucet opens, that network has to deliver water where it is needed."
+    ],
+    "word_count": 257,
+    "vocabulary": [
+      "water pressure"
+    ],
+    "ticker_text": "A tall water tank uses gravity to help supply pressure to homes.",
+    "source_leads": [
+      {
+        "name": "USGS Water Science School",
+        "url": "https://www.usgs.gov/water-science-school/science/water-qa-how-water-supplied-our-homes",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "City of Broken Arrow",
+        "url": "https://www.brokenarrowok.gov/Home/Components/News/News/2610/1256",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 05 (2026-12-05)",
+      "alt": "An elevated water tower above a town in a green mountain valley.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp05-water-tower.webp",
+      "thumbnail": "assets/thumbnails/exp05-water-tower.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-hidden-water-routes-of-the-yakima-valley",
+      "exp03-elevator-balance",
+      "founders-r05-popcorn",
+      "exp04-beaver-dams"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 10,
+    "tags": [
+      "Engineering & Energy",
+      "water pressure",
+      "water tower"
+    ],
+    "ad_teaser": "A tall water tank uses gravity to help supply pressure to homes.",
+    "source_evidence": [
+      {
+        "name": "USGS Water Science School",
+        "url": "https://www.usgs.gov/water-science-school/science/water-qa-how-water-supplied-our-homes",
+        "supports": "Pumping water to an elevated tank and gravity-fed distribution."
+      },
+      {
+        "name": "City of Broken Arrow",
+        "url": "https://www.brokenarrowok.gov/Home/Components/News/News/2610/1256",
+        "supports": "Height of elevated storage tanks provides pressure through gravity."
+      }
+    ]
+  },
+  {
+    "id": "exp05-excavator",
+    "cycle": 4,
+    "batch": 5,
+    "intended_version": "1.0-expansion-05",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "How Liquid Gives an Excavator Its Strength",
+    "hook": "A machine moves huge amounts of dirt by controlling pressure inside cylinders.",
+    "paragraphs": [
+      "Watch a construction excavator lift its long arm, curl its bucket and scoop a load of soil. A series of metal cylinders helps make those movements possible. The cylinders are part of a hydraulic system, which uses pressurized liquid to transmit force. A pump moves hydraulic fluid, and valves control where it goes. Fluid entering a cylinder can push a piston, moving a rod connected to part of the machine. The operator can control several movements by directing the flow of liquid through different circuits. In a simple hydraulic system, pressure acting over a large piston area can create a larger force than the same pressure acting over a small piston area. This relationship helps explain why hydraulics are useful in heavy machines.",
+      "The system does not create energy from nothing. Moving a larger piston requires a corresponding amount of fluid, and a pump needs power to move that fluid under pressure. Engineers must consider the trade-offs between force, movement speed and the energy available from the machine. They also design linkages so that cylinders can turn the movements of straight rods into the curved motion of an excavator arm or bucket. Different machines need different arrangements, depending on what they must lift, reach or move. Hydraulics are also used in many kinds of industrial equipment. The next time you see an excavator at a construction site, notice the shiny rods and the way they extend or retract as the bucket moves. From a safe distance, you can see a lesson in physics unfolding through machinery rather than on a textbook page."
+    ],
+    "word_count": 262,
+    "vocabulary": [
+      "hydraulics"
+    ],
+    "ticker_text": "A machine moves huge amounts of dirt by controlling pressure inside cylinders.",
+    "source_leads": [
+      {
+        "name": "OpenStax University Physics",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Caterpillar technical documentation",
+        "url": "https://parts.cat.com/en/catcorp/product/189-3878",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram.",
+      "Illustration is conceptual; geometry, markings, wave depiction or mechanism are not validated instructional diagrams."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 05 (2026-12-05)",
+      "alt": "A yellow tracked excavator with hydraulic cylinders and hoses visible.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp05-excavator.webp",
+      "thumbnail": "assets/thumbnails/exp05-excavator.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-elevator-balance",
+      "exp04-bicycle-gears",
+      "c03b01-why-long-bridges-are-built-to-move",
+      "c03b02-why-steel-hides-inside-concrete-bridges"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 10,
+    "tags": [
+      "Engineering & Energy",
+      "hydraulics",
+      "excavator"
+    ],
+    "ad_teaser": "A machine moves huge amounts of dirt by controlling pressure inside cylinders.",
+    "source_evidence": [
+      {
+        "name": "OpenStax University Physics",
+        "url": "https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics",
+        "supports": "Pressure transmission in confined fluids and piston force-area relationship."
+      },
+      {
+        "name": "Caterpillar technical documentation",
+        "url": "https://parts.cat.com/en/catcorp/product/189-3878",
+        "supports": "Hydraulic cylinders and linkage control excavator bucket movement."
+      }
+    ]
+  },
+  {
+    "id": "exp05-astrolabe",
+    "cycle": 4,
+    "batch": 5,
+    "intended_version": "1.0-expansion-05",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Brass Computer That Could Read the Sky",
+    "hook": "Long before electronic clocks, rotating metal plates helped people calculate time from the stars.",
+    "paragraphs": [
+      "A round brass instrument covered with markings may look like a mysterious clock from an adventure game. It could be an astrolabe, a tool used for astronomical calculations long before electronic computers existed. One kind, called a planispheric astrolabe, represents parts of the sky on flat plates. A rotating piece with pointers represents the positions of selected stars. Another part shows coordinates for the observer's local horizon. By measuring the angle of a star above the horizon and adjusting the instrument's pieces, a trained user could work out information such as the time of night. It was a physical way of solving mathematical problems about the changing appearance of the sky.",
+      "Astrolabes were developed and used over many centuries in different parts of the world. Scholars and instrument makers in Islamic societies made important contributions to their design and use, including calculations connected to daily prayer. Different kinds of astrolabes served different purposes; a mariner's instrument, for example, was designed differently from the detailed astronomical calculating device. Today, these objects can be studied as examples of the connection between mathematics, metalworking, astronomy and cultural history. Their moving parts represent relationships that modern software might calculate using numbers on a screen. An astrolabe was not a digital computer, but it shows that people were finding clever ways to build calculating tools long before electricity. The engraved patterns were not simply decoration. For someone who understood the markings, they carried information about the sky and the passage of time."
+    ],
+    "word_count": 247,
+    "vocabulary": [
+      "astrolabe"
+    ],
+    "ticker_text": "Long before electronic clocks, rotating metal plates helped people calculate time from the stars.",
+    "source_leads": [
+      {
+        "name": "Smithsonian National Museum of American History",
+        "url": "https://www.si.edu/object/nmah_997134",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Oxford History of Science Museum",
+        "url": "https://hsm.ox.ac.uk/science-islamic-world",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "University of Oxford Cabinet",
+        "url": "https://www.cabinet.ox.ac.uk/astrolabe",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Canadian Museum of History",
+        "url": "https://www.historymuseum.ca/teachers-zone/history-box/early-canada/astrolabe/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram.",
+      "Illustration is conceptual; geometry, markings, wave depiction or mechanism are not validated instructional diagrams."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 05 (2026-12-05)",
+      "alt": "An ornate conceptual brass astrolabe on a wooden desk.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp05-astrolabe.webp",
+      "thumbnail": "assets/thumbnails/exp05-astrolabe.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp04-sundial",
+      "exp04-gps-satellites",
+      "c03b02-ada-lovelace-saw-more-than-a-calculator",
+      "c03b01-why-time-zones-make-jagged-lines-on-maps"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 10,
+    "tags": [
+      "History & Remarkable People",
+      "astrolabe",
+      "astrolabe"
+    ],
+    "ad_teaser": "Long before electronic clocks, rotating metal plates helped people calculate time from the stars.",
+    "source_evidence": [
+      {
+        "name": "Smithsonian National Museum of American History",
+        "url": "https://www.si.edu/object/nmah_997134",
+        "supports": "Planispheric astrolabe as astronomical calculating device and use of star altitude."
+      },
+      {
+        "name": "Oxford History of Science Museum",
+        "url": "https://hsm.ox.ac.uk/science-islamic-world",
+        "supports": "Uses of astrolabes in Islamic scientific traditions."
+      },
+      {
+        "name": "University of Oxford Cabinet",
+        "url": "https://www.cabinet.ox.ac.uk/astrolabe",
+        "supports": "Parts, horizon plates, rete and sighting instrument."
+      },
+      {
+        "name": "Canadian Museum of History",
+        "url": "https://www.historymuseum.ca/teachers-zone/history-box/early-canada/astrolabe/",
+        "supports": "Mariner’s astrolabe and measurement of celestial altitude."
+      }
+    ]
+  },
+  {
+    "id": "exp05-morse-telegraph",
+    "cycle": 4,
+    "batch": 5,
+    "intended_version": "1.0-expansion-05",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "When Messages Traveled as Clicks Along a Wire",
+    "hook": "A system of short and long signals turned electrical pulses into written language.",
+    "paragraphs": [
+      "Before people could send text messages from a phone, electrical telegraph systems allowed messages to travel long distances along wires. Instead of sending a written letter through the mail, an operator could send a series of signals representing characters. In the system associated with Samuel Morse and Alfred Vail, short and long signals could be combined to represent letters and numbers. This is an example of encoding, or representing information in another form using an agreed set of rules. A telegraph key controlled electrical signals in a circuit. Early receiving equipment could record marks on paper, and operators eventually learned to recognize the sounds made by receiving equipment and translate them into letters as they listened.",
+      "The ability to communicate quickly over a distance changed how information could move between towns and cities. The message did not need to travel in a physical envelope, but the system still depended on equipment, wires, trained people and shared rules. Morse code has also been used in other communication settings, with variations in the historical codes. Modern computer networks are very different from an electrical telegraph, yet they share the broader idea that a message can be represented in a form that a communication system can transmit and a receiver can interpret. Think of inventing your own classroom code made from two distinct symbols. The code is useful only if both the sender and the receiver understand how to interpret the symbols and separate one character from another. That basic challenge connects the old telegraph to the much more elaborate digital communication systems people use today."
+    ],
+    "word_count": 263,
+    "vocabulary": [
+      "encoding"
+    ],
+    "ticker_text": "A system of short and long signals turned electrical pulses into written language.",
+    "source_leads": [
+      {
+        "name": "Library of Congress Morse Papers",
+        "url": "https://www.loc.gov/collections/samuel-morse-papers/articles-and-essays/collection-highlights/invention-of-the-telegraph/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram.",
+      "Illustration is conceptual; geometry, markings, wave depiction or mechanism are not validated instructional diagrams."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 05 (2026-12-05)",
+      "alt": "A brass telegraph key on a wooden base with wires and vintage equipment.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp05-morse-telegraph.webp",
+      "thumbnail": "assets/thumbnails/exp05-morse-telegraph.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp03-fiber-optics",
+      "c03b02-how-computers-notice-a-mistake-in-a-message",
+      "founders-r05-qr-codes",
+      "exp03-clay-writing"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 10,
+    "tags": [
+      "Technology & Gaming",
+      "encoding",
+      "morse telegraph"
+    ],
+    "ad_teaser": "A system of short and long signals turned electrical pulses into written language.",
+    "source_evidence": [
+      {
+        "name": "Library of Congress Morse Papers",
+        "url": "https://www.loc.gov/collections/samuel-morse-papers/articles-and-essays/collection-highlights/invention-of-the-telegraph/",
+        "supports": "Morse and Vail collaboration, coded signals, paper recording and later sound interpretation."
+      }
+    ]
+  },
+  {
+    "id": "exp05-animation-frames",
+    "cycle": 4,
+    "batch": 5,
+    "intended_version": "1.0-expansion-05",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "How Drawings Learn to Move Without Moving",
+    "hook": "Changing the distance between drawings changes the speed a viewer perceives.",
+    "paragraphs": [
+      "A cartoon character can race across a screen even though each individual drawing is completely still. Animation presents a sequence of images called frames, and a viewer experiences the changing positions as movement. The number of frames used for an action helps determine its timing. The distance an object moves between successive frames is its spacing. Imagine drawing a ball at five positions along a straight line. If the positions are evenly spaced and each frame is displayed for the same length of time, the ball appears to move at a steady speed. If the gaps become larger, the ball appears to speed up. Smaller gaps can make its motion appear to slow down.",
+      "Animators use these ideas to give objects a sense of weight and personality. A bouncing ball might have closely spaced positions near the top of its path, where it changes direction, and wider spacing as it falls toward the ground. Artists can exaggerate that movement to create a particular style or feeling. A video game may calculate the object's positions in software instead of drawing every position separately, but the appearance of motion still depends on how its changing positions are displayed. The same ideas apply to a simple flipbook made with a stack of paper. By controlling timing and spacing, an artist can make one ball feel heavy and another seem light and springy, even when both have the same size on the page. Animation is therefore not only about drawing attractive pictures. It is also about deciding when and how those pictures should change."
+    ],
+    "word_count": 260,
+    "vocabulary": [
+      "frame"
+    ],
+    "ticker_text": "Changing the distance between drawings changes the speed a viewer perceives.",
+    "source_leads": [
+      {
+        "name": "TED-Ed Animation Basics",
+        "url": "https://ed.ted.com/lessons/animation-basics-the-art-of-timing-and-spacing-ted-ed/digdeeper",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "CUNY BMCC animation tutorial",
+        "url": "https://openlab.bmcc.cuny.edu/mmp260-1301-f2019/adobe-animate-bouncing-ball-tutorial/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram.",
+      "Illustration is conceptual; geometry, markings, wave depiction or mechanism are not validated instructional diagrams."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 05 (2026-12-05)",
+      "alt": "An artist sketching multiple positions of a bouncing ball on paper.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp05-animation-frames.webp",
+      "thumbnail": "assets/thumbnails/exp05-animation-frames.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-the-invisible-shapes-behind-video-game-hits",
+      "c03b02-the-silent-space-between-comic-panels",
+      "c03b02-why-two-game-worlds-can-start-from-one-tiny-number",
+      "exp04-camera-obscura"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 10,
+    "tags": [
+      "Technology & Gaming",
+      "frame",
+      "animation frames"
+    ],
+    "ad_teaser": "Changing the distance between drawings changes the speed a viewer perceives.",
+    "source_evidence": [
+      {
+        "name": "TED-Ed Animation Basics",
+        "url": "https://ed.ted.com/lessons/animation-basics-the-art-of-timing-and-spacing-ted-ed/digdeeper",
+        "supports": "How changes between successive drawings affect apparent motion."
+      },
+      {
+        "name": "CUNY BMCC animation tutorial",
+        "url": "https://openlab.bmcc.cuny.edu/mmp260-1301-f2019/adobe-animate-bouncing-ball-tutorial/",
+        "supports": "Bouncing-ball exercise, timing and spacing in animation."
+      }
+    ]
+  },
+  {
+    "id": "exp05-iron-rust",
+    "cycle": 4,
+    "batch": 5,
+    "intended_version": "1.0-expansion-05",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "Why a Steel Chain Can Slowly Turn Orange",
+    "hook": "Water and oxygen work together to transform the surface of iron.",
+    "paragraphs": [
+      "A shiny metal chain left outdoors can gradually develop a reddish-orange coating. When iron in the chain reacts with oxygen and water, it can form rust, a mixture of iron-containing compounds. Rusting is a familiar kind of corrosion, a process in which materials deteriorate through chemical reactions with their surroundings. Water helps the reactions take place, and dissolved salts can speed up corrosion under many conditions. This is one reason metal equipment exposed to wet, salty environments can need special protection. Unlike some protective surface layers that form on other metals, ordinary rust can be porous and allow the material beneath it to continue reacting. Over enough time, corrosion can weaken a metal object rather than merely changing its color.",
+      "Engineers use several approaches to slow rusting. A suitable coating can act as a barrier that keeps water and oxygen away from the iron. Another method, called galvanizing, commonly protects steel with a layer of zinc. The zinc can protect the underlying iron even through certain small breaks in the coating, because of the way the metals participate in corrosion reactions. Not all shiny metals have the same composition or protection, so appearance alone cannot tell you whether a particular object will rust. The contrast between a rusty chain and a protected one is a reminder that materials are affected by their environments. A designer choosing metal for a playground, bicycle or bridge must think about how it will behave over years of exposure, not only how strong it is when it leaves the factory. Chemistry can make a big difference to how long everyday objects remain useful."
+    ],
+    "word_count": 268,
+    "vocabulary": [
+      "corrosion"
+    ],
+    "ticker_text": "Water and oxygen work together to transform the surface of iron.",
+    "source_leads": [
+      {
+        "name": "OpenStax Chemistry 2e",
+        "url": "https://openstax.org/books/chemistry-2e/pages/17-6-corrosion",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "Royal Society of Chemistry",
+        "url": "https://edu.rsc.org/experiments/what-causes-iron-to-rust/434.article",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      },
+      {
+        "name": "American Chemical Society",
+        "url": "https://www.acs.org/education/activities/coastal-chemistry.html",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration, not documentary photography or an exact scientific or engineering diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 05 (2026-12-05)",
+      "alt": "A close view of rusty orange iron chain links beside shiny metal links.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp05-iron-rust.webp",
+      "thumbnail": "assets/thumbnails/exp05-iron-rust.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-why-steel-hides-inside-concrete-bridges",
+      "exp01-road-salt",
+      "exp04-ocean-salt",
+      "exp03-apple-browning"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-05",
+    "release_round": 10,
+    "tags": [
+      "Scientific Mysteries",
+      "corrosion",
+      "iron rust"
+    ],
+    "ad_teaser": "Water and oxygen work together to transform the surface of iron.",
+    "source_evidence": [
+      {
+        "name": "OpenStax Chemistry 2e",
+        "url": "https://openstax.org/books/chemistry-2e/pages/17-6-corrosion",
+        "supports": "Rusting of iron in the presence of water and oxygen; corrosion prevention."
+      },
+      {
+        "name": "Royal Society of Chemistry",
+        "url": "https://edu.rsc.org/experiments/what-causes-iron-to-rust/434.article",
+        "supports": "Conditions for rusting and protective barriers."
+      },
+      {
+        "name": "American Chemical Society",
+        "url": "https://www.acs.org/education/activities/coastal-chemistry.html",
+        "supports": "Rust layers can allow corrosion to continue; protective oxide layers."
+      }
+    ]
+  }
+]
