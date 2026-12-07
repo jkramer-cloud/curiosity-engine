@@ -1,29 +1,17 @@
-# Curiosity Engine — Expansion 15 editorial review build
+# Curiosity Engine — Expansion 20 editorial review build
 
-240 illustrated article drafts (180 preserved + 60 added); 480 WebP images. All articles remain pending final editorial approval. AI-generated art is conceptual and not documentary photography. Do not deploy to students or the public until editorial, factual, cultural and artwork reviews are complete. The review label is not access control.
+300 illustrated article drafts, including 60 dedicated Career Explorer profiles, and 600 WebP assets. This is a review build, not approval for student publication. Generated artwork is conceptual, not documentary or safety-training imagery.
 
-## Repository layout
+## Update from Expansion 15
 
-- `index.html`: existing standalone discovery interface, Back to PlayForge navigation, optional mini speed reader (100–400 WPM), full reader link, bookmarks and Curiosity Passport. Unchanged from Expansion 10.
-- `data/catalog.js`: full browser-ready 240-article catalog.
-- `data/catalog.json`: equivalent machine-readable catalog.
-- `data/batches/`: five Founders batches and 15 weekly batches.
-- `assets/heroes/` and `assets/thumbnails/`: 240 WebPs in each folder.
-- `data/manifest.json`: file hashes and article/asset totals.
-- `rebuild_catalog.py`: existing maintenance utility; not needed for this update.
+Upload these groups to the existing `jkramer-cloud/curiosity-engine` repository, keeping all older files:
 
-## Update from Expansion 10
+1. `assets/heroes/`: 60 new files.
+2. `assets/thumbnails/`: 60 new files.
+3. `data/batches/`: five new files, `weekly-016.json` through `weekly-020.json`.
+4. `data/`: replace `catalog.js`, `catalog.json`, and `manifest.json`.
+5. Repository root: replace `index.html`, `README.md`, and `VALIDATION.md`.
 
-1. In `jkramer-cloud/curiosity-engine`, upload the 60 new images from `assets/heroes/` into the existing `assets/heroes/` folder.
-2. Upload the 60 new images from `assets/thumbnails/` into the existing `assets/thumbnails/` folder.
-3. Upload `weekly-011.json` through `weekly-015.json` to `data/batches/`.
-4. Replace `catalog.js`, `catalog.json` and `manifest.json` inside `data/`.
-5. Replace `README.md` and `VALIDATION.md` at the repository root.
+131 files total. No script execution or manual code changes needed. No main PlayForge update needed. The new interface adds a Career Explorer shelf and toolbar button, occupation labels and an expandable career-at-a-glance section for the 60 new profiles. Existing search, article history, bookmarks, Passport, speed reader (100–400 WPM), navigation and all 240 earlier article records are preserved. Existing New this week behavior shows only the latest 12 articles. Career Explorer shows all 60 profiles; other career-related articles remain available through existing search and subject categories.
 
-Keep every existing file not included in this update. No manual edits, script execution, index replacement or main PlayForge repository update are required. The existing interface already supports the new catalog and the speed reader. All 60 added articles are searchable; the existing New this week filter displays the latest release round (Expansion 15, 12 articles). The first four new batches are available in All articles and subject shelves.
-
-The combined update contains 130 files (60 heroes + 60 thumbnails + 5 batches + 3 catalog/manifest files + 2 docs). The separate uploads stay below the 100-file browser limit.
-
-## Testing
-
-After upload, refresh Curiosity Engine and verify the displayed total of 240, open an Expansion 15 article, check its illustration, and open Speed read. The existing local progress is preserved because original article IDs and application storage keys are unchanged. Back up Passport progress before any deployment changes. Final review is still necessary; no approval or publication is implied by this package.
+After uploading, refresh the page and confirm 300 discoveries, 60 Career Explorer results, the career details and speed reader. Final editorial, credential, factual and artwork reviews remain necessary. Wage estimates are not included. Back up any local Passport progress before deployment.
