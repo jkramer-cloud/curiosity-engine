@@ -1,0 +1,1135 @@
+[
+  {
+    "id": "exp25-locksmith",
+    "cycle": 6,
+    "batch": 25,
+    "intended_version": "1.0-expansion-25",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Repairs the Small Machines That Keep Buildings Secure?",
+    "hook": "A locksmith combines precision mechanical work with the responsibility of protecting other people’s property.",
+    "paragraphs": [
+      "A school, apartment building, or business may have dozens of doors that need to open for the right people and stay secured for everyone else. A locksmith installs, maintains, and repairs locks and other access hardware. Some locksmiths work mainly with traditional mechanical locks, while others handle electronic access systems. A customer might call because a lock has worn out, a door does not latch properly, or an authorized key needs replacing. The technician must identify the problem, select compatible replacement parts, and make sure the equipment works as intended. In buildings with many users, keeping accurate records about authorized access can be just as important as repairing a mechanical part. This is a job built on trust as well as technical knowledge.",
+      "People interested in locksmithing can explore supervised shop training, vocational courses, and apprenticeships where available. Requirements for professional licensing and certification depend on location and the services offered. Mathematics helps with measurements, technology classes help with mechanical and electronic systems, and communication helps workers understand customer needs. A locksmith may travel between appointments, work in awkward spaces, or respond to urgent calls outside normal business hours. Responsible professionals verify that a customer has permission to access the property before providing services. They protect private information and follow applicable laws. This work is different from trying to defeat someone else's security for fun. It offers a useful example of how small, carefully manufactured devices can support the everyday safety and privacy of an entire community."
+    ],
+    "word_count": 247,
+    "vocabulary": [
+      "access control",
+      "locksmith",
+      "authorization"
+    ],
+    "ticker_text": "A locksmith combines precision mechanical work with the responsibility of protecting other people’s property.",
+    "source_leads": [
+      {
+        "name": "O*NET — Locksmiths and Safe Repairers",
+        "url": "https://www.onetonline.org/link/summary/49-9094.00",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Verify current training and credential requirements; artwork is not a safety-training reference.",
+      "Illustration is not a depiction of approved field positioning, protective equipment or operational safety procedures."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 25 (2026-12-06)",
+      "alt": "Adult locksmith repairing authorized door hardware at a workshop bench.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp25-locksmith.webp",
+      "thumbnail": "assets/thumbnails/exp25-locksmith.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp16-elevator-mechanic",
+      "exp20-cnc-machinist",
+      "c03b01-why-passkeys-are-different-from-passwords"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 30,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Locksmith",
+      "access control",
+      "locksmith",
+      "authorization",
+      "mechanical repair",
+      "security",
+      "precision tools",
+      "skilled trades"
+    ],
+    "ad_teaser": "A locksmith combines precision mechanical work with the responsibility of protecting other people’s property.",
+    "source_evidence": [
+      {
+        "name": "O*NET — Locksmiths and Safe Repairers",
+        "url": "https://www.onetonline.org/link/summary/49-9094.00",
+        "supports": "Recognized occupation, installation and repair of locks, related technical skills."
+      }
+    ],
+    "career_details": {
+      "occupation": "Locksmith",
+      "training_pathway": "Supervised shop training, vocational courses or apprenticeship where available; verify local licensing requirements.",
+      "school_subjects": "Math, technology, electronics, communication",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.onetonline.org/link/summary/49-9094.00",
+      "interest_areas": [
+        "R",
+        "I",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "exp25-radar-technician",
+    "cycle": 6,
+    "batch": 25,
+    "intended_version": "1.0-expansion-25",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Fixes the Equipment That Helps Forecasters See a Storm?",
+    "hook": "Weather forecasts depend on technicians who maintain the instruments collecting information about the atmosphere.",
+    "paragraphs": [
+      "A large white sphere sitting on a tower can look like a giant golf ball. It may be a radome, a protective cover surrounding a weather radar antenna. Weather radar sends radio energy into the atmosphere and measures signals that return from precipitation. Meteorologists use information from the instrument to help understand storms. But a forecaster cannot simply repair every electrical or mechanical problem that interrupts those observations. Electronics technicians at the National Weather Service maintain systems such as weather radar, surface observation instruments, and communication equipment. They may investigate an equipment fault, replace a failed component, document maintenance, and check whether the instrument is collecting useful data again. Reliable equipment helps meteorologists make informed decisions, although no single instrument can predict every detail of a storm.",
+      "A person interested in this occupation could study electronics, electrical theory, networking, or computer systems at a technical college or through supervised workplace training. The exact qualifications depend on the employer and position. Algebra and physics help explain signals and circuits, while writing helps technicians record what they found and communicate with other workers. Some equipment is installed in remote locations, and maintenance work can involve travel, outdoor weather, and unusual working hours. Specialized equipment may also involve electrical and other serious hazards, so technicians must follow professional safety procedures. This occupation is a good example of a career that supports public safety without requiring the worker to issue weather forecasts. The person keeping an observation system reliable is an important part of the team that helps communities understand changing weather."
+    ],
+    "word_count": 258,
+    "vocabulary": [
+      "radome",
+      "radar",
+      "electronics technician"
+    ],
+    "ticker_text": "Weather forecasts depend on technicians who maintain the instruments collecting information about the atmosphere.",
+    "source_leads": [
+      {
+        "name": "National Weather Service — Electronics careers",
+        "url": "https://www.weather.gov/careers/tech",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "NOAA — IT and electronics maintenance",
+        "url": "https://www.noaa.gov/careers/tech",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Verify current training and credential requirements; artwork is not a safety-training reference.",
+      "Illustration is not a depiction of approved field positioning, protective equipment or operational safety procedures."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 25 (2026-12-06)",
+      "alt": "Technician consulting a tablet near a weather radar dome.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp25-radar-technician.webp",
+      "thumbnail": "assets/thumbnails/exp25-radar-technician.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp25-hail-layers",
+      "exp21-ground-radar",
+      "exp22-satellite-beacons"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 30,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Weather radar electronics technician",
+      "radome",
+      "radar",
+      "electronics technician",
+      "meteorology",
+      "electronics",
+      "maintenance",
+      "radio signals",
+      "weather"
+    ],
+    "ad_teaser": "Weather forecasts depend on technicians who maintain the instruments collecting information about the atmosphere.",
+    "source_evidence": [
+      {
+        "name": "National Weather Service — Electronics careers",
+        "url": "https://www.weather.gov/careers/tech",
+        "supports": "Electronics technicians service radar and observation systems; duties vary."
+      },
+      {
+        "name": "NOAA — IT and electronics maintenance",
+        "url": "https://www.noaa.gov/careers/tech",
+        "supports": "Equipment maintenance and field service responsibilities."
+      }
+    ],
+    "career_details": {
+      "occupation": "Weather radar electronics technician",
+      "training_pathway": "Electronics or networking education and supervised technical experience; verify employer qualifications.",
+      "school_subjects": "Algebra, physics, electronics, computer science, writing",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.weather.gov/careers/tech",
+      "interest_areas": [
+        "R",
+        "I",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "exp25-recycling-technician",
+    "cycle": 6,
+    "batch": 25,
+    "intended_version": "1.0-expansion-25",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Sorts the Mountains of Material That Arrive at a Recycling Plant?",
+    "hook": "Recycling facilities combine machinery and human judgment to prepare useful materials for another life.",
+    "paragraphs": [
+      "A truck carrying recyclable material may deliver a mixture of paper, metal containers, cardboard, and accepted plastics. At a materials recovery facility, workers and machines separate that mixture into groups that can be processed or sold to manufacturers. Recycling and reclamation workers can sort material, remove unsuitable items, and monitor equipment. A facility may use conveyors, magnets for certain metals, screens, or optical sorting systems. Different plants use different equipment and accept different materials. A worker may notice a problem that a machine cannot easily recognize, such as a tangled object that could interrupt the sorting line. Once sorted, some materials are compressed into large bundles for transport. Putting an item in a recycling bin is only the beginning of a complicated manufacturing and transportation process.",
+      "Entry-level sorting positions often involve workplace training, while equipment maintenance jobs may require additional mechanical or electrical preparation. A technician who understands motors, sensors, and industrial machinery may help keep the facility operating reliably. Science classes explain material properties, and math helps workers interpret weights and production records. Recycling work can be noisy, dusty, physically demanding, and close to moving equipment. Workers need training, appropriate protective equipment, and safe procedures around machinery. The job also involves solving a community problem: contaminated loads or materials that the facility cannot handle make the sorting process more difficult. Students can contribute by checking their own local recycling program's accepted materials instead of assuming every container belongs in the bin. The people working at a recycling plant help connect individual household decisions with a much larger industrial system."
+    ],
+    "word_count": 260,
+    "vocabulary": [
+      "reclamation",
+      "conveyor",
+      "contamination"
+    ],
+    "ticker_text": "Recycling facilities combine machinery and human judgment to prepare useful materials for another life.",
+    "source_leads": [
+      {
+        "name": "O*NET — Recycling and Reclamation Workers",
+        "url": "https://www.onetonline.org/link/summary/53-7062.04",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "O*NET — Job Zone",
+        "url": "https://www.onetonline.org/skills/zone/53-7062.04",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Verify current training and credential requirements; artwork is not a safety-training reference.",
+      "Illustration is not a depiction of approved field positioning, protective equipment or operational safety procedures."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 25 (2026-12-06)",
+      "alt": "Worker monitoring mixed recyclable material on an industrial conveyor.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp25-recycling-technician.webp",
+      "thumbnail": "assets/thumbnails/exp25-recycling-technician.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp20-industrial-maintenance",
+      "exp21-pest-technician",
+      "exp25-food-inspector"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 30,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Recycling facility technician",
+      "reclamation",
+      "conveyor",
+      "contamination",
+      "recycling",
+      "materials science",
+      "industrial machinery",
+      "environment",
+      "manufacturing"
+    ],
+    "ad_teaser": "Recycling facilities combine machinery and human judgment to prepare useful materials for another life.",
+    "source_evidence": [
+      {
+        "name": "O*NET — Recycling and Reclamation Workers",
+        "url": "https://www.onetonline.org/link/summary/53-7062.04",
+        "supports": "Recognized sorting and reclamation roles."
+      },
+      {
+        "name": "O*NET — Job Zone",
+        "url": "https://www.onetonline.org/skills/zone/53-7062.04",
+        "supports": "Typical entry preparation varies across recycling roles."
+      }
+    ],
+    "career_details": {
+      "occupation": "Recycling facility technician",
+      "training_pathway": "Employer training for sorting roles; industrial maintenance or mechatronics education for specialized machinery roles.",
+      "school_subjects": "Science, math, technology, environmental studies",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.onetonline.org/link/summary/53-7062.04",
+      "interest_areas": [
+        "R",
+        "C",
+        "I"
+      ]
+    }
+  },
+  {
+    "id": "exp25-food-inspector",
+    "cycle": 6,
+    "batch": 25,
+    "intended_version": "1.0-expansion-25",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Checks That the Food We Buy Is Being Handled Safely?",
+    "hook": "Food safety inspectors investigate the conditions behind food production, not just the appearance of a finished product.",
+    "paragraphs": [
+      "A box of strawberries can look delicious without revealing how the fruit was grown, packed, or stored. Food safety inspectors help evaluate whether businesses follow the rules designed to protect people from foodborne illness. Depending on the agency and assignment, an inspector may visit a farm, processing plant, grocery store, or restaurant. The work may include observing sanitation practices, reviewing records, checking whether required procedures are followed, and collecting information about possible hazards. Different federal, state, Tribal, and local agencies have different responsibilities. Inspectors do not personally examine every piece of food sold in the country. Instead, inspection programs evaluate the systems that businesses use to produce and handle food safely. Their findings can help identify problems that might otherwise be difficult for a customer to see.",
+      "A career in food inspection may involve education in food science, microbiology, environmental health, or agriculture, along with specialized training or experience. Actual hiring requirements depend on the position and agency, so a job in a restaurant inspection program may have different qualifications from a federal processing plant role. Biology and chemistry help explain hazards that cannot be seen with the naked eye. Reading and writing help inspectors interpret requirements and document observations accurately. The work can involve traveling, standing for long periods, and communicating difficult findings professionally. Inspectors need to distinguish evidence from guesses and apply requirements consistently. In an agricultural area such as the Yakima Valley, this career connects science and public service with the enormous network that brings food from farms to families."
+    ],
+    "word_count": 253,
+    "vocabulary": [
+      "foodborne illness",
+      "sanitation",
+      "inspection"
+    ],
+    "ticker_text": "Food safety inspectors investigate the conditions behind food production, not just the appearance of a finished product.",
+    "source_leads": [
+      {
+        "name": "FDA — Inspections to Protect the Food Supply",
+        "url": "https://www.fda.gov/food/compliance-enforcement-food/inspections-protect-food-supply",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "FDA — Produce Safety Inspections",
+        "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-references/produce-safety-inspections",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "FDA — Retail inspection personnel standardization",
+        "url": "https://www.fda.gov/food/retail-food-protection/standardization-retail-food-safety-inspection-personnel",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Verify current training and credential requirements; artwork is not a safety-training reference.",
+      "Illustration is not a depiction of approved field positioning, protective equipment or operational safety procedures."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 25 (2026-12-06)",
+      "alt": "Food worker reviewing packaged strawberries on a production line; conceptual inspection scene.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp25-food-inspector.webp",
+      "thumbnail": "assets/thumbnails/exp25-food-inspector.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp16-industrial-sanitation",
+      "exp18-fruit-packing",
+      "exp19-laboratory-technician"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 30,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Food safety inspector",
+      "foodborne illness",
+      "sanitation",
+      "inspection",
+      "food science",
+      "public health",
+      "agriculture",
+      "quality assurance",
+      "microbiology"
+    ],
+    "ad_teaser": "Food safety inspectors investigate the conditions behind food production, not just the appearance of a finished product.",
+    "source_evidence": [
+      {
+        "name": "FDA — Inspections to Protect the Food Supply",
+        "url": "https://www.fda.gov/food/compliance-enforcement-food/inspections-protect-food-supply",
+        "supports": "Inspection responsibilities across agencies and food operations."
+      },
+      {
+        "name": "FDA — Produce Safety Inspections",
+        "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-references/produce-safety-inspections",
+        "supports": "Produce inspections and regulatory assessment."
+      },
+      {
+        "name": "FDA — Retail inspection personnel standardization",
+        "url": "https://www.fda.gov/food/retail-food-protection/standardization-retail-food-safety-inspection-personnel",
+        "supports": "Specialized preparation and consistency across agencies."
+      }
+    ],
+    "career_details": {
+      "occupation": "Food safety inspector",
+      "training_pathway": "Food science, environmental health, agriculture or related experience and agency-specific training; requirements vary by position.",
+      "school_subjects": "Biology, chemistry, agriculture, technical reading, writing",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.fda.gov/food/compliance-enforcement-food/inspections-protect-food-supply",
+      "interest_areas": [
+        "I",
+        "C",
+        "S"
+      ]
+    }
+  },
+  {
+    "id": "exp25-soap-bubble-colors",
+    "cycle": 6,
+    "batch": 25,
+    "intended_version": "1.0-expansion-25",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "Where Do the Rainbow Colors on a Soap Bubble Come From?",
+    "hook": "A transparent film can separate colors without containing any rainbow-colored dye.",
+    "paragraphs": [
+      "A soap bubble may begin almost clear and then display swirling bands of blue, green, purple, and gold. The colors come from light interacting with its extremely thin liquid wall. Some incoming light reflects from the outer surface of the film, while some travels through the film and reflects from the inner surface. When those reflected light waves meet, they can strengthen or weaken one another. Scientists call this effect interference. Because different colors of visible light have different wavelengths, the thickness of the film affects which colors are strengthened and which are reduced. The result is a changing pattern of colors even though the soap solution itself may have no colored dye. Unlike a rainbow in the sky, the bubble's colors depend strongly on the thickness of a thin film.",
+      "Gravity and evaporation help change the film as a bubble ages. Liquid can drain toward its lower portion, leaving parts of the film thinner than others. Moving air and flowing liquid can shift the patterns, which is why the bubble looks like a tiny animated painting. Extremely thin areas can appear dark because much of the reflected visible light cancels. Eventually the film may become too fragile to remain intact. Scientists and engineers use thin-film interference in optical coatings designed to control reflections on lenses. The same broad principle can help explain the changing colors seen on some thin oil films. A bubble is therefore not only a familiar toy: it is a temporary demonstration of how light waves interact with the structure of matter."
+    ],
+    "word_count": 256,
+    "vocabulary": [
+      "interference",
+      "wavelength",
+      "thin film"
+    ],
+    "ticker_text": "A transparent film can separate colors without containing any rainbow-colored dye.",
+    "source_leads": [
+      {
+        "name": "Exploratorium — See Colors in Bubbles",
+        "url": "https://annex.exploratorium.edu/science-explorer/bub_dome.html",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Exploratorium — Bubble Colors",
+        "url": "https://annex.exploratorium.edu/ronh/bubbles/bubble_colors.html",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 25 (2026-12-06)",
+      "alt": "Iridescent soap bubbles against a sunlit green background.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp25-soap-bubble-colors.webp",
+      "thumbnail": "assets/thumbnails/exp25-soap-bubble-colors.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-why-the-second-rainbow-flips-its-colors",
+      "exp07-rgb-pixels",
+      "exp03-soap-oil"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 30,
+    "tags": [
+      "Scientific Mysteries",
+      "interference",
+      "wavelength",
+      "thin film",
+      "optics",
+      "light",
+      "color",
+      "chemistry",
+      "waves"
+    ],
+    "ad_teaser": "A transparent film can separate colors without containing any rainbow-colored dye.",
+    "source_evidence": [
+      {
+        "name": "Exploratorium — See Colors in Bubbles",
+        "url": "https://annex.exploratorium.edu/science-explorer/bub_dome.html",
+        "supports": "Film thickness, changing interference colors and dark thin regions."
+      },
+      {
+        "name": "Exploratorium — Bubble Colors",
+        "url": "https://annex.exploratorium.edu/ronh/bubbles/bubble_colors.html",
+        "supports": "Reflections and interference in soap films."
+      }
+    ]
+  },
+  {
+    "id": "exp25-fingerprint-ridges",
+    "cycle": 6,
+    "batch": 25,
+    "intended_version": "1.0-expansion-25",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "How Does Your Skin Grow a Pattern Before You Are Born?",
+    "hook": "Genes and conditions during early development help create the intricate ridges on your fingertips.",
+    "paragraphs": [
+      "Look closely at the pad of a finger and you may notice tiny raised lines that curve into patterns. These are friction ridges, and they begin developing before birth. Broad fingerprint patterns are often grouped into arches, loops, and whorls. Genetics influences how these patterns develop, but it does not provide a complete blueprint for every tiny turn and ending in a ridge. Small differences in the conditions surrounding developing skin also matter. This helps explain why identical twins, despite sharing nearly the same DNA, generally have distinguishable fingerprints. Researchers continue to study the complex developmental processes that create the ridges. A fingerprint is not a miniature portrait of someone's personality or a reliable clue to what activities that person might enjoy.",
+      "As a child grows, the overall ridge pattern generally remains recognizable even though the fingers become larger. Deep injuries can leave scars that alter part of the pattern, while ordinary surface wear does not normally create a new fingerprint design. People use fingerprint comparisons in some identification systems because detailed ridge features can be useful for distinguishing individuals. However, an incomplete or smudged impression may be difficult to compare, and neither automated nor human identification is automatically perfect. Fingerprints are also personal biometric information, so students should not upload images of their own fingerprints to unfamiliar services. The interesting biological question is how living tissue creates orderly shapes without a printer or a drawing tool. Your fingertips are an example of how inherited traits and the details of physical development work together."
+    ],
+    "word_count": 254,
+    "vocabulary": [
+      "friction ridge",
+      "whorl",
+      "biometric"
+    ],
+    "ticker_text": "Genes and conditions during early development help create the intricate ridges on your fingertips.",
+    "source_leads": [
+      {
+        "name": "MedlinePlus Genetics — Are fingerprints determined by genetics?",
+        "url": "https://medlineplus.gov/genetics/understanding/traits/fingerprints/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Conceptual artwork; not to scale, documentary evidence, equipment guidance or a complete emergency checklist."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 25 (2026-12-06)",
+      "alt": "Conceptual macro illustration of fingerprint ridges viewed through a magnifying lens.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp25-fingerprint-ridges.webp",
+      "thumbnail": "assets/thumbnails/exp25-fingerprint-ridges.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp19-digital-forensics",
+      "c03b01-why-passkeys-are-different-from-passwords",
+      "exp25-contactless-payment"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 30,
+    "tags": [
+      "Animals & Natural Life",
+      "friction ridge",
+      "whorl",
+      "biometric",
+      "human biology",
+      "genetics",
+      "development",
+      "identification",
+      "privacy"
+    ],
+    "ad_teaser": "Genes and conditions during early development help create the intricate ridges on your fingertips.",
+    "source_evidence": [
+      {
+        "name": "MedlinePlus Genetics — Are fingerprints determined by genetics?",
+        "url": "https://medlineplus.gov/genetics/understanding/traits/fingerprints/",
+        "supports": "Genetic and environmental influences on prenatal ridge development."
+      }
+    ]
+  },
+  {
+    "id": "exp25-hail-layers",
+    "cycle": 6,
+    "batch": 25,
+    "intended_version": "1.0-expansion-25",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why Can a Hailstone Look Like a Tiny Layered Onion?",
+    "hook": "Changing conditions inside a thunderstorm can build layers of clear and cloudy ice.",
+    "paragraphs": [
+      "During a powerful thunderstorm, rising air can carry small ice particles into regions where liquid water droplets remain unfrozen even though the temperature is below freezing. These droplets are described as supercooled. When they collide with an ice particle, some of the water freezes onto it. The growing hailstone may travel through parts of the cloud with different temperatures and amounts of liquid water. If water freezes relatively slowly, trapped air can sometimes escape before the ice solidifies, producing clearer ice. Faster freezing can trap more tiny air bubbles and make a layer look cloudy. Cutting through a hailstone may therefore reveal alternating ice layers that reflect changing growth conditions. Those layers do not necessarily record a simple count of trips up and down through the storm.",
+      "A strong updraft, which is a current of rising air, can help keep a growing hailstone in the cloud for longer. Eventually the stone falls when it leaves the region that supports it or becomes too heavy for the available upward air movement. The size and shape that reach the ground depend on several factors, including melting on the way down. Weather scientists use radar and reports from the ground to study hail and help warn communities about dangerous storms. Large hail can damage crops, vehicles, windows, and other property. During a hailstorm, the useful place to learn about the ice is from a safe indoor location, not by standing outside to collect falling stones. The layered structure is a little record of the complicated environment inside a thundercloud."
+    ],
+    "word_count": 256,
+    "vocabulary": [
+      "supercooled",
+      "updraft",
+      "hailstone"
+    ],
+    "ticker_text": "Changing conditions inside a thunderstorm can build layers of clear and cloudy ice.",
+    "source_leads": [
+      {
+        "name": "NOAA National Severe Storms Laboratory — Hail Basics",
+        "url": "https://www.nssl.noaa.gov/education/svrwx101/hail/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "NOAA JetStream — Hail",
+        "url": "https://www.noaa.gov/jetstream/hail",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Conceptual artwork; not to scale, documentary evidence, equipment guidance or a complete emergency checklist."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 25 (2026-12-06)",
+      "alt": "Illustrative cross-section of a hailstone showing alternating icy layers; not a measured specimen.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp25-hail-layers.webp",
+      "thumbnail": "assets/thumbnails/exp25-hail-layers.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp25-radar-technician",
+      "exp14-lake-effect-snow",
+      "exp05-snow-crystals"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 30,
+    "tags": [
+      "Earth, Space & Weather",
+      "supercooled",
+      "updraft",
+      "hailstone",
+      "weather",
+      "storms",
+      "ice",
+      "clouds",
+      "radar"
+    ],
+    "ad_teaser": "Changing conditions inside a thunderstorm can build layers of clear and cloudy ice.",
+    "source_evidence": [
+      {
+        "name": "NOAA National Severe Storms Laboratory — Hail Basics",
+        "url": "https://www.nssl.noaa.gov/education/svrwx101/hail/",
+        "supports": "Hail growth, differing cloud conditions, and layered ice."
+      },
+      {
+        "name": "NOAA JetStream — Hail",
+        "url": "https://www.noaa.gov/jetstream/hail",
+        "supports": "Wet and dry growth and trapped air bubbles."
+      }
+    ]
+  },
+  {
+    "id": "exp25-automatic-doors",
+    "cycle": 6,
+    "batch": 25,
+    "intended_version": "1.0-expansion-25",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "How Does a Sliding Door Know When Someone Is Approaching?",
+    "hook": "Automatic entrances combine detection, control logic, and moving mechanical parts.",
+    "paragraphs": [
+      "When you approach the entrance to a supermarket, the glass doors often begin moving before you reach them. An automatic sliding door includes a motorized operator, a track, moving door panels, a controller, and sensors. A motion sensor may detect a person approaching by using radio waves or another detection technology. The controller receives a signal and tells the operator to move the panels. But simply detecting movement is not enough. Someone might stop in the doorway while carrying a bag or using a mobility aid. Presence detection is another important function: it helps the system recognize that the opening is occupied. The equipment design and the particular combination of sensors vary between installations, so an automatic door is not just a motor connected directly to one switch.",
+      "The door's control system coordinates opening, holding, and closing under the conditions it is designed to handle. Mechanical parts guide the movement, while sensors help the controller make decisions about the space around the entrance. An installer or inspector must check that the equipment operates according to its requirements, including the relevant safety features. A damaged or poorly maintained door should be reported to the people responsible for the building rather than tested by obstructing it. Automatic entrances illustrate an engineering principle found in many everyday machines: information from a sensor becomes an input, a controller makes a decision, and a mechanism performs an action. The technology can improve accessibility and convenience. A door that seems to open by magic is really a small automated system that responds to its environment."
+    ],
+    "word_count": 259,
+    "vocabulary": [
+      "presence detection",
+      "controller",
+      "operator"
+    ],
+    "ticker_text": "Automatic entrances combine detection, control logic, and moving mechanical parts.",
+    "source_leads": [
+      {
+        "name": "American Association of Automatic Door Manufacturers — Safety checks",
+        "url": "https://www.aaadm.com/daily-safety-check/index.html",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "STANLEY Access — Automatic door FAQs",
+        "url": "https://www.stanleyaccess.com/faqs",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Illustration is not a depiction of approved field positioning, protective equipment or operational safety procedures."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 25 (2026-12-06)",
+      "alt": "Person approaching an automatic glass entrance; blue waves symbolically represent sensing.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp25-automatic-doors.webp",
+      "thumbnail": "assets/thumbnails/exp25-automatic-doors.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp14-optical-mouse",
+      "exp16-elevator-mechanic",
+      "exp19-robotics-technician"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 30,
+    "tags": [
+      "Engineering & Energy",
+      "presence detection",
+      "controller",
+      "operator",
+      "automation",
+      "sensors",
+      "accessibility",
+      "mechanical systems",
+      "engineering"
+    ],
+    "ad_teaser": "Automatic entrances combine detection, control logic, and moving mechanical parts.",
+    "source_evidence": [
+      {
+        "name": "American Association of Automatic Door Manufacturers — Safety checks",
+        "url": "https://www.aaadm.com/daily-safety-check/index.html",
+        "supports": "Activation and presence detection as distinct safety functions."
+      },
+      {
+        "name": "STANLEY Access — Automatic door FAQs",
+        "url": "https://www.stanleyaccess.com/faqs",
+        "supports": "Sliding door components including operator, track and sensor systems."
+      }
+    ]
+  },
+  {
+    "id": "exp25-contactless-payment",
+    "cycle": 6,
+    "batch": 25,
+    "intended_version": "1.0-expansion-25",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "How Can a Payment Card Communicate Without Touching the Reader?",
+    "hook": "A short-range radio connection allows a chip and a payment terminal to exchange information.",
+    "paragraphs": [
+      "A shopper holds a payment card near a checkout terminal and the screen reports that the transaction has been accepted. The card does not need a wire connecting it to the terminal. Many contactless chip cards contain a tiny chip and an antenna that communicate using short-range radio signals. A compatible reader creates a field that can supply power to the card's chip and exchange information with it. Phones and other compatible devices can also support contactless payments using near-field communication, often shortened to NFC. The payment terminal and the wider payment system use the exchanged information to process the transaction. Holding a card near a reader is not the same as magically transferring a pile of money: it starts an electronic payment process involving several systems.",
+      "Modern EMV contactless chip transactions use a security code generated for that particular transaction, helping reduce certain types of payment fraud. The code is one part of a larger system, not a promise that fraud is impossible. The card issuer, merchant, terminal, and payment network have different responsibilities. A transaction may be declined or require additional verification depending on the situation. The same idea of exchanging information over short distances appears in other technologies, including some access cards, although they do not all use the same protocols or security features. Students can explore the science of wireless communication without sharing any real payment details. The convenience of tapping a card is the result of carefully designed radio hardware, computer logic, and agreed communication standards working together in a very small amount of space."
+    ],
+    "word_count": 260,
+    "vocabulary": [
+      "NFC",
+      "antenna",
+      "transaction"
+    ],
+    "ticker_text": "A short-range radio connection allows a chip and a payment terminal to exchange information.",
+    "source_leads": [
+      {
+        "name": "EMVCo — Contactless Chip",
+        "url": "https://www.emvco.com/emv-technologies/emv-contactless-chip/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "EMVCo — What is EMV Chip?",
+        "url": "https://www.emvco.com/news-publications/what-is-emv-chip/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Conceptual artwork; not to scale, documentary evidence, equipment guidance or a complete emergency checklist."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 25 (2026-12-06)",
+      "alt": "Generic contactless card held near a payment terminal; no real card information.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp25-contactless-payment.webp",
+      "thumbnail": "assets/thumbnails/exp25-contactless-payment.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp06-retail-barcodes",
+      "c03b01-why-passkeys-are-different-from-passwords",
+      "exp22-satellite-beacons"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 30,
+    "tags": [
+      "Technology & Gaming",
+      "NFC",
+      "antenna",
+      "transaction",
+      "wireless communication",
+      "electronics",
+      "payment technology",
+      "security",
+      "computer science"
+    ],
+    "ad_teaser": "A short-range radio connection allows a chip and a payment terminal to exchange information.",
+    "source_evidence": [
+      {
+        "name": "EMVCo — Contactless Chip",
+        "url": "https://www.emvco.com/emv-technologies/emv-contactless-chip/",
+        "supports": "Contactless chip cards, NFC devices, reader communication and one-time transaction security codes."
+      },
+      {
+        "name": "EMVCo — What is EMV Chip?",
+        "url": "https://www.emvco.com/news-publications/what-is-emv-chip/",
+        "supports": "Contact and contactless chip transactions and authentication."
+      }
+    ]
+  },
+  {
+    "id": "exp25-refrigerated-railcars",
+    "cycle": 6,
+    "batch": 25,
+    "intended_version": "1.0-expansion-25",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "How Did a Train Help Bring Fresh Food to Faraway Cities?",
+    "hook": "Refrigerated transportation changed the distance that perishable food could travel before spoiling.",
+    "paragraphs": [
+      "Imagine growing fruit in a valley hundreds of miles from a large city in an era before modern refrigerated trucks. A normal freight car could become warm during the trip, and perishable food might spoil before reaching a customer. During the nineteenth century, railroads began using insulated refrigerator cars that could carry ice to keep goods cooler. Insulation slowed the movement of heat into the car, and melting ice absorbed energy from the surrounding environment. Railway operators could replenish ice along certain routes. These cars helped businesses ship perishable products such as meat, dairy products, and produce farther than ordinary freight arrangements allowed. Inventors experimented with insulation, air circulation, and later mechanical cooling. There was no single moment when every railroad or food business suddenly adopted refrigeration.",
+      "Over time, refrigerated transportation became part of what is now called the cold chain: the linked systems that keep temperature-sensitive products within appropriate conditions during storage and shipment. Modern refrigerated trucks, railcars, warehouses, and shipping containers can use powered cooling and monitoring equipment. Cooling slows many processes that contribute to food spoilage, but it does not make food permanently safe or eliminate every hazard. The history is especially relevant to an agricultural region like Central Washington, where a harvest may be shipped far beyond the farm. Reliable transportation connects growers, warehouse workers, mechanics, drivers, and customers. A refrigerator car was more than an improvement to a train; it helped change the geographic relationship between the places that produce food and the places where people eat it."
+    ],
+    "word_count": 253,
+    "vocabulary": [
+      "insulation",
+      "perishable",
+      "cold chain"
+    ],
+    "ticker_text": "Refrigerated transportation changed the distance that perishable food could travel before spoiling.",
+    "source_leads": [
+      {
+        "name": "Smithsonian — Refrigerator Car Model",
+        "url": "https://www.si.edu/object/refrigerator-car-model%3Anmah_1211872",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Smithsonian — Ayer refrigerator car patent model",
+        "url": "https://www.si.edu/object/ayers-patent-model-refrigerator-car-1876%3Anmah_1063788",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Conceptual artwork; not to scale, documentary evidence, equipment guidance or a complete emergency checklist."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 25 (2026-12-06)",
+      "alt": "Conceptual nineteenth-century ice-cooled railcar with produce crates; not a historical photograph.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp25-refrigerated-railcars.webp",
+      "thumbnail": "assets/thumbnails/exp25-refrigerated-railcars.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b02-how-an-apple-stays-crisp-months-after-harvest",
+      "exp18-fruit-packing",
+      "exp20-locomotive-engineer"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 30,
+    "tags": [
+      "History & Remarkable People",
+      "insulation",
+      "perishable",
+      "cold chain",
+      "railroads",
+      "refrigeration",
+      "agriculture",
+      "food history",
+      "logistics"
+    ],
+    "ad_teaser": "Refrigerated transportation changed the distance that perishable food could travel before spoiling.",
+    "source_evidence": [
+      {
+        "name": "Smithsonian — Refrigerator Car Model",
+        "url": "https://www.si.edu/object/refrigerator-car-model%3Anmah_1211872",
+        "supports": "Ice-cooled refrigerator cars used beginning in the 1860s."
+      },
+      {
+        "name": "Smithsonian — Ayer refrigerator car patent model",
+        "url": "https://www.si.edu/object/ayers-patent-model-refrigerator-car-1876%3Anmah_1063788",
+        "supports": "Historical efforts to improve railroad car insulation."
+      }
+    ]
+  },
+  {
+    "id": "exp25-idiom-meanings",
+    "cycle": 6,
+    "batch": 25,
+    "intended_version": "1.0-expansion-25",
+    "family": "Language & Vocabulary",
+    "category": "Language & Vocabulary",
+    "title": "Why Does Calling Homework a Piece of Cake Have Nothing to Do With Dessert?",
+    "hook": "An idiom carries a shared meaning that cannot always be understood by translating each word separately.",
+    "paragraphs": [
+      "If a friend tells you that a math problem was a piece of cake, you probably do not expect to find frosting on the worksheet. The expression means that the task was easy. An idiom is a familiar expression whose intended meaning is not always obvious from the literal meanings of its individual words. When someone says they are under the weather, they usually mean that they feel unwell rather than that they are standing beneath a cloud. Expressions like these become understandable because people encounter them in conversations, stories, and experiences. Some idioms began with a more literal image that gradually gained a figurative meaning. Others have uncertain origins. A clever explanation of how a phrase supposedly began is not automatically a reliable historical account.",
+      "Idioms can make a conversation lively, but they can also confuse a person learning a new language. Translating an expression word for word may not communicate the intended idea. Context helps: if someone says a difficult project was finally a piece of cake after practicing, the nearby words suggest that the work became easier. Different languages may use entirely different images to express a similar idea, and expressions may vary between regions or generations. Writers can choose idioms to make dialogue sound natural or to show how a character speaks. They can also decide to use plain language when the audience may not recognize the expression. Learning to notice figurative language is a useful reading skill because it helps you understand what an author means rather than only what the words literally describe."
+    ],
+    "word_count": 259,
+    "vocabulary": [
+      "idiom",
+      "literal",
+      "figurative"
+    ],
+    "ticker_text": "An idiom carries a shared meaning that cannot always be understood by translating each word separately.",
+    "source_leads": [
+      {
+        "name": "Academy of American Poets — Idiom",
+        "url": "https://poets.org/glossary/idiom",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 25 (2026-12-06)",
+      "alt": "Slice of chocolate cake beside a notebook and books, symbolizing the expression piece of cake.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp25-idiom-meanings.webp",
+      "thumbnail": "assets/thumbnails/exp25-idiom-meanings.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp21-contronyms",
+      "exp15-portmanteau",
+      "c03b02-the-words-that-fool-bilingual-readers"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 30,
+    "tags": [
+      "Language & Vocabulary",
+      "idiom",
+      "literal",
+      "figurative",
+      "English language arts",
+      "vocabulary",
+      "language learning",
+      "storytelling",
+      "context clues"
+    ],
+    "ad_teaser": "An idiom carries a shared meaning that cannot always be understood by translating each word separately.",
+    "source_evidence": [
+      {
+        "name": "Academy of American Poets — Idiom",
+        "url": "https://poets.org/glossary/idiom",
+        "supports": "Figurative expressions and possible development from literal meanings."
+      }
+    ]
+  },
+  {
+    "id": "exp25-compound-interest",
+    "cycle": 6,
+    "batch": 25,
+    "intended_version": "1.0-expansion-25",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "How Can Money Earn Interest on Interest It Already Earned?",
+    "hook": "Compounding is a mathematical pattern in which growth can become part of the amount that grows again.",
+    "paragraphs": [
+      "Suppose a fictional savings account starts with exactly $100 and earns 5 percent interest once per year. Assume the rate never changes, no fees are charged, and no money is deposited or withdrawn. After the first year, the account earns $5 and has $105. In the second year, the same 5 percent applies to $105 instead of only the original $100. The account earns $5.25 and grows to $110.25. The extra quarter represents interest earned on the previous year's interest. That is an example of compound interest. With simple interest calculated only on the initial $100, two years would instead produce a total of $110. The difference is small at first, but repeated compounding can make the results diverge as time passes.",
+      "Compounding is useful to understand because it can affect amounts owed as well as amounts saved. When unpaid interest is added to a debt balance under the terms of a loan, future interest may be calculated using that larger balance. Actual financial products have different rates, fees, payment schedules, and rules, so the fictional example is not a prediction of what a particular account will earn. Compounding can occur at different intervals depending on the agreement. A spreadsheet is a useful way to model the math: each row can show the starting balance, the interest added, and the ending balance for one period. The concept connects percentages, multiplication, and patterns of growth. Understanding how these numbers work helps students read future financial information more carefully and distinguish a mathematical illustration from a guaranteed outcome."
+    ],
+    "word_count": 256,
+    "vocabulary": [
+      "compound interest",
+      "principal",
+      "percent"
+    ],
+    "ticker_text": "Compounding is a mathematical pattern in which growth can become part of the amount that grows again.",
+    "source_leads": [
+      {
+        "name": "Investor.gov — Compound Interest",
+        "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/compound-interest",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Investor.gov — What is compound interest?",
+        "url": "https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Conceptual artwork; not to scale, documentary evidence, equipment guidance or a complete emergency checklist."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 25 (2026-12-06)",
+      "alt": "Stacks of coins increasing in height; conceptual illustration, not a quantitative graph.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp25-compound-interest.webp",
+      "thumbnail": "assets/thumbnails/exp25-compound-interest.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-a-budget-is-a-plan-for-choices",
+      "exp21-misleading-graphs",
+      "exp25-contactless-payment"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 30,
+    "tags": [
+      "Careers & Life Skills",
+      "compound interest",
+      "principal",
+      "percent",
+      "financial literacy",
+      "math",
+      "percentages",
+      "spreadsheets",
+      "exponential growth"
+    ],
+    "ad_teaser": "Compounding is a mathematical pattern in which growth can become part of the amount that grows again.",
+    "source_evidence": [
+      {
+        "name": "Investor.gov — Compound Interest",
+        "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/compound-interest",
+        "supports": "Definition of compounding on principal and accumulated interest."
+      },
+      {
+        "name": "Investor.gov — What is compound interest?",
+        "url": "https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest",
+        "supports": "Classroom-oriented explanation of compound growth."
+      }
+    ]
+  }
+]

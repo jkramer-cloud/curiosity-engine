@@ -1,0 +1,1145 @@
+[
+  {
+    "id": "exp21-semiconductor-technician",
+    "cycle": 6,
+    "batch": 21,
+    "intended_version": "1.0-expansion-21",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Works in a Factory Where a Speck of Dust Can Ruin a Chip?",
+    "hook": "Making computer chips requires people who can work with remarkable precision.",
+    "paragraphs": [
+      "Imagine entering a factory where even a tiny particle from your clothes could interfere with the product. Semiconductor processing technicians help manufacture the electronic chips inside computers, cars, phones, and many other devices. They may operate automated equipment that treats thin disks of silicon called wafers. Their jobs can include watching equipment readings, checking the results of processing steps, and recording problems for other members of the production team. Some work takes place in cleanrooms, where filtered air and special clothing help reduce contamination. Technicians follow detailed instructions because a wafer can pass through many stages before its individual chips are ready for testing.",
+      "In the United States, a high school diploma and employer training are typical entry routes for semiconductor processing technicians, although some employers prefer additional technical education. Community college programs in electronics or manufacturing may provide useful preparation. Chemistry helps explain materials, algebra helps with measurements, and computer technology helps people understand automated systems. Workers may spend long periods standing, work rotating shifts, or handle equipment requiring strict safety procedures. They must report unexpected results rather than simply keep a machine running. If you enjoy troubleshooting a stubborn computer problem or carefully checking a design before printing it, this career uses similar habits on an industrial scale. The finished chip may be small, but producing it is a major team effort."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "semiconductor",
+      "wafer",
+      "cleanroom"
+    ],
+    "ticker_text": "Making computer chips requires people who can work with remarkable precision.",
+    "source_leads": [
+      {
+        "name": "BLS — Semiconductor Processing Technicians",
+        "url": "https://www.bls.gov/ooh/production/semiconductor-processing-technicians.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "ASML — How microchips are made",
+        "url": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Verify current training and credential requirements; artwork is not a safety-training reference."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 21 (2026-12-06)",
+      "alt": "Technician in cleanroom clothing holding a patterned silicon wafer.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp21-semiconductor-technician.webp",
+      "thumbnail": "assets/thumbnails/exp21-semiconductor-technician.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp21-microchip-manufacturing",
+      "exp20-cnc-machinist",
+      "exp19-robotics-technician"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 26,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Semiconductor processing technician",
+      "semiconductor",
+      "wafer",
+      "cleanroom",
+      "electronics",
+      "microchips",
+      "precision manufacturing",
+      "quality control",
+      "automation"
+    ],
+    "ad_teaser": "Making computer chips requires people who can work with remarkable precision.",
+    "source_evidence": [
+      {
+        "name": "BLS — Semiconductor Processing Technicians",
+        "url": "https://www.bls.gov/ooh/production/semiconductor-processing-technicians.htm",
+        "supports": "Duties, typical entry education, training and workplace."
+      },
+      {
+        "name": "ASML — How microchips are made",
+        "url": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made",
+        "supports": "Wafer processing and patterned layers."
+      }
+    ],
+    "career_details": {
+      "occupation": "Semiconductor processing technician",
+      "training_pathway": "High school diploma and employer training are typical; electronics or manufacturing certificates may help.",
+      "school_subjects": "Chemistry, algebra, computer technology, technical reading",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/production/semiconductor-processing-technicians.htm",
+      "interest_areas": [
+        "R",
+        "I",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "exp21-ndt-technician",
+    "cycle": 6,
+    "batch": 21,
+    "intended_version": "1.0-expansion-21",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Inspectors Who Find Hidden Cracks Without Breaking the Metal",
+    "hook": "An object can look strong on the outside while hiding a problem inside.",
+    "paragraphs": [
+      "Suppose a large metal component needs to be checked before it can return to service. Cutting it apart would destroy the very part someone wants to use. Nondestructive testing technicians, often called NDT technicians, inspect objects while keeping them usable. Some methods send high frequency sound waves into a material and measure returning echoes. Other methods look for surface flaws or use electromagnetic effects. A trained inspector selects an approved method for the material and the kind of defect that might be present. The technician records results, checks equipment performance, and compares findings with established requirements. An unusual signal is evidence to investigate, not automatic proof that a part has failed.",
+      "NDT careers can involve technical college courses, employer instruction, supervised experience, and certifications specific to particular testing methods. More advanced work may require further qualifications. Physics explains waves and electricity, geometry helps with measurements, and technical writing is important when documenting results. The work may occur in manufacturing plants, aircraft facilities, or industrial sites. Some assignments involve heights, noisy surroundings, or specialized equipment, so trained workers must follow site safety rules. People who enjoy solving puzzles may find the job appealing because they often interpret clues that cannot be seen directly. A careful inspection can help engineers decide whether equipment needs additional examination, repair, or replacement before it is used again."
+    ],
+    "word_count": 222,
+    "vocabulary": [
+      "nondestructive testing",
+      "ultrasound",
+      "inspection"
+    ],
+    "ticker_text": "An object can look strong on the outside while hiding a problem inside.",
+    "source_leads": [
+      {
+        "name": "ASNT — NDT career pathways",
+        "url": "https://www.asnt.org/what-is-nondestructive-testing/career-pathways",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "ASNT — Certification",
+        "url": "https://www.asnt.org/certification",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Verify current training and credential requirements; artwork is not a safety-training reference."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 21 (2026-12-06)",
+      "alt": "Industrial inspector using an ultrasonic probe and test instrument on a metal component.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp21-ndt-technician.webp",
+      "thumbnail": "assets/thumbnails/exp21-ndt-technician.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp21-ground-radar",
+      "exp20-aircraft-composites",
+      "exp16-welder"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 26,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Nondestructive testing technician",
+      "nondestructive testing",
+      "ultrasound",
+      "inspection",
+      "metalworking",
+      "sound waves",
+      "quality control",
+      "engineering safety",
+      "industrial inspection"
+    ],
+    "ad_teaser": "An object can look strong on the outside while hiding a problem inside.",
+    "source_evidence": [
+      {
+        "name": "ASNT — NDT career pathways",
+        "url": "https://www.asnt.org/what-is-nondestructive-testing/career-pathways",
+        "supports": "Testing duties, methods, technician career progression."
+      },
+      {
+        "name": "ASNT — Certification",
+        "url": "https://www.asnt.org/certification",
+        "supports": "Method-specific training and certification roles."
+      }
+    ],
+    "career_details": {
+      "occupation": "Nondestructive testing technician",
+      "training_pathway": "Technical instruction, supervised experience and method-specific qualifications or certification.",
+      "school_subjects": "Physics, geometry, technical writing, manufacturing",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.asnt.org/what-is-nondestructive-testing/career-pathways",
+      "interest_areas": [
+        "R",
+        "I",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "exp21-pest-technician",
+    "cycle": 6,
+    "batch": 21,
+    "intended_version": "1.0-expansion-21",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Detectives Who Figure Out Why Pests Keep Returning",
+    "hook": "Solving a pest problem often begins by looking for clues rather than spraying chemicals.",
+    "paragraphs": [
+      "A pest control technician might arrive at a building after someone reports insects or rodents. Instead of assuming every problem needs the same treatment, the technician investigates what species might be present and why it is there. Signs of activity, food sources, moisture, shelter, and gaps in a building can all help explain the situation. Integrated pest management, or IPM, combines prevention, monitoring, and appropriate control methods. It aims to reduce damage while limiting unnecessary risks to people, animals, and the environment. A worker might recommend repairs, improved food storage, or a follow-up inspection. Finding the cause matters because a problem can return if the conditions that attracted the pests remain.",
+      "Pest control workers commonly begin with a high school diploma and receive training through an employer. Licensing requirements vary by state and by the work being performed. Professional pesticide use requires appropriate training, legal authorization where applicable, and strict attention to safety instructions. Biology helps technicians understand animal behavior and life cycles, while communication helps them explain observations to customers. The work may involve uncomfortable weather, dusty spaces, or encounters with pests. Students interested in this field can start by learning to identify local insects through pictures and field guides rather than handling unfamiliar animals or chemicals. This occupation combines observation, practical problem solving, and responsibility for the health of buildings and the people using them."
+    ],
+    "word_count": 227,
+    "vocabulary": [
+      "integrated pest management",
+      "monitoring",
+      "prevention"
+    ],
+    "ticker_text": "Solving a pest problem often begins by looking for clues rather than spraying chemicals.",
+    "source_leads": [
+      {
+        "name": "BLS — Pest Control Workers",
+        "url": "https://www.bls.gov/ooh/building-and-grounds-cleaning/pest-control-workers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "EPA — Smart Pest Control",
+        "url": "https://www.epa.gov/pesticides/smart-pest-control-protect-your-health",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Verify current training and credential requirements; artwork is not a safety-training reference."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 21 (2026-12-06)",
+      "alt": "Pest technician inspecting the exterior of a building with a flashlight.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp21-pest-technician.webp",
+      "thumbnail": "assets/thumbnails/exp21-pest-technician.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp16-industrial-sanitation",
+      "exp21-pond-microlife",
+      "exp19-wildlife-biologist"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 26,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Pest control technician",
+      "integrated pest management",
+      "monitoring",
+      "prevention",
+      "insects",
+      "animal behavior",
+      "building maintenance",
+      "public health",
+      "environmental protection"
+    ],
+    "ad_teaser": "Solving a pest problem often begins by looking for clues rather than spraying chemicals.",
+    "source_evidence": [
+      {
+        "name": "BLS — Pest Control Workers",
+        "url": "https://www.bls.gov/ooh/building-and-grounds-cleaning/pest-control-workers.htm",
+        "supports": "Typical training, occupational duties and licensing."
+      },
+      {
+        "name": "EPA — Smart Pest Control",
+        "url": "https://www.epa.gov/pesticides/smart-pest-control-protect-your-health",
+        "supports": "Prevention and reduced-risk pest management."
+      }
+    ],
+    "career_details": {
+      "occupation": "Pest control technician",
+      "training_pathway": "High school diploma, employer training, and applicable state licensing.",
+      "school_subjects": "Biology, environmental science, communication, technical reading",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/building-and-grounds-cleaning/pest-control-workers.htm",
+      "interest_areas": [
+        "R",
+        "I",
+        "S"
+      ]
+    }
+  },
+  {
+    "id": "exp21-archaeological-field-tech",
+    "cycle": 6,
+    "batch": 21,
+    "intended_version": "1.0-expansion-21",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Records the Clues Hidden Beneath an Archaeological Site?",
+    "hook": "Where an object is found can tell researchers as much as the object itself.",
+    "paragraphs": [
+      "An archaeological field technician helps document evidence of human activity from the past. A site might contain objects, soil changes, or traces of structures that tell researchers about how people lived. Under the direction of qualified project leaders, technicians may survey an area, help with authorized excavations, draw maps, take photographs, and record the locations of discoveries. The surrounding layers and relationships between objects matter because removing something without recording its context can erase useful information. Archaeological work is not a hunt for valuables. Projects must follow applicable laws, landowner permissions, and cultural protections. In places where Indigenous heritage is involved, respectful consultation and the authority of relevant Tribal Nations are especially important.",
+      "A common entry route is a bachelor's degree in anthropology or archaeology combined with supervised field school experience. Some training opportunities have other entry routes, and qualifications vary with the project. History provides background knowledge, geometry helps with mapping, writing supports detailed records, and science helps interpret materials. The work can include traveling, walking across rough ground, and carefully documenting small details in changing weather. Many jobs also involve lab work or organizing records after a field season. Students can practice observation by documenting ordinary objects in an imaginary classroom site without disturbing real archaeological materials. A well recorded discovery can help future researchers ask new questions, even long after the field crew has packed its equipment."
+    ],
+    "word_count": 230,
+    "vocabulary": [
+      "archaeological context",
+      "field school",
+      "survey"
+    ],
+    "ticker_text": "Where an object is found can tell researchers as much as the object itself.",
+    "source_leads": [
+      {
+        "name": "Society for American Archaeology — Archaeology as a Career",
+        "url": "https://saa.org/Member/SAAMember/About-Archaeology/Archaeology-as-a-Career.aspx",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Association Washington Archaeology — Field Technician Resources",
+        "url": "https://washingtonarchaeology.org/field-technician-resources",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Verify current training and credential requirements; artwork is not a safety-training reference.",
+      "Review cultural heritage discussion and artwork with appropriate local Tribal/community representatives or cultural-resource specialists before publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 21 (2026-12-06)",
+      "alt": "Archaeological field technician recording a conceptual excavation site.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp21-archaeological-field-tech.webp",
+      "thumbnail": "assets/thumbnails/exp21-archaeological-field-tech.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp21-cappadocia",
+      "exp21-ground-radar",
+      "exp20-land-surveyor"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 26,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Archaeological field technician",
+      "archaeological context",
+      "field school",
+      "survey",
+      "archaeology",
+      "history",
+      "mapping",
+      "cultural heritage",
+      "field research"
+    ],
+    "ad_teaser": "Where an object is found can tell researchers as much as the object itself.",
+    "source_evidence": [
+      {
+        "name": "Society for American Archaeology — Archaeology as a Career",
+        "url": "https://saa.org/Member/SAAMember/About-Archaeology/Archaeology-as-a-Career.aspx",
+        "supports": "Education and field school pathways."
+      },
+      {
+        "name": "Association Washington Archaeology — Field Technician Resources",
+        "url": "https://washingtonarchaeology.org/field-technician-resources",
+        "supports": "Washington field training and cultural resource management context."
+      }
+    ],
+    "career_details": {
+      "occupation": "Archaeological field technician",
+      "training_pathway": "Commonly a bachelor’s degree in anthropology or archaeology and supervised field school; project requirements vary.",
+      "school_subjects": "History, geometry, geography, technical writing, science",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://saa.org/Member/SAAMember/About-Archaeology/Archaeology-as-a-Career.aspx",
+      "interest_areas": [
+        "I",
+        "R",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "exp21-pond-microlife",
+    "cycle": 6,
+    "batch": 21,
+    "intended_version": "1.0-expansion-21",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Busy Neighborhood Inside a Drop of Pond Water",
+    "hook": "A drop that looks almost empty may contain an entire microscopic food web.",
+    "paragraphs": [
+      "Look at a pond from the shore and you might notice fish, plants, and insects. Under a microscope, a tiny sample of water can reveal a much smaller community. Single celled organisms called paramecia can move using rows of tiny structures called cilia. Microscopic algae may capture energy from light through photosynthesis. Other organisms feed on bacteria, algae, or one another. Tiny animals such as rotifers can also live in freshwater. They are not the same kind of organism as paramecia, which are single celled protists rather than animals. What appears under the microscope depends on the pond, season, location of the sample, and the magnification used.",
+      "This miniature community helps explain why ecosystems are more complicated than they first appear. A food web contains connections between organisms that obtain energy in different ways. Some organisms produce food using light, others eat living material, and decomposers help recycle nutrients. A microscope provides a small window into that system, but seeing a single drop cannot reveal everything about an entire pond. Scientists compare multiple samples and record where and when they were collected. In a school laboratory, prepared slides or teacher supervised observations can help students explore microscopic life without touching or tasting unknown water. The next time a pond looks quiet, imagine the movement happening at scales too small for your eyes to notice."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "cilia",
+      "protist",
+      "food web",
+      "rotifer"
+    ],
+    "ticker_text": "A drop that looks almost empty may contain an entire microscopic food web.",
+    "source_leads": [
+      {
+        "name": "Baylor College of Medicine — BioEd Online, Observing Different Microbes",
+        "url": "https://bioedonline.org/lessons-and-more/lessons-by-topic/microorganisms/microbes/observing-different-microbes/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Marine Biological Laboratory — Rotifer",
+        "url": "https://www.mbl.edu/research/research-organisms/rotifer",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Image is conceptual, not a scientific photograph, measured diagram or labeled data chart."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 21 (2026-12-06)",
+      "alt": "Conceptual microscopic montage of freshwater organisms; not to scale.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp21-pond-microlife.webp",
+      "thumbnail": "assets/thumbnails/exp21-pond-microlife.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp01-tardigrade",
+      "c03b01-why-a-lake-can-have-invisible-layers",
+      "exp21-pest-technician"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 26,
+    "tags": [
+      "Animals & Natural Life",
+      "cilia",
+      "protist",
+      "food web",
+      "rotifer",
+      "microscopy",
+      "freshwater ecology",
+      "algae",
+      "microorganisms",
+      "biology"
+    ],
+    "ad_teaser": "A drop that looks almost empty may contain an entire microscopic food web.",
+    "source_evidence": [
+      {
+        "name": "Baylor College of Medicine — BioEd Online, Observing Different Microbes",
+        "url": "https://bioedonline.org/lessons-and-more/lessons-by-topic/microorganisms/microbes/observing-different-microbes/",
+        "supports": "Pond paramecia and microscope observations."
+      },
+      {
+        "name": "Marine Biological Laboratory — Rotifer",
+        "url": "https://www.mbl.edu/research/research-organisms/rotifer",
+        "supports": "Microscopic freshwater rotifers."
+      }
+    ]
+  },
+  {
+    "id": "exp21-limestone-caves",
+    "cycle": 6,
+    "batch": 21,
+    "intended_version": "1.0-expansion-21",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "How Water Can Carve a Room Inside Solid Rock",
+    "hook": "Some enormous caves began with water moving through tiny cracks.",
+    "paragraphs": [
+      "A limestone cave can contain rooms that seem large enough to hold a building, yet its formation may begin with narrow fractures in rock. Rainwater can absorb carbon dioxide as it moves through air and soil. The resulting mildly acidic water reacts with minerals in limestone, gradually carrying dissolved material away. If water continues to move along a fracture, the opening can grow and allow more water to pass through. Over long periods, connected openings may develop into underground passages. This chemical process is called dissolution. Not every cave forms this way: other caves can develop through volcanic processes, erosion, or different chemical reactions. Limestone caves are a particularly clear example of chemistry changing a landscape.",
+      "Water may also build structures inside caves. After water carrying dissolved minerals enters an air filled passage, changes in its chemistry can leave behind deposits of calcite. These deposits sometimes form stalactites growing downward from ceilings or stalagmites rising from floors. Their shapes and growth rates depend on local conditions, so their length alone does not reveal their exact age. Cave passages also provide habitat and can connect to groundwater supplies. Visitors should use authorized routes and follow guide instructions because delicate formations, unstable areas, and sudden flooding can make caves dangerous. The impressive rooms and formations show how a substance as familiar as water can transform rock, one small chemical change at a time."
+    ],
+    "word_count": 231,
+    "vocabulary": [
+      "dissolution",
+      "limestone",
+      "stalactite",
+      "stalagmite"
+    ],
+    "ticker_text": "Some enormous caves began with water moving through tiny cracks.",
+    "source_leads": [
+      {
+        "name": "National Park Service — Making a Cave",
+        "url": "https://www.nps.gov/subjects/caves/making-a-cave.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "National Park Service — Speleothems",
+        "url": "https://www.nps.gov/orca/learn/nature/speleothems.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 21 (2026-12-06)",
+      "alt": "Conceptual limestone cavern with mineral formations and a pool.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp21-limestone-caves.webp",
+      "thumbnail": "assets/thumbnails/exp21-limestone-caves.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp21-cappadocia",
+      "exp20-water-well-driller",
+      "exp21-ground-radar"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 26,
+    "tags": [
+      "Earth, Space & Weather",
+      "dissolution",
+      "limestone",
+      "stalactite",
+      "stalagmite",
+      "karst",
+      "groundwater",
+      "geology",
+      "chemistry",
+      "caves"
+    ],
+    "ad_teaser": "Some enormous caves began with water moving through tiny cracks.",
+    "source_evidence": [
+      {
+        "name": "National Park Service — Making a Cave",
+        "url": "https://www.nps.gov/subjects/caves/making-a-cave.htm",
+        "supports": "Acidic water dissolves carbonate rock and deposits cave minerals."
+      },
+      {
+        "name": "National Park Service — Speleothems",
+        "url": "https://www.nps.gov/orca/learn/nature/speleothems.htm",
+        "supports": "Calcite deposition and cave formations."
+      }
+    ]
+  },
+  {
+    "id": "exp21-rogue-planets",
+    "cycle": 6,
+    "batch": 21,
+    "intended_version": "1.0-expansion-21",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Planets That Travel Through Space Without a Sun",
+    "hook": "A planet does not always have a star to call home.",
+    "paragraphs": [
+      "Earth travels around the Sun, and most familiar planets orbit stars. But astronomers have found evidence of objects with planetary masses that are not bound to any particular star. These are often called rogue or free floating planets. Some may have been pushed out of their original planetary systems by gravitational interactions, while other planetary mass objects may form through different processes. Without a nearby star, a world would not receive the steady sunlight that warms Earth's surface. Its temperature and appearance would depend on its size, composition, age, and internal energy. A distant rogue planet would be difficult to see because it does not shine like a star and may reflect very little light.",
+      "One method for studying these hidden worlds is gravitational microlensing. Gravity from a passing object can briefly magnify the light of a more distant star when the objects line up from our viewpoint. Astronomers measure how the brightness changes and compare the pattern with mathematical models. A short brightening can provide clues to a low mass object, although researchers may need additional information to estimate its mass and determine whether it really is free floating. Scientists are still investigating how common these worlds are and how they form. A rogue planet reminds us that the neat diagrams in a solar system textbook show only one arrangement that gravity can produce. The galaxy contains many objects that cannot be seen easily, even with powerful telescopes."
+    ],
+    "word_count": 239,
+    "vocabulary": [
+      "rogue planet",
+      "gravity",
+      "microlensing"
+    ],
+    "ticker_text": "A planet does not always have a star to call home.",
+    "source_leads": [
+      {
+        "name": "NASA — About the Planets",
+        "url": "https://science.nasa.gov/solar-system/planets/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "NASA — Microlensing",
+        "url": "https://science.nasa.gov/mission/roman-space-telescope/microlensing/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Image is conceptual, not a scientific photograph, measured diagram or labeled data chart."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 21 (2026-12-06)",
+      "alt": "Artist impression of a lonely planet in deep space; brightness and colors are conceptual.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp21-rogue-planets.webp",
+      "thumbnail": "assets/thumbnails/exp21-rogue-planets.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp15-rubble-pile-asteroid",
+      "exp06-solar-eclipse",
+      "c03b02-why-the-moon-shows-up-before-bedtime"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 26,
+    "tags": [
+      "Earth, Space & Weather",
+      "rogue planet",
+      "gravity",
+      "microlensing",
+      "astronomy",
+      "exoplanets",
+      "gravitational lensing",
+      "space exploration",
+      "telescopes"
+    ],
+    "ad_teaser": "A planet does not always have a star to call home.",
+    "source_evidence": [
+      {
+        "name": "NASA — About the Planets",
+        "url": "https://science.nasa.gov/solar-system/planets/",
+        "supports": "Free-floating planets."
+      },
+      {
+        "name": "NASA — Microlensing",
+        "url": "https://science.nasa.gov/mission/roman-space-telescope/microlensing/",
+        "supports": "Gravitational magnification and detecting free-floating objects."
+      }
+    ]
+  },
+  {
+    "id": "exp21-ground-radar",
+    "cycle": 6,
+    "batch": 21,
+    "intended_version": "1.0-expansion-21",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "The Radar That Looks Beneath Your Feet Without Digging",
+    "hook": "Returning radio signals can reveal clues to objects hidden underground.",
+    "paragraphs": [
+      "Ground penetrating radar, often shortened to GPR, is a tool that helps researchers investigate what lies beneath a surface. A radar instrument sends pulses of electromagnetic energy into the ground. When the waves encounter a change in the electrical properties of materials, part of the energy can reflect back toward a receiver. By recording the timing and strength of the returning signals while moving the instrument, specialists can build an image of patterns below the surface. A buried pipe, a change in soil layers, or an underground opening may create a recognizable response. The resulting display is not a photograph. It is a record of signals that a trained person needs to interpret.",
+      "GPR has limitations. Water containing dissolved salts and some clay rich soils can weaken the signals, making deeper objects difficult to detect. Different antenna frequencies also involve a tradeoff between detail and depth. Even a clear response does not automatically identify what is buried, so investigators often compare radar results with maps, other measurements, and site records. Utility specialists, engineers, and archaeologists use this kind of technology in suitable conditions. It does not replace required utility locating procedures or permission to excavate. The same general idea of sending energy and listening for a return appears in other technologies, from medical ultrasound to some industrial inspection tools, although they use different kinds of waves. Engineers turn invisible signals into useful evidence by understanding how those waves behave."
+    ],
+    "word_count": 239,
+    "vocabulary": [
+      "ground penetrating radar",
+      "electromagnetic wave",
+      "reflection"
+    ],
+    "ticker_text": "Returning radio signals can reveal clues to objects hidden underground.",
+    "source_leads": [
+      {
+        "name": "EPA — Ground Penetrating Radar",
+        "url": "https://www.epa.gov/environmental-geophysics/ground-penetrating-radar-gpr",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "FHWA — GPR for Underground Utilities",
+        "url": "https://infotechnology.fhwa.dot.gov/gpr-ground-penetrating-radar-utility-general/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 21 (2026-12-06)",
+      "alt": "Survey technician pushing a conceptual ground-penetrating radar cart.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp21-ground-radar.webp",
+      "thumbnail": "assets/thumbnails/exp21-ground-radar.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp21-ndt-technician",
+      "exp21-archaeological-field-tech",
+      "exp05-seismic-waves"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 26,
+    "tags": [
+      "Engineering & Energy",
+      "ground penetrating radar",
+      "electromagnetic wave",
+      "reflection",
+      "radio waves",
+      "geophysics",
+      "mapping",
+      "underground utilities",
+      "archaeology"
+    ],
+    "ad_teaser": "Returning radio signals can reveal clues to objects hidden underground.",
+    "source_evidence": [
+      {
+        "name": "EPA — Ground Penetrating Radar",
+        "url": "https://www.epa.gov/environmental-geophysics/ground-penetrating-radar-gpr",
+        "supports": "Radio pulses, reflections, material contrast and limits."
+      },
+      {
+        "name": "FHWA — GPR for Underground Utilities",
+        "url": "https://infotechnology.fhwa.dot.gov/gpr-ground-penetrating-radar-utility-general/",
+        "supports": "Utility applications and soil limitations."
+      }
+    ]
+  },
+  {
+    "id": "exp21-microchip-manufacturing",
+    "cycle": 6,
+    "batch": 21,
+    "intended_version": "1.0-expansion-21",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "How a Computer Chip Gets Its Tiny Electronic Neighborhoods",
+    "hook": "A silicon wafer becomes a carefully patterned stack of materials.",
+    "paragraphs": [
+      "A computer chip contains electronic structures that are far too small to build with ordinary hand tools. Manufacturers start with carefully prepared semiconductor materials, often silicon wafers. A major technique used to create patterns on wafers is photolithography. A machine directs light onto a light sensitive material so that selected areas can be processed differently. Other manufacturing stages add materials, remove selected portions, or change the electrical behavior of regions in the wafer. Together these stages form transistors and the connections between them. Many copies of a chip design can be arranged on one wafer. The process is repeated across layers, with precise alignment so that tiny structures connect in the intended places.",
+      "After manufacturing, individual chip designs must be tested, separated, and packaged for use in electronic devices. Not every chip produced on a wafer necessarily works, which is one reason manufacturers carefully monitor their equipment and materials. Packaging provides connections to the rest of a circuit and can help protect the delicate chip. Different kinds of chips are designed for different tasks, such as storing information, controlling a motor, or processing instructions. Advances in chip design involve many challenges beyond simply making features smaller, including energy use, heat, cost, and reliability. When you open a game or a digital art program, enormous numbers of electronic operations take place inside those tiny components. Manufacturing them combines chemistry, optics, physics, computer design, and industrial automation."
+    ],
+    "word_count": 235,
+    "vocabulary": [
+      "photolithography",
+      "transistor",
+      "silicon wafer"
+    ],
+    "ticker_text": "A silicon wafer becomes a carefully patterned stack of materials.",
+    "source_leads": [
+      {
+        "name": "ASML — How microchips are made",
+        "url": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "ASML — Lithography principles",
+        "url": "https://www.asml.com/en/technology/lithography-principles",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 21 (2026-12-06)",
+      "alt": "Colorful patterned silicon wafer; artistic macro view.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp21-microchip-manufacturing.webp",
+      "thumbnail": "assets/thumbnails/exp21-microchip-manufacturing.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp21-semiconductor-technician",
+      "exp19-robotics-technician",
+      "exp20-cnc-machinist"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 26,
+    "tags": [
+      "Technology & Gaming",
+      "photolithography",
+      "transistor",
+      "silicon wafer",
+      "microchips",
+      "electronics",
+      "computer hardware",
+      "manufacturing",
+      "optics"
+    ],
+    "ad_teaser": "A silicon wafer becomes a carefully patterned stack of materials.",
+    "source_evidence": [
+      {
+        "name": "ASML — How microchips are made",
+        "url": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made",
+        "supports": "Wafer layers, lithography and chip processing."
+      },
+      {
+        "name": "ASML — Lithography principles",
+        "url": "https://www.asml.com/en/technology/lithography-principles",
+        "supports": "Pattern projection and layer alignment."
+      }
+    ]
+  },
+  {
+    "id": "exp21-cappadocia",
+    "cycle": 6,
+    "batch": 21,
+    "intended_version": "1.0-expansion-21",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Underground Towns Carved Into Cappadocia’s Rock",
+    "hook": "In central Türkiye, people created rooms and passages within a volcanic landscape.",
+    "paragraphs": [
+      "Imagine walking through a doorway cut into rock instead of a wall built from bricks. In Cappadocia, a region in central Türkiye, people shaped parts of the landscape into rooms, passageways, churches, and underground settlements. Volcanic deposits in the region include rock that people could carve, while erosion helped create remarkable cliffs and towers above ground. Among the best known underground towns are Kaymaklı and Derinkuyu. Their networks of spaces supported different activities, including shelter and storage. The broader region preserves evidence of communities that lived and worshipped in rock cut spaces over long periods. These are human made places, unlike limestone caves that can develop naturally through chemical dissolution.",
+      "The surviving spaces raise questions about how people organized daily life underground. Air, movement between rooms, access to supplies, and protection were practical problems that builders had to address. Archaeologists and historians study the structures together with written records and other evidence, rather than assuming every room had the same purpose or was created at the same time. The Göreme National Park and Rock Sites of Cappadocia are recognized as a UNESCO World Heritage property for their natural and cultural significance. Historic sites require careful preservation, and visitors should follow authorized routes rather than entering unapproved passages. Cappadocia offers a fascinating example of people adapting architecture to local geology. The landscape was not simply a background for their lives; it became part of the buildings themselves."
+    ],
+    "word_count": 236,
+    "vocabulary": [
+      "rock cut architecture",
+      "volcanic deposits",
+      "cultural heritage"
+    ],
+    "ticker_text": "In central Türkiye, people created rooms and passages within a volcanic landscape.",
+    "source_leads": [
+      {
+        "name": "UNESCO — Göreme National Park and the Rock Sites of Cappadocia",
+        "url": "https://whc.unesco.org/en/list/357/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Review historical claims and artwork for cultural and archaeological accuracy; image is not a specific documented chamber."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 21 (2026-12-06)",
+      "alt": "Artist impression inspired by Cappadocian underground rock-cut spaces; not a specific documented chamber.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp21-cappadocia.webp",
+      "thumbnail": "assets/thumbnails/exp21-cappadocia.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp21-archaeological-field-tech",
+      "exp21-limestone-caves",
+      "exp02-giza-builders"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 26,
+    "tags": [
+      "History & Remarkable People",
+      "rock cut architecture",
+      "volcanic deposits",
+      "cultural heritage",
+      "archaeology",
+      "Türkiye",
+      "architecture",
+      "underground settlements",
+      "geology"
+    ],
+    "ad_teaser": "In central Türkiye, people created rooms and passages within a volcanic landscape.",
+    "source_evidence": [
+      {
+        "name": "UNESCO — Göreme National Park and the Rock Sites of Cappadocia",
+        "url": "https://whc.unesco.org/en/list/357/",
+        "supports": "Volcanic landscape, subterranean towns and rock-hewn heritage."
+      }
+    ]
+  },
+  {
+    "id": "exp21-contronyms",
+    "cycle": 6,
+    "batch": 21,
+    "intended_version": "1.0-expansion-21",
+    "family": "Language & Vocabulary",
+    "category": "Language & Vocabulary",
+    "title": "The Words That Can Mean Their Own Opposites",
+    "hook": "Sometimes the same word points in two very different directions.",
+    "paragraphs": [
+      "Suppose someone asks you to dust a shelf. You would probably remove a layer of dust. But if a recipe says to dust a cake with powdered sugar, you are adding a fine layer instead. The word dust has two meanings that can seem to oppose one another. A word with opposite or apparently contradictory meanings is sometimes called a contronym. Another example is cleave, which can mean to split apart or to cling closely to something. The history of a word may involve several different pathways: meanings can develop in new situations, or words with different origins can end up spelled alike. Contronyms are one example of why learning vocabulary involves more than memorizing a single definition.",
+      "Readers usually figure out the intended meaning by examining context. Think about what action is happening, what the surrounding words describe, and whether one possible meaning fits better than another. The sentence about powdered sugar points toward adding a layer because the sugar is the material being placed on the cake. Writers can avoid confusion by choosing more specific wording when both meanings are possible. Dictionaries may list separate senses and examples to help readers decide which definition applies. Try inventing two sentences using the word dust with different meanings and notice how the surrounding details change what the reader imagines. In a mystery story, an unclear word could even become a clue or a joke. Language can be wonderfully flexible, but that flexibility makes clear communication important."
+    ],
+    "word_count": 246,
+    "vocabulary": [
+      "contronym",
+      "context",
+      "word sense"
+    ],
+    "ticker_text": "Sometimes the same word points in two very different directions.",
+    "source_leads": [
+      {
+        "name": "VOA Learning English — Words That Are Their Own Opposites",
+        "url": "https://learningenglish.voanews.com/a/words-that-are-opposites/2798791.html",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "ELT Concourse — Lexical relationships",
+        "url": "https://eltconcourse.com/training/inservice/lexicogrammar/lexis_relationships.html",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 21 (2026-12-06)",
+      "alt": "Wooden letters with arrows pointing in opposite directions.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp21-contronyms.webp",
+      "thumbnail": "assets/thumbnails/exp21-contronyms.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp13-palindromes",
+      "exp15-portmanteau",
+      "c03b02-the-words-that-fool-bilingual-readers"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 26,
+    "tags": [
+      "Language & Vocabulary",
+      "contronym",
+      "context",
+      "word sense",
+      "language",
+      "vocabulary",
+      "reading comprehension",
+      "wordplay",
+      "writing"
+    ],
+    "ad_teaser": "Sometimes the same word points in two very different directions.",
+    "source_evidence": [
+      {
+        "name": "VOA Learning English — Words That Are Their Own Opposites",
+        "url": "https://learningenglish.voanews.com/a/words-that-are-opposites/2798791.html",
+        "supports": "Contronyms and context."
+      },
+      {
+        "name": "ELT Concourse — Lexical relationships",
+        "url": "https://eltconcourse.com/training/inservice/lexicogrammar/lexis_relationships.html",
+        "supports": "Dust and cleave; separate word origins."
+      }
+    ]
+  },
+  {
+    "id": "exp21-misleading-graphs",
+    "cycle": 6,
+    "batch": 21,
+    "intended_version": "1.0-expansion-21",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "How a Graph Can Make a Small Change Look Enormous",
+    "hook": "Two charts can use the same numbers and tell very different visual stories.",
+    "paragraphs": [
+      "Imagine two school clubs have collected 48 and 52 cans for a food drive. The second club collected four more cans, a small difference compared with the totals. A bar chart starting at zero shows two bars of similar height. Now imagine a chart whose vertical axis starts at 47 instead. The first bar extends one unit above that baseline, while the second extends five. The picture makes the second club look as though it collected five times as much, even though 52 is only a little larger than 48. The numbers are not necessarily false, but the visual impression is misleading. Bar charts use length to represent quantities, so starting their bars at zero normally makes comparisons more truthful.",
+      "Before believing a chart, read the title, axis labels, measurement units, and data source. Check whether the intervals are consistent and whether the graph omits information you need to understand the comparison. A line graph is different from a bar chart: a clearly labeled line graph can start above zero when the purpose is to reveal small changes over time. That choice still needs to be appropriate for the question. You can practice by drawing the two club totals on graph paper, then changing the starting value and comparing the visual effects. Ask whether a headline matches what the numbers actually show. Being able to read graphs is useful in science, news, sports, and business because a picture can influence a decision before anyone checks the underlying data."
+    ],
+    "word_count": 248,
+    "vocabulary": [
+      "axis",
+      "baseline",
+      "data visualization"
+    ],
+    "ticker_text": "Two charts can use the same numbers and tell very different visual stories.",
+    "source_leads": [
+      {
+        "name": "UK Office for National Statistics — Bar charts",
+        "url": "https://service-manual.ons.gov.uk/data-visualisation/chart-types/bar-charts",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "ONS — Does the axis have to start at zero? Line charts",
+        "url": "https://digitalblog.ons.gov.uk/2016/06/27/does-the-axis-have-to-start-at-zero-part-1-line-charts/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent sentence-level factual, reading-level and teacher editorial review pending.",
+      "AI-generated conceptual illustration; verify artwork accuracy and rights before publication.",
+      "Image is conceptual, not a scientific photograph, measured diagram or labeled data chart."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 21 (2026-12-06)",
+      "alt": "Conceptual unlabeled bar charts under a magnifying glass; illustration only, not a measured graph.",
+      "note": "Conceptual illustration; not documentary photography or a measured diagram.",
+      "hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "c03b01-a-budget-is-a-plan-for-choices",
+      "exp14-photo-finish",
+      "exp21-contronyms"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 26,
+    "tags": [
+      "Careers & Life Skills",
+      "axis",
+      "baseline",
+      "data visualization",
+      "data literacy",
+      "statistics",
+      "math",
+      "critical thinking",
+      "graphs"
+    ],
+    "ad_teaser": "Two charts can use the same numbers and tell very different visual stories.",
+    "source_evidence": [
+      {
+        "name": "UK Office for National Statistics — Bar charts",
+        "url": "https://service-manual.ons.gov.uk/data-visualisation/chart-types/bar-charts",
+        "supports": "Zero baseline for bar charts."
+      },
+      {
+        "name": "ONS — Does the axis have to start at zero? Line charts",
+        "url": "https://digitalblog.ons.gov.uk/2016/06/27/does-the-axis-have-to-start-at-zero-part-1-line-charts/",
+        "supports": "Different baseline considerations for line charts."
+      }
+    ]
+  }
+]
