@@ -1,0 +1,877 @@
+[
+  {
+    "id": "exp11-shark-electroreception",
+    "cycle": 4,
+    "batch": 11,
+    "intended_version": "1.0-expansion-11",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Shark That Can Sense a Hidden Electrical Signal",
+    "hook": "A buried fish can hide from sight without completely disappearing from a shark’s senses.",
+    "paragraphs": [
+      "Imagine a small fish tucked beneath sand on the seafloor. Even when it is difficult to see, its body produces tiny electrical signals as its muscles and nerves work. Sharks have special sensory structures called ampullae of Lorenzini that can detect very weak electric fields. Small openings on a shark’s head connect to these sensitive structures. This ability, called electroreception, helps some sharks locate nearby prey, including animals that are hidden under sediment. It does not mean a shark can see electricity as glowing lines. Instead, the sensory system gives the animal information about changes in the electrical environment around it.",
+      "A shark still depends on other senses, such as smell, hearing and vision. Each sense supplies a different kind of clue, and the usefulness of each changes with the surroundings. A fish hiding under sand might be hard to spot, but movement and electrical activity can still provide information. Researchers study these sensory systems to understand how animals find food in places where visibility is limited. Think about how a game controller vibrates to give you information that is not displayed on the screen. Electroreception is not the same process, but both examples show how an extra kind of signal can help make sense of a situation. Sharks experience a world that includes information our own bodies cannot directly detect."
+    ],
+    "word_count": 221,
+    "vocabulary": [
+      "electroreception",
+      "ampullae of Lorenzini"
+    ],
+    "ticker_text": "A buried fish can hide from sight without completely disappearing from a shark’s senses.",
+    "source_leads": [
+      {
+        "name": "Florida Museum of Natural History",
+        "url": "https://www.floridamuseum.ufl.edu/discover-fish/sharks/shark-biology/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 11 (2026-12-06)",
+      "alt": "A shark swims over sand near a partly hidden fish; blue arcs are conceptual, not visible electricity.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp11-shark-electroreception.webp",
+      "thumbnail": "assets/thumbnails/exp11-shark-electroreception.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-maple-samara",
+      "exp11-lotus-effect"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 16,
+    "tags": [
+      "Animals & Natural Life",
+      "electroreception",
+      "ampullae of Lorenzini"
+    ],
+    "ad_teaser": "A buried fish can hide from sight without completely disappearing from a shark’s senses.",
+    "source_evidence": [
+      {
+        "name": "Florida Museum of Natural History",
+        "url": "https://www.floridamuseum.ufl.edu/discover-fish/sharks/shark-biology/",
+        "supports": "Shark sensory organs detect weak electric fields."
+      }
+    ]
+  },
+  {
+    "id": "exp11-maple-samara",
+    "cycle": 4,
+    "batch": 11,
+    "intended_version": "1.0-expansion-11",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Seed That Flies Like a Tiny Helicopter",
+    "hook": "A maple seed has no engine, but its wing helps it stay in the air longer.",
+    "paragraphs": [
+      "Look beneath a maple tree in autumn and you may discover little winged fruits that spin as they fall. A single winged fruit of this kind is called a samara. The seed is enclosed inside the fruit, and the broad, thin wing catches moving air. Once the samara begins to fall, the interaction between its shape and the surrounding air can produce a steady spinning motion. Scientists call this autorotation. The fruit is not powered by a motor or muscles. Gravity pulls it downward, and aerodynamic forces act on its wing as it moves through the air. The spinning wing slows the descent compared with a fruit that drops rapidly.",
+      "Extra time in the air gives a breeze more opportunity to carry a samara away from its parent tree. This can help seeds spread into new locations rather than all landing directly beneath the same branches. The distance still depends on wind, release height and other conditions, and not every seed will find a suitable place to grow. Researchers investigate how the shape of the wing and the distribution of mass affect flight. This makes the maple samara an interesting example of biology meeting engineering. Try observing fallen maple fruits on a calm day and a windy day. Even without building a machine, a tree has produced a small structure that takes advantage of the physics of moving air."
+    ],
+    "word_count": 229,
+    "vocabulary": [
+      "samara",
+      "autorotation",
+      "seed dispersal"
+    ],
+    "ticker_text": "A maple seed has no engine, but its wing helps it stay in the air longer.",
+    "source_leads": [
+      {
+        "name": "Communications Biology",
+        "url": "https://www.nature.com/articles/s42003-024-05913-3",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram.",
+      "Art depicts paired samaras; text describes autorotation of individual winged fruits."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 11 (2026-12-06)",
+      "alt": "Winged maple fruits in an autumn forest.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp11-maple-samara.webp",
+      "thumbnail": "assets/thumbnails/exp11-maple-samara.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-shark-electroreception",
+      "exp11-lotus-effect"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 16,
+    "tags": [
+      "Animals & Natural Life",
+      "samara",
+      "autorotation",
+      "seed dispersal"
+    ],
+    "ad_teaser": "A maple seed has no engine, but its wing helps it stay in the air longer.",
+    "source_evidence": [
+      {
+        "name": "Communications Biology",
+        "url": "https://www.nature.com/articles/s42003-024-05913-3",
+        "supports": "Winged maple fruits autorotate, generating lift and drag that slow descent."
+      }
+    ]
+  },
+  {
+    "id": "exp11-lotus-effect",
+    "cycle": 4,
+    "batch": 11,
+    "intended_version": "1.0-expansion-11",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Leaf That Lets Rain Wash Away Dirt",
+    "hook": "A lotus leaf looks smooth from a distance, but its microscopic surface has a clever trick.",
+    "paragraphs": [
+      "After rain, water on a lotus leaf often collects into rounded droplets rather than spreading into a thin sheet. Look at the leaf under powerful magnification and its surface becomes much more complicated. Tiny raised structures and a waxy coating work together to make it unusually difficult for water to wet the surface. Scientists call a surface that strongly repels water superhydrophobic. On an intact lotus leaf, a droplet can roll across the surface and collect loose particles of dirt along the way. The water carries some of those particles away when it rolls off the leaf. This self-cleaning behavior is known as the lotus effect.",
+      "The useful feature is not simply that the leaf is covered in wax. Its microscopic texture also matters. The combination reduces the amount of contact between the liquid and the solid surface. Engineers study this natural example when designing coatings and materials that might stay cleaner or resist wetting. Copying a living surface is not always straightforward, because artificial materials may become damaged or lose their useful texture. A lotus leaf is therefore more than an attractive part of a pond. It gives researchers a real example of how very small structures can influence something as ordinary as a raindrop. The next time you notice water beading on a leaf, remember that its behavior may depend on features too small for your eyes to resolve."
+    ],
+    "word_count": 231,
+    "vocabulary": [
+      "superhydrophobic",
+      "lotus effect"
+    ],
+    "ticker_text": "A lotus leaf looks smooth from a distance, but its microscopic surface has a clever trick.",
+    "source_leads": [
+      {
+        "name": "Plant Cell Reports",
+        "url": "https://link.springer.com/article/10.1186/s13007-024-01174-7",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 11 (2026-12-06)",
+      "alt": "Round water droplets bead on a green lotus leaf beside a flower.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp11-lotus-effect.webp",
+      "thumbnail": "assets/thumbnails/exp11-lotus-effect.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-shark-electroreception",
+      "exp11-maple-samara"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 16,
+    "tags": [
+      "Animals & Natural Life",
+      "superhydrophobic",
+      "lotus effect"
+    ],
+    "ad_teaser": "A lotus leaf looks smooth from a distance, but its microscopic surface has a clever trick.",
+    "source_evidence": [
+      {
+        "name": "Plant Cell Reports",
+        "url": "https://link.springer.com/article/10.1186/s13007-024-01174-7",
+        "supports": "Lotus leaf water repellency, surface texture and damage recovery."
+      }
+    ]
+  },
+  {
+    "id": "exp11-river-meanders",
+    "cycle": 4,
+    "batch": 11,
+    "intended_version": "1.0-expansion-11",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why a River Can Slowly Move Sideways",
+    "hook": "A winding river is not necessarily following the same path it followed decades ago.",
+    "paragraphs": [
+      "From above, a river crossing a broad floodplain may look like a long ribbon that curls from side to side. These curves are called meanders. In many bends, moving water erodes the outer bank while sand and other sediment collect on the inner side. The outside of the bend can gradually retreat as the inside grows. Over time, the entire channel can shift sideways, even though the water continues to travel downstream. Rivers are not simply fixed trenches with water flowing through them. They also move sediment, reshape banks and create new landforms. The speed of change varies with river conditions, floods, bank material and human alterations.",
+      "Sometimes a loop grows until two parts of the channel nearly meet. During a change in the river’s course, water may cut across the narrow land between them, leaving the old curve behind. That abandoned loop can become an oxbow lake, named for its curved shape. Not every bend develops this way, and not every old channel remains filled with water. Scientists use maps, aerial images and measurements to study how river channels change. This information helps communities understand flood hazards and the movement of sediment. The next time you look at a winding river on a map, imagine that the line is a snapshot from one moment in a much longer story. A map from another time may show a different shape."
+    ],
+    "word_count": 230,
+    "vocabulary": [
+      "meander",
+      "erosion",
+      "oxbow lake"
+    ],
+    "ticker_text": "A winding river is not necessarily following the same path it followed decades ago.",
+    "source_leads": [
+      {
+        "name": "U.S. Geological Survey",
+        "url": "https://www.usgs.gov/educational-resources/find-feature-meander",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 11 (2026-12-06)",
+      "alt": "A winding river and a crescent-shaped lake viewed from above.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp11-river-meanders.webp",
+      "thumbnail": "assets/thumbnails/exp11-river-meanders.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-ocean-upwelling",
+      "exp11-moon-synchronous",
+      "exp11-orbital-freefall"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 16,
+    "tags": [
+      "Earth, Space & Weather",
+      "meander",
+      "erosion",
+      "oxbow lake"
+    ],
+    "ad_teaser": "A winding river is not necessarily following the same path it followed decades ago.",
+    "source_evidence": [
+      {
+        "name": "U.S. Geological Survey",
+        "url": "https://www.usgs.gov/educational-resources/find-feature-meander",
+        "supports": "Outer-bank erosion and inner-bank deposition cause meanders to change."
+      }
+    ]
+  },
+  {
+    "id": "exp11-ocean-upwelling",
+    "cycle": 4,
+    "batch": 11,
+    "intended_version": "1.0-expansion-11",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Ocean Current That Brings Dinner Up From Below",
+    "hook": "Some of the richest feeding grounds in the ocean begin with water moving upward.",
+    "paragraphs": [
+      "Sunlight reaches only the upper part of the ocean strongly enough for much photosynthesis. Tiny organisms called phytoplankton use sunlight to grow, but they also need nutrients. Deeper ocean water often contains nutrients released as organic material breaks down. In certain places, winds and ocean circulation cause water near the surface to move away. Colder water from below rises to replace some of it. This process is called upwelling. Along some coastlines, it delivers nutrients to sunlit water where phytoplankton can use them. Although it happens beneath the waves, upwelling can influence the living communities found across a large area.",
+      "Phytoplankton provide food for many small ocean animals, which in turn are eaten by fish and other creatures. Where conditions are favorable, the arrival of nutrients can support productive food webs. That is one reason some upwelling regions are important fishing grounds. Scientists study winds, water temperatures and ocean color to investigate where and when these processes happen. Upwelling does not happen at the same strength every day, and a nutrient supply alone cannot guarantee that every species will thrive. It is one part of a changing ocean system. Imagine a garden whose supply of nutrients depends partly on movement of water from somewhere far below the surface. The ocean can work in a similarly surprising way."
+    ],
+    "word_count": 217,
+    "vocabulary": [
+      "upwelling",
+      "phytoplankton",
+      "nutrient"
+    ],
+    "ticker_text": "Some of the richest feeding grounds in the ocean begin with water moving upward.",
+    "source_leads": [
+      {
+        "name": "NOAA Ocean Service",
+        "url": "https://oceanservice.noaa.gov/facts/upwelling.html",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 11 (2026-12-06)",
+      "alt": "Conceptual coastal ocean cross-section showing rising water and enlarged plankton.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp11-ocean-upwelling.webp",
+      "thumbnail": "assets/thumbnails/exp11-ocean-upwelling.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-river-meanders",
+      "exp11-moon-synchronous",
+      "exp11-orbital-freefall"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 16,
+    "tags": [
+      "Earth, Space & Weather",
+      "upwelling",
+      "phytoplankton",
+      "nutrient"
+    ],
+    "ad_teaser": "Some of the richest feeding grounds in the ocean begin with water moving upward.",
+    "source_evidence": [
+      {
+        "name": "NOAA Ocean Service",
+        "url": "https://oceanservice.noaa.gov/facts/upwelling.html",
+        "supports": "Upwelling brings cold nutrient-rich water to the surface."
+      }
+    ]
+  },
+  {
+    "id": "exp11-moon-synchronous",
+    "cycle": 4,
+    "batch": 11,
+    "intended_version": "1.0-expansion-11",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why the Moon Keeps Turning the Same Face Toward Us",
+    "hook": "The Moon really does spin, even though its familiar markings keep facing Earth.",
+    "paragraphs": [
+      "When you look at the Moon on different nights, its illuminated shape changes, but many of its familiar surface markings remain in roughly the same positions. This happens because the Moon rotates around its own axis once in about the same amount of time it takes to travel around Earth. Scientists call this synchronous rotation. It is a result of gravitational interactions that changed the Moon’s rotation over a very long time. If the Moon did not rotate at all relative to distant stars, people on Earth would see different sides as it traveled around us. Instead, its rotation and orbital motion keep roughly the same hemisphere facing our planet.",
+      "There is a simple way to picture this. Place a chair in the middle of a room and walk in a circle around it while always facing the chair. When you return to your starting point, you will have turned once relative to the room. The same basic geometry explains the Moon’s motion. The far side is not permanently dark; it receives sunlight as the Moon moves around Earth. Also, small apparent changes in the Moon’s orientation let observers see slightly beyond half its total surface over time. Spacecraft have photographed the far side directly. The familiar face in our night sky is therefore not evidence of a motionless Moon. It is evidence of two motions that are closely matched."
+    ],
+    "word_count": 230,
+    "vocabulary": [
+      "synchronous rotation",
+      "orbit",
+      "tidal locking"
+    ],
+    "ticker_text": "The Moon really does spin, even though its familiar markings keep facing Earth.",
+    "source_leads": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/moon/top-moon-questions/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 11 (2026-12-06)",
+      "alt": "Earth and the Moon in space; sizes and distance are not to scale.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp11-moon-synchronous.webp",
+      "thumbnail": "assets/thumbnails/exp11-moon-synchronous.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-river-meanders",
+      "exp11-ocean-upwelling",
+      "exp11-orbital-freefall"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 16,
+    "tags": [
+      "Earth, Space & Weather",
+      "synchronous rotation",
+      "orbit",
+      "tidal locking"
+    ],
+    "ad_teaser": "The Moon really does spin, even though its familiar markings keep facing Earth.",
+    "source_evidence": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/moon/top-moon-questions/",
+        "supports": "Synchronous rotation, near-side visibility and illumination of the Moon."
+      }
+    ]
+  },
+  {
+    "id": "exp11-orbital-freefall",
+    "cycle": 4,
+    "batch": 11,
+    "intended_version": "1.0-expansion-11",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why Astronauts Are Falling Even When They Float",
+    "hook": "Floating in a spacecraft does not mean Earth’s gravity has disappeared.",
+    "paragraphs": [
+      "Videos from the International Space Station show astronauts drifting across rooms and objects floating beside them. It may look as if gravity has switched off, but Earth’s gravity still acts on the station and everything inside. The station moves sideways at a very high speed while gravity constantly pulls it toward Earth. Because the planet curves away beneath the station, this motion allows it to keep falling around Earth instead of immediately hitting the surface. This is what an orbit is. The astronauts, their equipment and the spacecraft are all falling together. As a result, the floor does not press against their feet the way it does when they stand on the ground.",
+      "NASA calls this environment microgravity because objects experience very little apparent weight, although small disturbances still occur. Researchers can study how liquids move, materials behave and living things respond when the usual support forces are reduced. It is possible to create short periods of free fall on Earth as well, using specialized drop towers or aircraft flying particular paths. Those experiments do not remove gravity; they temporarily allow the equipment and everything inside it to fall together. Think of an astronaut releasing a pencil. The pencil and astronaut follow nearly the same motion, so it seems to hover nearby. The surprising part is that continuous falling, combined with sufficient sideways speed, can keep a spacecraft circling a planet."
+    ],
+    "word_count": 231,
+    "vocabulary": [
+      "microgravity",
+      "free fall",
+      "orbit"
+    ],
+    "ticker_text": "Floating in a spacecraft does not mean Earth’s gravity has disappeared.",
+    "source_leads": [
+      {
+        "name": "NASA Glenn Research Center",
+        "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram.",
+      "Illustration is conceptual; spacesuit inside station is not typical daily clothing."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 11 (2026-12-06)",
+      "alt": "Conceptual astronaut floating inside a spacecraft overlooking Earth.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp11-orbital-freefall.webp",
+      "thumbnail": "assets/thumbnails/exp11-orbital-freefall.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-river-meanders",
+      "exp11-ocean-upwelling",
+      "exp11-moon-synchronous"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 16,
+    "tags": [
+      "Earth, Space & Weather",
+      "microgravity",
+      "free fall",
+      "orbit"
+    ],
+    "ad_teaser": "Floating in a spacecraft does not mean Earth’s gravity has disappeared.",
+    "source_evidence": [
+      {
+        "name": "NASA Glenn Research Center",
+        "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/",
+        "supports": "Orbit is continuous free fall; objects and spacecraft fall together."
+      }
+    ]
+  },
+  {
+    "id": "exp11-arch-bridge",
+    "cycle": 4,
+    "batch": 11,
+    "intended_version": "1.0-expansion-11",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "How an Arch Turns Weight Into a Sideways Push",
+    "hook": "A stone arch holds up a bridge by sending forces along a curved path.",
+    "paragraphs": [
+      "A simple stone arch bridge can span a stream without requiring a solid wall beneath the entire crossing. The wedge-shaped stones fit together along a curve. When loads push down on the structure, the arch carries much of that force through compression, which means its materials are being squeezed. Stone is generally strong when compressed, making it a useful material for traditional masonry arches. The curve directs forces toward the ends of the arch. Those ends must be supported so that they do not spread apart. Strong supports called abutments help resist the outward push and transfer forces into the ground.",
+      "An arch is not automatically safe just because it has the right shape. Engineers must consider the strength of materials, the foundation, the span and the loads the bridge will carry. During construction, traditional masonry arches may require temporary supports until the stones are in place. Modern arches can also use steel or reinforced concrete, with designs that behave differently from simple stone structures. Notice how the shape changes the way forces travel through a bridge. A flat beam and a curved arch can both support a crossing, but they solve the problem in different ways. The next time you see an old stone bridge, look at the supports on both banks. The part you cannot easily see may be just as important as the beautiful curve."
+    ],
+    "word_count": 228,
+    "vocabulary": [
+      "arch",
+      "compression",
+      "abutment"
+    ],
+    "ticker_text": "A stone arch holds up a bridge by sending forces along a curved path.",
+    "source_leads": [
+      {
+        "name": "Yale-New Haven Teachers Institute",
+        "url": "https://teachersinstitute.yale.edu/curriculum/units/2001/5/01.05.08/6",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 11 (2026-12-06)",
+      "alt": "A traditional stone masonry arch bridge across a stream.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp11-arch-bridge.webp",
+      "thumbnail": "assets/thumbnails/exp11-arch-bridge.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 16,
+    "tags": [
+      "Engineering & Energy",
+      "arch",
+      "compression",
+      "abutment"
+    ],
+    "ad_teaser": "A stone arch holds up a bridge by sending forces along a curved path.",
+    "source_evidence": [
+      {
+        "name": "Yale-New Haven Teachers Institute",
+        "url": "https://teachersinstitute.yale.edu/curriculum/units/2001/5/01.05.08/6",
+        "supports": "Arch bridges rely primarily on compression and abutments resist spreading."
+      }
+    ]
+  },
+  {
+    "id": "exp11-bicycle-freewheel",
+    "cycle": 4,
+    "batch": 11,
+    "intended_version": "1.0-expansion-11",
+    "family": "Vehicles & Transportation",
+    "category": "Vehicles & Transportation",
+    "title": "The Tiny Mechanism That Lets a Bicycle Coast",
+    "hook": "Your pedals can stop turning while your wheels keep rolling because of a clever one-way connection.",
+    "paragraphs": [
+      "When you ride many bicycles, you can stop pedaling and continue rolling down the road. The rear wheel keeps spinning, yet the pedals do not have to turn with it. A freewheel or freehub mechanism makes this possible by connecting the wheel to the drivetrain in one direction while allowing relative motion in the other. Many designs use small spring-loaded pieces called pawls that engage a set of ratchet teeth. As you pedal forward, the mechanism engages so that force can turn the rear wheel. When the wheel rolls faster than the drivetrain is driving it, the parts can move past one another instead of forcing the pedals around.",
+      "That familiar clicking sound from many coasting bicycles comes from the engagement mechanism moving past its teeth. Not all bicycles use exactly the same design, and some hubs use different clutch systems or produce very little noise. A fixed-gear bicycle is a useful contrast: its pedals remain mechanically connected to the moving rear wheel. The freewheel demonstrates a one-way clutch, a kind of mechanism that appears in other machines as well. It solves a problem without requiring the rider to press a special button whenever they want to coast. Imagine trying to ride while having to keep your feet moving at the speed of the wheel every moment. A small mechanical connection changes how a whole bicycle feels to ride."
+    ],
+    "word_count": 229,
+    "vocabulary": [
+      "freewheel",
+      "ratchet",
+      "pawl"
+    ],
+    "ticker_text": "Your pedals can stop turning while your wheels keep rolling because of a clever one-way connection.",
+    "source_leads": [
+      {
+        "name": "Carnegie Mellon University",
+        "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt8.html",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram.",
+      "Conceptual mechanical cutaway; do not use as a repair diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 11 (2026-12-06)",
+      "alt": "Conceptual cutaway of a bicycle rear hub and its ratchet teeth.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp11-bicycle-freewheel.webp",
+      "thumbnail": "assets/thumbnails/exp11-bicycle-freewheel.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 16,
+    "tags": [
+      "Vehicles & Transportation",
+      "freewheel",
+      "ratchet",
+      "pawl"
+    ],
+    "ad_teaser": "Your pedals can stop turning while your wheels keep rolling because of a clever one-way connection.",
+    "source_evidence": [
+      {
+        "name": "Carnegie Mellon University",
+        "url": "https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt8.html",
+        "supports": "Bicycle freewheel is an overrunning clutch; ratchet and pawl mechanisms."
+      }
+    ]
+  },
+  {
+    "id": "exp11-inka-khipu",
+    "cycle": 4,
+    "batch": 11,
+    "intended_version": "1.0-expansion-11",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "The Records That Were Made From Knotted Strings",
+    "hook": "In the Andes, records could be carried on cords instead of written on a page.",
+    "paragraphs": [
+      "Imagine opening a storage box and finding a main cord with many smaller strings hanging from it. Some strings have knots at different positions, while others differ in color or length. This is the general appearance of a khipu, also spelled quipu. Inka administrators in the Andes used khipus as a system for keeping information. Researchers have identified numerical patterns in many surviving examples, with knots and their positions representing quantities. Cords could be used to record information such as counts of goods or people. A khipu was not simply a piece of decoration. It could be a carefully organized record made from materials that were very different from ink and paper.",
+      "However, the information in every surviving khipu has not been completely understood. Scholars continue to investigate how different features were used and whether some cords communicate information beyond numbers. It is important not to treat the Inka record system as incomplete just because it does not look like a familiar alphabet. People in different societies have developed many ways to preserve knowledge and manage complex communities. Museums, researchers and Indigenous Andean knowledge holders can contribute different perspectives to understanding these objects. The next time you use a table or spreadsheet to organize information, consider the underlying task rather than the screen: recording details in a consistent form so they can be understood later. A khipu addresses that problem through a remarkably different material system."
+    ],
+    "word_count": 236,
+    "vocabulary": [
+      "khipu",
+      "record keeping"
+    ],
+    "ticker_text": "In the Andes, records could be carried on cords instead of written on a page.",
+    "source_leads": [
+      {
+        "name": "Smithsonian National Museum of the American Indian",
+        "url": "https://americanindian.si.edu/collections-search/object/NMAI_154591",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram.",
+      "Review with Indigenous Andean/community-led or specialist sources; verify cultural depiction before publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 11 (2026-12-06)",
+      "alt": "Conceptual knotted cords against an Andean landscape; not a documented artifact.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp11-inka-khipu.webp",
+      "thumbnail": "assets/thumbnails/exp11-inka-khipu.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 16,
+    "tags": [
+      "History & Remarkable People",
+      "khipu",
+      "record keeping"
+    ],
+    "ad_teaser": "In the Andes, records could be carried on cords instead of written on a page.",
+    "source_evidence": [
+      {
+        "name": "Smithsonian National Museum of the American Indian",
+        "url": "https://americanindian.si.edu/collections-search/object/NMAI_154591",
+        "supports": "Collection identifies knotted cords as a counting record associated with the Inka."
+      }
+    ]
+  },
+  {
+    "id": "exp11-phonograph-grooves",
+    "cycle": 4,
+    "batch": 11,
+    "intended_version": "1.0-expansion-11",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "The Machine That Turned Sound Into a Groove",
+    "hook": "Long before digital audio, a recording could store the shape of vibrations in a physical surface.",
+    "paragraphs": [
+      "Sound begins with vibrations that travel through air or another material. Early mechanical recording systems found a way to turn those vibrations into a lasting physical pattern. In an acoustic phonograph, sound collected by a horn made a thin diaphragm vibrate. A recording stylus connected to that diaphragm marked a rotating surface, such as a cylinder. The movement of the stylus produced a changing groove pattern that corresponded to the vibrations. Early machines used different recording materials and groove designs as inventors improved the technology. A recording did not need a digital file or a computer. It could store information as tiny changes in the shape of a physical track.",
+      "To play back a recording, a stylus followed the groove. Its motion could vibrate a diaphragm and recreate sound, often amplified by a horn. Later audio equipment used electrical systems and different recording formats, but many still depended on a stylus moving through a groove. The Library of Congress also researches optical methods that can recover sound from fragile recordings without repeatedly touching them with a stylus. This work helps preserve recordings that might otherwise become difficult to hear. Think about how different this is from tapping a song on a phone. Both systems preserve information about sound, but one of them can make that information visible under magnification as a patterned physical surface."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "phonograph",
+      "stylus",
+      "diaphragm"
+    ],
+    "ticker_text": "Long before digital audio, a recording could store the shape of vibrations in a physical surface.",
+    "source_leads": [
+      {
+        "name": "Library of Congress",
+        "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 11 (2026-12-06)",
+      "alt": "Antique cylinder phonograph with a brass horn.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp11-phonograph-grooves.webp",
+      "thumbnail": "assets/thumbnails/exp11-phonograph-grooves.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 16,
+    "tags": [
+      "Technology & Gaming",
+      "phonograph",
+      "stylus",
+      "diaphragm"
+    ],
+    "ad_teaser": "Long before digital audio, a recording could store the shape of vibrations in a physical surface.",
+    "source_evidence": [
+      {
+        "name": "Library of Congress",
+        "url": "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/",
+        "supports": "Acoustic recording uses a vibrating diaphragm and stylus to mark a cylinder or disc."
+      }
+    ]
+  },
+  {
+    "id": "exp11-toast-maillard",
+    "cycle": 4,
+    "batch": 11,
+    "intended_version": "1.0-expansion-11",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "Why Toast Smells Nothing Like Plain Bread",
+    "hook": "The golden surface of toast is the result of a collection of chemical reactions.",
+    "paragraphs": [
+      "Put a slice of bread in a toaster and the heat does more than remove moisture. As the surface warms, chemical reactions can create new colors and aromas. One important set of reactions is called the Maillard reaction. It begins when certain sugars react with amino groups, such as those found in amino acids and proteins. The early products can undergo many additional changes, forming a complex mixture of substances. Some contribute to the brown appearance of toast, while others contribute to its familiar smell and flavor. This is different from the enzymatic browning of a freshly cut apple, and it is not exactly the same as caramelization, which involves changes in sugars.",
+      "The results depend on temperature, moisture, ingredients and how long the food is heated. A slice of bread that is lightly toasted has a different surface from one that is heated much longer. Similar reactions contribute to the flavors and colors of many cooked foods, including baked bread crusts and roasted foods. Food scientists study these reactions to understand how processing changes what people experience when eating. They also investigate ways to control the results rather than simply making food as dark as possible. The next time you smell toast, remember that it contains some substances that were formed during heating. Ordinary cooking can be a small chemistry lesson, and the evidence is something you can see and smell."
+    ],
+    "word_count": 232,
+    "vocabulary": [
+      "Maillard reaction",
+      "amino acid",
+      "caramelization"
+    ],
+    "ticker_text": "The golden surface of toast is the result of a collection of chemical reactions.",
+    "source_leads": [
+      {
+        "name": "Food science review, PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12154226/",
+        "status": "core_claims_screened_against_retrieved_excerpts"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 11 (2026-12-06)",
+      "alt": "Golden-brown slices of toast on a wooden surface.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp11-toast-maillard.webp",
+      "thumbnail": "assets/thumbnails/exp11-toast-maillard.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 16,
+    "tags": [
+      "Agriculture & Food",
+      "Maillard reaction",
+      "amino acid",
+      "caramelization"
+    ],
+    "ad_teaser": "The golden surface of toast is the result of a collection of chemical reactions.",
+    "source_evidence": [
+      {
+        "name": "Food science review, PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12154226/",
+        "supports": "Maillard reactions between reducing sugars and amino groups form brown and flavor compounds."
+      }
+    ]
+  }
+]

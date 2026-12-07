@@ -1,0 +1,951 @@
+[
+  {
+    "id": "exp13-insect-galls",
+    "cycle": 4,
+    "batch": 13,
+    "intended_version": "1.0-expansion-13",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Insect That Gets a Leaf to Grow Its Own Hideout",
+    "hook": "A strange bump on a leaf can be a room built from the plant itself.",
+    "paragraphs": [
+      "Look closely at an oak leaf and you might discover a small round growth that looks like a bead stuck to the surface. Some of these growths are called galls. They are formed from the plant's own tissues rather than from material an insect has carried to the leaf. Certain small insects and mites can influence how young plant cells develop, producing an unusual swelling. In some species, an egg is laid in or on the plant and the developing insect lives inside the growth. The gall can provide both shelter and a source of food. Different gall-forming organisms produce different shapes, ranging from simple bumps to elaborate structures that resemble little fuzzy balls.",
+      "Not every bump on a plant contains an insect. Other organisms and injuries can produce unusual growth, so a photograph alone may not be enough to identify what caused one. Many insect galls on otherwise healthy mature trees do not cause serious harm. Entomologists, scientists who study insects, can learn about the relationships between plants and animals by examining these structures. The insect is not consciously instructing the leaf to build a house; biological signals alter how the plant grows. If you find an unusual swelling outdoors, leave it attached and look at its shape and location instead of tearing it open. A seemingly ordinary leaf may be supporting an entire small habitat."
+    ],
+    "word_count": 227,
+    "vocabulary": [
+      "gall",
+      "plant tissue",
+      "entomology"
+    ],
+    "ticker_text": "A strange bump on a leaf can be a room built from the plant itself.",
+    "source_leads": [
+      {
+        "name": "University of Minnesota Extension",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/insect-and-mite-galls",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "University of Delaware Cooperative Extension",
+        "url": "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/insect-and-mite-galls/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 13 (2026-12-06)",
+      "alt": "Conceptual close-up of rounded insect galls on oak leaves.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp13-insect-galls.webp",
+      "thumbnail": "assets/thumbnails/exp13-insect-galls.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-shark-electroreception",
+      "exp11-maple-samara",
+      "exp11-lotus-effect"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 18,
+    "tags": [
+      "Animals & Natural Life",
+      "gall",
+      "plant tissue",
+      "entomology"
+    ],
+    "ad_teaser": "A strange bump on a leaf can be a room built from the plant itself.",
+    "source_evidence": [
+      {
+        "name": "University of Minnesota Extension",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/insect-and-mite-galls",
+        "supports": "Insects and mites induce abnormal growths that may shelter developing insects."
+      },
+      {
+        "name": "University of Delaware Cooperative Extension",
+        "url": "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/insect-and-mite-galls/",
+        "supports": "Gall formation and plant growth responses."
+      }
+    ]
+  },
+  {
+    "id": "exp13-fjord-glaciers",
+    "cycle": 4,
+    "batch": 13,
+    "intended_version": "1.0-expansion-13",
+    "family": "World Geography & Cultures",
+    "category": "World Geography & Cultures",
+    "title": "Why the Ocean Reaches Deep Into Norway’s Mountains",
+    "hook": "Some long fingers of seawater occupy valleys carved by ice.",
+    "paragraphs": [
+      "A view of Norway's coast can reveal narrow waterways stretching between mountains that rise dramatically from the water. These coastal features are called fjords. Their story began long before today's boats traveled through them. As glaciers moved across the landscape, they carried rock fragments that helped wear away the ground. Over time, moving ice carved and widened valleys, often leaving a broad, rounded cross section resembling the letter U. Some of these valleys became so deep that their floors extended below the level of the sea. After the glaciers retreated, seawater entered the low portions of the valleys. A landscape once occupied by ice became part of the ocean.",
+      "Fjords are not unique to Norway. Similar glacial landscapes occur in places such as Alaska and parts of Canada. A steep valley by itself is not necessarily a fjord; the connection to seawater is important. The landscape can preserve clues about the movement of glaciers that no longer fill the valleys. Geographers and geologists use maps, rock formations and measurements of underwater terrain to investigate how these regions developed. Imagine a mountain valley so deep that removing the ice is not enough to leave its floor dry. The ocean can fill the space instead. Fjords show how the geography of today's coastline can be shaped by processes that happened thousands of years before people saw it."
+    ],
+    "word_count": 225,
+    "vocabulary": [
+      "fjord",
+      "glacier",
+      "U-shaped valley"
+    ],
+    "ticker_text": "Some long fingers of seawater occupy valleys carved by ice.",
+    "source_leads": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/articles/ushapedvalleysfjordshangingvalleys.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "National Snow and Ice Data Center",
+        "url": "https://nsidc.org/learn/parts-cryosphere/glaciers/why-glaciers-matter",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 13 (2026-12-06)",
+      "alt": "Illustrated steep Norwegian-style fjord with waterfalls and distant snow-covered mountains.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp13-fjord-glaciers.webp",
+      "thumbnail": "assets/thumbnails/exp13-fjord-glaciers.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp13-marshallese-navigation"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 18,
+    "tags": [
+      "World Geography & Cultures",
+      "fjord",
+      "glacier",
+      "U-shaped valley"
+    ],
+    "ad_teaser": "Some long fingers of seawater occupy valleys carved by ice.",
+    "source_evidence": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/articles/ushapedvalleysfjordshangingvalleys.htm",
+        "supports": "Glaciers carve deep valleys; seawater inundates valleys below sea level to form fjords."
+      },
+      {
+        "name": "National Snow and Ice Data Center",
+        "url": "https://nsidc.org/learn/parts-cryosphere/glaciers/why-glaciers-matter",
+        "supports": "Norwegian fjords formed from glacial valleys later flooded by seawater."
+      }
+    ]
+  },
+  {
+    "id": "exp13-magnetic-declination",
+    "cycle": 4,
+    "batch": 13,
+    "intended_version": "1.0-expansion-13",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why Your Compass Does Not Always Point to True North",
+    "hook": "A compass needle follows a field that does not perfectly match the lines on a map.",
+    "paragraphs": [
+      "North seems like a simple direction, but a compass and a map can disagree about exactly where it is. True north is the direction toward Earth's geographic North Pole, associated with the axis around which the planet rotates. An ordinary magnetic compass responds instead to the local direction of Earth's magnetic field. The angle between true north and magnetic north is known as magnetic declination. It varies with location, and it also changes over time as Earth's magnetic field changes. A compass can be functioning correctly even when its needle is not aligned with the north direction printed on a map. Nearby magnetic materials can introduce additional errors.",
+      "Imagine drawing two arrows from the same spot, one toward the top of a map and one angled slightly to the side. If the map is oriented to true north, the difference between those arrows could represent declination. In a hypothetical example, a ten-degree difference seems small at first but can become important over a long trip. Navigation requires knowing which north reference is being used, rather than assuming every tool uses the same one. Map users can find current declination estimates from agencies such as NOAA. This article is not a complete guide to navigating outdoors; safe navigation requires appropriate training and reliable information. The distinction is another example of why a useful measurement needs a clearly defined reference point."
+    ],
+    "word_count": 229,
+    "vocabulary": [
+      "magnetic declination",
+      "true north",
+      "magnetic field"
+    ],
+    "ticker_text": "A compass needle follows a field that does not perfectly match the lines on a map.",
+    "source_leads": [
+      {
+        "name": "NOAA National Centers for Environmental Information",
+        "url": "https://www.ncei.noaa.gov/products/magnetic-declination",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram.",
+      "Compass illustration is conceptual and not a measured or navigational reference."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 13 (2026-12-06)",
+      "alt": "Conceptual compass resting on a topographic map; markings are not a navigation reference.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp13-magnetic-declination.webp",
+      "thumbnail": "assets/thumbnails/exp13-magnetic-declination.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-river-meanders",
+      "exp11-ocean-upwelling",
+      "exp11-moon-synchronous"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 18,
+    "tags": [
+      "Earth, Space & Weather",
+      "magnetic declination",
+      "true north",
+      "magnetic field"
+    ],
+    "ad_teaser": "A compass needle follows a field that does not perfectly match the lines on a map.",
+    "source_evidence": [
+      {
+        "name": "NOAA National Centers for Environmental Information",
+        "url": "https://www.ncei.noaa.gov/products/magnetic-declination",
+        "supports": "Declination distinguishes local magnetic north from true north and varies by place and time."
+      }
+    ]
+  },
+  {
+    "id": "exp13-parachute-drag",
+    "cycle": 4,
+    "batch": 13,
+    "intended_version": "1.0-expansion-13",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "How a Parachute Makes Falling Through Air Slower",
+    "hook": "A large piece of fabric changes the balance of forces on a falling object.",
+    "paragraphs": [
+      "When a small delivery capsule falls toward the ground, gravity pulls it downward. Air flowing around the capsule produces a force that opposes its motion. That force is called drag. A parachute increases the area presented to the moving air and can greatly increase drag. As the canopy opens, the system slows toward a lower falling speed than it would have without the parachute. When the upward drag balances the downward weight during a steady vertical descent, the speed stops increasing. This is called terminal velocity. It does not mean the object has stopped moving. It means that the forces have balanced while the object continues to descend.",
+      "Engineers choose parachutes by considering more than the amount of fabric. The mass being carried, the shape of the canopy, the surrounding atmosphere and the conditions during opening all matter. Space missions may use parachutes to slow spacecraft or scientific equipment on worlds with an atmosphere, but a parachute would not work on the airless Moon. For a classroom demonstration, compare the way two equal sheets of paper fall when one is left flat and the other is crumpled. Both have the same mass, but their shapes interact with the air differently. The comparison is not a model for designing a real safety parachute. It demonstrates why shape matters when an object moves through a fluid such as air."
+    ],
+    "word_count": 227,
+    "vocabulary": [
+      "drag",
+      "terminal velocity",
+      "canopy"
+    ],
+    "ticker_text": "A large piece of fabric changes the balance of forces on a falling object.",
+    "source_leads": [
+      {
+        "name": "NASA Jet Propulsion Laboratory",
+        "url": "https://www.jpl.nasa.gov/edu/resources/lesson-plan/parachute-design/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "NASA Glenn Research Center",
+        "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/rktvrecv",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 13 (2026-12-06)",
+      "alt": "Illustrated cargo parachute descending over a landscape; not a technical design.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp13-parachute-drag.webp",
+      "thumbnail": "assets/thumbnails/exp13-parachute-drag.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp13-sewing-lockstitch",
+      "exp11-arch-bridge",
+      "exp12-escalator-loop"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 18,
+    "tags": [
+      "Engineering & Energy",
+      "drag",
+      "terminal velocity",
+      "canopy"
+    ],
+    "ad_teaser": "A large piece of fabric changes the balance of forces on a falling object.",
+    "source_evidence": [
+      {
+        "name": "NASA Jet Propulsion Laboratory",
+        "url": "https://www.jpl.nasa.gov/edu/resources/lesson-plan/parachute-design/",
+        "supports": "Parachute drag slows payload descent; the area and design affect performance."
+      },
+      {
+        "name": "NASA Glenn Research Center",
+        "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/rktvrecv",
+        "supports": "Force balance and lower terminal velocity during parachute descent."
+      }
+    ]
+  },
+  {
+    "id": "exp13-sewing-lockstitch",
+    "cycle": 4,
+    "batch": 13,
+    "intended_version": "1.0-expansion-13",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "The Hidden Second Thread Inside a Sewing Machine",
+    "hook": "A common sewing stitch depends on two threads meeting beneath the fabric.",
+    "paragraphs": [
+      "Watch a sewing machine from above and you will see a needle moving up and down through cloth. The needle carries thread through an eye near its pointed end. In a common type of machine, however, there is another supply of thread hidden underneath the fabric. It is wound onto a small spool called a bobbin. As the needle moves through its cycle, a hook beneath the cloth catches a loop of the upper thread. The mechanism carries the loop around the bobbin assembly, linking the upper and lower threads. The threads are drawn together so that they interlock within the material. The resulting stitch is called a lockstitch.",
+      "The machine has to repeat these motions while moving the fabric a short distance between stitches. This is why timing matters so much: the hook must meet the thread loop when it is in the correct position. A sewing machine also controls how tightly the threads are pulled, helping produce an even seam. Not all sewing machines create the same type of stitch; other mechanisms can form chains or loops for different jobs. Designers, clothing makers and repair workers use these machines to join materials with speed and precision. The visible needle is only one part of a carefully coordinated system. Look at a stitched seam on your clothing and consider how much hidden mechanical activity was needed to make each tiny connection."
+    ],
+    "word_count": 232,
+    "vocabulary": [
+      "bobbin",
+      "lockstitch",
+      "seam"
+    ],
+    "ticker_text": "A common sewing stitch depends on two threads meeting beneath the fabric.",
+    "source_leads": [
+      {
+        "name": "Newneedle sewing mechanism reference",
+        "url": "https://www.newneedle.org/topics/topic01.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 13 (2026-12-06)",
+      "alt": "Close-up of a sewing-machine needle and orange thread sewing blue fabric.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp13-sewing-lockstitch.webp",
+      "thumbnail": "assets/thumbnails/exp13-sewing-lockstitch.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp13-parachute-drag",
+      "exp11-arch-bridge",
+      "exp12-escalator-loop"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 18,
+    "tags": [
+      "Engineering & Energy",
+      "bobbin",
+      "lockstitch",
+      "seam"
+    ],
+    "ad_teaser": "A common sewing stitch depends on two threads meeting beneath the fabric.",
+    "source_evidence": [
+      {
+        "name": "Newneedle sewing mechanism reference",
+        "url": "https://www.newneedle.org/topics/topic01.htm",
+        "supports": "Upper and bobbin threads interlock to form a machine lockstitch."
+      }
+    ]
+  },
+  {
+    "id": "exp13-runway-numbers",
+    "cycle": 4,
+    "batch": 13,
+    "intended_version": "1.0-expansion-13",
+    "family": "Vehicles & Transportation",
+    "category": "Vehicles & Transportation",
+    "title": "Why Airport Runways Have Giant Numbers on Them",
+    "hook": "Two ends of the same runway can have different numbers for a logical reason.",
+    "paragraphs": [
+      "When you see a photograph of an airport runway, there may be large numbers painted near the end. In the United States, those numbers usually represent the direction an aircraft faces when approaching along the runway, based on magnetic north. The direction is rounded to the nearest ten degrees and expressed without the final zero. For example, a runway aligned approximately toward a magnetic heading of ninety degrees would normally be designated 09. A runway approached from the opposite direction would normally be 27, because the directions differ by one hundred eighty degrees. The markings are a compact way to help identify a particular runway and approach direction.",
+      "Parallel runways may also have letters identifying left, center or right when viewed from the approach direction. Large airports can have more complex naming arrangements to prevent confusion. Since Earth's magnetic field changes over time, some runway designations can eventually need updating. The painted numbers are part of a larger system of airport signs, markings, published information and procedures; pilots do not rely on this one clue alone. Airport planners and aviation workers need consistent ways to communicate which runway they are referring to. If a runway in a flight simulator has a number such as 18, you can connect it to the approximate direction of south. A familiar part of an airport is really a practical example of geometry and navigation."
+    ],
+    "word_count": 230,
+    "vocabulary": [
+      "runway designation",
+      "heading",
+      "magnetic north"
+    ],
+    "ticker_text": "Two ends of the same runway can have different numbers for a logical reason.",
+    "source_leads": [
+      {
+        "name": "Federal Aviation Administration",
+        "url": "https://www.faa.gov/air_traffic/publications/aim_html/chap2_section_3.html",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram.",
+      "Illustration is conceptual, not operational airport signage; verify markings or replace artwork before release."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 13 (2026-12-06)",
+      "alt": "Illustrated airport runway viewed along its centerline; markings are not authoritative airport information.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp13-runway-numbers.webp",
+      "thumbnail": "assets/thumbnails/exp13-runway-numbers.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-bicycle-freewheel",
+      "exp12-flight-recorders"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 18,
+    "tags": [
+      "Vehicles & Transportation",
+      "runway designation",
+      "heading",
+      "magnetic north"
+    ],
+    "ad_teaser": "Two ends of the same runway can have different numbers for a logical reason.",
+    "source_evidence": [
+      {
+        "name": "Federal Aviation Administration",
+        "url": "https://www.faa.gov/air_traffic/publications/aim_html/chap2_section_3.html",
+        "supports": "Runway number is based on the nearest tenth of the magnetic azimuth; approach direction determines markings."
+      }
+    ]
+  },
+  {
+    "id": "exp13-marshallese-navigation",
+    "cycle": 4,
+    "batch": 13,
+    "intended_version": "1.0-expansion-13",
+    "family": "World Geography & Cultures",
+    "category": "World Geography & Cultures",
+    "title": "The Navigators Who Learn to Read the Shape of Ocean Waves",
+    "hook": "Marshallese navigators have developed knowledge that connects ocean movement with the locations of islands.",
+    "paragraphs": [
+      "The Marshall Islands are spread across a large area of the Pacific Ocean. Marshallese navigators developed ways of traveling between islands by paying attention to features of the ocean, including swells, which are waves that can travel long distances. Islands and reefs can affect the patterns of those waves. Experienced navigators learn to recognize meaningful conditions while traveling in canoes. Some Marshallese navigation teachers have used frameworks made from sticks and other materials to represent relationships among islands and waves. These objects, commonly called stick charts, can help learners remember and discuss patterns. They are not simply paper maps made with different materials, and their meaning may depend on the knowledge of the person who made them.",
+      "This knowledge is a living cultural practice rather than merely a museum curiosity. Waan Aelõñ in Majel, a Marshallese canoe-building and training organization, has worked with navigators to help pass on traditional skills. Studying ocean waves through modern instruments can be valuable, but it is not a replacement for the knowledge, language and experience of Marshallese navigators. Learning from the people who practice a tradition is especially important when explaining it to others. Consider the difference between memorizing a map of a place and actually becoming familiar with its changing conditions. In the Marshall Islands, navigation connects generations of experience with the ocean environment. This brief introduction cannot teach the techniques themselves, but it can show how different ways of understanding a landscape or seascape are developed."
+    ],
+    "word_count": 244,
+    "vocabulary": [
+      "swell",
+      "wayfinding",
+      "stick chart"
+    ],
+    "ticker_text": "Marshallese navigators have developed knowledge that connects ocean movement with the locations of islands.",
+    "source_leads": [
+      {
+        "name": "Waan Aelõñ in Majel",
+        "url": "https://www.canoesmarshallislands.com/2014/09/reviving-navigation/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Smithsonian Ocean",
+        "url": "https://ocean.si.edu/human-connections/history-cultures/navigating-waters-micronesian-stick-charts",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram.",
+      "Obtain Marshallese community-led review of wording, cultural scope, orthography and depiction before publication. Canoe illustration is not verified as a Marshallese design."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 13 (2026-12-06)",
+      "alt": "Conceptual sailing outrigger canoe near a Pacific island; not an authenticated depiction of a particular Marshallese canoe.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp13-marshallese-navigation.webp",
+      "thumbnail": "assets/thumbnails/exp13-marshallese-navigation.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp13-fjord-glaciers"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 18,
+    "tags": [
+      "World Geography & Cultures",
+      "swell",
+      "wayfinding",
+      "stick chart"
+    ],
+    "ad_teaser": "Marshallese navigators have developed knowledge that connects ocean movement with the locations of islands.",
+    "source_evidence": [
+      {
+        "name": "Waan Aelõñ in Majel",
+        "url": "https://www.canoesmarshallislands.com/2014/09/reviving-navigation/",
+        "supports": "Marshallese-led efforts to transmit traditional wave and wind navigation skills."
+      },
+      {
+        "name": "Smithsonian Ocean",
+        "url": "https://ocean.si.edu/human-connections/history-cultures/navigating-waters-micronesian-stick-charts",
+        "supports": "Charts used in learning and remembering ocean conditions, not generally carried at sea."
+      }
+    ]
+  },
+  {
+    "id": "exp13-palindromes",
+    "cycle": 4,
+    "batch": 13,
+    "intended_version": "1.0-expansion-13",
+    "family": "Language & Vocabulary",
+    "category": "Language & Vocabulary",
+    "title": "The Words That Look the Same Going Both Ways",
+    "hook": "Some words and number patterns are miniature puzzles built around symmetry.",
+    "paragraphs": [
+      "Write the word radar on a piece of paper and read its letters in reverse order. Something unusual happens: you get the same word. A sequence that reads identically forward and backward is called a palindrome. Other English examples include level, civic and kayak. Numbers can form palindromes too, such as 12321. In each example, characters at equal distances from the two ends match. A phrase can also be a palindrome if you use a rule that ignores spaces, capitalization and punctuation. For instance, the phrase never odd or even works after those differences are removed. The rule matters because the original spacing is not necessarily symmetrical.",
+      "One way to check a possible palindrome is to compare its first letter with its last, then the second with the second-to-last, continuing toward the center. The middle character of an odd-length word does not need a separate partner. This simple process connects vocabulary with the kind of pattern checking used in computer programming. Creating a meaningful palindrome is more difficult than arranging random matching letters, because the result also needs to make sense as language. Try inventing a short phrase using familiar words and check it using the same rules. A palindrome is different from an anagram, which rearranges letters rather than requiring a matching sequence in reverse. Word puzzles can make abstract ideas about symmetry and algorithms easier to see."
+    ],
+    "word_count": 229,
+    "vocabulary": [
+      "palindrome",
+      "symmetry",
+      "anagram",
+      "algorithm"
+    ],
+    "ticker_text": "Some words and number patterns are miniature puzzles built around symmetry.",
+    "source_leads": [
+      {
+        "name": "Merriam-Webster",
+        "url": "https://scrabble.m-w.com/wordplay/fun-palindromes-list",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 13 (2026-12-06)",
+      "alt": "Wooden letter tiles spelling RADAR.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp13-palindromes.webp",
+      "thumbnail": "assets/thumbnails/exp13-palindromes.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 18,
+    "tags": [
+      "Language & Vocabulary",
+      "palindrome",
+      "symmetry",
+      "anagram",
+      "algorithm"
+    ],
+    "ad_teaser": "Some words and number patterns are miniature puzzles built around symmetry.",
+    "source_evidence": [
+      {
+        "name": "Merriam-Webster",
+        "url": "https://scrabble.m-w.com/wordplay/fun-palindromes-list",
+        "supports": "Palindromes read the same in reverse; English examples include civic."
+      }
+    ]
+  },
+  {
+    "id": "exp13-foley-sound",
+    "cycle": 4,
+    "batch": 13,
+    "intended_version": "1.0-expansion-13",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Artist Who Records Footsteps for Movies",
+    "hook": "A convincing movie sound can be made in a studio long after the scene was filmed.",
+    "paragraphs": [
+      "Imagine a movie character walking through a forest. The crunch of the leaves you hear may not have been recorded when the actor walked past the camera. A Foley artist creates or performs sounds to match actions on a screen. During a recording session, the artist watches the scene and times sounds to fit the movements. Shoes on different surfaces, clothing rubbing together and small objects being handled can all become part of a performance. A tray of gravel might supply the sound of someone walking along a path, even though the recording takes place inside a studio. The recording is then combined with other parts of the soundtrack.",
+      "Foley is different from simply turning up the volume of a movie. The artist must select a sound that fits what the audience sees, match the timing and adjust the performance to communicate details about the action. A hurried character and a careful character may walk across the same material with very different rhythms. Sound editors and mixers work with recorded material to build the final soundscape. These skills are useful for movies, television and some video game productions. You can explore the idea with a short silent video and ordinary safe objects that make sounds. Try changing the sound while keeping the video the same. The experience can reveal how much of what you think you are seeing actually depends on what you hear."
+    ],
+    "word_count": 234,
+    "vocabulary": [
+      "Foley",
+      "soundscape",
+      "post-production"
+    ],
+    "ticker_text": "A convincing movie sound can be made in a studio long after the scene was filmed.",
+    "source_leads": [
+      {
+        "name": "ACMI, Australian Centre for the Moving Image",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/foley-sound/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 13 (2026-12-06)",
+      "alt": "Boots on gravel in a sound recording studio with a nearby microphone.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp13-foley-sound.webp",
+      "thumbnail": "assets/thumbnails/exp13-foley-sound.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 18,
+    "tags": [
+      "Careers & Life Skills",
+      "Foley",
+      "soundscape",
+      "post-production"
+    ],
+    "ad_teaser": "A convincing movie sound can be made in a studio long after the scene was filmed.",
+    "source_evidence": [
+      {
+        "name": "ACMI, Australian Centre for the Moving Image",
+        "url": "https://www.acmi.net.au/education/school-program-and-resources/foley-sound/",
+        "supports": "Foley artists perform sound effects with ordinary objects during post-production."
+      }
+    ]
+  },
+  {
+    "id": "exp13-tortilla-steam",
+    "cycle": 4,
+    "batch": 13,
+    "intended_version": "1.0-expansion-13",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "Why a Flat Tortilla Can Puff Up Like a Balloon",
+    "hook": "A thin piece of dough can briefly contain a pocket of water vapor.",
+    "paragraphs": [
+      "When a fresh corn tortilla cooks on a hot surface, it may suddenly rise into a rounded shape. The dough is not filled with yeast like a loaf of bread. One important cause of the puff is water inside the tortilla turning into vapor as it heats. As the outer surfaces cook, they can form layers that slow the escape of vapor. Pressure builds between those layers and may push them apart. The tortilla briefly develops a pocket inside, much like a small balloon. When the vapor escapes or cools after cooking, the tortilla may settle back down. Its final appearance depends on how it was made and heated.",
+      "The amount of moisture in the dough, the condition of its surfaces and the heating process can influence whether a tortilla puffs evenly. A tear may allow vapor to escape before a large pocket forms. A tortilla can still be edible even if it does not inflate into a perfect dome. Corn tortillas are an important part of food traditions originating in Mesoamerica and are prepared in many kitchens today. The puffing process gives cooks an opportunity to observe a familiar physical change: water moving from liquid to gas. Students should observe hot cookware with an adult rather than handle it themselves. The same scientific idea can appear in different foods, even though recipes, ingredients and cooking traditions are not all the same."
+    ],
+    "word_count": 232,
+    "vocabulary": [
+      "water vapor",
+      "phase change",
+      "pressure"
+    ],
+    "ticker_text": "A thin piece of dough can briefly contain a pocket of water vapor.",
+    "source_leads": [
+      {
+        "name": "Encyclopedia of Grain Science via ScienceDirect",
+        "url": "https://www.sciencedirect.com/topics/food-science/tortilla",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 13 (2026-12-06)",
+      "alt": "Illustrated puffed tortilla on a hot cooking surface.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp13-tortilla-steam.webp",
+      "thumbnail": "assets/thumbnails/exp13-tortilla-steam.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-toast-maillard",
+      "exp12-cast-iron-seasoning"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 18,
+    "tags": [
+      "Agriculture & Food",
+      "water vapor",
+      "phase change",
+      "pressure"
+    ],
+    "ad_teaser": "A thin piece of dough can briefly contain a pocket of water vapor.",
+    "source_evidence": [
+      {
+        "name": "Encyclopedia of Grain Science via ScienceDirect",
+        "url": "https://www.sciencedirect.com/topics/food-science/tortilla",
+        "supports": "Cooking both surfaces can seal tortilla layers and steam can cause puffing."
+      }
+    ]
+  },
+  {
+    "id": "exp13-basketball-pressure",
+    "cycle": 4,
+    "batch": 13,
+    "intended_version": "1.0-expansion-13",
+    "family": "Sports & Competition",
+    "category": "Sports & Competition",
+    "title": "Why a Soft Basketball Loses Some of Its Bounce",
+    "hook": "The amount of air pressure inside a ball can change how it rebounds.",
+    "paragraphs": [
+      "When a basketball hits a hard floor, it changes shape for a very short time. Some of the ball's motion energy becomes stored in the compressed air and deformed materials. As the ball returns toward its original shape, some of that energy becomes motion again, sending the ball upward. Not all of the original energy returns as upward motion; some is transferred to other forms such as heat and sound. Air pressure inside the basketball helps determine how it behaves during the impact. A ball with too little pressure generally rebounds less effectively than the same ball inflated within its recommended range. Its material and the surface it strikes also affect the result.",
+      "Sports scientists can investigate bounce by dropping a ball from a consistent height and measuring the height of its first rebound. To compare different air pressures fairly, they would keep the ball, floor and release method as similar as possible. A video recorded from the side could help identify the highest point of the rebound. Changing several conditions at once makes it difficult to tell which one caused a difference. Players care about consistent bounce because it affects their ability to dribble and control the ball. Coaches and equipment managers can check the manufacturer's recommended inflation range rather than assume that more pressure is always better. This everyday sports skill offers an example of how a controlled experiment can connect physics with performance."
+    ],
+    "word_count": 236,
+    "vocabulary": [
+      "air pressure",
+      "rebound",
+      "controlled experiment"
+    ],
+    "ticker_text": "The amount of air pressure inside a ball can change how it rebounds.",
+    "source_leads": [
+      {
+        "name": "Vernier Science Education",
+        "url": "https://www.vernier.com/experiment/ewv-24_air-ball/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Science News Explores",
+        "url": "https://www.snexplores.org/article/experiment-bouncing-ball-energy-loss-kinetic-potential",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 13 (2026-12-06)",
+      "alt": "Basketball bouncing above a polished indoor court.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp13-basketball-pressure.webp",
+      "thumbnail": "assets/thumbnails/exp13-basketball-pressure.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp12-baseball-seams"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 18,
+    "tags": [
+      "Sports & Competition",
+      "air pressure",
+      "rebound",
+      "controlled experiment"
+    ],
+    "ad_teaser": "The amount of air pressure inside a ball can change how it rebounds.",
+    "source_evidence": [
+      {
+        "name": "Vernier Science Education",
+        "url": "https://www.vernier.com/experiment/ewv-24_air-ball/",
+        "supports": "Students investigate the relationship between basketball inflation pressure and rebound height."
+      },
+      {
+        "name": "Science News Explores",
+        "url": "https://www.snexplores.org/article/experiment-bouncing-ball-energy-loss-kinetic-potential",
+        "supports": "Energy transfer during basketball bounce."
+      }
+    ]
+  },
+  {
+    "id": "exp13-bookbinding-signatures",
+    "cycle": 4,
+    "batch": 13,
+    "intended_version": "1.0-expansion-13",
+    "family": "Books & Literature",
+    "category": "Books & Literature",
+    "title": "The Hidden Bundles of Folded Paper Inside a Book",
+    "hook": "A book can be built from groups of pages sewn together rather than from one giant stack of loose sheets.",
+    "paragraphs": [
+      "Open a sewn hardcover book carefully near its middle and you may notice small groups of pages at the spine. Bookbinders call these folded sections signatures, or gatherings. A sheet folded once creates two leaves, with a page on each side of each leaf, for a total of four pages. Several folded sheets can be nested together to form a larger section. To make some types of books, binders arrange the sections in the right order and sew through their folds. The connected group becomes part of the book block, which is then combined with other materials and a cover. Not all modern books are made with sewn signatures.",
+      "Imagine trying to print a tiny four-page booklet on one folded sheet. The order of the pages on the unfolded paper may look surprising because the pages must appear in the correct order after folding. Larger books require similar planning across many sheets. Book designers and printers consider the layout before the binder puts everything together. A book's construction also affects how it opens and how it holds up to repeated reading. Some books use adhesive binding, while others combine sewing with additional materials for reinforcement. Looking at a book as a manufactured object reveals a connection between reading, mathematics, printing technology and skilled craft. The story on the pages is only one part of the work that went into making the book."
+    ],
+    "word_count": 232,
+    "vocabulary": [
+      "signature",
+      "gathering",
+      "book block",
+      "spine"
+    ],
+    "ticker_text": "A book can be built from groups of pages sewn together rather than from one giant stack of loose sheets.",
+    "source_leads": [
+      {
+        "name": "University of Illinois Preservation Self-Assessment Program",
+        "url": "https://psap.library.illinois.edu/collection-id-guide/bookbound",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "University of Toronto Libraries",
+        "url": "https://guides.library.utoronto.ca/c.php?g=747378&p=5418809",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 13 (2026-12-06)",
+      "alt": "Folded book sections with visible red sewing thread on a bookbinder’s workbench.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp13-bookbinding-signatures.webp",
+      "thumbnail": "assets/thumbnails/exp13-bookbinding-signatures.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp12-illuminated-manuscript"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 18,
+    "tags": [
+      "Books & Literature",
+      "signature",
+      "gathering",
+      "book block",
+      "spine"
+    ],
+    "ad_teaser": "A book can be built from groups of pages sewn together rather than from one giant stack of loose sheets.",
+    "source_evidence": [
+      {
+        "name": "University of Illinois Preservation Self-Assessment Program",
+        "url": "https://psap.library.illinois.edu/collection-id-guide/bookbound",
+        "supports": "Through-the-fold binding joins folded sections with thread; other bindings differ."
+      },
+      {
+        "name": "University of Toronto Libraries",
+        "url": "https://guides.library.utoronto.ca/c.php?g=747378&p=5418809",
+        "supports": "Terminology for signatures and spine."
+      }
+    ]
+  }
+]

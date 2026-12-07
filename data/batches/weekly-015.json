@@ -1,0 +1,988 @@
+[
+  {
+    "id": "exp15-dragonfly-nymph",
+    "cycle": 4,
+    "batch": 15,
+    "intended_version": "1.0-expansion-15",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "Before a Dragonfly Flies, It Hunts Underwater",
+    "hook": "The insect that patrols a pond has already spent a very different life below its surface.",
+    "paragraphs": [
+      "Watch a dragonfly dart above a pond and you might assume that it has always been a flying insect. But a dragonfly begins its life in an egg and spends its immature stage in water. This young form, called a nymph, looks quite different from the adult. It has six legs but no functioning wings, and it is a predator. A specialized lower mouthpart can extend rapidly to capture small aquatic animals. As the nymph grows, it sheds its outer covering several times. The length of this aquatic stage varies among species and environmental conditions, so not every dragonfly follows exactly the same calendar.",
+      "Eventually a mature nymph leaves the water, often climbing onto a plant stem or another suitable surface. Its outer covering splits, and the adult gradually emerges. Its wings expand and become ready for flight as its body hardens. An empty shell, called an exuvia, can remain behind long after the insect has departed. Unlike a butterfly, a dragonfly does not pass through a separate pupal stage. Its transition is an example of incomplete metamorphosis. The two active stages use very different parts of the same ecosystem: the young animal hunts below the surface, while the adult catches prey in the air. A pond is therefore more than a place for an adult dragonfly to visit. It can be an essential part of the next generation's development."
+    ],
+    "word_count": 230,
+    "vocabulary": [
+      "nymph",
+      "exuvia",
+      "metamorphosis"
+    ],
+    "ticker_text": "The insect that patrols a pond has already spent a very different life below its surface.",
+    "source_leads": [
+      {
+        "name": "Clemson University Extension",
+        "url": "https://hgic.clemson.edu/dragonflies/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Minnesota Dragonfly Society",
+        "url": "https://mndragonfly.org/html/life-cycle.html",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 15 (2026-12-06)",
+      "alt": "Conceptual dragonfly nymph among aquatic plants.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp15-dragonfly-nymph.webp",
+      "thumbnail": "assets/thumbnails/exp15-dragonfly-nymph.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp15-sunflower-tracking",
+      "exp11-shark-electroreception",
+      "exp11-maple-samara"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 20,
+    "tags": [
+      "Animals & Natural Life",
+      "nymph",
+      "exuvia",
+      "metamorphosis"
+    ],
+    "ad_teaser": "The insect that patrols a pond has already spent a very different life below its surface.",
+    "source_evidence": [
+      {
+        "name": "Clemson University Extension",
+        "url": "https://hgic.clemson.edu/dragonflies/",
+        "supports": "Aquatic nymphs are predators and emerge from water before becoming flying adults."
+      },
+      {
+        "name": "Minnesota Dragonfly Society",
+        "url": "https://mndragonfly.org/html/life-cycle.html",
+        "supports": "Incomplete metamorphosis and emergence from the aquatic stage."
+      }
+    ]
+  },
+  {
+    "id": "exp15-sunflower-tracking",
+    "cycle": 4,
+    "batch": 15,
+    "intended_version": "1.0-expansion-15",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "Why Young Sunflowers Turn but Older Ones Stay Put",
+    "hook": "A plant can follow the daylight without muscles, wheels or a motor.",
+    "paragraphs": [
+      "A field of sunflowers can seem to be watching the sky. Young sunflower plants often change their orientation during the day, beginning toward the east and turning toward the west as the sun appears to move. During the night, they turn back toward the east. This behavior is known as heliotropism. Researchers studying sunflowers discovered that the movement is linked to the plant's internal daily clock and uneven growth on opposite sides of its stem. Instead of rotating on a hinge, the plant bends as one side grows faster than the other. The direction of this difference changes over the daily cycle.",
+      "When the flower heads mature, the daily tracking movement generally stops, and many face east. In experiments, researchers found that east-facing mature sunflowers warmed earlier in the morning and attracted more pollinating insects than flowers experimentally turned west. This helps explain why different stages of the same plant may benefit from different orientations. The findings also show why it is important to observe a living thing at more than one point in its development. A photograph of a mature sunflower field cannot tell you everything about the behavior of young plants. The next time you pass a sunflower, notice whether its flower head is still developing or has opened fully. Its appearance can offer a clue to which stage of this fascinating process you are seeing."
+    ],
+    "word_count": 228,
+    "vocabulary": [
+      "heliotropism",
+      "circadian clock",
+      "pollinator"
+    ],
+    "ticker_text": "A plant can follow the daylight without muscles, wheels or a motor.",
+    "source_leads": [
+      {
+        "name": "University of California, Davis",
+        "url": "https://www.ucdavis.edu/news/sunflowers-move-clock",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Science",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27493185/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 15 (2026-12-06)",
+      "alt": "Young sunflower buds and mature flowers in a sunlit field.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp15-sunflower-tracking.webp",
+      "thumbnail": "assets/thumbnails/exp15-sunflower-tracking.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp15-dragonfly-nymph",
+      "exp11-shark-electroreception",
+      "exp11-maple-samara"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 20,
+    "tags": [
+      "Animals & Natural Life",
+      "heliotropism",
+      "circadian clock",
+      "pollinator"
+    ],
+    "ad_teaser": "A plant can follow the daylight without muscles, wheels or a motor.",
+    "source_evidence": [
+      {
+        "name": "University of California, Davis",
+        "url": "https://www.ucdavis.edu/news/sunflowers-move-clock",
+        "supports": "Daily tracking in young plants, growth differences, and mature eastward orientation."
+      },
+      {
+        "name": "Science",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27493185/",
+        "supports": "Growth, daily clock, and mature floral orientation affect pollinator visits."
+      }
+    ]
+  },
+  {
+    "id": "exp15-floating-pumice",
+    "cycle": 4,
+    "batch": 15,
+    "intended_version": "1.0-expansion-15",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Volcanic Rock That Can Float on Water",
+    "hook": "A stone full of tiny spaces can behave more like a sponge than a brick.",
+    "paragraphs": [
+      "Most people expect a rock dropped into water to sink. Pumice can behave differently. It forms when gas-rich molten rock cools into a solid material filled with holes left by bubbles. These holes are called vesicles. Because much of a piece of pumice may consist of empty space rather than solid rock, its average density can be low enough for it to float. The minerals in the solid material are not necessarily lighter than water. Instead, the overall mixture of solid material and gas-filled spaces determines how much mass is packed into the volume of the whole rock.",
+      "Floating is not a permanent property of every piece of pumice. Some pieces are denser than others, and water can enter connected openings and gradually replace trapped air. A piece that floats at first may eventually become too heavy for its volume to stay afloat. In some volcanic eruptions, large amounts of floating pumice accumulate on the ocean surface and drift with winds and currents. Scientists can investigate such material to learn about eruptions and transport across water. Density also helps explain why a solid metal block can sink while a hollow metal boat floats: shape and the space occupied by the object matter. Pumice is a natural example of how the internal structure of a material can change its behavior in a surprising way."
+    ],
+    "word_count": 223,
+    "vocabulary": [
+      "pumice",
+      "vesicle",
+      "density"
+    ],
+    "ticker_text": "A stone full of tiny spaces can behave more like a sponge than a brick.",
+    "source_leads": [
+      {
+        "name": "U.S. Geological Survey",
+        "url": "https://volcanoes.usgs.gov/vsc/glossary/pumice.html",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 15 (2026-12-06)",
+      "alt": "Porous volcanic pumice floating partly submerged in water.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp15-floating-pumice.webp",
+      "thumbnail": "assets/thumbnails/exp15-floating-pumice.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp15-rubble-pile-asteroid",
+      "exp11-river-meanders",
+      "exp11-ocean-upwelling"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 20,
+    "tags": [
+      "Earth, Space & Weather",
+      "pumice",
+      "vesicle",
+      "density"
+    ],
+    "ad_teaser": "A stone full of tiny spaces can behave more like a sponge than a brick.",
+    "source_evidence": [
+      {
+        "name": "U.S. Geological Survey",
+        "url": "https://volcanoes.usgs.gov/vsc/glossary/pumice.html",
+        "supports": "Pumice is a vesicular volcanic rock; many samples are sufficiently low density to float."
+      }
+    ]
+  },
+  {
+    "id": "exp15-rubble-pile-asteroid",
+    "cycle": 4,
+    "batch": 15,
+    "intended_version": "1.0-expansion-15",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Asteroid That Is More Like a Pile of Rocks",
+    "hook": "Some objects traveling through space are not single solid chunks of stone.",
+    "paragraphs": [
+      "An asteroid might look like a giant rock in a picture, but its interior can be surprisingly complicated. Bennu, a small asteroid explored by NASA's OSIRIS-REx spacecraft, is an example of a rubble-pile asteroid. It consists of many fragments of rocky material rather than one continuous block of stone. Gravity helps keep the pieces together, even though the asteroid has much weaker surface gravity than Earth. Gaps between fragments can make the interior less dense than solid rock of the same composition. Scientists use observations of an asteroid's shape, mass and other properties to investigate how it is assembled.",
+      "When OSIRIS-REx collected a sample from Bennu in 2020, its sampling head encountered unexpectedly little resistance from the loose surface material. The event provided evidence that the rocks and grains near the sampling site were only weakly held together. This finding is useful because spacecraft engineers need to understand what will happen when equipment contacts an unfamiliar surface. Different asteroids may have very different structures, even when they look similar from a distance. By combining measurements from spacecraft with laboratory studies of returned material, scientists can investigate how small bodies formed and changed over time. A close encounter with a seemingly ordinary space rock can reveal something that a distant photograph alone could never show."
+    ],
+    "word_count": 214,
+    "vocabulary": [
+      "asteroid",
+      "rubble pile",
+      "gravity"
+    ],
+    "ticker_text": "Some objects traveling through space are not single solid chunks of stone.",
+    "source_leads": [
+      {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/missions/surprise-again-asteroid-bennu-reveals-its-surface-is-like-a-plastic-ball-pit/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/asteroids/101955-bennu/facts/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 15 (2026-12-06)",
+      "alt": "Imagined rubble-pile asteroid in space; not an accurate portrait of Bennu.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp15-rubble-pile-asteroid.webp",
+      "thumbnail": "assets/thumbnails/exp15-rubble-pile-asteroid.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp15-floating-pumice",
+      "exp11-river-meanders",
+      "exp11-ocean-upwelling"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 20,
+    "tags": [
+      "Earth, Space & Weather",
+      "asteroid",
+      "rubble pile",
+      "gravity"
+    ],
+    "ad_teaser": "Some objects traveling through space are not single solid chunks of stone.",
+    "source_evidence": [
+      {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/missions/surprise-again-asteroid-bennu-reveals-its-surface-is-like-a-plastic-ball-pit/",
+        "supports": "Bennu is a rubble-pile asteroid with loosely bound surface particles; sampling contact encountered little resistance."
+      },
+      {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/solar-system/asteroids/101955-bennu/facts/",
+        "supports": "Bennu surface composition and loose material."
+      }
+    ]
+  },
+  {
+    "id": "exp15-dutch-polders",
+    "cycle": 4,
+    "batch": 15,
+    "intended_version": "1.0-expansion-15",
+    "family": "World Geography & Cultures",
+    "category": "World Geography & Cultures",
+    "title": "The Fields That Need Pumps to Stay Dry",
+    "hook": "In the Netherlands, water management helps make room for farms and communities.",
+    "paragraphs": [
+      "Look down at parts of the Netherlands from above and you may notice fields divided by straight canals, with raised banks separating areas of water and land. Some of these landscapes are polders: areas enclosed by dikes where the water level is deliberately managed. A dike is a barrier that helps keep surrounding water from entering an area. In low-lying places, rain and groundwater still have to go somewhere, even when the barrier is working. Drainage channels and pumping systems help move unwanted water out of the enclosed area. Some polders were created by draining lakes or other bodies of water, while others developed on land that needed flood protection.",
+      "At Kinderdijk, historic windmills show how people once used wind power to lift water into higher drainage channels. Modern pumping stations can perform similar work with different power sources. The mills, channels and barriers form a connected system rather than a set of independent structures. Maintaining that system requires cooperation, regular inspection and decisions about how much water to retain or remove. Keeping every area as dry as possible is not necessarily desirable, because farms, ecosystems and different kinds of soil have their own water needs. The Dutch landscape illustrates how geography can be shaped by generations of engineering, while still requiring ongoing attention to natural processes. A field that looks ordinary may be part of a carefully managed water network."
+    ],
+    "word_count": 231,
+    "vocabulary": [
+      "polder",
+      "dike",
+      "drainage"
+    ],
+    "ticker_text": "In the Netherlands, water management helps make room for farms and communities.",
+    "source_leads": [
+      {
+        "name": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/818",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Kinderdijk",
+        "url": "https://kinderdijk.nl/en/windmills-pumping-stations/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 15 (2026-12-06)",
+      "alt": "Conceptual Dutch polder with fields, ditches, a raised bank and a windmill.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp15-dutch-polders.webp",
+      "thumbnail": "assets/thumbnails/exp15-dutch-polders.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp13-fjord-glaciers",
+      "exp13-marshallese-navigation"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 20,
+    "tags": [
+      "World Geography & Cultures",
+      "polder",
+      "dike",
+      "drainage"
+    ],
+    "ad_teaser": "In the Netherlands, water management helps make room for farms and communities.",
+    "source_evidence": [
+      {
+        "name": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/818",
+        "supports": "Kinderdijk includes polders, dikes, drainage channels, windmills, pumping stations and sluices."
+      },
+      {
+        "name": "Kinderdijk",
+        "url": "https://kinderdijk.nl/en/windmills-pumping-stations/",
+        "supports": "Historic and modern pumping systems."
+      }
+    ]
+  },
+  {
+    "id": "exp15-crumple-zones",
+    "cycle": 4,
+    "batch": 15,
+    "intended_version": "1.0-expansion-15",
+    "family": "Vehicles & Transportation",
+    "category": "Vehicles & Transportation",
+    "title": "Why a Safer Car May Be Designed to Bend",
+    "hook": "A damaged bumper can be evidence that a vehicle structure has done an important job.",
+    "paragraphs": [
+      "A car that looks strong is not necessarily one that stays perfectly straight in a collision. Modern vehicles often include structural areas known as crumple zones. These areas are designed to deform in controlled ways when a collision occurs. Bending and crushing parts of a vehicle can absorb some of its moving energy and increase the time over which its motion changes. For the same change in momentum, spreading that change over more time reduces the average force involved. Engineers therefore consider how a structure behaves during an impact, not just how much weight it can support when the vehicle is standing still.",
+      "A crumple zone is only one part of a vehicle's safety system. The compartment around the occupants should resist dangerous intrusion, while seat belts and airbags help manage the movement of the people inside. Crash tests allow researchers to measure how these systems work together under controlled conditions. The damage visible after a test does not by itself determine how well the occupants were protected. A heavily damaged front end can sometimes coexist with a relatively well-preserved passenger compartment. This does not mean that every crash will be survivable, or that a particular vehicle is safe in every situation. Rather, it shows how engineering can use carefully planned deformation as one tool for reducing injury risk. Preventing collisions in the first place remains important."
+    ],
+    "word_count": 227,
+    "vocabulary": [
+      "crumple zone",
+      "momentum",
+      "deformation"
+    ],
+    "ticker_text": "A damaged bumper can be evidence that a vehicle structure has done an important job.",
+    "source_leads": [
+      {
+        "name": "Insurance Institute for Highway Safety",
+        "url": "https://www.iihs.org/ratings/shopping-for-safety",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "IIHS",
+        "url": "https://www.iihs.org/research-areas/vehicle-size-and-weight",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram.",
+      "Illustrative crash test only; do not infer a particular vehicle safety rating."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 15 (2026-12-06)",
+      "alt": "Conceptual laboratory crash-test vehicle with a deformed front structure.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp15-crumple-zones.webp",
+      "thumbnail": "assets/thumbnails/exp15-crumple-zones.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-bicycle-freewheel",
+      "exp12-flight-recorders",
+      "exp13-runway-numbers"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 20,
+    "tags": [
+      "Vehicles & Transportation",
+      "crumple zone",
+      "momentum",
+      "deformation"
+    ],
+    "ad_teaser": "A damaged bumper can be evidence that a vehicle structure has done an important job.",
+    "source_evidence": [
+      {
+        "name": "Insurance Institute for Highway Safety",
+        "url": "https://www.iihs.org/ratings/shopping-for-safety",
+        "supports": "Vehicle crashworthiness combines energy-absorbing zones, strong occupant compartments and protective systems."
+      },
+      {
+        "name": "IIHS",
+        "url": "https://www.iihs.org/research-areas/vehicle-size-and-weight",
+        "supports": "Front structures absorb crash energy by deforming."
+      }
+    ]
+  },
+  {
+    "id": "exp15-electronic-paper",
+    "cycle": 4,
+    "batch": 15,
+    "intended_version": "1.0-expansion-15",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "The Screen That Can Hold a Picture Without Constant Power",
+    "hook": "An e-reader display uses tiny moving pigments instead of relying on a glowing image.",
+    "paragraphs": [
+      "Many electronic devices create pictures by emitting light or controlling light from a source behind the screen. Some electronic-paper displays work differently. In a common black-and-white electrophoretic design, tiny charged particles of contrasting colors are suspended in a clear liquid. Electric fields move different particles toward or away from the viewing surface. By controlling many small regions of the display, the electronics can form letters, pictures and shades of gray. The visible pigment reflects light from the surroundings, which gives the display an appearance more like ink on paper than a typical illuminated computer screen.",
+      "One important property of many electronic-paper displays is called bistability. After the particles have been arranged to make an image, they can remain in position without continuous power being supplied to maintain that image. Energy is still needed when the picture changes, and the rest of the device may also use electricity for lighting, wireless communication or processing. This is why a low-power display does not mean that an entire e-reader never needs charging. Electronic paper is useful for reading and information labels that change only occasionally, but many designs update too slowly for smooth video or fast-paced games. Designers choose between display technologies according to what users need. A screen optimized for showing a still page may behave very differently from one optimized for motion."
+    ],
+    "word_count": 221,
+    "vocabulary": [
+      "electrophoretic display",
+      "pigment",
+      "bistability"
+    ],
+    "ticker_text": "An e-reader display uses tiny moving pigments instead of relying on a glowing image.",
+    "source_leads": [
+      {
+        "name": "E Ink",
+        "url": "https://www.eink.com/tech/detail/How_it_works",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "E Ink",
+        "url": "https://www.eink.com/tech/detail/Benefits",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 15 (2026-12-06)",
+      "alt": "Conceptual monochrome electronic-paper reader showing a landscape.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp15-electronic-paper.webp",
+      "thumbnail": "assets/thumbnails/exp15-electronic-paper.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-phonograph-grooves",
+      "exp14-optical-mouse"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 20,
+    "tags": [
+      "Technology & Gaming",
+      "electrophoretic display",
+      "pigment",
+      "bistability"
+    ],
+    "ad_teaser": "An e-reader display uses tiny moving pigments instead of relying on a glowing image.",
+    "source_evidence": [
+      {
+        "name": "E Ink",
+        "url": "https://www.eink.com/tech/detail/How_it_works",
+        "supports": "Charged pigment particles move through fluid to produce an image."
+      },
+      {
+        "name": "E Ink",
+        "url": "https://www.eink.com/tech/detail/Benefits",
+        "supports": "Bistable and reflective electronic paper."
+      }
+    ]
+  },
+  {
+    "id": "exp15-portmanteau",
+    "cycle": 4,
+    "batch": 15,
+    "intended_version": "1.0-expansion-15",
+    "family": "Language & Vocabulary",
+    "category": "Language & Vocabulary",
+    "title": "When Two Words Join to Make a New One",
+    "hook": "Breakfast and lunch can share more than a place at the table.",
+    "paragraphs": [
+      "Imagine a meal that takes the place of breakfast and lunch. English speakers have a convenient word for it: brunch. The first part comes from breakfast, and the rest comes from lunch. This kind of word formation is called blending, and the result is often called a portmanteau. Another familiar example is smog, which combines parts of smoke and fog. Blends differ from ordinary compound words such as backpack, where two complete words are put together. A blend usually changes or shortens at least one of the original forms, creating a new expression that can suggest both of the ideas it came from.",
+      "People invent blends for many reasons. They may want a short name for a new object, a memorable title for a project or a playful way to describe something unusual. Some become widely understood, while others disappear after a brief period of use. You can experiment with the idea by combining robot and librarian into a possible name for a fictional machine that organizes books. Would another reader understand what you meant without an explanation? If not, a different blend might communicate the idea more effectively. A newly invented word is not automatically a standard dictionary entry. Its success depends partly on whether other people find it useful and start using it themselves. Blending is one way that a language can adapt to changing ideas and experiences."
+    ],
+    "word_count": 230,
+    "vocabulary": [
+      "portmanteau",
+      "blend",
+      "compound word"
+    ],
+    "ticker_text": "Breakfast and lunch can share more than a place at the table.",
+    "source_leads": [
+      {
+        "name": "Cambridge Dictionary",
+        "url": "https://dictionaryblog.cambridge.org/2019/02/13/hangry-and-bromance-blend-or-portmanteau-words/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 15 (2026-12-06)",
+      "alt": "Wooden tiles spelling BRUNCH in front of breakfast and lunch foods.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp15-portmanteau.webp",
+      "thumbnail": "assets/thumbnails/exp15-portmanteau.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp13-palindromes",
+      "exp14-pangrams"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 20,
+    "tags": [
+      "Language & Vocabulary",
+      "portmanteau",
+      "blend",
+      "compound word"
+    ],
+    "ad_teaser": "Breakfast and lunch can share more than a place at the table.",
+    "source_evidence": [
+      {
+        "name": "Cambridge Dictionary",
+        "url": "https://dictionaryblog.cambridge.org/2019/02/13/hangry-and-bromance-blend-or-portmanteau-words/",
+        "supports": "Blends combine parts of existing words; brunch is formed from breakfast and lunch."
+      }
+    ]
+  },
+  {
+    "id": "exp15-stenotype",
+    "cycle": 4,
+    "batch": 15,
+    "intended_version": "1.0-expansion-15",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Keyboard That Can Record Words Faster Than Typing Letters",
+    "hook": "Some people capture spoken dialogue by pressing several keys together.",
+    "paragraphs": [
+      "During a courtroom hearing, people may speak much faster than an ordinary typist can write their words one letter at a time. Many court reporters use a specialized keyboard called a stenotype machine. Its keys can be pressed in combinations, rather like playing chords on a musical instrument. A combination may represent a sound, part of a word or a longer expression, depending on the reporter's shorthand system. Computer software can translate the recorded combinations into readable text using a specialized dictionary. The reporter must learn to use the system accurately, even when speakers use unusual names or technical vocabulary.",
+      "The skill of recording speech has applications beyond courtrooms. Some professionals provide real-time captions so that people can read spoken information while it is being presented. This can support communication access for people who are deaf or hard of hearing in classrooms, meetings and other settings. Reporters and captioners may use different technologies, and not all use stenotype machines. Their work requires more than speed: attention to accuracy, context and the intended audience matters as well. A small mistake in a name or a technical term can change the meaning of an important statement. For a student who enjoys language, keyboard skills and technology, this field demonstrates how specialized tools and practice can help turn spoken information into an accessible written record."
+    ],
+    "word_count": 222,
+    "vocabulary": [
+      "stenotype",
+      "shorthand",
+      "captioning"
+    ],
+    "ticker_text": "Some people capture spoken dialogue by pressing several keys together.",
+    "source_leads": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/legal/court-reporters.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 15 (2026-12-06)",
+      "alt": "Conceptual stenotype operator recording speech in a courtroom.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp15-stenotype.webp",
+      "thumbnail": "assets/thumbnails/exp15-stenotype.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp13-foley-sound",
+      "exp14-prosthetics-career"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 20,
+    "tags": [
+      "Careers & Life Skills",
+      "stenotype",
+      "shorthand",
+      "captioning"
+    ],
+    "ad_teaser": "Some people capture spoken dialogue by pressing several keys together.",
+    "source_evidence": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/legal/court-reporters.htm",
+        "supports": "Stenotype key combinations enable rapid speech transcription; captioners support access to spoken information."
+      }
+    ]
+  },
+  {
+    "id": "exp15-cranberry-harvest",
+    "cycle": 4,
+    "batch": 15,
+    "intended_version": "1.0-expansion-15",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "Why Farmers Can Harvest Cranberries by Floating Them",
+    "hook": "Tiny pockets of air inside a fruit make an unusual harvesting method possible.",
+    "paragraphs": [
+      "Photographs of cranberry harvests often show a bright red layer of berries floating across a flooded field. It may look as though the fruit grows underwater, but cranberry plants normally grow on low vines rooted in managed beds. For a wet harvest, growers temporarily flood the bed and use equipment that helps loosen the ripe berries from the vines. Cranberries contain small air spaces that help the fruit float once it is released. Workers can then gather the floating berries together and move them out of the water for further handling. The fruit's internal structure makes it especially well suited to this kind of harvesting.",
+      "Not every cranberry is harvested this way. Dry harvesting is another method, commonly used for fruit that will be sold fresh, while wet-harvested berries are often processed into other products. Growers also manage water for purposes besides harvesting, and they must consider weather, soil conditions and the needs of the plants throughout the growing season. The floating red surface is therefore only one brief stage in a much longer farming process. Food production often involves finding a method that works with a crop's natural properties rather than fighting against them. A cranberry's ability to float allows growers to use water as a temporary collection surface. A property that might seem insignificant when you examine one berry becomes useful when thousands of berries need to be gathered."
+    ],
+    "word_count": 231,
+    "vocabulary": [
+      "wet harvest",
+      "dry harvest",
+      "buoyancy"
+    ],
+    "ticker_text": "Tiny pockets of air inside a fruit make an unusual harvesting method possible.",
+    "source_leads": [
+      {
+        "name": "Massachusetts Cranberries",
+        "url": "https://www.cranberries.org/fall",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Massachusetts Cranberries",
+        "url": "https://www.cranberries.org/faqs",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 15 (2026-12-06)",
+      "alt": "Floating cranberries being gathered in a temporarily flooded farm bed.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp15-cranberry-harvest.webp",
+      "thumbnail": "assets/thumbnails/exp15-cranberry-harvest.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-toast-maillard",
+      "exp12-cast-iron-seasoning",
+      "exp13-tortilla-steam"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 20,
+    "tags": [
+      "Agriculture & Food",
+      "wet harvest",
+      "dry harvest",
+      "buoyancy"
+    ],
+    "ad_teaser": "Tiny pockets of air inside a fruit make an unusual harvesting method possible.",
+    "source_evidence": [
+      {
+        "name": "Massachusetts Cranberries",
+        "url": "https://www.cranberries.org/fall",
+        "supports": "Temporary flooding and fruit air pockets enable wet harvest; dry harvest is a separate method."
+      },
+      {
+        "name": "Massachusetts Cranberries",
+        "url": "https://www.cranberries.org/faqs",
+        "supports": "Air pockets and floating fruit."
+      }
+    ]
+  },
+  {
+    "id": "exp15-swimming-lane-ropes",
+    "cycle": 4,
+    "batch": 15,
+    "intended_version": "1.0-expansion-15",
+    "family": "Sports & Competition",
+    "category": "Sports & Competition",
+    "title": "Why Swimming Pool Lane Ropes Do More Than Mark Boundaries",
+    "hook": "A row of floating discs helps limit a swimmer’s wake from reaching another.",
+    "paragraphs": [
+      "During a swimming race, every stroke and kick moves water as well as the athlete. Some of that disturbed water spreads away from the swimmer as waves. If the waves cross into neighboring lanes, they can make the surface less predictable for the other competitors. Racing lane ropes do more than show where each swimmer belongs. They are often fitted with closely spaced floating discs designed to reduce waves. When moving water encounters the structures along the rope, some of the wave motion is disrupted and dissipated. The aim is to limit how much disturbance travels into the next lane, not to form a completely waterproof wall.",
+      "Other pool features also help manage waves. Gutters at the sides can collect water that would otherwise reflect off a wall and travel back toward the swimmers. The shape and depth of a pool can affect water movement as well. None of these design features eliminates every splash or guarantees identical conditions in every lane, but together they can help create a more consistent racing environment. Swimming is a sport in which the surroundings matter, even when the rules and the athletes' equipment are the same. Next time you watch a race, notice the lane ropes and the water immediately around them. What looks like a colorful decoration is actually part of a system designed to manage the energy of moving water."
+    ],
+    "word_count": 229,
+    "vocabulary": [
+      "wave",
+      "wake",
+      "dissipation"
+    ],
+    "ticker_text": "A row of floating discs helps limit a swimmer’s wake from reaching another.",
+    "source_leads": [
+      {
+        "name": "U.S. Masters Swimming",
+        "url": "https://lanemate.usms.org/fitness-and-training/guides/swimming-101/the-basics",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "U.S. Masters Swimming",
+        "url": "https://www.usms.org/fitness-and-training/articles-and-videos/articles/how-to-swim-in-wavy-open-water-conditions",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 15 (2026-12-06)",
+      "alt": "Competitive swimmer between floating racing lane lines.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp15-swimming-lane-ropes.webp",
+      "thumbnail": "assets/thumbnails/exp15-swimming-lane-ropes.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp12-baseball-seams",
+      "exp13-basketball-pressure",
+      "exp14-photo-finish"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 20,
+    "tags": [
+      "Sports & Competition",
+      "wave",
+      "wake",
+      "dissipation"
+    ],
+    "ad_teaser": "A row of floating discs helps limit a swimmer’s wake from reaching another.",
+    "source_evidence": [
+      {
+        "name": "U.S. Masters Swimming",
+        "url": "https://lanemate.usms.org/fitness-and-training/guides/swimming-101/the-basics",
+        "supports": "Lane lines separate swimmers and reduce waves."
+      },
+      {
+        "name": "U.S. Masters Swimming",
+        "url": "https://www.usms.org/fitness-and-training/articles-and-videos/articles/how-to-swim-in-wavy-open-water-conditions",
+        "supports": "Gutters and lane lines limit wave disturbances."
+      }
+    ]
+  },
+  {
+    "id": "exp15-japanese-woodblock",
+    "cycle": 4,
+    "batch": 15,
+    "intended_version": "1.0-expansion-15",
+    "family": "History & Remarkable People",
+    "category": "History & Remarkable People",
+    "title": "How Japanese Printmakers Built Color One Block at a Time",
+    "hook": "A detailed picture could be reproduced by carefully aligning several carved surfaces.",
+    "paragraphs": [
+      "During Japan's Edo period, colorful woodblock prints became an important form of popular visual art. Many prints associated with ukiyo-e depicted landscapes, actors, fashionable people and other subjects of interest to their audiences. Producing a multicolored print involved more than making a drawing. A design could be transferred to wood, and skilled carvers removed material so that selected raised areas would receive ink. Separate blocks could be prepared for different colors. A printer applied pigment to each appropriate block and transferred it to paper, carefully aligning the impressions. The alignment of layers is known as registration. If the paper shifted, a color might land outside its intended area.",
+      "These works often depended on collaboration among designers, carvers, printers and publishers. The finished image could be reproduced in multiple copies, allowing pictures to circulate rather than remain available only as a single painting. Different impressions might vary in color or detail because printing was a physical process involving materials and skilled decisions. The method provides a useful connection to digital design: a student working with separate color layers can imagine the challenge of keeping those layers aligned without a computer. Japanese woodblock printing also belongs to a much broader history and living tradition of printmaking, not just one famous image or period. Museum collections let us study examples and appreciate the individual artistic choices behind a completed print."
+    ],
+    "word_count": 227,
+    "vocabulary": [
+      "ukiyo-e",
+      "woodblock",
+      "registration"
+    ],
+    "ticker_text": "A detailed picture could be reproduced by carefully aligning several carved surfaces.",
+    "source_leads": [
+      {
+        "name": "Victoria and Albert Museum",
+        "url": "https://www.vam.ac.uk/articles/japanese-woodblock-prints-ukiyo-e",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/pt/essays/woodblock-prints-in-the-ukiyo-e-style",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram.",
+      "Review Japanese printmaking cultural context and the conceptual illustration for technical accuracy; it is not a historical print."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 15 (2026-12-06)",
+      "alt": "Conceptual woodblock printmaking setup with a wave-inspired print; not an original historical artifact.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp15-japanese-woodblock.webp",
+      "thumbnail": "assets/thumbnails/exp15-japanese-woodblock.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-inka-khipu"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 20,
+    "tags": [
+      "History & Remarkable People",
+      "ukiyo-e",
+      "woodblock",
+      "registration"
+    ],
+    "ad_teaser": "A detailed picture could be reproduced by carefully aligning several carved surfaces.",
+    "source_evidence": [
+      {
+        "name": "Victoria and Albert Museum",
+        "url": "https://www.vam.ac.uk/articles/japanese-woodblock-prints-ukiyo-e",
+        "supports": "Edo-period ukiyo-e prints and development of multicolor woodblock printing."
+      },
+      {
+        "name": "Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/pt/essays/woodblock-prints-in-the-ukiyo-e-style",
+        "supports": "Traditional ukiyo-e printmaking context and techniques."
+      }
+    ]
+  }
+]

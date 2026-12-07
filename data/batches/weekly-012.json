@@ -1,0 +1,910 @@
+[
+  {
+    "id": "exp12-sea-star-feet",
+    "cycle": 4,
+    "batch": 12,
+    "intended_version": "1.0-expansion-12",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Sea Star That Walks With Hundreds of Tiny Feet",
+    "hook": "A creature without legs can move across rocks using a remarkably different kind of foot.",
+    "paragraphs": [
+      "A sea star may look as if it is simply resting on a rock, but underneath its arms are rows of small moving structures. These are tube feet, and they belong to a network of fluid-filled channels called the water vascular system. Muscles help move fluid into the feet, causing them to extend. Other muscles help shorten the feet again. By attaching to a surface, pulling, releasing, and repeating the process, the feet help carry the animal across the seafloor. Many tube feet work together instead of relying on a few large legs. The arrangement gives a sea star a way to move across uneven surfaces that would be difficult for a wheeled vehicle to navigate.",
+      "Tube feet can do more than provide transportation. Some sea stars use them to help grip the shells of mussels and other animals they eat. The combined effort of many feet can pull the shells slightly apart. Different kinds of sea stars have different feeding habits, so this is not a description of every species. The same general principle of using fluid pressure to move a structure appears in human engineering, too. An excavator uses hydraulic machinery, although its system is constructed very differently from the living system inside a sea star. Biologists study these animals to learn how many small parts cooperate to accomplish a larger task. What looks like a motionless star from above may actually be performing hundreds of tiny movements below."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "tube feet",
+      "water vascular system",
+      "hydraulics"
+    ],
+    "ticker_text": "A creature without legs can move across rocks using a remarkably different kind of foot.",
+    "source_leads": [
+      {
+        "name": "Smithsonian Ocean",
+        "url": "https://ocean.si.edu/node/109607",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Smithsonian Q?rius",
+        "url": "https://qrius.si.edu/browse/object/10011875",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 12 (2026-12-06)",
+      "alt": "Close-up conceptual view of the underside of an orange sea star with extended tube feet.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp12-sea-star-feet.webp",
+      "thumbnail": "assets/thumbnails/exp12-sea-star-feet.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp12-pine-cone-humidity",
+      "exp11-shark-electroreception",
+      "exp11-maple-samara"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 17,
+    "tags": [
+      "Animals & Natural Life",
+      "tube feet",
+      "water vascular system",
+      "hydraulics"
+    ],
+    "ad_teaser": "A creature without legs can move across rocks using a remarkably different kind of foot.",
+    "source_evidence": [
+      {
+        "name": "Smithsonian Ocean",
+        "url": "https://ocean.si.edu/node/109607",
+        "supports": "Tube feet extend and retract through hydraulic forces."
+      },
+      {
+        "name": "Smithsonian Q?rius",
+        "url": "https://qrius.si.edu/browse/object/10011875",
+        "supports": "Tube feet used for movement and feeding."
+      }
+    ]
+  },
+  {
+    "id": "exp12-pine-cone-humidity",
+    "cycle": 4,
+    "batch": 12,
+    "intended_version": "1.0-expansion-12",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Pine Cone That Opens Without a Motor",
+    "hook": "A fallen pine cone can still respond to the moisture in the air.",
+    "paragraphs": [
+      "A pine cone is easy to overlook on a forest floor, but its scales can change position as conditions become wetter or drier. In many mature seed-bearing pine cones, the scales spread apart during dry weather and close together when they become damp. The movement does not require a working muscle or an electric motor. Different layers within a scale respond differently to changes in moisture. As the material absorbs or loses water, one part changes size more than another, causing the scale to bend. A cone can continue responding after it falls from the tree. The movement may take time, so it is not like the quick snap of a spring.",
+      "Opening during dry conditions can help seeds escape when they are more likely to be carried away by the wind. Not every kind of pine cone opens in the same way, and some remain closed under ordinary conditions for much longer than others. The motion is especially interesting to engineers because the material itself responds to its environment. A structure designed with two layers that expand by different amounts could bend without a separate motor. Researchers investigate such ideas for materials that change shape in response to humidity. You can watch the natural version by comparing fallen cones from the same tree on damp and dry days. The humble pine cone is a reminder that a moving part does not always need gears, batteries, or even a living muscle."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "humidity",
+      "seed dispersal",
+      "hygroscopic"
+    ],
+    "ticker_text": "A fallen pine cone can still respond to the moisture in the air.",
+    "source_leads": [
+      {
+        "name": "Nature",
+        "url": "https://www.nature.com/articles/37745",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 12 (2026-12-06)",
+      "alt": "Open and closed pine cones on a damp forest floor; conceptual comparison.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp12-pine-cone-humidity.webp",
+      "thumbnail": "assets/thumbnails/exp12-pine-cone-humidity.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp12-sea-star-feet",
+      "exp11-shark-electroreception",
+      "exp11-maple-samara"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 17,
+    "tags": [
+      "Animals & Natural Life",
+      "humidity",
+      "seed dispersal",
+      "hygroscopic"
+    ],
+    "ad_teaser": "A fallen pine cone can still respond to the moisture in the air.",
+    "source_evidence": [
+      {
+        "name": "Nature",
+        "url": "https://www.nature.com/articles/37745",
+        "supports": "Pine cone scale movement responds to relative humidity."
+      }
+    ]
+  },
+  {
+    "id": "exp12-scablands-floods",
+    "cycle": 4,
+    "batch": 12,
+    "intended_version": "1.0-expansion-12",
+    "family": "Naches, Yakima & Washington",
+    "category": "Naches, Yakima & Washington",
+    "title": "The Ice Age Floods That Carved Eastern Washington",
+    "hook": "Dry canyons and enormous channels tell a story about water that is no longer there.",
+    "paragraphs": [
+      "Travel across parts of eastern Washington and you may see dark cliffs, wide channels, and dry valleys that seem too large for the streams flowing through them today. Many of these features belong to the Channeled Scablands. Near the end of the last Ice Age, a glacier blocked the flow of water in what is now western Montana. Water collected behind the ice to form Glacial Lake Missoula. When the natural barrier failed, enormous floods rushed westward. The events occurred repeatedly as ice dams formed and failed. Water carrying sediment and rocks removed soil and cut into the landscape, creating features that ordinary rivers would have taken much longer to produce.",
+      "Geologists did not immediately agree about how the unusual landscape formed. Evidence from different locations helped establish that huge floods had crossed the region. Today, places such as the Drumheller Channels near Othello preserve examples of the results. The rocks, channels, and deposits are clues rather than a complete recording of every event. Scientists compare them to reconstruct the history of the floods. For a Washington student, this means some of the scenery visible from a road trip has a connection to an ancient lake hundreds of miles away. Geology is not only the study of remote volcanoes or distant planets. It can also explain why a familiar part of your own state looks the way it does."
+    ],
+    "word_count": 229,
+    "vocabulary": [
+      "Glacial Lake Missoula",
+      "coulee",
+      "erosion"
+    ],
+    "ticker_text": "Dry canyons and enormous channels tell a story about water that is no longer there.",
+    "source_leads": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/laro/learn/nature/channeled-scablands.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "National Park Service Ice Age Floods",
+        "url": "https://www.nps.gov/iafl/planyourvisit/park-brochure.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 12 (2026-12-06)",
+      "alt": "Illustrated aerial landscape of basalt cliffs and dry channels, not an identified photographed site.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp12-scablands-floods.webp",
+      "thumbnail": "assets/thumbnails/exp12-scablands-floods.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 17,
+    "tags": [
+      "Naches, Yakima & Washington",
+      "Glacial Lake Missoula",
+      "coulee",
+      "erosion"
+    ],
+    "ad_teaser": "Dry canyons and enormous channels tell a story about water that is no longer there.",
+    "source_evidence": [
+      {
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/laro/learn/nature/channeled-scablands.htm",
+        "supports": "Repeated floods carved channels and coulees in eastern Washington."
+      },
+      {
+        "name": "National Park Service Ice Age Floods",
+        "url": "https://www.nps.gov/iafl/planyourvisit/park-brochure.htm",
+        "supports": "Flood geography, Drumheller Channels and ice dam history."
+      }
+    ]
+  },
+  {
+    "id": "exp12-lenticular-clouds",
+    "cycle": 4,
+    "batch": 12,
+    "intended_version": "1.0-expansion-12",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Cloud That Looks Like a Flying Saucer",
+    "hook": "A smooth cloud can remain near a mountain while strong winds keep moving through it.",
+    "paragraphs": [
+      "A smooth, round cloud sometimes appears above or downwind of a mountain, looking almost like a stack of giant saucers. It is called a lenticular cloud because its shape resembles a lens. When suitable winds cross a mountain range, the moving air can rise and fall in waves beyond the ridge. If the air rises and cools enough, moisture condenses into tiny droplets. A cloud can form in that portion of the wave. As the air travels onward and descends, it may warm enough for droplets to evaporate. The cloud can therefore look almost stationary even though the air passing through it is continually changing. Its location is connected to the pattern of the wave.",
+      "Imagine water flowing past a rock in a stream. A wave may remain in one location while fresh water passes through it. The cloud is not made by the same process as the stream wave, but the comparison helps explain why a visible pattern can stay put while its material moves. Lenticular clouds can signal atmospheric waves that are important to pilots because nearby air may be turbulent. Their presence does not reveal every detail about the wind. Meteorologists use other observations and forecasts to understand the conditions. In Washington, the Cascade Mountains provide opportunities to watch for unusual clouds. A smooth shape in the sky may reveal complicated invisible motion happening above the landscape."
+    ],
+    "word_count": 230,
+    "vocabulary": [
+      "lenticular cloud",
+      "mountain wave",
+      "condensation"
+    ],
+    "ticker_text": "A smooth cloud can remain near a mountain while strong winds keep moving through it.",
+    "source_leads": [
+      {
+        "name": "National Weather Service",
+        "url": "https://www.weather.gov/abq/features_mountainwaves",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 12 (2026-12-06)",
+      "alt": "Stacked lens-shaped clouds above an illustrated snowy mountain.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp12-lenticular-clouds.webp",
+      "thumbnail": "assets/thumbnails/exp12-lenticular-clouds.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp12-mars-dust-devils",
+      "exp11-river-meanders",
+      "exp11-ocean-upwelling"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 17,
+    "tags": [
+      "Earth, Space & Weather",
+      "lenticular cloud",
+      "mountain wave",
+      "condensation"
+    ],
+    "ad_teaser": "A smooth cloud can remain near a mountain while strong winds keep moving through it.",
+    "source_evidence": [
+      {
+        "name": "National Weather Service",
+        "url": "https://www.weather.gov/abq/features_mountainwaves",
+        "supports": "Lenticular clouds reveal mountain waves, which may be associated with turbulence."
+      }
+    ]
+  },
+  {
+    "id": "exp12-mars-dust-devils",
+    "cycle": 4,
+    "batch": 12,
+    "intended_version": "1.0-expansion-12",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Martian Whirlwinds That Draw Lines Across the Ground",
+    "hook": "A moving column of dusty air can leave a record that spacecraft see from orbit.",
+    "paragraphs": [
+      "Photographs of Mars sometimes show dark, tangled tracks crossing a much lighter surface. Some of these markings are made by dust devils. A dust devil is a rotating column of air that can form when the ground heats the air close to it and rising air begins to spin. On Mars, some of these whirlwinds pick up fine dust as they move. If they remove a pale surface coating and reveal darker material underneath, the path can become visible from orbit. The tracks are not roads built by an ancient civilization, and they are not necessarily evidence of liquid water. They show one way the atmosphere can change the appearance of the planet.",
+      "Earth has dust devils, too, especially in dry places where sunlight heats the ground. Mars has a much thinner atmosphere, so the conditions and behavior are not exactly the same. By comparing images taken at different times, scientists can see where tracks have appeared or faded. Some whirlwinds may not leave any detectable track at all, depending on the material covering the ground. The markings help researchers study changes in Martian weather even when a spacecraft did not capture the dust devil while it was moving. Think of footprints left in a dusty room after someone walks through it. The marks preserve evidence of an earlier event, even though the moving object is gone. Mars offers scientists many such clues."
+    ],
+    "word_count": 233,
+    "vocabulary": [
+      "dust devil",
+      "vortex",
+      "atmosphere"
+    ],
+    "ticker_text": "A moving column of dusty air can leave a record that spacecraft see from orbit.",
+    "source_leads": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/resource/following-the-tracks/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 12 (2026-12-06)",
+      "alt": "Conceptual Martian dust devil and dark ground tracks.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp12-mars-dust-devils.webp",
+      "thumbnail": "assets/thumbnails/exp12-mars-dust-devils.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp12-lenticular-clouds",
+      "exp11-river-meanders",
+      "exp11-ocean-upwelling"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 17,
+    "tags": [
+      "Earth, Space & Weather",
+      "dust devil",
+      "vortex",
+      "atmosphere"
+    ],
+    "ad_teaser": "A moving column of dusty air can leave a record that spacecraft see from orbit.",
+    "source_evidence": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/resource/following-the-tracks/",
+        "supports": "Martian dust devils remove surface dust and can leave dark tracks."
+      }
+    ]
+  },
+  {
+    "id": "exp12-escalator-loop",
+    "cycle": 4,
+    "batch": 12,
+    "intended_version": "1.0-expansion-12",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "Where Do Escalator Steps Go After You Get Off?",
+    "hook": "A moving staircase is actually a loop of carefully guided mechanical parts.",
+    "paragraphs": [
+      "At the end of an escalator, the step you are standing on appears to flatten and disappear into the floor. It has not been stored away or replaced with a new step. The steps belong to a continuous loop moved by a motor and chains. Wheels beneath the steps follow tracks that control their position. On the sloping section, the arrangement keeps the walking surfaces approximately horizontal while the steps form a staircase. Near the top and bottom, the tracks guide the steps into a flatter arrangement so riders can transfer to a stationary floor. A toothed plate at the landing fits into the grooves of the moving steps. The steps then continue around the hidden return portion of the loop.",
+      "This is a useful example of how one source of power can coordinate many moving parts. The motor provides motion, but the tracks and the shape of the mechanism determine what happens to the individual steps as they travel. The handrail is also driven so that it moves alongside the riders. Escalators have safety systems designed to respond to certain problems, but their moving gaps and parts still require careful use. Riders should follow posted instructions, hold the handrail, and stay clear of the edges. Never attempt to inspect the moving machinery. The next time you ride one, think about how the steps you see are only part of a much larger repeating system. The hidden return path is what makes a continuous staircase possible."
+    ],
+    "word_count": 246,
+    "vocabulary": [
+      "step chain",
+      "track",
+      "comb plate"
+    ],
+    "ticker_text": "A moving staircase is actually a loop of carefully guided mechanical parts.",
+    "source_leads": [
+      {
+        "name": "KONE educational course, CE Center",
+        "url": "https://continuingeducation.bnpmedia.com/architect/courses/kone-inc/escalator-basics-today-how-to-plan--design-and-update/4/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 12 (2026-12-06)",
+      "alt": "Conceptual cutaway of an escalator; not a mechanical repair diagram.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp12-escalator-loop.webp",
+      "thumbnail": "assets/thumbnails/exp12-escalator-loop.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp12-ship-buoyancy",
+      "exp11-arch-bridge"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 17,
+    "tags": [
+      "Engineering & Energy",
+      "step chain",
+      "track",
+      "comb plate"
+    ],
+    "ad_teaser": "A moving staircase is actually a loop of carefully guided mechanical parts.",
+    "source_evidence": [
+      {
+        "name": "KONE educational course, CE Center",
+        "url": "https://continuingeducation.bnpmedia.com/architect/courses/kone-inc/escalator-basics-today-how-to-plan--design-and-update/4/",
+        "supports": "Tracks shape step configuration and continuous chains drive the steps."
+      }
+    ]
+  },
+  {
+    "id": "exp12-flight-recorders",
+    "cycle": 4,
+    "batch": 12,
+    "intended_version": "1.0-expansion-12",
+    "family": "Vehicles & Transportation",
+    "category": "Vehicles & Transportation",
+    "title": "Why an Airplane’s Black Box Is Usually Orange",
+    "hook": "A flight recorder has an important job, and its nickname does not describe its color.",
+    "paragraphs": [
+      "Aircraft investigators need reliable information about what happened during a flight. On many commercial airplanes, two kinds of recording equipment help provide it. A flight data recorder stores measurements from aircraft systems, which can include information about altitude, speed, and the positions of some controls. A cockpit voice recorder captures sounds and communications from the flight deck. Some newer systems combine recording functions. These devices are commonly nicknamed black boxes even though their protective cases are often bright orange. The color helps people recognize and locate the equipment. The recording units are designed with protective construction because their stored information may be especially important after a serious incident.",
+      "The recordings do not automatically explain why an event happened. Investigators compare information from multiple sources, which may include aircraft records, maintenance history, weather data, and interviews. They examine how different pieces of evidence fit together rather than choosing an answer from a single recording. The goal of this work is to understand events and identify ways to improve safety. A flight recorder is somewhat like a saved replay in a video game, except that the actual information is limited to the systems and sounds that the equipment records. It cannot show every part of the flight or reconstruct every thought and decision. Its real value comes from the careful work of trained specialists who interpret the evidence."
+    ],
+    "word_count": 226,
+    "vocabulary": [
+      "flight data recorder",
+      "cockpit voice recorder",
+      "investigation"
+    ],
+    "ticker_text": "A flight recorder has an important job, and its nickname does not describe its color.",
+    "source_leads": [
+      {
+        "name": "National Transportation Safety Board",
+        "url": "https://www.ntsb.gov/news/Pages/cvr_fdr.aspx",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 12 (2026-12-06)",
+      "alt": "Conceptual bright orange aviation recorder on a workbench, not a specific model.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp12-flight-recorders.webp",
+      "thumbnail": "assets/thumbnails/exp12-flight-recorders.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-bicycle-freewheel"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 17,
+    "tags": [
+      "Vehicles & Transportation",
+      "flight data recorder",
+      "cockpit voice recorder",
+      "investigation"
+    ],
+    "ad_teaser": "A flight recorder has an important job, and its nickname does not describe its color.",
+    "source_evidence": [
+      {
+        "name": "National Transportation Safety Board",
+        "url": "https://www.ntsb.gov/news/Pages/cvr_fdr.aspx",
+        "supports": "Flight data and cockpit voice recording functions assist accident investigations."
+      }
+    ]
+  },
+  {
+    "id": "exp12-illuminated-manuscript",
+    "cycle": 4,
+    "batch": 12,
+    "intended_version": "1.0-expansion-12",
+    "family": "Books & Literature",
+    "category": "Books & Literature",
+    "title": "The Books That Were Decorated With Real Gold",
+    "hook": "Before mass-produced books, some pages were elaborate handmade works of art.",
+    "paragraphs": [
+      "Open an illuminated manuscript and you might find brilliant borders, decorated initials, tiny painted scenes, and areas that shine when light strikes them. In medieval Europe, some books were made by hand using parchment prepared from animal skins. Scribes wrote the words and artists decorated selected parts of the pages. The decoration could include carefully prepared pigments and very thin sheets of gold called gold leaf. An artist applied the gold to chosen areas so that it reflected light differently from ordinary paint. Not every medieval book was decorated in this way, and illuminated manuscript traditions also developed in other parts of the world. The materials and styles varied with the place, time, and purpose of the book.",
+      "Making a decorated volume could involve many skilled people. Preparing pages, planning the layout, writing, painting, and binding were different stages of production. A mistake could be much harder to correct than it is in a modern word processor. Artists also had to consider how images and text worked together on a limited amount of space. These are problems that graphic designers still solve today, although their tools are different. Museums and libraries study and conserve surviving books so that fragile pages can be examined without unnecessary damage. Digital photographs make many examples available to people who cannot visit the original. A decorated manuscript is both a written object and a piece of visual communication, connecting the history of books with the history of design."
+    ],
+    "word_count": 243,
+    "vocabulary": [
+      "illumination",
+      "parchment",
+      "gold leaf"
+    ],
+    "ticker_text": "Before mass-produced books, some pages were elaborate handmade works of art.",
+    "source_leads": [
+      {
+        "name": "Getty Museum",
+        "url": "https://www.getty.edu/museum/manuscripts/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 12 (2026-12-06)",
+      "alt": "Imagined illuminated book with gold decoration, quill and pigments; not a historic artifact.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp12-illuminated-manuscript.webp",
+      "thumbnail": "assets/thumbnails/exp12-illuminated-manuscript.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 17,
+    "tags": [
+      "Books & Literature",
+      "illumination",
+      "parchment",
+      "gold leaf"
+    ],
+    "ad_teaser": "Before mass-produced books, some pages were elaborate handmade works of art.",
+    "source_evidence": [
+      {
+        "name": "Getty Museum",
+        "url": "https://www.getty.edu/museum/manuscripts/",
+        "supports": "Handwritten and decorated manuscripts use parchment, pigments and metal leaf."
+      }
+    ]
+  },
+  {
+    "id": "exp12-clarinet-reed",
+    "cycle": 4,
+    "batch": 12,
+    "intended_version": "1.0-expansion-12",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "The Tiny Strip of Wood That Starts a Clarinet’s Sound",
+    "hook": "An entire instrument depends on a little vibrating reed at its mouthpiece.",
+    "paragraphs": [
+      "A clarinet has a long body with keys, holes, and a flared bell, but the sound begins near the player's mouth. Attached to the mouthpiece is a thin, flexible piece called a reed. Many reeds are made from cane, although synthetic versions also exist. When a player blows, air pressure and the motion of the reed interact. The reed vibrates, repeatedly changing the opening through which air passes. These changes help create pressure waves inside the instrument. The air column within the clarinet has its own natural patterns of vibration, and the reed and air column influence each other. This interaction produces a sustained musical tone rather than just the sound of rushing air.",
+      "When the player opens and closes different holes using the keys and fingers, the possible vibration patterns of the air inside the instrument change. This is how a clarinet can produce many notes while using the same small reed. The player's technique, reed properties, and shape of the instrument also influence the sound. A clarinet and a saxophone both use a single reed, but their bodies are shaped differently and produce distinctive musical qualities. Instrument makers work with the physics of materials and air as well as the needs of musicians. The next time a school band begins to play, listen for the clarinet. A tiny flexible part and a column of air are cooperating to turn a breath into music."
+    ],
+    "word_count": 235,
+    "vocabulary": [
+      "reed",
+      "vibration",
+      "air column"
+    ],
+    "ticker_text": "An entire instrument depends on a little vibrating reed at its mouthpiece.",
+    "source_leads": [
+      {
+        "name": "Yamaha Musical Instrument Guide",
+        "url": "https://www.yamaha.com/en/musical_instrument_guide/clarinet/mechanism/mechanism004.html",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 12 (2026-12-06)",
+      "alt": "Close view of a clarinet mouthpiece, cane reed and ligature.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp12-clarinet-reed.webp",
+      "thumbnail": "assets/thumbnails/exp12-clarinet-reed.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 17,
+    "tags": [
+      "Scientific Mysteries",
+      "reed",
+      "vibration",
+      "air column"
+    ],
+    "ad_teaser": "An entire instrument depends on a little vibrating reed at its mouthpiece.",
+    "source_evidence": [
+      {
+        "name": "Yamaha Musical Instrument Guide",
+        "url": "https://www.yamaha.com/en/musical_instrument_guide/clarinet/mechanism/mechanism004.html",
+        "supports": "The clarinet produces sound through a vibrating single reed."
+      }
+    ]
+  },
+  {
+    "id": "exp12-baseball-seams",
+    "cycle": 4,
+    "batch": 12,
+    "intended_version": "1.0-expansion-12",
+    "family": "Sports & Competition",
+    "category": "Sports & Competition",
+    "title": "How a Baseball’s Raised Seams Can Change Its Flight",
+    "hook": "Even the tiny stitches on a baseball can influence where a pitch travels.",
+    "paragraphs": [
+      "A baseball looks nearly round, but its cover is held together by a pattern of raised seams. Those seams can affect the air flowing past the ball. When a pitcher throws a spinning ball, the rotation can help create a difference in the forces acting on its sides, changing its path. But spin alone does not explain all pitch movement. Depending on how the seams are oriented during flight, they may change where airflow separates from the surface and how the disturbed air behind the ball is arranged. This can create an additional sideways or vertical force. In baseball research, one important example of this behavior is called a seam-shifted wake.",
+      "Modern pitch tracking can measure motion, speed, and aspects of rotation, allowing researchers to compare actual flight with predictions based on spin. Two pitches that look similar in some measurements may follow different paths because their seams interact with the air differently. A pitcher still needs to control the ball, and a particular seam arrangement does not guarantee that every throw will move in the desired way. This is why studying the result of many pitches is more useful than drawing a conclusion from one. The same general idea that surface texture affects moving air is important in engineering. For baseball, it means the little red stitches are more than decoration. They are part of the physics that makes a pitch challenging to hit."
+    ],
+    "word_count": 235,
+    "vocabulary": [
+      "seam-shifted wake",
+      "airflow",
+      "rotation"
+    ],
+    "ticker_text": "Even the tiny stitches on a baseball can influence where a pitch travels.",
+    "source_leads": [
+      {
+        "name": "Major League Baseball",
+        "url": "https://www.mlb.com/glossary/pitch-types/sweeper",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 12 (2026-12-06)",
+      "alt": "Baseball with stylized airflow lines, not a measured flow simulation.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp12-baseball-seams.webp",
+      "thumbnail": "assets/thumbnails/exp12-baseball-seams.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 17,
+    "tags": [
+      "Sports & Competition",
+      "seam-shifted wake",
+      "airflow",
+      "rotation"
+    ],
+    "ad_teaser": "Even the tiny stitches on a baseball can influence where a pitch travels.",
+    "source_evidence": [
+      {
+        "name": "Major League Baseball",
+        "url": "https://www.mlb.com/glossary/pitch-types/sweeper",
+        "supports": "Seam orientation can contribute to additional horizontal pitch movement."
+      }
+    ]
+  },
+  {
+    "id": "exp12-cast-iron-seasoning",
+    "cycle": 4,
+    "batch": 12,
+    "intended_version": "1.0-expansion-12",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "Why a Cast-Iron Pan Has a Dark Protective Coat",
+    "hook": "A well-used skillet can have a surface created through changes in ordinary cooking oil.",
+    "paragraphs": [
+      "The dark surface of many cast-iron pans is not simply the color of bare iron. It is often covered with a protective layer called seasoning. In this case, seasoning has nothing to do with adding salt or spices to a meal. When a thin coating of suitable oil is heated on iron, chemical reactions can connect smaller oil molecules into larger structures. This process helps form a solid coating that adheres to the metal. Repeated cooking and careful maintenance can change the coating over time. The layer helps limit direct contact between water and the iron underneath, reducing the chance of rust. It can also improve the cooking surface, although a seasoned pan is not completely resistant to sticking.",
+      "Cast iron is an interesting example of a material whose useful properties depend partly on its surface. A damaged or rusty area may behave differently from a well-maintained one, even though the underlying metal is similar. Cookware makers provide care instructions to help owners maintain that surface. Students should leave hot pans and any high-temperature maintenance to an adult. The chemistry also illustrates the difference between a liquid coating and a material formed from that coating after a reaction. Oil does not simply remain as a permanent puddle on the pan. The resulting layer is a changed material. Everyday kitchen equipment can therefore reveal a link between chemistry, manufacturing, and the ways people care for tools they hope to use for many years."
+    ],
+    "word_count": 242,
+    "vocabulary": [
+      "seasoning",
+      "polymerization",
+      "corrosion"
+    ],
+    "ticker_text": "A well-used skillet can have a surface created through changes in ordinary cooking oil.",
+    "source_leads": [
+      {
+        "name": "University of Maine Cooperative Extension",
+        "url": "https://extension.umaine.edu/food-health/2024/03/28/cast-iron/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Lodge Cast Iron",
+        "url": "https://www.lodgecastiron.com/pages/discover-cleaning-and-care-cast-iron",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 12 (2026-12-06)",
+      "alt": "Dark seasoned cast-iron skillet on a kitchen work surface.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp12-cast-iron-seasoning.webp",
+      "thumbnail": "assets/thumbnails/exp12-cast-iron-seasoning.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-toast-maillard"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 17,
+    "tags": [
+      "Agriculture & Food",
+      "seasoning",
+      "polymerization",
+      "corrosion"
+    ],
+    "ad_teaser": "A well-used skillet can have a surface created through changes in ordinary cooking oil.",
+    "source_evidence": [
+      {
+        "name": "University of Maine Cooperative Extension",
+        "url": "https://extension.umaine.edu/food-health/2024/03/28/cast-iron/",
+        "supports": "Seasoning with oil protects and maintains cast-iron cookware."
+      },
+      {
+        "name": "Lodge Cast Iron",
+        "url": "https://www.lodgecastiron.com/pages/discover-cleaning-and-care-cast-iron",
+        "supports": "Seasoning is a heat-created oil coating."
+      }
+    ]
+  },
+  {
+    "id": "exp12-ship-buoyancy",
+    "cycle": 4,
+    "batch": 12,
+    "intended_version": "1.0-expansion-12",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "How a Steel Ship Floats When a Steel Block Sinks",
+    "hook": "The shape of a ship allows heavy steel to do something surprising.",
+    "paragraphs": [
+      "Drop a small solid piece of steel into water and it will usually sink. Yet enormous ships made largely of steel can float while carrying thousands of tons of cargo. The difference has to do with the amount of water pushed aside and the overall density of the object. Water exerts an upward force on an object placed in it. This force, called buoyancy, equals the weight of the water displaced by the object. A solid steel block does not displace enough water for that upward force to balance its own weight. A ship's large hollow hull, however, encloses considerable space filled with air. The entire ship can displace enough water to support its weight while still remaining partly above the surface.",
+      "Loading cargo makes a ship heavier, so it must settle farther into the water until the additional displaced water balances the additional weight. Ships have limits on how much they can safely carry, and designers must also consider stability, waves, and the distribution of cargo. Floating alone does not mean a ship is safe in every condition. You can explore the basic idea with a small piece of aluminum foil and a bowl of water. Compare a tightly crumpled piece with the same amount of foil shaped into a shallow boat. The shapes may behave differently even though their material and mass are similar. This is a simple example of how an engineering design can use the properties of a material in a different way."
+    ],
+    "word_count": 247,
+    "vocabulary": [
+      "buoyancy",
+      "displacement",
+      "density"
+    ],
+    "ticker_text": "The shape of a ship allows heavy steel to do something surprising.",
+    "source_leads": [
+      {
+        "name": "Michigan State University, College Physics",
+        "url": "https://openbooks.lib.msu.edu/collegephysics1/chapter/archimedes-principle-2/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 12 (2026-12-06)",
+      "alt": "Large steel container ship afloat at sea.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp12-ship-buoyancy.webp",
+      "thumbnail": "assets/thumbnails/exp12-ship-buoyancy.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp12-escalator-loop",
+      "exp11-arch-bridge"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 17,
+    "tags": [
+      "Engineering & Energy",
+      "buoyancy",
+      "displacement",
+      "density"
+    ],
+    "ad_teaser": "The shape of a ship allows heavy steel to do something surprising.",
+    "source_evidence": [
+      {
+        "name": "Michigan State University, College Physics",
+        "url": "https://openbooks.lib.msu.edu/collegephysics1/chapter/archimedes-principle-2/",
+        "supports": "Archimedes’ principle explains ship flotation and increased displacement under load."
+      }
+    ]
+  }
+]

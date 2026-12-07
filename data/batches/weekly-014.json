@@ -1,0 +1,944 @@
+[
+  {
+    "id": "exp14-bat-pollination",
+    "cycle": 4,
+    "batch": 14,
+    "intended_version": "1.0-expansion-14",
+    "family": "Animals & Natural Life",
+    "category": "Animals & Natural Life",
+    "title": "The Bat That Works the Night Shift for Flowers",
+    "hook": "Some flowers depend on visitors that arrive after sunset.",
+    "paragraphs": [
+      "When the sun goes down, many familiar flower visitors disappear. But in parts of the world, the night brings another group of pollinators: nectar-feeding bats. Some species travel between flowering plants to drink the sugary liquid that flowers produce. As a bat feeds, pollen can cling to its fur. When it visits another flower of the same species, some of those grains may reach a part of the flower involved in reproduction. This movement of pollen is called pollination. It can help plants produce seeds. In the southwestern United States and northern Mexico, some migrating bats depend on the nectar of flowering agave plants along their journeys.",
+      "Not all bats eat nectar. Many of the bat species found in the United States primarily hunt insects, and other bats have different diets. This variety is one reason it is useful to learn about particular species rather than assume that every bat behaves the same way. Conservation workers can support nectar-feeding bats by protecting plants that bloom along their migration routes. Think of those flowering plants as a series of refueling stops for a traveling animal. If important stops disappear, finding enough food may become more difficult. A garden or desert landscape can have important ecological activity even when people are asleep. Observing wildlife from a distance is a good way to appreciate these relationships without disturbing the animals."
+    ],
+    "word_count": 227,
+    "vocabulary": [
+      "pollination",
+      "nectar",
+      "migration"
+    ],
+    "ticker_text": "Some flowers depend on visitors that arrive after sunset.",
+    "source_leads": [
+      {
+        "name": "U.S. Fish & Wildlife Service",
+        "url": "https://www.fws.gov/project/restoring-agave-migratory-bats",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "U.S. Fish & Wildlife Service",
+        "url": "https://www.fws.gov/our-work/pollinators/nocturnal-pollinators",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 14 (2026-12-06)",
+      "alt": "Conceptual nectar-feeding bat approaching flowering agave at dusk.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp14-bat-pollination.webp",
+      "thumbnail": "assets/thumbnails/exp14-bat-pollination.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-shark-electroreception",
+      "exp11-maple-samara",
+      "exp11-lotus-effect"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 19,
+    "tags": [
+      "Animals & Natural Life",
+      "pollination",
+      "nectar",
+      "migration"
+    ],
+    "ad_teaser": "Some flowers depend on visitors that arrive after sunset.",
+    "source_evidence": [
+      {
+        "name": "U.S. Fish & Wildlife Service",
+        "url": "https://www.fws.gov/project/restoring-agave-migratory-bats",
+        "supports": "Agave nectar supports migrating bats, which pollinate flowers."
+      },
+      {
+        "name": "U.S. Fish & Wildlife Service",
+        "url": "https://www.fws.gov/our-work/pollinators/nocturnal-pollinators",
+        "supports": "Nectar-feeding bats pollinate flowers; most U.S. bat species eat primarily insects."
+      }
+    ]
+  },
+  {
+    "id": "exp14-burr-fasteners",
+    "cycle": 4,
+    "batch": 14,
+    "intended_version": "1.0-expansion-14",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "The Annoying Plant Burr That Inspired a Fastener",
+    "hook": "An invention began with something that was difficult to remove from clothing.",
+    "paragraphs": [
+      "A walk through a patch of plants can leave small prickly burrs stuck to socks or a jacket. For some plants, clinging to a passing animal provides a way for seeds to travel. Swiss inventor George de Mestral investigated the way burdock burrs attached to clothing and his dog's fur. Examining the burrs closely revealed small hooks that could catch on fibers. He developed a reusable fastening system based on a similar idea. One side of the fastener has many tiny hooks, while the other has loops. Pressing the surfaces together allows the hooks to catch the loops, and pulling the surfaces apart releases many of those connections.",
+      "The idea was simple, but turning it into a dependable manufactured product required further work. Materials needed to withstand repeated opening and closing, and machines had to make the tiny structures consistently. Hook-and-loop fasteners now appear on shoes, bags, clothing and equipment. Their design is an example of biomimicry, an approach in which ideas from living things inspire human solutions. It is not necessary to copy every feature of an organism to learn from it. The inventor focused on a useful shape and adapted it to a different purpose. Next time something sticks to your sleeve, consider how the shape of its surface helps it attach. An everyday inconvenience can become the starting point for an engineering question."
+    ],
+    "word_count": 226,
+    "vocabulary": [
+      "biomimicry",
+      "burr",
+      "hook-and-loop fastener"
+    ],
+    "ticker_text": "An invention began with something that was difficult to remove from clothing.",
+    "source_leads": [
+      {
+        "name": "Smithsonian Lemelson Center",
+        "url": "https://invention.si.edu/invention-stories/george-de-mestral-velcror-inventor",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "World Intellectual Property Organization",
+        "url": "https://www.wipo.int/en/web/ip-advantage/w/stories/the-velcro-ip-story",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 14 (2026-12-06)",
+      "alt": "Burrs beside a close-up of black hook-and-loop fabric.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp14-burr-fasteners.webp",
+      "thumbnail": "assets/thumbnails/exp14-burr-fasteners.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp14-zipper-slider",
+      "exp11-arch-bridge",
+      "exp12-escalator-loop"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 19,
+    "tags": [
+      "Engineering & Energy",
+      "biomimicry",
+      "burr",
+      "hook-and-loop fastener"
+    ],
+    "ad_teaser": "An invention began with something that was difficult to remove from clothing.",
+    "source_evidence": [
+      {
+        "name": "Smithsonian Lemelson Center",
+        "url": "https://invention.si.edu/invention-stories/george-de-mestral-velcror-inventor",
+        "supports": "Burdock hooks inspired de Mestral’s reusable hook-and-loop fastener."
+      },
+      {
+        "name": "World Intellectual Property Organization",
+        "url": "https://www.wipo.int/en/web/ip-advantage/w/stories/the-velcro-ip-story",
+        "supports": "Development and manufacturing challenges of reusable fastener."
+      }
+    ]
+  },
+  {
+    "id": "exp14-frost-heave",
+    "cycle": 4,
+    "batch": 14,
+    "intended_version": "1.0-expansion-14",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "Why the Ground Can Lift a Sidewalk During Winter",
+    "hook": "Ice growing below a surface can push heavy pavement upward.",
+    "paragraphs": [
+      "A sidewalk that looked flat in autumn may develop an uneven section during a cold winter. One possible cause is frost heave. When temperatures below the ground are cold enough, water in suitable soil can freeze. Under certain conditions, additional liquid water moves toward the freezing region and feeds layers of growing ice. These layers are called ice lenses. Their growth can lift the soil above them, including pavement or other structures resting on it. Frost heave is not simply a case of water already trapped in a hole expanding when it freezes. The movement of more water through the soil can contribute substantially to the lifting process.",
+      "The amount of heaving depends on factors including the soil, water supply and freezing conditions. Some soils are much more susceptible than others. When the ground thaws, it may also become wet and temporarily weaker. Engineers who design roads and foundations consider these seasonal changes. They may select suitable materials or provide drainage to help manage the water beneath a structure. An uneven sidewalk can have other causes, too, including growing roots or settling soil. A careful investigation is needed before deciding what happened. The important lesson is that a seemingly solid landscape can move when its temperature and moisture change. Even heavy construction must account for the behavior of the ground below it."
+    ],
+    "word_count": 222,
+    "vocabulary": [
+      "frost heave",
+      "ice lens",
+      "drainage"
+    ],
+    "ticker_text": "Ice growing below a surface can push heavy pavement upward.",
+    "source_leads": [
+      {
+        "name": "Federal Highway Administration",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/07c.cfm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 14 (2026-12-06)",
+      "alt": "Conceptual ice crystals below lifted and cracked pavement; not a measured soil section.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp14-frost-heave.webp",
+      "thumbnail": "assets/thumbnails/exp14-frost-heave.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp14-lake-effect-snow",
+      "exp11-river-meanders",
+      "exp11-ocean-upwelling"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 19,
+    "tags": [
+      "Earth, Space & Weather",
+      "frost heave",
+      "ice lens",
+      "drainage"
+    ],
+    "ad_teaser": "Ice growing below a surface can push heavy pavement upward.",
+    "source_evidence": [
+      {
+        "name": "Federal Highway Administration",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/07c.cfm",
+        "supports": "Ice lenses in susceptible soils cause pavement heaving; thawing can weaken saturated layers."
+      }
+    ]
+  },
+  {
+    "id": "exp14-lake-effect-snow",
+    "cycle": 4,
+    "batch": 14,
+    "intended_version": "1.0-expansion-14",
+    "family": "Earth, Space & Weather",
+    "category": "Earth, Space & Weather",
+    "title": "The Lake That Helps Make Its Own Snowstorm",
+    "hook": "Cold air crossing relatively warm water can gather the ingredients for intense snowfall.",
+    "paragraphs": [
+      "Imagine driving along the edge of a large lake in winter. One town has only a little snow, while another nearby town is being covered by a narrow band of heavy snowfall. Around the Great Lakes, a process called lake-effect snow can produce this kind of contrast. When sufficiently cold air travels over relatively warmer, unfrozen lake water, heat and moisture move from the lake into the air. Under suitable atmospheric conditions, clouds develop as moist air rises and cools. Snow can fall from these clouds, especially on the side of the lake toward which the wind is blowing. The lake supplies moisture and heat, not ready-made snowflakes.",
+      "Meteorologists study wind direction, the distance that air travels over water, temperature differences and other conditions when forecasting lake-effect snow. A narrow band can remain focused over one area or shift when winds change. That helps explain why places only a short distance apart may experience very different amounts of snow during the same event. Not every cold wind crossing a lake produces a major storm, and ice covering the lake can change the available supply of heat and moisture. Weather radar and satellite images help forecasters observe the bands as they form and move. A lake that looks quiet from the shore can be an important part of a much larger atmospheric process."
+    ],
+    "word_count": 222,
+    "vocabulary": [
+      "lake-effect snow",
+      "moisture",
+      "downwind"
+    ],
+    "ticker_text": "Cold air crossing relatively warm water can gather the ingredients for intense snowfall.",
+    "source_leads": [
+      {
+        "name": "National Weather Service",
+        "url": "https://www.weather.gov/safety/winter-lake-effect-snow",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 14 (2026-12-06)",
+      "alt": "Conceptual snow bands approaching a snowy lakeshore.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp14-lake-effect-snow.webp",
+      "thumbnail": "assets/thumbnails/exp14-lake-effect-snow.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp14-frost-heave",
+      "exp11-river-meanders",
+      "exp11-ocean-upwelling"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 19,
+    "tags": [
+      "Earth, Space & Weather",
+      "lake-effect snow",
+      "moisture",
+      "downwind"
+    ],
+    "ad_teaser": "Cold air crossing relatively warm water can gather the ingredients for intense snowfall.",
+    "source_evidence": [
+      {
+        "name": "National Weather Service",
+        "url": "https://www.weather.gov/safety/winter-lake-effect-snow",
+        "supports": "Cold air gains heat and moisture over unfrozen relatively warm lake water; geography and winds affect snowfall."
+      }
+    ]
+  },
+  {
+    "id": "exp14-thermal-conduction",
+    "cycle": 4,
+    "batch": 14,
+    "intended_version": "1.0-expansion-14",
+    "family": "Scientific Mysteries",
+    "category": "Scientific Mysteries",
+    "title": "Why a Metal Spoon Feels Colder Than a Wooden One",
+    "hook": "Two objects can share a temperature but feel surprisingly different to your skin.",
+    "paragraphs": [
+      "Leave a metal spoon and a wooden spoon on the same indoor table for a long time. They can reach approximately the same room temperature, yet the metal often feels colder when you touch it. The difference involves how quickly energy moves between your skin and each spoon. Your fingers are usually warmer than a spoon sitting in a typical room. Metal generally transfers thermal energy away from your skin more readily than wood does. The surface of your skin cools faster against the metal, producing a stronger cold sensation. The spoon does not have to start at a lower temperature for that to happen. Feeling cold is not quite the same thing as measuring temperature.",
+      "Materials differ in thermal conductivity, a property describing how easily heat moves through them. Other material properties, such as the ability to store thermal energy, also influence the sensation of touch. You can compare ordinary room-temperature objects safely and then use a suitable thermometer to investigate their temperatures. Avoid very hot or cold materials, because they can injure skin. The same broad principle helps explain why a wooden cooking utensil handle may transfer heat less rapidly than a metal one. Engineers consider how energy moves through materials when choosing insulation or designing equipment. Your sense of touch provides useful information, but a scientific instrument can help separate temperature from the rate at which energy is transferred."
+    ],
+    "word_count": 232,
+    "vocabulary": [
+      "thermal conductivity",
+      "heat transfer",
+      "temperature"
+    ],
+    "ticker_text": "Two objects can share a temperature but feel surprisingly different to your skin.",
+    "source_leads": [
+      {
+        "name": "American Physical Society",
+        "url": "https://www.aps.org/learning-resources/getting-warmer-colder",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Georgia State University HyperPhysics",
+        "url": "https://hyperphysics.phy-astr.gsu.edu/hbase/thermo/woodmet.html",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 14 (2026-12-06)",
+      "alt": "Hands comparing a room-temperature metal spoon and wooden spoon.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp14-thermal-conduction.webp",
+      "thumbnail": "assets/thumbnails/exp14-thermal-conduction.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp12-clarinet-reed"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 19,
+    "tags": [
+      "Scientific Mysteries",
+      "thermal conductivity",
+      "heat transfer",
+      "temperature"
+    ],
+    "ad_teaser": "Two objects can share a temperature but feel surprisingly different to your skin.",
+    "source_evidence": [
+      {
+        "name": "American Physical Society",
+        "url": "https://www.aps.org/learning-resources/getting-warmer-colder",
+        "supports": "Metal draws heat from fingers faster than wood even when both start at the same temperature."
+      },
+      {
+        "name": "Georgia State University HyperPhysics",
+        "url": "https://hyperphysics.phy-astr.gsu.edu/hbase/thermo/woodmet.html",
+        "supports": "Thermal energy leaves skin more rapidly when touching cooler steel than wood."
+      }
+    ]
+  },
+  {
+    "id": "exp14-optical-mouse",
+    "cycle": 4,
+    "batch": 14,
+    "intended_version": "1.0-expansion-14",
+    "family": "Technology & Gaming",
+    "category": "Technology & Gaming",
+    "title": "The Tiny Camera Hidden Under Your Computer Mouse",
+    "hook": "Your cursor follows your hand because a sensor watches the surface beneath it.",
+    "paragraphs": [
+      "When you slide an optical mouse across a desk, the pointer on the screen follows the motion. Inside many modern mice is a small imaging system. A light source illuminates the surface beneath the mouse, and a lens directs reflected light toward a sensor. That sensor records a rapid sequence of tiny images of the surface. A processor compares patterns in successive images to estimate how far the mouse has shifted and in which direction. The device reports movement information to the computer, which uses it to update the pointer. Unlike older mechanical mice, an optical mouse does not need a rolling ball to measure that movement.",
+      "Imagine looking through a small opening at a patterned sheet of paper. If a particular mark shifts from the center toward the edge between two views, the change contains information about relative motion. Optical tracking uses a related principle, but performs calculations automatically and extremely quickly. Surface patterns and reflected light matter, which is why some mouse sensors have difficulty on certain shiny or transparent surfaces. Different designs handle these challenges in different ways. Mouse sensitivity settings can change how far the pointer travels for a given movement. A high sensitivity setting is not automatically the best choice for every player or artist. An ordinary input device combines optics, computing and mathematics to turn small hand movements into useful digital actions."
+    ],
+    "word_count": 228,
+    "vocabulary": [
+      "image sensor",
+      "optical tracking",
+      "processor"
+    ],
+    "ticker_text": "Your cursor follows your hand because a sensor watches the surface beneath it.",
+    "source_leads": [
+      {
+        "name": "EDN",
+        "url": "https://www.edn.com/optical-mice-and-how-they-work/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 14 (2026-12-06)",
+      "alt": "Underside of an optical mouse with a glowing sensor window.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp14-optical-mouse.webp",
+      "thumbnail": "assets/thumbnails/exp14-optical-mouse.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-phonograph-grooves"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 19,
+    "tags": [
+      "Technology & Gaming",
+      "image sensor",
+      "optical tracking",
+      "processor"
+    ],
+    "ad_teaser": "Your cursor follows your hand because a sensor watches the surface beneath it.",
+    "source_evidence": [
+      {
+        "name": "EDN",
+        "url": "https://www.edn.com/optical-mice-and-how-they-work/",
+        "supports": "Illumination, a lens and rapidly sampled overlapping surface images enable motion estimation."
+      }
+    ]
+  },
+  {
+    "id": "exp14-zipper-slider",
+    "cycle": 4,
+    "batch": 14,
+    "intended_version": "1.0-expansion-14",
+    "family": "Engineering & Energy",
+    "category": "Engineering & Energy",
+    "title": "How One Tiny Slider Joins Hundreds of Zipper Teeth",
+    "hook": "A jacket zipper is a small machine that organizes two rows of interlocking parts.",
+    "paragraphs": [
+      "A zipper can close a jacket in a single smooth motion, even though it may contain many separate fastening elements. In a common toothed zipper, those elements are attached along two flexible strips of fabric. The part that travels along the strips is called the slider. Inside it are shaped channels that guide the two rows toward each other when closing the zipper. The geometry of the elements allows them to engage and form a connected chain. Moving the slider in the opposite direction guides the rows apart. Rather than fastening every element separately with your fingers, you move one component that performs the process in sequence.",
+      "Zippers come in different forms. Some have individual metal or molded plastic teeth, while others use a continuous coil shaped to interlock. Designers choose materials and sizes to suit applications such as lightweight clothing or sturdy bags. The slider and fastening elements must fit each other correctly, and damaged elements or trapped fabric can interfere with the process. If a zipper jams, forcing it is not a good way to understand or fix the problem. Instead, look at an undamaged zipper and observe how the two rows change from separated to connected. This mechanism shows how a carefully shaped path can guide a series of small movements. The device turns one simple action into many coordinated connections."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "slider",
+      "fastening element",
+      "interlock"
+    ],
+    "ticker_text": "A jacket zipper is a small machine that organizes two rows of interlocking parts.",
+    "source_leads": [
+      {
+        "name": "YKK Americas",
+        "url": "https://ykkamericas.com/the-structure-of-a-zipper/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 14 (2026-12-06)",
+      "alt": "Macro view of a brass zipper slider and interlocked teeth.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp14-zipper-slider.webp",
+      "thumbnail": "assets/thumbnails/exp14-zipper-slider.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp14-burr-fasteners",
+      "exp11-arch-bridge",
+      "exp12-escalator-loop"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 19,
+    "tags": [
+      "Engineering & Energy",
+      "slider",
+      "fastening element",
+      "interlock"
+    ],
+    "ad_teaser": "A jacket zipper is a small machine that organizes two rows of interlocking parts.",
+    "source_evidence": [
+      {
+        "name": "YKK Americas",
+        "url": "https://ykkamericas.com/the-structure-of-a-zipper/",
+        "supports": "Two rows of fastening elements mesh when guided together by the slider."
+      }
+    ]
+  },
+  {
+    "id": "exp14-pangrams",
+    "cycle": 4,
+    "batch": 14,
+    "intended_version": "1.0-expansion-14",
+    "family": "Language & Vocabulary",
+    "category": "Language & Vocabulary",
+    "title": "Can You Fit the Entire Alphabet Into One Sentence?",
+    "hook": "A special word puzzle challenges you to use every letter without writing a whole page.",
+    "paragraphs": [
+      "A sentence can tell a story, ask a question or give an instruction. It can also hide a challenge inside its spelling. A pangram is a sentence that includes every letter of an alphabet at least once. One familiar English example is: The quick brown fox jumps over the lazy dog. If you check its letters carefully, you will discover that all twenty-six letters appear. Some occur more than once. A perfect pangram would use every letter exactly once, which is much harder to accomplish while also producing a clear and natural sentence. The challenge depends on the alphabet being used, so pangrams in other languages may follow different requirements.",
+      "Pangrams can be useful when displaying typefaces because they show many different letter shapes in a short sample. For a writing challenge, make a list of the English alphabet and cross off letters as you use them in a sentence. A missing Q, X or Z might lead you to choose a different word or rethink the entire sentence. You are not required to create a perfect pangram to succeed. First aim for a sentence that makes sense and includes all the letters, then see whether you can shorten it. This task connects vocabulary with logical problem-solving. Unlike many spelling exercises, it asks you to consider an entire collection of words at once rather than concentrate on the spelling of just one word."
+    ],
+    "word_count": 233,
+    "vocabulary": [
+      "pangram",
+      "alphabet",
+      "typeface"
+    ],
+    "ticker_text": "A special word puzzle challenges you to use every letter without writing a whole page.",
+    "source_leads": [
+      {
+        "name": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/us/dictionary/english/pangram?topic=sentences-and-expressions",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 14 (2026-12-06)",
+      "alt": "Scattered alphabet tiles and writing tools on a desk.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp14-pangrams.webp",
+      "thumbnail": "assets/thumbnails/exp14-pangrams.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp13-palindromes"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 19,
+    "tags": [
+      "Language & Vocabulary",
+      "pangram",
+      "alphabet",
+      "typeface"
+    ],
+    "ad_teaser": "A special word puzzle challenges you to use every letter without writing a whole page.",
+    "source_evidence": [
+      {
+        "name": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/us/dictionary/english/pangram?topic=sentences-and-expressions",
+        "supports": "A pangram includes all alphabet letters; a perfect pangram uses each exactly once."
+      }
+    ]
+  },
+  {
+    "id": "exp14-library-call-numbers",
+    "cycle": 4,
+    "batch": 14,
+    "intended_version": "1.0-expansion-14",
+    "family": "Books & Literature",
+    "category": "Books & Literature",
+    "title": "The Tiny Label That Gives a Library Book an Address",
+    "hook": "A few letters and numbers can help you find one volume among thousands.",
+    "paragraphs": [
+      "A library might contain thousands of books, so remembering exactly where every book sits would be difficult. Instead, libraries use systems to organize and locate their collections. A call number is a label associated with a library item that helps identify where it belongs. Many nonfiction collections use a classification system such as Dewey Decimal, which assigns numbers to different areas of knowledge. Additional letters or numbers can distinguish books within a subject area. Other libraries use the Library of Congress Classification system, and fiction sections may organize books by the author's name. The exact arrangement depends on the library. That is why the same book can have different shelf labels in different collections.",
+      "Imagine a library catalog as a map and a call number as directions to one part of the map. After finding a title in the catalog, you can use its location information and label to search the appropriate shelves. Books nearby may cover related topics, making browsing useful when you are researching something unfamiliar. The call number is not necessarily the same as the ISBN printed on a published book, which serves a different purpose. If the catalog shows that a book is available but it is missing from the expected spot, library staff can help investigate. A library is more than a collection of stories and information. It is also an information system designed to make its resources discoverable."
+    ],
+    "word_count": 234,
+    "vocabulary": [
+      "call number",
+      "classification",
+      "catalog"
+    ],
+    "ticker_text": "A few letters and numbers can help you find one volume among thousands.",
+    "source_leads": [
+      {
+        "name": "Harvard Library",
+        "url": "https://ask.library.harvard.edu/faq/447077",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "University of Illinois Library",
+        "url": "https://www.library.illinois.edu/infosci/research/guides/dewey",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 14 (2026-12-06)",
+      "alt": "Library shelves with fictional spine labels, not actual catalog records.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp14-library-call-numbers.webp",
+      "thumbnail": "assets/thumbnails/exp14-library-call-numbers.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp12-illuminated-manuscript",
+      "exp13-bookbinding-signatures"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 19,
+    "tags": [
+      "Books & Literature",
+      "call number",
+      "classification",
+      "catalog"
+    ],
+    "ad_teaser": "A few letters and numbers can help you find one volume among thousands.",
+    "source_evidence": [
+      {
+        "name": "Harvard Library",
+        "url": "https://ask.library.harvard.edu/faq/447077",
+        "supports": "Call numbers guide shelf location; libraries use different classification systems."
+      },
+      {
+        "name": "University of Illinois Library",
+        "url": "https://www.library.illinois.edu/infosci/research/guides/dewey",
+        "supports": "Dewey subject classification and call numbers."
+      }
+    ]
+  },
+  {
+    "id": "exp14-photo-finish",
+    "cycle": 4,
+    "batch": 14,
+    "intended_version": "1.0-expansion-14",
+    "family": "Sports & Competition",
+    "category": "Sports & Competition",
+    "title": "The Camera That Turns a Finish Line Into a Timeline",
+    "hook": "A close race may be decided by a picture that records time in an unusual way.",
+    "paragraphs": [
+      "Two runners sprint toward the finish line so close together that spectators cannot tell who wins. At major track competitions, a photo-finish system can provide evidence that ordinary viewing cannot. A common type of system repeatedly records a very narrow view aligned with the finish line. Instead of producing a normal photograph of the entire track at one moment, it builds an image from many observations of that same line at different moments. The resulting picture can be matched with a time scale. Judges can examine the image to determine when the relevant part of each athlete crossed the finish plane.",
+      "In track running events, it is the torso rather than a reaching hand, foot or head that determines the finish under standard competition rules. This is one reason a regular photograph or a dramatic stretch of the arms may not reveal the official winner. A photo-finish image can also make moving objects appear stretched or squeezed because one dimension represents time rather than ordinary distance along the track. The system must be aligned and timed correctly, and trained officials interpret the evidence. Think of it as a record of everything passing one narrow doorway in order, rather than a single snapshot of a room. A close competition demonstrates how technology and clearly defined rules work together to make a decision."
+    ],
+    "word_count": 221,
+    "vocabulary": [
+      "photo finish",
+      "torso",
+      "time scale"
+    ],
+    "ticker_text": "A close race may be decided by a picture that records time in an unusual way.",
+    "source_leads": [
+      {
+        "name": "World Athletics",
+        "url": "https://worldathletics.org/news/news/high-tech-helps-judges-athletes-and-spectator",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "England Athletics",
+        "url": "https://www.englandathletics.org/news/olympic-factoid-snap-happy/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram.",
+      "Artwork is a general race illustration, not a depiction of official slit-scan output or required finish apparatus."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 14 (2026-12-06)",
+      "alt": "Illustrative track runners and finish-line camera; not an official photo-finish image.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp14-photo-finish.webp",
+      "thumbnail": "assets/thumbnails/exp14-photo-finish.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp12-baseball-seams",
+      "exp13-basketball-pressure"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 19,
+    "tags": [
+      "Sports & Competition",
+      "photo finish",
+      "torso",
+      "time scale"
+    ],
+    "ad_teaser": "A close race may be decided by a picture that records time in an unusual way.",
+    "source_evidence": [
+      {
+        "name": "World Athletics",
+        "url": "https://worldathletics.org/news/news/high-tech-helps-judges-athletes-and-spectator",
+        "supports": "Slit imaging records a narrow finish-line view repeatedly; torso crossing determines the running finish."
+      },
+      {
+        "name": "England Athletics",
+        "url": "https://www.englandathletics.org/news/olympic-factoid-snap-happy/",
+        "supports": "Finish-line imaging synchronized with time; torso crossing determines finish."
+      }
+    ]
+  },
+  {
+    "id": "exp14-prosthetics-career",
+    "cycle": 4,
+    "batch": 14,
+    "intended_version": "1.0-expansion-14",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Career That Combines Engineering With Helping People Move",
+    "hook": "A prosthetist works with people to design and fit artificial body parts suited to individual needs.",
+    "paragraphs": [
+      "A device that replaces a missing limb is one kind of prosthesis. A prosthetist is a healthcare professional who helps design, fit and adjust these devices. Their work brings together knowledge of the human body, materials, movement and the goals of the person using the device. A design might need to support walking, everyday activities or a particular hobby. A prosthetist can take measurements, discuss needs with the person and work with other healthcare professionals. Fabrication and fitting require careful attention to comfort and function. A device that looks impressive is not necessarily the most useful choice for every individual, and some people choose not to use a prosthesis at all.",
+      "People who work in prosthetics may use tools for measuring, computer-aided design or shaping materials, depending on the device and workplace. They may also adjust an existing prosthesis as the person's needs change. Orthotists work with supportive devices such as braces, and the two professions are closely related. Students interested in these careers can explore biology, physics, design and communication. Listening matters as much as understanding how a component works, because the device is meant to serve a particular person's goals. This field illustrates an important idea in engineering and healthcare: success is not just making something technically advanced. It also means understanding what the person actually needs and respecting their preferences."
+    ],
+    "word_count": 223,
+    "vocabulary": [
+      "prosthesis",
+      "prosthetist",
+      "orthotist"
+    ],
+    "ticker_text": "A prosthetist works with people to design and fit artificial body parts suited to individual needs.",
+    "source_leads": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/healthcare/orthotists-and-prosthetists.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram.",
+      "Review respectful disability representation and technical plausibility of the depicted device before publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 14 (2026-12-06)",
+      "alt": "Conceptual prosthetics professional adjusting a lower-limb device in a workshop.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp14-prosthetics-career.webp",
+      "thumbnail": "assets/thumbnails/exp14-prosthetics-career.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp13-foley-sound"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 19,
+    "tags": [
+      "Careers & Life Skills",
+      "prosthesis",
+      "prosthetist",
+      "orthotist"
+    ],
+    "ad_teaser": "A prosthetist works with people to design and fit artificial body parts suited to individual needs.",
+    "source_evidence": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/healthcare/orthotists-and-prosthetists.htm",
+        "supports": "Professionals measure, design, fit and adapt supportive devices and artificial limbs."
+      }
+    ]
+  },
+  {
+    "id": "exp14-swiss-cheese-eyes",
+    "cycle": 4,
+    "batch": 14,
+    "intended_version": "1.0-expansion-14",
+    "family": "Agriculture & Food",
+    "category": "Agriculture & Food",
+    "title": "The Tiny Living Helpers That Put Holes in Swiss Cheese",
+    "hook": "The round spaces in some cheeses begin as pockets of gas produced during ripening.",
+    "paragraphs": [
+      "Cut a slice from a piece of Emmentaler-style cheese and you may see round holes in the interior. Cheesemakers often call these holes eyes. They are not drilled into the finished cheese. During the production of certain cheeses, bacteria help transform substances in the milk. In traditional Emmentaler, propionic acid bacteria can use lactic acid formed during earlier stages of cheesemaking. Their activity produces substances that contribute to the cheese's flavor, as well as carbon dioxide gas. Some gas accumulates inside the cheese, where it can form and enlarge pockets. The texture of the cheese and conditions during ripening influence how those spaces develop.",
+      "Not all cheeses contain large eyes, and different types of cheese use different microorganisms and production methods. Temperature, time and the properties of the cheese can affect its final appearance. Food scientists investigate these processes because consistency is important when producing a particular style. A cheesemaker may want the holes in one cheese but avoid unwanted gas pockets in another. Microorganisms are not automatically harmful or helpful in every setting; their effects depend on the species and the conditions in which they grow. In carefully controlled food production, selected cultures can help create desired flavors and textures. The holes in a slice of cheese are a visible clue that invisible biological and chemical activity helped shape the food."
+    ],
+    "word_count": 222,
+    "vocabulary": [
+      "carbon dioxide",
+      "ripening",
+      "bacterial culture"
+    ],
+    "ticker_text": "The round spaces in some cheeses begin as pockets of gas produced during ripening.",
+    "source_leads": [
+      {
+        "name": "Cheeses from Switzerland",
+        "url": "https://www.cheesesfromswitzerland.com/en/storyroom/production/faqs",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Final independent factual, reading-level, editorial and artwork accuracy/rights review required before student publication.",
+      "Conceptual AI-generated illustration; not documentary photography or a measured scientific diagram."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 14 (2026-12-06)",
+      "alt": "Close-up of yellow Swiss-style cheese with rounded holes.",
+      "note": "Conceptual illustration; not documentary photography or a measured scientific diagram.",
+      "hero": "assets/heroes/exp14-swiss-cheese-eyes.webp",
+      "thumbnail": "assets/thumbnails/exp14-swiss-cheese-eyes.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp11-toast-maillard",
+      "exp12-cast-iron-seasoning",
+      "exp13-tortilla-steam"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 19,
+    "tags": [
+      "Agriculture & Food",
+      "carbon dioxide",
+      "ripening",
+      "bacterial culture"
+    ],
+    "ad_teaser": "The round spaces in some cheeses begin as pockets of gas produced during ripening.",
+    "source_evidence": [
+      {
+        "name": "Cheeses from Switzerland",
+        "url": "https://www.cheesesfromswitzerland.com/en/storyroom/production/faqs",
+        "supports": "Propionic acid bacteria produce carbon dioxide and flavor compounds during Emmentaler ripening."
+      }
+    ]
+  }
+]
