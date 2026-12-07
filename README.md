@@ -1,17 +1,23 @@
-# Curiosity Engine — Expansion 20 editorial review build
+# Curiosity Engine — Expansions 21–25 update only
 
-300 illustrated article drafts, including 60 dedicated Career Explorer profiles, and 600 WebP assets. This is a review build, not approval for student publication. Generated artwork is conceptual, not documentary or safety-training imagery.
+This cumulative update adds 60 articles, 60 original illustrations (120 WebP files), and 20 career profiles to the 300-article Phase 12 personalization baseline. Total: 360 articles, 720 WebPs, 80 structured career profiles.
 
-## Update from Expansion 15
+## Manual GitHub upload
 
-Upload these groups to the existing `jkramer-cloud/curiosity-engine` repository, keeping all older files:
+Extract this archive. In https://github.com/jkramer-cloud/curiosity-engine upload the following groups in order, keeping all other files:
 
-1. `assets/heroes/`: 60 new files.
-2. `assets/thumbnails/`: 60 new files.
-3. `data/batches/`: five new files, `weekly-016.json` through `weekly-020.json`.
-4. `data/`: replace `catalog.js`, `catalog.json`, and `manifest.json`.
-5. Repository root: replace `index.html`, `README.md`, and `VALIDATION.md`.
+1. `assets/heroes/`: 60 new WebPs.
+2. `assets/thumbnails/`: 60 new WebPs.
+3. `data/batches/`: five weekly JSON files (021–025).
+4. `data/`: replace `catalog.json`, `catalog.js`, `manifest.json`.
+5. Repository root: replace `index.html`, `README.md`, `VALIDATION.md`.
 
-131 files total. No script execution or manual code changes needed. No main PlayForge update needed. The new interface adds a Career Explorer shelf and toolbar button, occupation labels and an expandable career-at-a-glance section for the 60 new profiles. Existing search, article history, bookmarks, Passport, speed reader (100–400 WPM), navigation and all 240 earlier article records are preserved. Existing New this week behavior shows only the latest 12 articles. Career Explorer shows all 60 profiles; other career-related articles remain available through existing search and subject categories.
+Each group is under 100 files. No other repository needs updating. Keep `rebuild_catalog.py` and all existing artwork and batches. No script execution or manual code changes are required. GitHub was read only; no commits were created.
 
-After uploading, refresh the page and confirm 300 discoveries, 60 Career Explorer results, the career details and speed reader. Final editorial, credential, factual and artwork reviews remain necessary. Wage estimates are not included. Back up any local Passport progress before deployment.
+## Personalization compatibility
+
+All twelve phases are retained. The existing 60 career associations are unchanged. A validated metadata fallback now reads `career_details.interest_areas` for new profiles, so future career articles can use the same metadata without a manual map edit. Interest associations are informal exploration cues, not aptitude or eligibility judgments. Military profiles remain browsable and are excluded from targeted career suggestions. The original 1000-article rebuild cap remains unchanged; revisit catalog architecture before reaching that limit. New this week retains the existing latest-release-round behavior (12 articles from Expansion 25); all 60 new articles are searchable.
+
+## Review status
+
+Editorial review build; all articles remain pending independent factual/editorial review and applicable occupational, cultural, and artwork review. No earnings estimates added. Conceptual AI illustrations are not documentary or safety-training references. Local profile data and backups remain unencrypted, with no automatic sync. Actual Chromebook performance, live-site loading, and real-session storage persistence remain untested. See VALIDATION.md.

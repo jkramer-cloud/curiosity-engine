@@ -172,11 +172,13 @@ const CUR_CAREER_AREAS={
  'exp19-dental-hygienist':'SR','exp19-surgical-technologist':'SRC','exp19-radiologic-technologist':'SIR','exp19-robotics-technician':'RI','exp19-network-administrator':'IC','exp19-digital-forensics':'IC','exp19-game-designer':'AI','exp19-prop-maker':'AR','exp19-animator':'A','exp19-geological-technician':'IR','exp19-laboratory-technician':'IC','exp19-wildlife-biologist':'IR',
  'exp20-locomotive-engineer':'RC','exp20-tugboat-captain':'REC','exp20-marine-mechanic':'RI','exp20-cnc-machinist':'RC','exp20-tool-die-maker':'RI','exp20-industrial-maintenance':'RI','exp20-electrical-lineworker':'R','exp20-land-surveyor':'IRC','exp20-dental-lab-technician':'RA','exp20-water-well-driller':'R','exp20-aircraft-composites':'RA','exp20-sound-engineer':'ARI'
 };
+// Future profiles may carry their own editorial activity associations. Legacy mappings take precedence.
+function curCareerAreas(a){const legacy=CUR_CAREER_AREAS[a.id];if(legacy)return legacy;const raw=a.career_details?.interest_areas;return Array.isArray(raw)?[...new Set(raw.filter(c=>typeof c==='string'&&/^[RIASEC]$/.test(c)))].join(''):'';}
 // Work-style associations are deliberately narrow; collaboration, solo focus, and variety
 // are displayed in the dashboard but not inferred from occupational titles.
 const CUR_STYLE_AREA={hands:'R',creative:'A',investigate:'I',order:'C',lead:'E'};
 function curCareerEvidence(a,profile,career,style){
- const codes=CUR_CAREER_AREAS[a.id]||'';
+ const codes=curCareerAreas(a);
  const c=career.filter(x=>x.ready&&x.average>=2&&codes.includes(x.id));
  const w=style.filter(x=>x.ready&&x.average>=2&&CUR_STYLE_AREA[x.id]&&codes.includes(CUR_STYLE_AREA[x.id]));
  const comp=curCompassAffinity(a), tags=[...(curSpecificTags.get(a.id)||[])].filter(t=>(profile.tag.get(t)||0)>0);
