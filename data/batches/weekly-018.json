@@ -1,0 +1,1133 @@
+[
+  {
+    "id": "exp18-orchard-manager",
+    "cycle": 5,
+    "batch": 18,
+    "intended_version": "1.0-expansion-18",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Plans a Harvest Months Before the Apples Are Ready?",
+    "hook": "Growing a good apple takes more than planting a tree and waiting.",
+    "paragraphs": [
+      "In Central Washington, an orchard manager helps coordinate the work that keeps fruit trees productive. A manager might spend part of the morning examining trees for signs of disease or checking how fruit is developing, then meet with a crew about the day's tasks. Apples, pears and cherries need different kinds of attention throughout the year. Pruning, irrigation, pest management and harvest planning all involve choices that can affect the eventual crop. Weather can change those plans quickly: an unexpected frost or a stretch of hot weather may require a different response. Managers also keep records of expenses, supplies and work schedules. An orchard is a living system, but it is also a business that needs careful planning.",
+      "People can work toward orchard management through years of agricultural experience, horticulture programs or agricultural business education. A degree may be useful, but it is not the only pathway. In school, biology helps explain plant growth, math helps with estimating costs and crop quantities, and communication helps with coordinating people. A manager may work long hours during busy seasons and must take worker safety seriously, especially around machinery, heat and agricultural chemicals. The job includes difficult decisions as well as enjoyable time outdoors. Washington State University studies fruit production and orchard management, so the trees growing near Naches are connected to a larger world of agricultural research. This career combines science, leadership and business rather than focusing on just one subject."
+    ],
+    "word_count": 239,
+    "vocabulary": [
+      "horticulture",
+      "crop management",
+      "irrigation"
+    ],
+    "ticker_text": "Growing a good apple takes more than planting a tree and waiting.",
+    "source_leads": [
+      {
+        "name": "BLS — Agricultural Managers",
+        "url": "https://www.bls.gov/ooh/management/farmers-ranchers-and-other-agricultural-managers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "WSU Tree Fruit — Orchard Establishment",
+        "url": "https://treefruit.wsu.edu/orchard-establishment/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 18 (2026-12-06)",
+      "alt": "Adult orchard manager examining apples and recording observations on a tablet.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp18-orchard-manager.webp",
+      "thumbnail": "assets/thumbnails/exp18-orchard-manager.webp",
+      "hero_dimensions": [
+        551,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp18-irrigation-technician",
+      "exp18-agricultural-drone",
+      "exp18-fruit-packing"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 23,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Orchard manager",
+      "horticulture",
+      "crop management",
+      "irrigation"
+    ],
+    "ad_teaser": "Growing a good apple takes more than planting a tree and waiting.",
+    "source_evidence": [
+      {
+        "name": "BLS — Agricultural Managers",
+        "url": "https://www.bls.gov/ooh/management/farmers-ranchers-and-other-agricultural-managers.htm",
+        "supports": "Management, business decisions, experience and education."
+      },
+      {
+        "name": "WSU Tree Fruit — Orchard Establishment",
+        "url": "https://treefruit.wsu.edu/orchard-establishment/",
+        "supports": "Washington orchard conditions and establishment decisions."
+      }
+    ],
+    "career_details": {
+      "occupation": "Orchard manager",
+      "training_pathway": "Agricultural work experience; horticulture or agricultural business certificates and degrees can support advancement.",
+      "school_subjects": "Biology, math, business, communication",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/management/farmers-ranchers-and-other-agricultural-managers.htm"
+    }
+  },
+  {
+    "id": "exp18-irrigation-technician",
+    "cycle": 5,
+    "batch": 18,
+    "intended_version": "1.0-expansion-18",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The People Who Help Deliver Water to Thousands of Trees",
+    "hook": "In a dry growing region, keeping water moving is a job of its own.",
+    "paragraphs": [
+      "Walk through a Central Washington orchard and you may see thin lines running beside trees, larger pipes leading into the field and valves controlling water. An irrigation technician helps maintain the equipment that delivers water where crops need it. The technician might look for damaged lines, inspect filters, check whether a valve is working or help identify a problem with a pump. Some farms use soil moisture sensors and automated controls to help decide when to irrigate. A reading on a screen is only one piece of information: soil, weather and the condition of the equipment all matter. A leak or a blocked line can waste water or leave some plants without enough. Technicians help keep the entire system working reliably.",
+      "Agricultural experience, equipment maintenance training and irrigation or water management courses can provide a starting point for this occupation. Employers may train workers on particular systems, and specialized electrical or plumbing work can require additional qualifications. Math is useful for interpreting flow and pressure measurements, while environmental science helps explain why water is a limited resource. Computer skills can help when systems have electronic controls. The work may involve muddy ground, hot weather, seasonal deadlines and heavy equipment, so training and safe work practices matter. Researchers at Washington State University study precision irrigation in apple orchards. That means a job maintaining water systems can involve both practical tools and newer technology. It is a useful example of engineering working alongside agriculture."
+    ],
+    "word_count": 242,
+    "vocabulary": [
+      "flow",
+      "soil moisture",
+      "precision irrigation"
+    ],
+    "ticker_text": "In a dry growing region, keeping water moving is a job of its own.",
+    "source_leads": [
+      {
+        "name": "WSU Tree Fruit — Precision and Automated Irrigation",
+        "url": "https://treefruit.wsu.edu/article/precision-and-automated-irrigation-technological-for-optimal-water-use-and-improved-fruit-quality/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "BLS — Agricultural Workers",
+        "url": "https://www.bls.gov/ooh/farming-fishing-and-forestry/agricultural-workers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 18 (2026-12-06)",
+      "alt": "Adult irrigation worker inspecting a pipe assembly and pressure gauge in an orchard.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp18-irrigation-technician.webp",
+      "thumbnail": "assets/thumbnails/exp18-irrigation-technician.webp",
+      "hero_dimensions": [
+        552,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp18-orchard-manager",
+      "exp18-agricultural-drone",
+      "exp18-fruit-packing"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 23,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Agricultural irrigation technician",
+      "flow",
+      "soil moisture",
+      "precision irrigation"
+    ],
+    "ad_teaser": "In a dry growing region, keeping water moving is a job of its own.",
+    "source_evidence": [
+      {
+        "name": "WSU Tree Fruit — Precision and Automated Irrigation",
+        "url": "https://treefruit.wsu.edu/article/precision-and-automated-irrigation-technological-for-optimal-water-use-and-improved-fruit-quality/",
+        "supports": "Orchard soil moisture monitoring and automated irrigation."
+      },
+      {
+        "name": "BLS — Agricultural Workers",
+        "url": "https://www.bls.gov/ooh/farming-fishing-and-forestry/agricultural-workers.htm",
+        "supports": "Farm equipment operation and service responsibilities."
+      }
+    ],
+    "career_details": {
+      "occupation": "Agricultural irrigation technician",
+      "training_pathway": "Farm maintenance experience, employer training or irrigation and agricultural technology courses; specialized work may require credentials.",
+      "school_subjects": "Math, environmental science, technology",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://treefruit.wsu.edu/article/precision-and-automated-irrigation-technological-for-optimal-water-use-and-improved-fruit-quality/"
+    }
+  },
+  {
+    "id": "exp18-agricultural-drone",
+    "cycle": 5,
+    "batch": 18,
+    "intended_version": "1.0-expansion-18",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Farm Worker Who Studies Crops From the Sky",
+    "hook": "A camera flying above a field can reveal patterns that are hard to notice from the ground.",
+    "paragraphs": [
+      "Agricultural drone operators use remotely piloted aircraft to help growers gather information about crops. A drone equipped with a camera can photograph different parts of a field, and mapping software can combine those images to reveal patterns. A grower might use the information to decide which areas deserve a closer inspection. Some agricultural aircraft can also apply products to crops, but that is a separate type of operation with additional rules. A pilot needs to understand the purpose of a flight, the condition of the aircraft and the airspace around it. Collecting an impressive photograph is not enough if the information does not help answer the grower's question. The work can connect farming with aviation, computer mapping and plant science.",
+      "Someone interested in this field might study precision agriculture, geographic information systems or unmanned aircraft technology. In the United States, many commercial small-drone operations fall under the Federal Aviation Administration's Part 107 rules and require an appropriately certificated remote pilot. Dispensing agricultural products involves further requirements that depend on the operation. A person who enjoys flying a recreational drone cannot automatically perform all these jobs. Geography, computer science, math and biology provide helpful foundations. Outdoor flights can be affected by wind, visibility and equipment problems, and responsible operators must protect people nearby. Washington State University researchers explore aerial crop sensing, making this a relevant technology for the Yakima Valley. Much of the actual work may take place at a computer interpreting data after the aircraft has landed."
+    ],
+    "word_count": 247,
+    "vocabulary": [
+      "remote sensing",
+      "mapping",
+      "remote pilot"
+    ],
+    "ticker_text": "A camera flying above a field can reveal patterns that are hard to notice from the ground.",
+    "source_leads": [
+      {
+        "name": "FAA — Small UAS Regulations",
+        "url": "https://www.faa.gov/newsroom/small-unmanned-aircraft-systems-uas-regulations-part-107",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "FAA — Dispensing Chemicals and Agricultural Products",
+        "url": "https://www.faa.gov/uas/advanced_operations/dispensing_chemicals",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "WSU — Precision Agriculture",
+        "url": "https://labs.wsu.edu/khot-precision-agriculture/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Verify current FAA operating and dispensing rules before using as guidance; this article is career awareness only."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 18 (2026-12-06)",
+      "alt": "Adult operator holding a controller with a drone flying over a crop field.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp18-agricultural-drone.webp",
+      "thumbnail": "assets/thumbnails/exp18-agricultural-drone.webp",
+      "hero_dimensions": [
+        551,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp18-orchard-manager",
+      "exp18-irrigation-technician",
+      "exp18-fruit-packing"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 23,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Agricultural drone operator",
+      "remote sensing",
+      "mapping",
+      "remote pilot"
+    ],
+    "ad_teaser": "A camera flying above a field can reveal patterns that are hard to notice from the ground.",
+    "source_evidence": [
+      {
+        "name": "FAA — Small UAS Regulations",
+        "url": "https://www.faa.gov/newsroom/small-unmanned-aircraft-systems-uas-regulations-part-107",
+        "supports": "Small commercial UAS rules."
+      },
+      {
+        "name": "FAA — Dispensing Chemicals and Agricultural Products",
+        "url": "https://www.faa.gov/uas/advanced_operations/dispensing_chemicals",
+        "supports": "Additional requirements for dispensing."
+      },
+      {
+        "name": "WSU — Precision Agriculture",
+        "url": "https://labs.wsu.edu/khot-precision-agriculture/",
+        "supports": "Aerial sensing and agricultural automation research."
+      }
+    ],
+    "career_details": {
+      "occupation": "Agricultural drone operator",
+      "training_pathway": "Precision agriculture or drone technology training; FAA remote pilot and operation-specific approvals as applicable.",
+      "school_subjects": "Geography, computer science, math, biology",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.faa.gov/newsroom/small-unmanned-aircraft-systems-uas-regulations-part-107"
+    }
+  },
+  {
+    "id": "exp18-forestry-technician",
+    "cycle": 5,
+    "batch": 18,
+    "intended_version": "1.0-expansion-18",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The People Who Measure a Forest One Tree at a Time",
+    "hook": "A forest can be studied with a notebook, measuring tools and a good understanding of nature.",
+    "paragraphs": [
+      "Forestry technicians help collect information about forests and assist with land management projects. Depending on the employer, a technician may measure tree sizes, record the kinds of trees growing in an area or help assess changes in forest conditions. Maps and field observations can help forest managers understand where work is needed. Some technicians help with recreation facilities, reforestation or other conservation projects. They may work alongside foresters, scientists, landowners and field crews. A single large tree might attract attention, but a technician is often interested in the pattern across a larger area. The job connects individual measurements with questions about the health, use and future of a forest. It can involve both outdoor fieldwork and time organizing data.",
+      "Training routes depend on the position. A forestry technology program or related natural resources education may help someone qualify for technical jobs, while some entry-level positions offer supervised field training. A professional forester may have different educational requirements from a technician. Biology, geometry, geography and computer mapping can be useful subjects in school. Fieldwork may involve rough terrain, changing weather, insects and long travel to remote locations. Workers need to follow their employer's safety procedures, especially around vehicles and active forestry equipment. Students in the Naches area can see forested mountains not far from agricultural land, which makes the topic especially easy to connect with their surroundings. Forestry work is not simply cutting trees; it can involve understanding how forests change and documenting what people observe."
+    ],
+    "word_count": 245,
+    "vocabulary": [
+      "forest inventory",
+      "conservation",
+      "field data"
+    ],
+    "ticker_text": "A forest can be studied with a notebook, measuring tools and a good understanding of nature.",
+    "source_leads": [
+      {
+        "name": "O*NET — Forest and Conservation Technicians",
+        "url": "https://www.onetonline.org/link/summary/19-4071.00",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "BLS — Forest and Conservation Workers",
+        "url": "https://www.bls.gov/ooh/farming-fishing-and-forestry/forest-and-conservation-workers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 18 (2026-12-06)",
+      "alt": "Adult forestry technician measuring the circumference of a tree.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp18-forestry-technician.webp",
+      "thumbnail": "assets/thumbnails/exp18-forestry-technician.webp",
+      "hero_dimensions": [
+        551,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp18-fisheries-technician",
+      "exp18-hydropower-operator"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 23,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Forestry technician",
+      "forest inventory",
+      "conservation",
+      "field data"
+    ],
+    "ad_teaser": "A forest can be studied with a notebook, measuring tools and a good understanding of nature.",
+    "source_evidence": [
+      {
+        "name": "O*NET — Forest and Conservation Technicians",
+        "url": "https://www.onetonline.org/link/summary/19-4071.00",
+        "supports": "Forestry technician occupations and conservation responsibilities."
+      },
+      {
+        "name": "BLS — Forest and Conservation Workers",
+        "url": "https://www.bls.gov/ooh/farming-fishing-and-forestry/forest-and-conservation-workers.htm",
+        "supports": "Related field occupations and workplace training."
+      }
+    ],
+    "career_details": {
+      "occupation": "Forestry technician",
+      "training_pathway": "Forestry technology or natural resources courses and supervised field experience; requirements vary by position.",
+      "school_subjects": "Biology, geometry, geography, computing",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.onetonline.org/link/summary/19-4071.00"
+    }
+  },
+  {
+    "id": "exp18-fisheries-technician",
+    "cycle": 5,
+    "batch": 18,
+    "intended_version": "1.0-expansion-18",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Keeps Track of Fish Before They Reach the River?",
+    "hook": "Fish research and hatchery work require more than knowing how to catch a fish.",
+    "paragraphs": [
+      "A fisheries technician helps with the practical work of studying or managing fish. At a hatchery, a technician may help care for young fish, keep records of their growth and maintain facilities where they are raised. Other fisheries jobs focus on collecting information about wild fish in streams, lakes or coastal waters. Technicians may help measure fish or record identifying marks as part of a supervised scientific project. The information can help biologists and managers understand how fish populations are changing. In Washington, salmon and trout are important to many communities and ecosystems, and fisheries work can involve state, federal and Tribal organizations. Hatcheries are only one part of fisheries management, and their purposes and effects depend on the program.",
+      "A person can explore this career through biology, natural resources or fisheries technology programs. Some technician positions provide supervised practical training, while other jobs require specific coursework or experience. A fisheries biologist typically has different responsibilities and may need a degree. Math helps with measurements and interpreting records, and chemistry helps explain why water quality matters. The work may involve early mornings, slippery surfaces, cold water and repetitive tasks. Safe animal handling and water safety are important, and students should not try to copy professional sampling activities without proper supervision and authorization. Washington has fish hatcheries and monitoring programs across the state. For students who like fish, rivers and scientific observation, this is a way to learn how those interests connect with a real occupation beyond recreational fishing."
+    ],
+    "word_count": 248,
+    "vocabulary": [
+      "hatchery",
+      "fisheries",
+      "water quality"
+    ],
+    "ticker_text": "Fish research and hatchery work require more than knowing how to catch a fish.",
+    "source_leads": [
+      {
+        "name": "Washington OFM — Fish Hatchery Technician",
+        "url": "https://ofm.wa.gov/hr-policies/compensation-job-classes/job-classes-salaries/listing/specifications/87/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Washington DFW — Hatchery Technician role example",
+        "url": "https://www.governmentjobs.com/careers/washington/jobs/newprint/5448444",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Review regional fisheries context with appropriate Tribal and agency expertise if expanding local examples."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 18 (2026-12-06)",
+      "alt": "Adult fisheries worker examining a salmon at a conceptual fish monitoring facility.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp18-fisheries-technician.webp",
+      "thumbnail": "assets/thumbnails/exp18-fisheries-technician.webp",
+      "hero_dimensions": [
+        552,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp18-forestry-technician",
+      "exp18-hydropower-operator"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 23,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Fisheries technician",
+      "hatchery",
+      "fisheries",
+      "water quality"
+    ],
+    "ad_teaser": "Fish research and hatchery work require more than knowing how to catch a fish.",
+    "source_evidence": [
+      {
+        "name": "Washington OFM — Fish Hatchery Technician",
+        "url": "https://ofm.wa.gov/hr-policies/compensation-job-classes/job-classes-salaries/listing/specifications/87/",
+        "supports": "Washington state hatchery technician classification and supervised duties."
+      },
+      {
+        "name": "Washington DFW — Hatchery Technician role example",
+        "url": "https://www.governmentjobs.com/careers/washington/jobs/newprint/5448444",
+        "supports": "Example hatchery responsibilities in Grant County; historical role example, not an active opening."
+      }
+    ],
+    "career_details": {
+      "occupation": "Fisheries technician",
+      "training_pathway": "Fisheries or natural resources coursework and supervised field or hatchery experience; qualifications vary by agency.",
+      "school_subjects": "Biology, chemistry, math, environmental science",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://ofm.wa.gov/hr-policies/compensation-job-classes/job-classes-salaries/listing/specifications/87/"
+    }
+  },
+  {
+    "id": "exp18-hydropower-operator",
+    "cycle": 5,
+    "batch": 18,
+    "intended_version": "1.0-expansion-18",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The People Who Keep a River-Powered Generator Running",
+    "hook": "A dam can produce electricity day and night, but its machinery still needs trained people.",
+    "paragraphs": [
+      "At a hydroelectric power plant, moving water transfers energy to turbines connected to electrical generators. Operators and technicians help keep that equipment working within its required limits. A worker may watch instruments, check equipment conditions, record changes or communicate with the people responsible for maintaining the machinery. Some jobs focus on operating controls, while others focus on mechanical or electrical maintenance. The work may also involve coordinating with other teams when equipment is taken out of service. Power generation is not the only responsibility associated with a dam: water management, environmental requirements and safety also matter. Along the Columbia River, hydroelectric facilities are part of a regional electricity system that links machines, waterways and communities.",
+      "Hydropower workers can enter through employer training, technical education or apprenticeships where offered. Electrical, mechanical and industrial technology programs can provide useful foundations, but individual employers set their own entry requirements. Physics helps explain energy conversion, algebra helps with interpreting measurements and computer classes help with modern control systems. The work can involve rotating shifts, loud machinery and serious electrical or mechanical hazards. Operators need to follow authorized procedures and communicate precisely, particularly when another person depends on their information. A student interested in power generation could also explore electrical maintenance and other renewable energy careers. The machines are impressive, but the ability to pay attention, recognize unusual conditions and work as a team is just as important as knowing how a turbine spins."
+    ],
+    "word_count": 239,
+    "vocabulary": [
+      "turbine",
+      "generator",
+      "hydroelectricity"
+    ],
+    "ticker_text": "A dam can produce electricity day and night, but its machinery still needs trained people.",
+    "source_leads": [
+      {
+        "name": "U.S. Department of Energy — Hydroelectric Plant Technician",
+        "url": "https://www.energy.gov/cmei/water/hydroelectric-plant-technician",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "BLS — Power Plant Operators",
+        "url": "https://www.bls.gov/ooh/production/power-plant-operators-distributors-and-dispatchers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 18 (2026-12-06)",
+      "alt": "Adult plant worker inspecting equipment near a large hydroelectric generator.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp18-hydropower-operator.webp",
+      "thumbnail": "assets/thumbnails/exp18-hydropower-operator.webp",
+      "hero_dimensions": [
+        551,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp18-forestry-technician",
+      "exp18-fisheries-technician"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 23,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Hydroelectric plant operator",
+      "turbine",
+      "generator",
+      "hydroelectricity"
+    ],
+    "ad_teaser": "A dam can produce electricity day and night, but its machinery still needs trained people.",
+    "source_evidence": [
+      {
+        "name": "U.S. Department of Energy — Hydroelectric Plant Technician",
+        "url": "https://www.energy.gov/cmei/water/hydroelectric-plant-technician",
+        "supports": "Hydropower machinery operation and maintenance responsibilities."
+      },
+      {
+        "name": "BLS — Power Plant Operators",
+        "url": "https://www.bls.gov/ooh/production/power-plant-operators-distributors-and-dispatchers.htm",
+        "supports": "Training and power generation responsibilities."
+      }
+    ],
+    "career_details": {
+      "occupation": "Hydroelectric plant operator",
+      "training_pathway": "Employer training, industrial technology education or apprenticeships where available; requirements depend on the facility.",
+      "school_subjects": "Physics, algebra, electronics, computing",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.energy.gov/cmei/water/hydroelectric-plant-technician"
+    }
+  },
+  {
+    "id": "exp18-fruit-packing",
+    "cycle": 5,
+    "batch": 18,
+    "intended_version": "1.0-expansion-18",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Decides Which Apples Make It Into the Box?",
+    "hook": "The journey from orchard to grocery store has a whole team working between those two places.",
+    "paragraphs": [
+      "After fruit is harvested, a packing facility prepares it for storage or shipment. Apples or pears may travel along a line where workers and machines check their size, condition and appearance. Some facilities use cameras and automated sorting equipment, while people still help inspect fruit, monitor equipment and respond to problems. A quality control technician might collect samples or record information about a group of fruit to check whether it meets the facility's requirements. Packing line employees have different responsibilities from equipment maintenance technicians and food safety specialists, but they work toward a shared goal. The fruit in a grocery store box is the result of many decisions made after the crop leaves the orchard.",
+      "Entry-level packing and sorting positions often involve workplace training, and technical or supervisory roles may require additional experience or education. Food science, industrial maintenance and quality assurance programs can help someone explore related careers. Math is useful for tracking quantities and measurements, while biology helps explain bruising, decay and the importance of handling food carefully. A packing facility may be noisy or cool, and workers may spend long periods standing or repeating tasks. Food hygiene rules and machine guarding are important parts of the job. In the Yakima Valley, students can connect this occupation with a familiar local product. A fruit packing facility is more than a building full of boxes: it is an organized system of people, technology, and decisions about quality."
+    ],
+    "word_count": 238,
+    "vocabulary": [
+      "quality control",
+      "sorting",
+      "food safety"
+    ],
+    "ticker_text": "The journey from orchard to grocery store has a whole team working between those two places.",
+    "source_leads": [
+      {
+        "name": "WSU Tree Fruit — Pear Packing",
+        "url": "https://treefruit.wsu.edu/web-article/pear-packing/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "BLS — Occupational Projections and Characteristics",
+        "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 18 (2026-12-06)",
+      "alt": "Adult food packing worker examining a red apple on a conveyor.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp18-fruit-packing.webp",
+      "thumbnail": "assets/thumbnails/exp18-fruit-packing.webp",
+      "hero_dimensions": [
+        551,
+        230
+      ],
+      "thumbnail_dimensions": [
+        320,
+        134
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp18-orchard-manager",
+      "exp18-irrigation-technician",
+      "exp18-agricultural-drone"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 23,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Fruit packing and quality control technician",
+      "quality control",
+      "sorting",
+      "food safety"
+    ],
+    "ad_teaser": "The journey from orchard to grocery store has a whole team working between those two places.",
+    "source_evidence": [
+      {
+        "name": "WSU Tree Fruit — Pear Packing",
+        "url": "https://treefruit.wsu.edu/web-article/pear-packing/",
+        "supports": "Packing line and hand sorting operations."
+      },
+      {
+        "name": "BLS — Occupational Projections and Characteristics",
+        "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+        "supports": "Agricultural graders and sorters, typical education and training."
+      }
+    ],
+    "career_details": {
+      "occupation": "Fruit packing and quality control technician",
+      "training_pathway": "Employer training for packing and sorting; additional food science or industrial technology training for technical roles.",
+      "school_subjects": "Math, biology, technology",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://treefruit.wsu.edu/web-article/pear-packing/"
+    }
+  },
+  {
+    "id": "exp18-farm-equipment-mechanic",
+    "cycle": 5,
+    "batch": 18,
+    "intended_version": "1.0-expansion-18",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Repairs a Tractor When the Harvest Cannot Wait?",
+    "hook": "A broken farm machine can interrupt work at exactly the time a grower needs it most.",
+    "paragraphs": [
+      "Agricultural equipment mechanics inspect and repair the machines that help people plant, manage and harvest crops. A modern tractor may have an engine, hydraulic systems, electronic controls and software that all need to work together. The mechanic might investigate why a machine is losing power or why a particular system has stopped responding. Some repairs take place in a workshop, while others require travel to the farm. A good diagnosis helps avoid replacing expensive parts that were not actually causing the problem. Mechanics may also perform regular maintenance and explain equipment problems to the people who use the machine. This occupation is not limited to tractors: harvesters and other specialized farm equipment can require different knowledge and tools.",
+      "Someone can build a foundation through agricultural mechanics classes, diesel technology programs, dealer training or supervised workplace experience. Many technicians learn additional skills as machines change. Employers may prefer training in specific equipment brands, and advanced electronic systems can require further instruction. Math, physics and computer technology are useful, especially when interpreting technical information and measurements. The work can be physically demanding and may involve busy harvest schedules, heavy components and hazardous stored energy. Trained mechanics follow safe procedures rather than simply reaching into a machine to see what happens. This is a practical career for students interested in engines and problem solving. It also shows why modern agriculture needs people who can understand both mechanical parts and computers, not just people who know how to drive a tractor."
+    ],
+    "word_count": 247,
+    "vocabulary": [
+      "diagnostics",
+      "hydraulics",
+      "preventive maintenance"
+    ],
+    "ticker_text": "A broken farm machine can interrupt work at exactly the time a grower needs it most.",
+    "source_leads": [
+      {
+        "name": "BLS — Heavy Vehicle and Mobile Equipment Technicians",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/heavy-vehicle-and-mobile-equipment-service-technicians.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 18 (2026-12-06)",
+      "alt": "Adult mechanic examining the side of a tractor in a workshop.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp18-farm-equipment-mechanic.webp",
+      "thumbnail": "assets/thumbnails/exp18-farm-equipment-mechanic.webp",
+      "hero_dimensions": [
+        552,
+        230
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp18-orchard-manager",
+      "exp18-irrigation-technician",
+      "exp18-agricultural-drone"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 23,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Agricultural equipment mechanic",
+      "diagnostics",
+      "hydraulics",
+      "preventive maintenance"
+    ],
+    "ad_teaser": "A broken farm machine can interrupt work at exactly the time a grower needs it most.",
+    "source_evidence": [
+      {
+        "name": "BLS — Heavy Vehicle and Mobile Equipment Technicians",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/heavy-vehicle-and-mobile-equipment-service-technicians.htm",
+        "supports": "Farm equipment mechanics, systems and training."
+      }
+    ],
+    "career_details": {
+      "occupation": "Agricultural equipment mechanic",
+      "training_pathway": "Diesel or agricultural mechanics technical program, dealer instruction or supervised workplace training.",
+      "school_subjects": "Math, physics, electronics, computer technology",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/heavy-vehicle-and-mobile-equipment-service-technicians.htm"
+    }
+  },
+  {
+    "id": "exp18-crane-operator",
+    "cycle": 5,
+    "batch": 18,
+    "intended_version": "1.0-expansion-18",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Person Who Moves a Building Piece Without Touching It",
+    "hook": "A crane operator works with loads that are far too large for people to carry.",
+    "paragraphs": [
+      "Crane operators control machines that lift and move heavy materials. On a construction site, a crane may help move steel sections or other building components into position. Other cranes work in ports, factories and equipment yards. A trained operator works with a team that may include people responsible for preparing loads and communicating signals. The operator must understand the machine's limits and the conditions around it. A load that is too heavy or a change in the work environment can create a serious hazard. Even when a lift looks slow from a distance, the work requires concentration and coordinated decisions. Operators may also complete inspections and records as part of their responsibilities. Different types of cranes require different knowledge.",
+      "Possible training routes include heavy equipment programs, apprenticeships and supervised employer instruction. In U.S. construction, many crane operators must meet specific training, certification or licensing, and employer evaluation requirements under applicable safety rules. A credential is not permission to operate every kind of crane in every setting. Geometry and physics help explain distances, weight and balance, while communication helps people work together without confusion. The job may involve outdoor weather, long periods of attention and significant responsibility for coworkers' safety. It is not a game in which someone can simply retry a mistake. Students who enjoy large machines can explore construction technology and learn about the teamwork behind a lift. A successful lift depends on preparation and qualified people, not just a powerful engine."
+    ],
+    "word_count": 243,
+    "vocabulary": [
+      "load",
+      "rigging",
+      "operator certification"
+    ],
+    "ticker_text": "A crane operator works with loads that are far too large for people to carry.",
+    "source_leads": [
+      {
+        "name": "O*NET — Crane and Tower Operators",
+        "url": "https://www.onetonline.org/link/details/53-7021.00",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "OSHA — Operator Training, Certification and Evaluation",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1427",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "High-hazard occupation; educational overview only, not an operating procedure or training guide."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 18 (2026-12-06)",
+      "alt": "Adult crane operator seated in a cab with a distant construction load.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp18-crane-operator.webp",
+      "thumbnail": "assets/thumbnails/exp18-crane-operator.webp",
+      "hero_dimensions": [
+        551,
+        230
+      ],
+      "thumbnail_dimensions": [
+        320,
+        134
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp18-farm-equipment-mechanic",
+      "exp18-diesel-mechanic",
+      "exp18-excavator-operator"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 23,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Crane operator",
+      "load",
+      "rigging",
+      "operator certification"
+    ],
+    "ad_teaser": "A crane operator works with loads that are far too large for people to carry.",
+    "source_evidence": [
+      {
+        "name": "O*NET — Crane and Tower Operators",
+        "url": "https://www.onetonline.org/link/details/53-7021.00",
+        "supports": "Crane operator job types and responsibilities."
+      },
+      {
+        "name": "OSHA — Operator Training, Certification and Evaluation",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1427",
+        "supports": "Construction crane operator requirements and exceptions."
+      }
+    ],
+    "career_details": {
+      "occupation": "Crane operator",
+      "training_pathway": "Apprenticeship or heavy equipment training; applicable crane certification/licensing and employer evaluation.",
+      "school_subjects": "Geometry, physics, communication",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.onetonline.org/link/details/53-7021.00"
+    }
+  },
+  {
+    "id": "exp18-diesel-mechanic",
+    "cycle": 5,
+    "batch": 18,
+    "intended_version": "1.0-expansion-18",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Mechanics Who Keep Heavy Trucks on the Road",
+    "hook": "A truck that delivers groceries depends on people who understand its engine and other systems.",
+    "paragraphs": [
+      "Diesel service technicians inspect and repair vehicles such as trucks and buses that use diesel engines. A technician might investigate a warning light, inspect a vehicle that has an unusual noise or complete scheduled maintenance. The engine is only part of the job: vehicles also depend on braking systems, electrical equipment and other components. Modern diesel vehicles may use computers to monitor how different systems are working. Technicians combine information from diagnostic tools with observations and knowledge of the vehicle. A problem that seems obvious to a driver may have several possible causes. The mechanic's responsibility is to find the actual issue and help return the vehicle to safe service. Work can take place in fleet shops, dealerships and independent repair facilities.",
+      "Many diesel technicians learn through workplace training, and employers may prefer applicants who have completed a diesel technology program. Technical schools can introduce engine systems, electrical troubleshooting and other skills before a person begins more advanced work. Additional credentials may be useful depending on the employer and type of vehicle. Math and physics help explain measurements and mechanical forces, while computer skills help with electronic diagnostic systems. A workshop may be noisy, and workers may encounter heavy parts, hot equipment and chemicals that require appropriate protection. Some jobs involve evening shifts or urgent repairs. The occupation connects transportation with problem solving: when a truck or bus cannot run reliably, the people and businesses that depend on it notice the difference."
+    ],
+    "word_count": 242,
+    "vocabulary": [
+      "diesel engine",
+      "diagnostics",
+      "fleet"
+    ],
+    "ticker_text": "A truck that delivers groceries depends on people who understand its engine and other systems.",
+    "source_leads": [
+      {
+        "name": "BLS — Diesel Service Technicians and Mechanics",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/diesel-service-technicians-and-mechanics.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 18 (2026-12-06)",
+      "alt": "Adult technician examining a heavy truck engine in a repair shop.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp18-diesel-mechanic.webp",
+      "thumbnail": "assets/thumbnails/exp18-diesel-mechanic.webp",
+      "hero_dimensions": [
+        551,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp18-farm-equipment-mechanic",
+      "exp18-crane-operator",
+      "exp18-excavator-operator"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 23,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Diesel service technician",
+      "diesel engine",
+      "diagnostics",
+      "fleet"
+    ],
+    "ad_teaser": "A truck that delivers groceries depends on people who understand its engine and other systems.",
+    "source_evidence": [
+      {
+        "name": "BLS — Diesel Service Technicians and Mechanics",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/diesel-service-technicians-and-mechanics.htm",
+        "supports": "Typical duties, education and on-the-job training."
+      }
+    ],
+    "career_details": {
+      "occupation": "Diesel service technician",
+      "training_pathway": "High school preparation, diesel technology program or supervised workplace training; employer-specific credentials may apply.",
+      "school_subjects": "Math, physics, electronics, technical reading",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/diesel-service-technicians-and-mechanics.htm"
+    }
+  },
+  {
+    "id": "exp18-excavator-operator",
+    "cycle": 5,
+    "batch": 18,
+    "intended_version": "1.0-expansion-18",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Giant Machine That Can Dig With Surprising Precision",
+    "hook": "Moving a large amount of earth is only one part of operating an excavator.",
+    "paragraphs": [
+      "An excavator is a machine with a movable arm and attachments that can help dig or handle materials. Operators may work on road construction, building projects, drainage work or other earthmoving tasks. The operator sits in a cab and controls movements while paying attention to the work area. A crew may need to create a shape or reach a particular depth rather than just remove as much soil as possible. Some modern machines use digital guidance systems to help operators understand their position relative to a project plan. The operator still has to make decisions and coordinate with people on the site. Underground utilities, nearby workers and unstable ground are examples of conditions that require professional planning and attention.",
+      "Heavy equipment training programs, apprenticeships and supervised workplace experience are possible ways to enter this occupation. Qualifications depend on the equipment, employer and location. Math helps with measurements and interpreting project plans, and geography or computer technology can support work with digital mapping systems. The job can involve long periods in a cab, noisy environments and changing weather. It is important to understand machine limitations and follow the site's safety requirements. Operating a machine in a video game may introduce someone to the idea of controlling several movements, but it does not replace real equipment training. For a student who enjoys construction equipment, this career shows how precision, judgment and teamwork can be more important than simply moving a large amount of dirt."
+    ],
+    "word_count": 242,
+    "vocabulary": [
+      "excavation",
+      "grade",
+      "machine guidance"
+    ],
+    "ticker_text": "Moving a large amount of earth is only one part of operating an excavator.",
+    "source_leads": [
+      {
+        "name": "BLS — Construction Equipment Operators",
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/construction-equipment-operators.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "OSHA — Heavy Equipment Operator Requirements",
+        "url": "https://www.osha.gov/laws-regs/standardinterpretations/2016-07-14-1",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 18 (2026-12-06)",
+      "alt": "Adult excavator operator seated inside the cab of an earthmoving machine.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp18-excavator-operator.webp",
+      "thumbnail": "assets/thumbnails/exp18-excavator-operator.webp",
+      "hero_dimensions": [
+        552,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp18-farm-equipment-mechanic",
+      "exp18-crane-operator",
+      "exp18-diesel-mechanic"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 23,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Excavator operator",
+      "excavation",
+      "grade",
+      "machine guidance"
+    ],
+    "ad_teaser": "Moving a large amount of earth is only one part of operating an excavator.",
+    "source_evidence": [
+      {
+        "name": "BLS — Construction Equipment Operators",
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/construction-equipment-operators.htm",
+        "supports": "Heavy construction equipment duties and training."
+      },
+      {
+        "name": "OSHA — Heavy Equipment Operator Requirements",
+        "url": "https://www.osha.gov/laws-regs/standardinterpretations/2016-07-14-1",
+        "supports": "Equipment-specific training and certification context; verify current requirements."
+      }
+    ],
+    "career_details": {
+      "occupation": "Excavator operator",
+      "training_pathway": "Heavy equipment training, apprenticeship or supervised employer instruction; check local and equipment-specific rules.",
+      "school_subjects": "Math, geography, technology, technical reading",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/construction-and-extraction/construction-equipment-operators.htm"
+    }
+  },
+  {
+    "id": "exp18-commercial-diver",
+    "cycle": 5,
+    "batch": 18,
+    "intended_version": "1.0-expansion-18",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The People Who Repair Structures Beneath the Water",
+    "hook": "Some industrial repair work takes place where a person cannot breathe without specialized equipment.",
+    "paragraphs": [
+      "Commercial divers perform professional work underwater. Depending on their training and assignment, they may inspect submerged structures, collect information about damage or help repair industrial equipment. Some commercial divers specialize in cutting or welding metal, but underwater welding is not the only kind of work in this field. Jobs can involve bridges, docks, water facilities and other structures. A diver may work with a surface team that provides support and helps coordinate the operation. Poor visibility, cold water and currents can make tasks that seem straightforward on land much harder underwater. The equipment and safety planning are part of the job, not just extras. A commercial dive is a coordinated workplace operation rather than a recreational trip to look at fish.",
+      "Commercial diving requires specialized occupational training and appropriate qualifications for the type of work. Underwater welding also requires relevant welding skills and additional training; a recreational scuba certificate alone does not prepare someone for this work. Employers may require medical fitness evaluations and other credentials. Physics helps explain pressure, while chemistry and metalworking help explain some of the materials divers encounter. Communication is essential because a person underwater depends on the support team. Commercial diving has serious hazards, including drowning, pressure-related illness and injuries involving equipment. Students should not try industrial diving or underwater welding themselves. This is a career to learn about through reputable training organizations and workplace safety resources. It illustrates how a specialized trade can combine mechanical knowledge, physical demands and a high level of teamwork."
+    ],
+    "word_count": 250,
+    "vocabulary": [
+      "commercial diving",
+      "underwater inspection",
+      "welding"
+    ],
+    "ticker_text": "Some industrial repair work takes place where a person cannot breathe without specialized equipment.",
+    "source_leads": [
+      {
+        "name": "O*NET — Commercial Divers",
+        "url": "https://www.onetonline.org/link/summary/49-9092.00",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "OSHA — Commercial Diving Hazards",
+        "url": "https://www.osha.gov/commercial-diving/hazards-solutions",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "High-hazard occupation; educational overview only, not an operating procedure or training guide."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 18 (2026-12-06)",
+      "alt": "Adult commercial diver in a helmet examining a submerged structure, not demonstrating welding.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp18-commercial-diver.webp",
+      "thumbnail": "assets/thumbnails/exp18-commercial-diver.webp",
+      "hero_dimensions": [
+        551,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp18-farm-equipment-mechanic",
+      "exp18-crane-operator",
+      "exp18-diesel-mechanic"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 23,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Commercial diver and underwater welding specialist",
+      "commercial diving",
+      "underwater inspection",
+      "welding"
+    ],
+    "ad_teaser": "Some industrial repair work takes place where a person cannot breathe without specialized equipment.",
+    "source_evidence": [
+      {
+        "name": "O*NET — Commercial Divers",
+        "url": "https://www.onetonline.org/link/summary/49-9092.00",
+        "supports": "Underwater inspection, repair and welding tasks."
+      },
+      {
+        "name": "OSHA — Commercial Diving Hazards",
+        "url": "https://www.osha.gov/commercial-diving/hazards-solutions",
+        "supports": "Occupational hazards including pressure-related illness and drowning."
+      }
+    ],
+    "career_details": {
+      "occupation": "Commercial diver and underwater welding specialist",
+      "training_pathway": "Specialized commercial diving program, occupational qualifications and medical fitness; welding training for relevant specialties.",
+      "school_subjects": "Physics, chemistry, metalworking, communication",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.onetonline.org/link/summary/49-9092.00"
+    }
+  }
+]

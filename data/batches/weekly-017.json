@@ -1,0 +1,1115 @@
+[
+  {
+    "id": "exp17-military-aircraft-maintenance",
+    "cycle": 5,
+    "batch": 17,
+    "intended_version": "1.0-expansion-17",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Keeps Military Aircraft Ready to Fly?",
+    "hook": "An aircraft can spend more time being inspected and serviced than a passenger might imagine.",
+    "paragraphs": [
+      "Aircraft maintenance is one of the many technical occupations in the United States military. Depending on the aircraft and assignment, maintenance personnel inspect components, troubleshoot faults, replace worn parts and record completed work. A team may include specialists in engines, electrical systems and other areas. They work with approved maintenance instructions and coordinate with other members of the crew. A small discrepancy in a maintenance record can be important because aircraft depend on many systems working together. The work is not the same as flying the aircraft, and it includes routine tasks that require patience and concentration. An aircraft standing quietly inside a hangar can have a whole team of people working behind the scenes.",
+      "Military technical training is one possible route into this type of work, but military service is a serious commitment rather than an ordinary trade school. Eligibility, assignments and training vary by service; personnel may relocate or deploy and may face hazardous conditions, including during combat operations. A civilian aviation maintenance school is another route to similar mechanical skills without military service. Military experience may help someone qualify for civilian aircraft maintenance certification, but the Federal Aviation Administration has its own requirements and examinations. Algebra, physics, electronics and technical reading are useful school subjects. The job also requires accurate communication, because the next technician may rely on the records left by a previous shift. Mechanical skill and careful documentation are equally important."
+    ],
+    "word_count": 236,
+    "vocabulary": [
+      "aircraft maintenance",
+      "certification",
+      "technical documentation"
+    ],
+    "ticker_text": "An aircraft can spend more time being inspected and serviced than a passenger might imagine.",
+    "source_leads": [
+      {
+        "name": "U.S. Air Force — aircraft maintenance",
+        "url": "https://www.airforce.com/careers/aviation-and-flight/tactical-aircraft-maintenance",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Bureau of Labor Statistics — Military Careers",
+        "url": "https://www.bls.gov/ooh/military/military-careers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "FAA — Become an Aviation Mechanic",
+        "url": "https://www.faa.gov/mechanics/become",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify specific training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication.",
+      "Review for neutral presentation, service obligations and risks; branch career pages are recruitment sources, used only for role descriptions."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 17 (2026-12-06)",
+      "alt": "Uniformed adult inspecting an aircraft in a maintenance hangar.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp17-military-aircraft-maintenance.webp",
+      "thumbnail": "assets/thumbnails/exp17-military-aircraft-maintenance.webp",
+      "hero_dimensions": [
+        553,
+        231
+      ],
+      "thumbnail_dimensions": [
+        320,
+        134
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp17-military-medic",
+      "exp17-military-logistics",
+      "exp17-military-cyber-defense"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 22,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Military aircraft maintenance technician",
+      "aircraft maintenance",
+      "certification",
+      "technical documentation"
+    ],
+    "ad_teaser": "An aircraft can spend more time being inspected and serviced than a passenger might imagine.",
+    "source_evidence": [
+      {
+        "name": "U.S. Air Force — aircraft maintenance",
+        "url": "https://www.airforce.com/careers/aviation-and-flight/tactical-aircraft-maintenance",
+        "supports": "Example military aircraft maintenance specialty and technical duties."
+      },
+      {
+        "name": "Bureau of Labor Statistics — Military Careers",
+        "url": "https://www.bls.gov/ooh/military/military-careers.htm",
+        "supports": "Military occupational training, entry requirements, assignments and service conditions."
+      },
+      {
+        "name": "FAA — Become an Aviation Mechanic",
+        "url": "https://www.faa.gov/mechanics/become",
+        "supports": "Civilian certification requirements and military experience pathways."
+      }
+    ],
+    "career_details": {
+      "occupation": "Military aircraft maintenance technician",
+      "training_pathway": "Military eligibility and initial training followed by specialty instruction; civilian FAA-approved school or qualifying experience is an alternative.",
+      "school_subjects": "Physics, algebra, electronics, technical reading",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.airforce.com/careers/aviation-and-flight/tactical-aircraft-maintenance"
+    }
+  },
+  {
+    "id": "exp17-military-medic",
+    "cycle": 5,
+    "batch": 17,
+    "intended_version": "1.0-expansion-17",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Medical Worker Who May Have to Work Far From a Hospital",
+    "hook": "A medical emergency can happen anywhere, including places without a nearby hospital.",
+    "paragraphs": [
+      "A military medic is trained to provide medical support to service members. One example is the Army combat medic specialist. The work can include evaluating patients, providing emergency care within the medic’s training and responsibilities, and helping arrange further treatment. Medics may also support routine medical activities and training. Depending on their assignment, they can work in clinics, during exercises or in difficult field environments. Their equipment and authority depend on the setting and their qualifications. Military medics are not automatically physicians, and they cannot perform every kind of medical procedure. They are part of a larger healthcare system that includes nurses, doctors and other medical specialists.",
+      "People entering military medical specialties must meet service eligibility requirements, complete initial military training and receive job-specific instruction. Their assignments can involve deployment, combat danger, separation from family and stressful medical situations. The service obligation must be considered separately from an interest in healthcare. Outside the military, emergency medical technician programs and other healthcare training offer civilian routes to related work. Military medical experience may be useful, but civilian credentials and local licensing requirements still apply. Biology helps students understand the human body, while communication and health classes help explain why clear information matters during emergencies. The work calls for compassion and attention to detail as well as technical knowledge. This career is about caring for people in challenging circumstances, not simply being good at dealing with excitement."
+    ],
+    "word_count": 235,
+    "vocabulary": [
+      "medic",
+      "patient assessment",
+      "credential"
+    ],
+    "ticker_text": "A medical emergency can happen anywhere, including places without a nearby hospital.",
+    "source_leads": [
+      {
+        "name": "U.S. Army — Combat Medic Specialist",
+        "url": "https://www.goarmy.com/careers-and-jobs/science-medicine/intensive-care/68w-combat-medic-specialist",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Bureau of Labor Statistics — Military Careers",
+        "url": "https://www.bls.gov/ooh/military/military-careers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify specific training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication.",
+      "Review for neutral presentation, service obligations and risks; branch career pages are recruitment sources, used only for role descriptions."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 17 (2026-12-06)",
+      "alt": "Uniformed medic caring for an adult patient in a clinic-like setting, without graphic injuries.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp17-military-medic.webp",
+      "thumbnail": "assets/thumbnails/exp17-military-medic.webp",
+      "hero_dimensions": [
+        554,
+        231
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp17-military-aircraft-maintenance",
+      "exp17-military-logistics",
+      "exp17-military-cyber-defense"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 22,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Military medic",
+      "medic",
+      "patient assessment",
+      "credential"
+    ],
+    "ad_teaser": "A medical emergency can happen anywhere, including places without a nearby hospital.",
+    "source_evidence": [
+      {
+        "name": "U.S. Army — Combat Medic Specialist",
+        "url": "https://www.goarmy.com/careers-and-jobs/science-medicine/intensive-care/68w-combat-medic-specialist",
+        "supports": "Example military medical specialty, initial and specialty training."
+      },
+      {
+        "name": "Bureau of Labor Statistics — Military Careers",
+        "url": "https://www.bls.gov/ooh/military/military-careers.htm",
+        "supports": "Military occupational training, entry requirements, assignments and service conditions."
+      }
+    ],
+    "career_details": {
+      "occupation": "Military medic",
+      "training_pathway": "Military eligibility, initial training and medical specialty training; civilian EMT and healthcare programs are alternatives.",
+      "school_subjects": "Biology, health, communication",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.goarmy.com/careers-and-jobs/science-medicine/intensive-care/68w-combat-medic-specialist"
+    }
+  },
+  {
+    "id": "exp17-military-logistics",
+    "cycle": 5,
+    "batch": 17,
+    "intended_version": "1.0-expansion-17",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The People Who Make Sure the Right Supplies Arrive",
+    "hook": "Keeping track of thousands of items can be as important as having the items in the first place.",
+    "paragraphs": [
+      "Imagine a large organization with thousands of employees, vehicles, buildings and pieces of equipment spread across different locations. Someone must keep track of what is available, what has been used and what needs to be ordered. Military logistics and supply specialists help manage those resources. A person in a supply specialty might receive deliveries, check inventory records, arrange the movement of materials or investigate why a requested part is missing. Computers help track supplies, but people still need to check information and communicate with the departments using those supplies. Logistics is a broad field, so duties differ between a warehouse specialist, transportation coordinator and someone who plans supply requirements.",
+      "Military supply specialists generally receive initial service training and instruction in their assigned occupation. Joining the military involves eligibility requirements and a service commitment, and logistics personnel may be assigned away from home or deployed, including to dangerous areas. Civilian warehouses, hospitals, manufacturers and shipping companies also need people who understand inventory and transportation. Those occupations offer related paths through workplace training, technical programs and degrees, depending on the position. Math helps with quantities and records, while geography and computer skills help people understand the movement of supplies. A person who enjoys organizing a complicated collection or keeping track of equipment might recognize some of the same skills here. Accurate logistics requires consistency even when a task seems repetitive."
+    ],
+    "word_count": 228,
+    "vocabulary": [
+      "logistics",
+      "inventory",
+      "supply chain"
+    ],
+    "ticker_text": "Keeping track of thousands of items can be as important as having the items in the first place.",
+    "source_leads": [
+      {
+        "name": "U.S. Air Force — Materiel Management",
+        "url": "https://www.airforce.com/careers/logistics-and-administration/materiel-management",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Bureau of Labor Statistics — Military Careers",
+        "url": "https://www.bls.gov/ooh/military/military-careers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify specific training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication.",
+      "Review for neutral presentation, service obligations and risks; branch career pages are recruitment sources, used only for role descriptions."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 17 (2026-12-06)",
+      "alt": "Uniformed supply specialist checking packaged supplies with a scanner in a warehouse.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp17-military-logistics.webp",
+      "thumbnail": "assets/thumbnails/exp17-military-logistics.webp",
+      "hero_dimensions": [
+        553,
+        231
+      ],
+      "thumbnail_dimensions": [
+        320,
+        134
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp17-military-aircraft-maintenance",
+      "exp17-military-medic",
+      "exp17-military-cyber-defense"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 22,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Military logistics and supply specialist",
+      "logistics",
+      "inventory",
+      "supply chain"
+    ],
+    "ad_teaser": "Keeping track of thousands of items can be as important as having the items in the first place.",
+    "source_evidence": [
+      {
+        "name": "U.S. Air Force — Materiel Management",
+        "url": "https://www.airforce.com/careers/logistics-and-administration/materiel-management",
+        "supports": "Example supply specialty, inventory and equipment management."
+      },
+      {
+        "name": "Bureau of Labor Statistics — Military Careers",
+        "url": "https://www.bls.gov/ooh/military/military-careers.htm",
+        "supports": "Military occupational training, entry requirements, assignments and service conditions."
+      }
+    ],
+    "career_details": {
+      "occupation": "Military logistics and supply specialist",
+      "training_pathway": "Military entry and specialty instruction; civilian logistics, warehouse and supply-chain education are alternatives.",
+      "school_subjects": "Math, geography, spreadsheets, communication",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.airforce.com/careers/logistics-and-administration/materiel-management"
+    }
+  },
+  {
+    "id": "exp17-military-cyber-defense",
+    "cycle": 5,
+    "batch": 17,
+    "intended_version": "1.0-expansion-17",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Protects the Computers Behind Military Operations?",
+    "hook": "A computer network needs people who can notice problems and keep information available.",
+    "paragraphs": [
+      "Military organizations depend on computers and networks for everyday communication and many other responsibilities. Some specialists maintain those systems, while others focus on protecting information and investigating suspicious activity. A defensive cybersecurity specialist may review alerts, help identify technical problems and document incidents for the authorized team responsible for a network. Cybersecurity is not simply typing rapidly at a screen or trying to break into other people's computers. Much of the work involves reading information carefully, checking whether a problem is genuine and communicating with coworkers. Different military cyber occupations have different responsibilities, and some involve systems or information that cannot be discussed publicly.",
+      "Military cyber specialists may learn through initial service training and technical instruction, with additional requirements depending on the position. Some positions require eligibility for a security clearance. Military personnel accept service obligations and may relocate, deploy or support combat operations even in technical roles. Civilian information technology and cybersecurity programs provide another way to study similar subjects without military service. Students can build foundations through computer networking, programming, math and ethical digital citizenship. Any security practice must take place on systems they are explicitly authorized to use. Employers may require additional education, certifications or experience, so military training alone does not guarantee a civilian job. The occupation rewards careful judgment and teamwork as much as technical curiosity, especially when a mistake could expose private information."
+    ],
+    "word_count": 229,
+    "vocabulary": [
+      "cybersecurity",
+      "network",
+      "authorization"
+    ],
+    "ticker_text": "A computer network needs people who can notice problems and keep information available.",
+    "source_leads": [
+      {
+        "name": "U.S. Air Force — Cyber Systems Operations",
+        "url": "https://www.airforce.com/careers/intelligence/cyber-systems-operations",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Bureau of Labor Statistics — Military Careers",
+        "url": "https://www.bls.gov/ooh/military/military-careers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify specific training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication.",
+      "Review for neutral presentation, service obligations and risks; branch career pages are recruitment sources, used only for role descriptions."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 17 (2026-12-06)",
+      "alt": "Uniformed computer systems specialist reviewing a conceptual network dashboard.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp17-military-cyber-defense.webp",
+      "thumbnail": "assets/thumbnails/exp17-military-cyber-defense.webp",
+      "hero_dimensions": [
+        553,
+        231
+      ],
+      "thumbnail_dimensions": [
+        320,
+        134
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp17-military-aircraft-maintenance",
+      "exp17-military-medic",
+      "exp17-military-logistics"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 22,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Military cybersecurity and systems specialist",
+      "cybersecurity",
+      "network",
+      "authorization"
+    ],
+    "ad_teaser": "A computer network needs people who can notice problems and keep information available.",
+    "source_evidence": [
+      {
+        "name": "U.S. Air Force — Cyber Systems Operations",
+        "url": "https://www.airforce.com/careers/intelligence/cyber-systems-operations",
+        "supports": "Example network systems duties and technical training; defensive work is a related specialization."
+      },
+      {
+        "name": "Bureau of Labor Statistics — Military Careers",
+        "url": "https://www.bls.gov/ooh/military/military-careers.htm",
+        "supports": "Military occupational training, entry requirements, assignments and service conditions."
+      }
+    ],
+    "career_details": {
+      "occupation": "Military cybersecurity and systems specialist",
+      "training_pathway": "Military eligibility and specialty instruction; clearance eligibility where required; civilian IT and cybersecurity programs are alternatives.",
+      "school_subjects": "Computer science, networking, math, digital citizenship",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.airforce.com/careers/intelligence/cyber-systems-operations"
+    }
+  },
+  {
+    "id": "exp17-military-weather",
+    "cycle": 5,
+    "batch": 17,
+    "intended_version": "1.0-expansion-17",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Forecasters Who Help Decide Whether It Is Safe to Fly",
+    "hook": "Weather information matters even when a mission is not being planned by an ordinary airline.",
+    "paragraphs": [
+      "A military weather specialist studies atmospheric conditions and shares information with people who need it for their work. For example, Air Force weather personnel interpret observations, radar, satellite imagery and computer forecasts. They may explain how clouds, wind, storms or reduced visibility could affect aviation and other operations. Forecasting does not mean being able to predict every change perfectly. Specialists must describe uncertainty and update information as observations change. The job combines science with communication: a forecast that is difficult to understand may be less useful than a clear explanation of the important conditions. Weather specialists can work with other forecasting organizations and may support activities in very different climates.",
+      "Enlisted weather specialties have military entry and technical training requirements, while officer and civilian meteorologist roles can have different educational requirements, often including university-level atmospheric science. Military service also involves obligations, possible deployments and the risk of supporting operations in dangerous locations. A civilian route into weather science is available through college meteorology programs and related technical fields. Students who like weather maps can begin by learning about the atmosphere in earth science, interpreting graphs in math and explaining evidence in writing. Forecasting can involve overnight shifts because weather does not stop changing at the end of a workday. Whether someone works in civilian or military forecasting, it is important to communicate the limits of a prediction rather than pretend that every forecast is certain."
+    ],
+    "word_count": 235,
+    "vocabulary": [
+      "meteorology",
+      "radar",
+      "forecast uncertainty"
+    ],
+    "ticker_text": "Weather information matters even when a mission is not being planned by an ordinary airline.",
+    "source_leads": [
+      {
+        "name": "U.S. Air Force — Weather Specialist",
+        "url": "https://www.airforce.com/careers/aviation-and-flight/weather",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Bureau of Labor Statistics — Military Careers",
+        "url": "https://www.bls.gov/ooh/military/military-careers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify specific training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication.",
+      "Review for neutral presentation, service obligations and risks; branch career pages are recruitment sources, used only for role descriptions."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 17 (2026-12-06)",
+      "alt": "Uniformed weather specialist studying satellite and weather graphics.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp17-military-weather.webp",
+      "thumbnail": "assets/thumbnails/exp17-military-weather.webp",
+      "hero_dimensions": [
+        554,
+        231
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp17-military-aircraft-maintenance",
+      "exp17-military-medic",
+      "exp17-military-logistics"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 22,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Military weather specialist",
+      "meteorology",
+      "radar",
+      "forecast uncertainty"
+    ],
+    "ad_teaser": "Weather information matters even when a mission is not being planned by an ordinary airline.",
+    "source_evidence": [
+      {
+        "name": "U.S. Air Force — Weather Specialist",
+        "url": "https://www.airforce.com/careers/aviation-and-flight/weather",
+        "supports": "Weather forecasting, warnings, radar and satellite interpretation."
+      },
+      {
+        "name": "Bureau of Labor Statistics — Military Careers",
+        "url": "https://www.bls.gov/ooh/military/military-careers.htm",
+        "supports": "Military occupational training, entry requirements, assignments and service conditions."
+      }
+    ],
+    "career_details": {
+      "occupation": "Military weather specialist",
+      "training_pathway": "Military entry and weather specialty training; officer or civilian meteorology positions may require a relevant degree.",
+      "school_subjects": "Earth science, physics, math, geography",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.airforce.com/careers/aviation-and-flight/weather"
+    }
+  },
+  {
+    "id": "exp17-helicopter-mechanic",
+    "cycle": 5,
+    "batch": 17,
+    "intended_version": "1.0-expansion-17",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Takes Care of an Aircraft That Can Hover?",
+    "hook": "Helicopters rely on specialized machinery that deserves careful inspection long before takeoff.",
+    "paragraphs": [
+      "A helicopter mechanic helps maintain an aircraft whose rotating blades produce lift. Helicopters have many systems in common with other aircraft, but they also have specialized rotor and drive components. Maintenance workers inspect aircraft according to approved instructions, investigate reported problems and document repairs. Depending on the job, they may work on aircraft used by hospitals, utility companies, public agencies or other organizations. Helicopters are useful for reaching places without ordinary runways, so their maintenance can matter to people far from a major airport. A mechanic does not get to guess whether a component is acceptable: the work requires approved procedures, appropriate tools and careful verification.",
+      "In the United States, a common route toward an FAA airframe and powerplant mechanic certificate is an approved aviation maintenance technician school or qualifying practical experience followed by the required tests. Helicopter employers may require additional experience or training for particular aircraft. Not every aviation maintenance employee holds the same certificate or has authority to approve work independently. Physics, mechanical technology, math and technical reading provide helpful foundations. The occupation can involve noisy hangars, awkward working positions, outdoor conditions and irregular schedules. People who enjoy working on machines may appreciate the challenge, but aviation maintenance carries a level of responsibility that is different from repairing a hobby model. The aircraft and the people who depend on it deserve careful, professional work."
+    ],
+    "word_count": 227,
+    "vocabulary": [
+      "rotor",
+      "airframe",
+      "powerplant"
+    ],
+    "ticker_text": "Helicopters rely on specialized machinery that deserves careful inspection long before takeoff.",
+    "source_leads": [
+      {
+        "name": "FAA — Experience Requirements to Become an Aircraft Mechanic",
+        "url": "https://www.faa.gov/mechanics/become/experience",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "FAA — Aviation Maintenance or Avionics Technician",
+        "url": "https://www.faa.gov/education/about/how-become-aviation-maintenance-or-avionics-technician",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify specific training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 17 (2026-12-06)",
+      "alt": "Civilian mechanic inspecting a stationary helicopter rotor assembly.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp17-helicopter-mechanic.webp",
+      "thumbnail": "assets/thumbnails/exp17-helicopter-mechanic.webp",
+      "hero_dimensions": [
+        553,
+        231
+      ],
+      "thumbnail_dimensions": [
+        320,
+        134
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp17-avionics-technician",
+      "exp17-aircraft-dispatcher"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 22,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Helicopter maintenance mechanic",
+      "rotor",
+      "airframe",
+      "powerplant"
+    ],
+    "ad_teaser": "Helicopters rely on specialized machinery that deserves careful inspection long before takeoff.",
+    "source_evidence": [
+      {
+        "name": "FAA — Experience Requirements to Become an Aircraft Mechanic",
+        "url": "https://www.faa.gov/mechanics/become/experience",
+        "supports": "Approved school and practical experience routes for FAA mechanic certification."
+      },
+      {
+        "name": "FAA — Aviation Maintenance or Avionics Technician",
+        "url": "https://www.faa.gov/education/about/how-become-aviation-maintenance-or-avionics-technician",
+        "supports": "FAA mechanic certification and avionics training context."
+      }
+    ],
+    "career_details": {
+      "occupation": "Helicopter maintenance mechanic",
+      "training_pathway": "FAA-approved aviation maintenance school or qualifying practical experience and tests; helicopter-specific training as applicable.",
+      "school_subjects": "Physics, math, mechanical technology, technical reading",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.faa.gov/mechanics/become/experience"
+    }
+  },
+  {
+    "id": "exp17-avionics-technician",
+    "cycle": 5,
+    "batch": 17,
+    "intended_version": "1.0-expansion-17",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The People Who Keep an Aircraft’s Electronic Systems Working",
+    "hook": "Flying depends on electronic equipment as well as wings, engines and mechanical controls.",
+    "paragraphs": [
+      "The word avionics combines aviation and electronics. Avionics equipment can include communications radios, navigation instruments, sensors and electronic displays. An avionics technician may install, test or repair this equipment and investigate problems reported by an aircraft crew. A technician might work with specialized test instruments, technical diagrams and computer tools. Some problems occur in a component, while others involve connections or the way several systems work together. The technician must follow the approved instructions for the equipment and record the work accurately. Even a display that appears to work normally may need a formal test before it can be considered ready for service.",
+      "Aviation maintenance or electronics programs can help prepare someone for this occupation. The qualifications required depend on the work, employer and authority to approve maintenance, so an avionics job does not have one universal certificate requirement. The FAA explains several routes into aviation maintenance, and employers may require additional equipment-specific qualifications. Electronics, algebra, physics and computer technology are useful subjects for students who enjoy understanding circuits and solving problems. Avionics technicians may work in repair shops, hangars or on airfields, sometimes during nights and weekends. They must be able to concentrate while keeping track of small details and safety requirements. This is one way a student interested in both airplanes and computers could eventually combine those interests into a technical career."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "avionics",
+      "sensor",
+      "diagnostics"
+    ],
+    "ticker_text": "Flying depends on electronic equipment as well as wings, engines and mechanical controls.",
+    "source_leads": [
+      {
+        "name": "Bureau of Labor Statistics — Aircraft and Avionics Equipment Mechanics and Technicians",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/aircraft-and-avionics-equipment-mechanics-and-technicians.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "FAA — Aviation Maintenance or Avionics Technician",
+        "url": "https://www.faa.gov/education/about/how-become-aviation-maintenance-or-avionics-technician",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify specific training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 17 (2026-12-06)",
+      "alt": "Technician testing an electronic aviation instrument at a workbench.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp17-avionics-technician.webp",
+      "thumbnail": "assets/thumbnails/exp17-avionics-technician.webp",
+      "hero_dimensions": [
+        553,
+        232
+      ],
+      "thumbnail_dimensions": [
+        320,
+        134
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp17-helicopter-mechanic",
+      "exp17-aircraft-dispatcher"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 22,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Avionics technician",
+      "avionics",
+      "sensor",
+      "diagnostics"
+    ],
+    "ad_teaser": "Flying depends on electronic equipment as well as wings, engines and mechanical controls.",
+    "source_evidence": [
+      {
+        "name": "Bureau of Labor Statistics — Aircraft and Avionics Equipment Mechanics and Technicians",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/aircraft-and-avionics-equipment-mechanics-and-technicians.htm",
+        "supports": "Avionics installation, testing, repair and training routes."
+      },
+      {
+        "name": "FAA — Aviation Maintenance or Avionics Technician",
+        "url": "https://www.faa.gov/education/about/how-become-aviation-maintenance-or-avionics-technician",
+        "supports": "FAA mechanic certification and avionics training context."
+      }
+    ],
+    "career_details": {
+      "occupation": "Avionics technician",
+      "training_pathway": "Postsecondary aviation electronics or maintenance training; qualifications depend on maintenance authority and employer.",
+      "school_subjects": "Electronics, algebra, physics, computing",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/aircraft-and-avionics-equipment-mechanics-and-technicians.htm"
+    }
+  },
+  {
+    "id": "exp17-aircraft-dispatcher",
+    "cycle": 5,
+    "batch": 17,
+    "intended_version": "1.0-expansion-17",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Aviation Professional Who Helps Plan Flights From the Ground",
+    "hook": "A flight plan is more than a line drawn between two airports.",
+    "paragraphs": [
+      "An aircraft dispatcher helps plan and monitor flights for an airline. In applicable United States airline operations, dispatchers share important operational responsibilities with the pilot in command. They consider information such as weather, available airports, aircraft performance and fuel planning, within the airline's approved procedures. When conditions change, dispatchers communicate relevant information to the flight crew and help evaluate the situation. This job is different from air traffic control, which manages aircraft movement and separation within its assigned responsibilities. A dispatcher works for the flight operation rather than controlling all the airplanes in the airspace. Their work requires careful attention even when the airport looks calm.",
+      "In the United States, an FAA aircraft dispatcher certificate requires applicants to meet eligibility, knowledge, skill and training or experience requirements. The minimum age for the certificate is twenty-three. An approved dispatcher course is one possible training route; qualifying experience may also meet requirements. Geography, weather science, math and technical communication all relate to this work. A dispatcher may work nights, weekends and holidays because flights can operate at all hours. The job involves making decisions with incomplete or changing information, communicating clearly and following aviation safety rules. Someone interested in aviation does not necessarily have to become a pilot or mechanic. Flight dispatch is another example of the specialized work that happens before and during a passenger's journey."
+    ],
+    "word_count": 225,
+    "vocabulary": [
+      "dispatch",
+      "flight planning",
+      "operational control"
+    ],
+    "ticker_text": "A flight plan is more than a line drawn between two airports.",
+    "source_leads": [
+      {
+        "name": "Electronic Code of Federal Regulations — Aircraft Dispatchers",
+        "url": "https://www.law.cornell.edu/cfr/text/14/part-65/subpart-C",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "FAA — Careers in Aviation and Space",
+        "url": "https://www.faa.gov/education/about/careers-aviation-and-space",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify specific training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 17 (2026-12-06)",
+      "alt": "Civilian flight dispatcher monitoring flight and weather information at an operations desk.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp17-aircraft-dispatcher.webp",
+      "thumbnail": "assets/thumbnails/exp17-aircraft-dispatcher.webp",
+      "hero_dimensions": [
+        554,
+        232
+      ],
+      "thumbnail_dimensions": [
+        320,
+        134
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp17-helicopter-mechanic",
+      "exp17-avionics-technician"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 22,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Aircraft dispatcher",
+      "dispatch",
+      "flight planning",
+      "operational control"
+    ],
+    "ad_teaser": "A flight plan is more than a line drawn between two airports.",
+    "source_evidence": [
+      {
+        "name": "Electronic Code of Federal Regulations — Aircraft Dispatchers",
+        "url": "https://www.law.cornell.edu/cfr/text/14/part-65/subpart-C",
+        "supports": "Dispatcher certificate eligibility, training or experience, knowledge and skills."
+      },
+      {
+        "name": "FAA — Careers in Aviation and Space",
+        "url": "https://www.faa.gov/education/about/careers-aviation-and-space",
+        "supports": "Aircraft dispatch as a civilian aviation occupation."
+      }
+    ],
+    "career_details": {
+      "occupation": "Aircraft dispatcher",
+      "training_pathway": "FAA dispatcher certification; approved training course or qualifying experience; minimum certificate age 23.",
+      "school_subjects": "Geography, meteorology, math, communication",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.law.cornell.edu/cfr/text/14/part-65/subpart-C"
+    }
+  },
+  {
+    "id": "exp17-wildland-firefighter",
+    "cycle": 5,
+    "batch": 17,
+    "intended_version": "1.0-expansion-17",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Crews Who Work Where Roads May Not Reach",
+    "hook": "Some firefighters protect forests, grasslands and communities far from a city fire station.",
+    "paragraphs": [
+      "Wildland firefighters work on fires that burn through vegetation such as grass, brush and trees. A crew's responsibilities can include preparing equipment, observing fire conditions, helping protect communities and carrying out assignments under an organized incident command structure. Different crews use different equipment, and some travel on foot across steep or remote terrain. Washington has state, federal, tribal and local firefighting organizations that work in wildland environments. Firefighters also spend time training, maintaining equipment and preparing for assignments. Fire behavior changes with weather, vegetation and terrain, so trained personnel must continually evaluate conditions and follow their organization’s safety requirements.",
+      "Washington's Department of Natural Resources offers seasonal wildland firefighting positions with training. Qualifications vary by agency and assignment, and physically demanding roles require appropriate fitness and safety qualifications. Some positions are temporary rather than year-round jobs. Earth science, environmental science, geography and physical education all connect to the work. Wildland firefighting can involve smoke exposure, heat, exhausting shifts, dangerous terrain and time away from home. It is not an activity for untrained people to attempt, and a professional crew must consider when conditions are too dangerous. In Central Washington, students may be familiar with wildfire smoke or burned hillsides. The career shows how knowledge of the landscape, communication and coordinated public service can come together in a demanding occupation."
+    ],
+    "word_count": 218,
+    "vocabulary": [
+      "wildland fire",
+      "incident command",
+      "terrain"
+    ],
+    "ticker_text": "Some firefighters protect forests, grasslands and communities far from a city fire station.",
+    "source_leads": [
+      {
+        "name": "Washington Department of Natural Resources — Seasonal Firefighting",
+        "url": "https://dnr.wa.gov/wildfire-resources/fighting-fire/join-our-seasonal-firefighting-team",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify specific training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 17 (2026-12-06)",
+      "alt": "Wildland firefighter in protective gear working in a forested landscape; not a training diagram.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp17-wildland-firefighter.webp",
+      "thumbnail": "assets/thumbnails/exp17-wildland-firefighter.webp",
+      "hero_dimensions": [
+        553,
+        232
+      ],
+      "thumbnail_dimensions": [
+        320,
+        134
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp17-structural-firefighter",
+      "exp17-emergency-dispatcher",
+      "exp17-search-and-rescue"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 22,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Wildland firefighter",
+      "wildland fire",
+      "incident command",
+      "terrain"
+    ],
+    "ad_teaser": "Some firefighters protect forests, grasslands and communities far from a city fire station.",
+    "source_evidence": [
+      {
+        "name": "Washington Department of Natural Resources — Seasonal Firefighting",
+        "url": "https://dnr.wa.gov/wildfire-resources/fighting-fire/join-our-seasonal-firefighting-team",
+        "supports": "Washington seasonal firefighting opportunities, training and protective equipment."
+      }
+    ],
+    "career_details": {
+      "occupation": "Wildland firefighter",
+      "training_pathway": "Agency-specific hiring, training and fitness requirements; some entry positions are seasonal.",
+      "school_subjects": "Earth science, geography, environmental science, physical education",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://dnr.wa.gov/wildfire-resources/fighting-fire/join-our-seasonal-firefighting-team"
+    }
+  },
+  {
+    "id": "exp17-structural-firefighter",
+    "cycle": 5,
+    "batch": 17,
+    "intended_version": "1.0-expansion-17",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "What Firefighters Do When There Is No Fire",
+    "hook": "A fire station is a workplace where preparation and medical response matter every day.",
+    "paragraphs": [
+      "Municipal firefighters respond to fires, medical emergencies and other incidents depending on the department's responsibilities. They also inspect and maintain equipment, practice skills and may educate the public about fire prevention. Many fire departments respond to medical calls as part of their regular work, so medical training is important for many firefighters. When an emergency call arrives, the crew needs its equipment to be ready and its members to understand their assignments. The occupation involves teamwork and structured communication rather than individuals making every decision alone. The quiet hours in a fire station are therefore an important part of the job, not simply time spent waiting for an alarm.",
+      "Typical entry pathways include high school completion, emergency medical training and a fire academy or department training, with requirements differing among employers. Some communities depend on volunteer firefighters, while others employ paid personnel. Physical fitness, health, biology and communication are useful school subjects. Firefighters can work long shifts, encounter distressing situations and face serious risks from heat, smoke, hazardous materials and other emergencies. Protective clothing and training reduce risks but do not eliminate them. Students should never treat a fire as an opportunity to practice firefighting; emergency response belongs to trained adults. The profession shows that public safety requires preparation, patience and coordination as much as the ability to respond quickly when something goes wrong."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "fire prevention",
+      "emergency medical services",
+      "fire academy"
+    ],
+    "ticker_text": "A fire station is a workplace where preparation and medical response matter every day.",
+    "source_leads": [
+      {
+        "name": "Bureau of Labor Statistics — Firefighters",
+        "url": "https://www.bls.gov/ooh/Protective-Service/Firefighters.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify specific training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 17 (2026-12-06)",
+      "alt": "Firefighter in protective clothing standing beside a fire engine.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp17-structural-firefighter.webp",
+      "thumbnail": "assets/thumbnails/exp17-structural-firefighter.webp",
+      "hero_dimensions": [
+        553,
+        231
+      ],
+      "thumbnail_dimensions": [
+        320,
+        134
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp17-wildland-firefighter",
+      "exp17-emergency-dispatcher",
+      "exp17-search-and-rescue"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 22,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Municipal firefighter",
+      "fire prevention",
+      "emergency medical services",
+      "fire academy"
+    ],
+    "ad_teaser": "A fire station is a workplace where preparation and medical response matter every day.",
+    "source_evidence": [
+      {
+        "name": "Bureau of Labor Statistics — Firefighters",
+        "url": "https://www.bls.gov/ooh/Protective-Service/Firefighters.htm",
+        "supports": "Fire and emergency response, education and training, duties and work environment."
+      }
+    ],
+    "career_details": {
+      "occupation": "Municipal firefighter",
+      "training_pathway": "Department-specific requirements; fire academy and emergency medical training commonly required; paid and volunteer routes differ.",
+      "school_subjects": "Health, biology, communication, physical education",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/Protective-Service/Firefighters.htm"
+    }
+  },
+  {
+    "id": "exp17-emergency-dispatcher",
+    "cycle": 5,
+    "batch": 17,
+    "intended_version": "1.0-expansion-17",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The First Voice You May Hear During an Emergency",
+    "hook": "The person answering an emergency call helps connect the caller with the right kind of assistance.",
+    "paragraphs": [
+      "Public safety telecommunicators, often called emergency dispatchers, work at communication centers that receive emergency calls. Depending on the center, a worker may answer a call, gather essential information, enter it into a computer system and coordinate the dispatch of appropriate responders. Some centers divide these duties among different employees. A caller may be frightened, confused or unable to explain exactly what happened, so the telecommunicator has to listen carefully and ask clear questions. The job also requires accurate records and communication with responding agencies. A dispatcher is not standing at the emergency scene, but their work helps responders understand where they are needed and what information is available.",
+      "Many public safety telecommunicators enter with a high school education and receive specialized training on the job. Agencies may require testing, certification or background screening. English language arts, geography, typing and computer skills are useful because the work depends on collecting and transmitting information accurately. Emergency communication centers may operate around the clock, which can mean overnight shifts, weekends and holidays. Dispatchers may hear upsetting situations while remaining focused on the information needed to help. Some calls are routine, while others are extremely stressful. This is a career for people who value accurate communication and can handle responsibility in a structured team. Public safety depends not only on responders in vehicles but also on the people connecting them to the community."
+    ],
+    "word_count": 229,
+    "vocabulary": [
+      "telecommunicator",
+      "dispatch",
+      "communication center"
+    ],
+    "ticker_text": "The person answering an emergency call helps connect the caller with the right kind of assistance.",
+    "source_leads": [
+      {
+        "name": "Bureau of Labor Statistics — Public Safety Telecommunicators",
+        "url": "https://www.bls.gov/ooh/office-and-administrative-support/police-fire-and-ambulance-dispatchers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify specific training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 17 (2026-12-06)",
+      "alt": "Emergency call taker with a headset at a conceptual dispatch workstation.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp17-emergency-dispatcher.webp",
+      "thumbnail": "assets/thumbnails/exp17-emergency-dispatcher.webp",
+      "hero_dimensions": [
+        554,
+        231
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp17-wildland-firefighter",
+      "exp17-structural-firefighter",
+      "exp17-search-and-rescue"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 22,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Public safety telecommunicator",
+      "telecommunicator",
+      "dispatch",
+      "communication center"
+    ],
+    "ad_teaser": "The person answering an emergency call helps connect the caller with the right kind of assistance.",
+    "source_evidence": [
+      {
+        "name": "Bureau of Labor Statistics — Public Safety Telecommunicators",
+        "url": "https://www.bls.gov/ooh/office-and-administrative-support/police-fire-and-ambulance-dispatchers.htm",
+        "supports": "Emergency communication centers, training and duties."
+      }
+    ],
+    "career_details": {
+      "occupation": "Public safety telecommunicator",
+      "training_pathway": "High school education and employer training; agency-specific screening and certification may apply.",
+      "school_subjects": "ELA, geography, keyboarding, computing",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/office-and-administrative-support/police-fire-and-ambulance-dispatchers.htm"
+    }
+  },
+  {
+    "id": "exp17-search-and-rescue",
+    "cycle": 5,
+    "batch": 17,
+    "intended_version": "1.0-expansion-17",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Looks for a Hiker Who Never Made It Home?",
+    "hook": "When someone is missing outdoors, a coordinated search can involve many different trained specialists.",
+    "paragraphs": [
+      "Search and rescue teams help locate and assist people who are missing or in trouble. A search might involve trained ground teams, communications staff, map specialists, dog teams or other qualified resources depending on the incident. In Washington, responsibility for land search and rescue generally rests with local law enforcement leadership, often the county sheriff. Teams work within a coordinated operation rather than wandering independently through the wilderness. Search members may share observations, maintain communications and document assigned work so the larger team can understand what has been covered. Rescue can involve additional medical or technical specialists when a person is found in a difficult location.",
+      "Search and rescue is not always a paid job. Washington relies heavily on organized volunteers, while paid work may exist in related fields such as emergency management, law enforcement, park services or emergency medicine. Training, membership and fitness requirements depend on the organization and assignment. Geography, maps, communication, environmental science and health classes can all provide relevant foundations. Outdoor search work may involve harsh weather, rough terrain, long hours and distressing outcomes. Students should never launch an independent search or enter unsafe areas; trained teams coordinate with the responsible authorities. For a person interested in outdoor skills, the subject demonstrates how careful planning and teamwork matter more than simply being willing to go into the woods. Volunteer service and paid career pathways should be considered separately."
+    ],
+    "word_count": 232,
+    "vocabulary": [
+      "search and rescue",
+      "coordination",
+      "emergency worker"
+    ],
+    "ticker_text": "When someone is missing outdoors, a coordinated search can involve many different trained specialists.",
+    "source_leads": [
+      {
+        "name": "Washington Emergency Management Division — Search and Rescue Program",
+        "url": "https://mil.wa.gov/search-and-rescue-sar-program",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify specific training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication.",
+      "Do not present volunteer search and rescue as a generally salaried occupation."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 17 (2026-12-06)",
+      "alt": "Adult mountain search-and-rescue team reviewing a map together.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp17-search-and-rescue.webp",
+      "thumbnail": "assets/thumbnails/exp17-search-and-rescue.webp",
+      "hero_dimensions": [
+        553,
+        231
+      ],
+      "thumbnail_dimensions": [
+        320,
+        134
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp17-wildland-firefighter",
+      "exp17-structural-firefighter",
+      "exp17-emergency-dispatcher"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 22,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Search and rescue team member",
+      "search and rescue",
+      "coordination",
+      "emergency worker"
+    ],
+    "ad_teaser": "When someone is missing outdoors, a coordinated search can involve many different trained specialists.",
+    "source_evidence": [
+      {
+        "name": "Washington Emergency Management Division — Search and Rescue Program",
+        "url": "https://mil.wa.gov/search-and-rescue-sar-program",
+        "supports": "Local law enforcement responsibility, volunteer emergency worker structure."
+      }
+    ],
+    "career_details": {
+      "occupation": "Search and rescue team member",
+      "training_pathway": "Organized volunteer or agency training; paid roles may require separate professional qualifications.",
+      "school_subjects": "Geography, environmental science, health, communication",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://mil.wa.gov/search-and-rescue-sar-program"
+    }
+  }
+]

@@ -1,0 +1,1061 @@
+[
+  {
+    "id": "exp19-dental-hygienist",
+    "cycle": 5,
+    "batch": 19,
+    "intended_version": "1.0-expansion-19",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The People Who Help Keep Your Teeth Healthy Before They Hurt",
+    "hook": "A dental appointment can prevent problems that you cannot see in a mirror.",
+    "paragraphs": [
+      "A dental hygienist helps people care for their teeth and gums before small problems become bigger ones. During a visit, a hygienist may examine the mouth, remove hardened deposits from teeth, record changes in gum health and explain ways to care for teeth at home. Some take dental X-rays as part of their work. The dentist and hygienist have different responsibilities, and the exact tasks a hygienist is allowed to perform depend on the state and their qualifications. Good communication matters because patients may be nervous or uncomfortable. A hygienist needs steady hands, attention to detail and the ability to explain information without making someone feel embarrassed. The work combines patient care with the science of how bacteria, food and habits affect oral health.",
+      "In the United States, a common route into dental hygiene is an associate degree from an accredited dental hygiene program. Hygienists must obtain a state license, and Washington has its own education and examination requirements. Biology helps students understand body systems, chemistry connects to tooth decay and prevention, and communication helps with talking to patients. The work can involve repeated hand movements, close contact with patients and long periods in similar positions. Protective equipment and infection prevention are essential. A student who enjoys healthcare but does not want to spend many years in medical school might explore this occupation alongside other allied health professions. It is a career in which helping a person maintain healthy habits can be just as important as operating specialized tools."
+    ],
+    "word_count": 249,
+    "vocabulary": [
+      "oral hygiene",
+      "prevention",
+      "licensure"
+    ],
+    "ticker_text": "A dental appointment can prevent problems that you cannot see in a mirror.",
+    "source_leads": [
+      {
+        "name": "BLS — Dental Hygienists",
+        "url": "https://www.bls.gov/ooh/Healthcare/Dental-hygienists.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Washington Department of Health — Dental Hygienist Licensing",
+        "url": "https://doh.wa.gov/licenses-permits-and-certificates/professions-new-renew-or-update/dental-hygienist/licensing-requirements",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Healthcare career awareness only; verify current state credentials and scope of practice. Not a clinical procedure guide."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 19 (2026-12-06)",
+      "alt": "Dental hygienist wearing protective eyewear and a mask while examining an adult patient.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp19-dental-hygienist.webp",
+      "thumbnail": "assets/thumbnails/exp19-dental-hygienist.webp",
+      "hero_dimensions": [
+        551,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp19-surgical-technologist",
+      "exp19-radiologic-technologist",
+      "exp19-laboratory-technician"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 24,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Dental hygienist",
+      "oral hygiene",
+      "prevention",
+      "licensure"
+    ],
+    "ad_teaser": "A dental appointment can prevent problems that you cannot see in a mirror.",
+    "source_evidence": [
+      {
+        "name": "BLS — Dental Hygienists",
+        "url": "https://www.bls.gov/ooh/Healthcare/Dental-hygienists.htm",
+        "supports": "Preventive care, occupational duties and typical education."
+      },
+      {
+        "name": "Washington Department of Health — Dental Hygienist Licensing",
+        "url": "https://doh.wa.gov/licenses-permits-and-certificates/professions-new-renew-or-update/dental-hygienist/licensing-requirements",
+        "supports": "Washington licensure requirements."
+      }
+    ],
+    "career_details": {
+      "occupation": "Dental hygienist",
+      "training_pathway": "Accredited dental hygiene program, commonly an associate degree, and state licensure.",
+      "school_subjects": "Biology, chemistry, health, communication",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/Healthcare/Dental-hygienists.htm"
+    }
+  },
+  {
+    "id": "exp19-surgical-technologist",
+    "cycle": 5,
+    "batch": 19,
+    "intended_version": "1.0-expansion-19",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Gets an Operating Room Ready Before Surgery Begins?",
+    "hook": "An operation depends on a team that prepares long before the first incision.",
+    "paragraphs": [
+      "When a hospital prepares for surgery, someone must organize the equipment and help keep the operating area free from contamination. Surgical technologists are part of the team responsible for this work. They may arrange instruments and supplies, help prepare the room and pass requested instruments to the surgical team. They also help account for equipment and supplies according to the facility's procedures. Their work supports the people performing the operation; a surgical technologist is not the same as a surgeon or a surgical first assistant. Much of the work depends on anticipating what the team will need and communicating clearly. Every instrument has a purpose, and the order and cleanliness of equipment matter. Careful preparation supports patient safety.",
+      "Many surgical technologists enter the field through a postsecondary surgical technology program, which may award a certificate or an associate degree. Employers may require professional certification, and state requirements differ. Washington lists surgical technologists among its regulated health professions. Biology, health science and technical reading help build useful foundations, while teamwork and attention to detail are important in the operating room. The work often involves standing for long periods, wearing protective clothing and being near blood or other body fluids. Hospital schedules may include weekends or nights. Someone interested in this career should learn about approved training programs and the real demands of working in healthcare. It shows how a person can make an important contribution to surgery without being the doctor performing it."
+    ],
+    "word_count": 242,
+    "vocabulary": [
+      "sterile field",
+      "surgical technology",
+      "certification"
+    ],
+    "ticker_text": "An operation depends on a team that prepares long before the first incision.",
+    "source_leads": [
+      {
+        "name": "BLS — Surgical Assistants and Technologists",
+        "url": "https://www.bls.gov/ooh/healthcare/surgical-technologists.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Washington Department of Health — Licenses and Certificates",
+        "url": "https://doh.wa.gov/licenses-permits-and-certificates",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Healthcare career awareness only; verify current state credentials and scope of practice. Not a clinical procedure guide."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 19 (2026-12-06)",
+      "alt": "Adult surgical technologist in protective clothing organizing instruments in an empty operating room.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp19-surgical-technologist.webp",
+      "thumbnail": "assets/thumbnails/exp19-surgical-technologist.webp",
+      "hero_dimensions": [
+        552,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp19-dental-hygienist",
+      "exp19-radiologic-technologist",
+      "exp19-laboratory-technician"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 24,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Surgical technologist",
+      "sterile field",
+      "surgical technology",
+      "certification"
+    ],
+    "ad_teaser": "An operation depends on a team that prepares long before the first incision.",
+    "source_evidence": [
+      {
+        "name": "BLS — Surgical Assistants and Technologists",
+        "url": "https://www.bls.gov/ooh/healthcare/surgical-technologists.htm",
+        "supports": "Duties, education, certification and schedules."
+      },
+      {
+        "name": "Washington Department of Health — Licenses and Certificates",
+        "url": "https://doh.wa.gov/licenses-permits-and-certificates",
+        "supports": "State lists surgical technologists as a health profession."
+      }
+    ],
+    "career_details": {
+      "occupation": "Surgical technologist",
+      "training_pathway": "Postsecondary surgical technology program; check employer certification and Washington registration requirements.",
+      "school_subjects": "Biology, health science, technical reading, communication",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/healthcare/surgical-technologists.htm"
+    }
+  },
+  {
+    "id": "exp19-radiologic-technologist",
+    "cycle": 5,
+    "batch": 19,
+    "intended_version": "1.0-expansion-19",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The People Who Help Doctors See Inside the Body",
+    "hook": "An image of a broken bone depends on more than pressing a button.",
+    "paragraphs": [
+      "Radiologic technologists use imaging equipment to help healthcare teams see structures inside the body. For example, an X-ray image can show bones that are hidden beneath skin and muscle. A technologist may explain an examination, help position a patient, select the appropriate equipment settings according to established protocols and check that the resulting image is useful. They protect patients and themselves from unnecessary radiation exposure. A radiologist, who is a physician, typically interprets diagnostic images; the technologist focuses on producing them safely and accurately. Some technologists receive further training in specialized imaging methods. Different machines work in different ways: an MRI scanner, for example, does not use X-rays. The career combines scientific knowledge with patient care.",
+      "A typical starting pathway for radiologic technologists is an associate degree in an appropriate radiography program, including supervised clinical experience. Certification and state licensing requirements depend on the location and specialty; Washington has credential requirements for radiologic technologists. Physics helps explain radiation and image formation, biology helps with understanding anatomy, and math supports measurements. A technologist also needs patience when working with people who are injured, frightened or unable to move easily. Hospitals may need imaging services around the clock, and the work can require standing or helping move patients safely. For students interested in both technology and medicine, radiography is an example of a career that connects the two without requiring the same training as a physician."
+    ],
+    "word_count": 234,
+    "vocabulary": [
+      "radiography",
+      "diagnostic imaging",
+      "anatomy"
+    ],
+    "ticker_text": "An image of a broken bone depends on more than pressing a button.",
+    "source_leads": [
+      {
+        "name": "BLS — Radiologic and MRI Technologists",
+        "url": "https://www.bls.gov/ooh/healthcare/radiologic-technologists.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Washington Department of Health — Licenses and Certificates",
+        "url": "https://doh.wa.gov/licenses-permits-and-certificates",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Healthcare career awareness only; verify current state credentials and scope of practice. Not a clinical procedure guide."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 19 (2026-12-06)",
+      "alt": "Radiologic technologist at an imaging workstation with a chest image and an examination room in view.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp19-radiologic-technologist.webp",
+      "thumbnail": "assets/thumbnails/exp19-radiologic-technologist.webp",
+      "hero_dimensions": [
+        551,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp19-dental-hygienist",
+      "exp19-surgical-technologist",
+      "exp19-laboratory-technician"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 24,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Radiologic technologist",
+      "radiography",
+      "diagnostic imaging",
+      "anatomy"
+    ],
+    "ad_teaser": "An image of a broken bone depends on more than pressing a button.",
+    "source_evidence": [
+      {
+        "name": "BLS — Radiologic and MRI Technologists",
+        "url": "https://www.bls.gov/ooh/healthcare/radiologic-technologists.htm",
+        "supports": "Imaging duties, education and safety."
+      },
+      {
+        "name": "Washington Department of Health — Licenses and Certificates",
+        "url": "https://doh.wa.gov/licenses-permits-and-certificates",
+        "supports": "Washington radiologic technologist credential category."
+      }
+    ],
+    "career_details": {
+      "occupation": "Radiologic technologist",
+      "training_pathway": "Associate degree in radiography is typical; clinical training and applicable state credentials or certification.",
+      "school_subjects": "Physics, biology, math, communication",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/healthcare/radiologic-technologists.htm"
+    }
+  },
+  {
+    "id": "exp19-robotics-technician",
+    "cycle": 5,
+    "batch": 19,
+    "intended_version": "1.0-expansion-19",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Fixes the Robot When the Factory Stops Moving?",
+    "hook": "Even a machine designed to work automatically needs people who understand it.",
+    "paragraphs": [
+      "A factory robot might lift a part, move it to another machine or inspect products over and over. When its movements become unreliable, a robotics technician helps figure out what is wrong. A problem might involve a damaged sensor, a worn mechanical component or a communication fault between machines. Technicians may install equipment, test its performance and help maintain robotic systems. They often work with engineers and production teams to keep equipment operating correctly. The job is not always about building humanoid robots; many industrial robots look like mechanical arms or automated machines. Understanding how electricity, mechanical motion and computer controls interact is particularly useful. Troubleshooting means gathering clues and testing explanations instead of simply replacing random parts.",
+      "An associate degree or certificate in mechatronics, industrial automation or electromechanical technology can be a useful entry route. Employers may also offer specialized training on their equipment. In school, algebra, physics, programming and technical drawing help students understand the different pieces of a robotic system. A small classroom robot is a safe way to explore programming concepts, but industrial machines are much larger and more powerful. Technicians must follow equipment isolation and other workplace safety procedures, and they may work shifts in noisy manufacturing environments. A machine malfunction can interrupt an entire production line, so the ability to stay calm and communicate clearly matters. Robotics technicians show how skilled trades and computer technology can overlap in a single occupation."
+    ],
+    "word_count": 237,
+    "vocabulary": [
+      "mechatronics",
+      "sensor",
+      "automation"
+    ],
+    "ticker_text": "Even a machine designed to work automatically needs people who understand it.",
+    "source_leads": [
+      {
+        "name": "BLS — Electromechanical and Mechatronics Technologists and Technicians",
+        "url": "https://www.bls.gov/OOH/architecture-and-engineering/electro-mechanical-technicians.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 19 (2026-12-06)",
+      "alt": "Adult technician inspecting an industrial robotic arm in a factory; conceptual maintenance scene.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp19-robotics-technician.webp",
+      "thumbnail": "assets/thumbnails/exp19-robotics-technician.webp",
+      "hero_dimensions": [
+        551,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp19-network-administrator",
+      "exp19-digital-forensics"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 24,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Robotics technician",
+      "mechatronics",
+      "sensor",
+      "automation"
+    ],
+    "ad_teaser": "Even a machine designed to work automatically needs people who understand it.",
+    "source_evidence": [
+      {
+        "name": "BLS — Electromechanical and Mechatronics Technologists and Technicians",
+        "url": "https://www.bls.gov/OOH/architecture-and-engineering/electro-mechanical-technicians.htm",
+        "supports": "Robotic and electromechanical system operation, testing and maintenance."
+      }
+    ],
+    "career_details": {
+      "occupation": "Robotics technician",
+      "training_pathway": "Mechatronics or industrial automation certificate or associate degree; employer equipment training.",
+      "school_subjects": "Algebra, physics, programming, technical drawing",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/OOH/architecture-and-engineering/electro-mechanical-technicians.htm"
+    }
+  },
+  {
+    "id": "exp19-network-administrator",
+    "cycle": 5,
+    "batch": 19,
+    "intended_version": "1.0-expansion-19",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Keeps Hundreds of Computers Connected at the Same Time?",
+    "hook": "A school full of connected devices needs more than a collection of Wi-Fi passwords.",
+    "paragraphs": [
+      "When students open a website, share a file or sign in to a computer, many pieces of technology may be working together behind the scenes. Network and computer systems administrators help maintain the networks and systems that allow people to use these services. Their duties can include configuring equipment, monitoring reliability, managing access and helping resolve problems. If several classrooms lose their internet connection at once, the cause may be somewhere other than the individual computers. Administrators use information from the network to narrow down possible explanations. They may also help install updates and protect systems against unauthorized access. The goal is to keep technology available for the people who depend on it while protecting information that should remain private.",
+      "Many employers seek a bachelor's degree in information technology or a related field, although some positions accept relevant experience, certificates or other education. Technical support jobs can provide experience for someone working toward administration. Computer science, math and technical writing help develop the skills needed to troubleshoot and document changes. A network administrator must also work responsibly with permissions and sensitive information; being able to change a setting does not mean someone is authorized to do so. The job can involve evening maintenance or responding to unexpected outages. A school, hospital, warehouse or business may all depend on reliable computer systems. Students who enjoy solving technology problems can explore networking using their own classroom practice environments rather than experimenting on systems they do not have permission to access."
+    ],
+    "word_count": 248,
+    "vocabulary": [
+      "network",
+      "access control",
+      "systems administration"
+    ],
+    "ticker_text": "A school full of connected devices needs more than a collection of Wi-Fi passwords.",
+    "source_leads": [
+      {
+        "name": "BLS — Network and Computer Systems Administrators",
+        "url": "https://www.bls.gov/ooh/Computer-and-Information-Technology/Network-and-Computer-Systems-Administrators.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 19 (2026-12-06)",
+      "alt": "Adult network administrator with laptop beside server racks and network cables.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp19-network-administrator.webp",
+      "thumbnail": "assets/thumbnails/exp19-network-administrator.webp",
+      "hero_dimensions": [
+        552,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp19-robotics-technician",
+      "exp19-digital-forensics"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 24,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Network and computer systems administrator",
+      "network",
+      "access control",
+      "systems administration"
+    ],
+    "ad_teaser": "A school full of connected devices needs more than a collection of Wi-Fi passwords.",
+    "source_evidence": [
+      {
+        "name": "BLS — Network and Computer Systems Administrators",
+        "url": "https://www.bls.gov/ooh/Computer-and-Information-Technology/Network-and-Computer-Systems-Administrators.htm",
+        "supports": "Network maintenance, security and education pathways."
+      }
+    ],
+    "career_details": {
+      "occupation": "Network and computer systems administrator",
+      "training_pathway": "Information technology education, commonly a bachelor’s degree; some positions accept certificates and relevant experience.",
+      "school_subjects": "Computer science, math, technical writing, communication",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/Computer-and-Information-Technology/Network-and-Computer-Systems-Administrators.htm"
+    }
+  },
+  {
+    "id": "exp19-digital-forensics",
+    "cycle": 5,
+    "batch": 19,
+    "intended_version": "1.0-expansion-19",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Digital Detectives Who Follow Clues Inside Computers",
+    "hook": "A missing file or suspicious message can leave traces that help explain what happened.",
+    "paragraphs": [
+      "Digital forensics analysts examine electronic information as part of authorized investigations. They may work with computer storage, records of system activity or other digital evidence to help reconstruct events. Imagine a business that discovers a computer has been used in an unexpected way. An analyst might need to determine which records are relevant and explain what those records do and do not show. The work requires protecting evidence from accidental changes and keeping a record of how it has been handled. A digital clue does not automatically prove who was responsible, so analysts must avoid jumping to conclusions. They may write reports that help other investigators, lawyers or organization leaders understand their findings. Accuracy and accountability are essential.",
+      "Training pathways can include computer science, cybersecurity, information technology or specialized digital forensics programs. Some employers expect a bachelor's degree, technical experience or professional certifications; qualifications vary with the type of investigation. In school, logical reasoning, computer science and writing are useful because evidence must be examined carefully and explained clearly. The work may involve private or upsetting information, deadlines and detailed records. An analyst must have appropriate legal or organizational authorization before examining someone else's device or account. Curiosity about technology is useful, but respecting privacy and the limits of permission is part of the profession. Students can learn the general concepts through simulated evidence and fictional scenarios, without attempting to access real accounts or data belonging to other people."
+    ],
+    "word_count": 239,
+    "vocabulary": [
+      "digital evidence",
+      "chain of custody",
+      "authorization"
+    ],
+    "ticker_text": "A missing file or suspicious message can leave traces that help explain what happened.",
+    "source_leads": [
+      {
+        "name": "O*NET — Digital Forensics Analysts",
+        "url": "https://www.onetonline.org/link/details/15-1299.06",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Authorized evidence handling only; privacy and legal requirements vary."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 19 (2026-12-06)",
+      "alt": "Adult digital forensics analyst examining a storage device in a controlled computer lab.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp19-digital-forensics.webp",
+      "thumbnail": "assets/thumbnails/exp19-digital-forensics.webp",
+      "hero_dimensions": [
+        551,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp19-robotics-technician",
+      "exp19-network-administrator"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 24,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Digital forensics analyst",
+      "digital evidence",
+      "chain of custody",
+      "authorization"
+    ],
+    "ad_teaser": "A missing file or suspicious message can leave traces that help explain what happened.",
+    "source_evidence": [
+      {
+        "name": "O*NET — Digital Forensics Analysts",
+        "url": "https://www.onetonline.org/link/details/15-1299.06",
+        "supports": "Evidence analysis, preservation and occupational skills."
+      }
+    ],
+    "career_details": {
+      "occupation": "Digital forensics analyst",
+      "training_pathway": "Computer science, cybersecurity or digital forensics education; experience and credentials vary by employer.",
+      "school_subjects": "Computer science, logic, writing, civics",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.onetonline.org/link/details/15-1299.06"
+    }
+  },
+  {
+    "id": "exp19-game-designer",
+    "cycle": 5,
+    "batch": 19,
+    "intended_version": "1.0-expansion-19",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Decides What Makes a Video Game Fun to Play?",
+    "hook": "A great game needs carefully designed rules, not just impressive graphics.",
+    "paragraphs": [
+      "Imagine a platform game where the player cannot quite jump far enough to reach the next ledge. Someone has to decide whether that jump is a satisfying challenge or an impossible obstacle. Video game designers work on rules, levels, goals, challenges and other features that shape how a game feels to play. A designer may sketch a level, write a description of how a new feature should work or study what happens during a playtest. Programmers, artists, sound specialists and designers often collaborate to make the finished experience. Some people have several roles on a small project, while larger studios may divide the work among specialized teams. Playing games can provide ideas, but designing games also requires making decisions, testing assumptions and revising work.",
+      "There is more than one way to build toward a game design career. People may study game design, computer science, interactive media or another related subject, while developing a portfolio of playable projects. Requirements vary by studio and specialty. Math helps with scoring and balancing game rules, language arts helps with stories and instructions, and art helps designers communicate visual ideas. A classroom game made with simple tools can demonstrate thoughtful design even if it has no expensive graphics. Professional game development can involve deadlines, repeated revisions and disagreements about which features to keep. Designers need to listen to feedback and explain their choices. For students who enjoy games, the career offers a different challenge: creating an experience that other people can understand and enjoy."
+    ],
+    "word_count": 249,
+    "vocabulary": [
+      "game mechanics",
+      "playtest",
+      "portfolio"
+    ],
+    "ticker_text": "A great game needs carefully designed rules, not just impressive graphics.",
+    "source_leads": [
+      {
+        "name": "O*NET — Video Game Designers",
+        "url": "https://www.onetonline.org/link/summary/15-1255.01",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 19 (2026-12-06)",
+      "alt": "Adult game designer sketching a level with a colorful game world visible on a monitor.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp19-game-designer.webp",
+      "thumbnail": "assets/thumbnails/exp19-game-designer.webp",
+      "hero_dimensions": [
+        551,
+        230
+      ],
+      "thumbnail_dimensions": [
+        320,
+        134
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp19-prop-maker",
+      "exp19-animator"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 24,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Video game designer",
+      "game mechanics",
+      "playtest",
+      "portfolio"
+    ],
+    "ad_teaser": "A great game needs carefully designed rules, not just impressive graphics.",
+    "source_evidence": [
+      {
+        "name": "O*NET — Video Game Designers",
+        "url": "https://www.onetonline.org/link/summary/15-1255.01",
+        "supports": "Game mechanics, design documents and playtest planning."
+      }
+    ],
+    "career_details": {
+      "occupation": "Video game designer",
+      "training_pathway": "Game design, interactive media or related education; a portfolio of tested projects can demonstrate skills.",
+      "school_subjects": "Math, language arts, art, computer science",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.onetonline.org/link/summary/15-1255.01"
+    }
+  },
+  {
+    "id": "exp19-prop-maker",
+    "cycle": 5,
+    "batch": 19,
+    "intended_version": "1.0-expansion-19",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Builds the Objects That Make Imaginary Worlds Look Real?",
+    "hook": "A movie artifact can look like ancient metal even when it was built in a modern workshop.",
+    "paragraphs": [
+      "A fantasy movie may show an elaborate helmet, a glowing crystal or an object that seems to have survived hundreds of years. A prop maker helps create physical objects used in productions such as film, television and theatre. The maker may interpret a drawing or script, choose materials, build a model and adjust its appearance to fit the story. A prop needs to look convincing from the intended viewing distance, but its weight, durability and how it will be handled also matter. A stage object may need to be visible to people sitting far away, while a film prop may be examined in a close-up. Prop makers often work with designers and other production departments to turn a creative idea into something that can actually be used.",
+      "Useful preparation can include theatre technology, model making, sculpture, fabrication or other art and design training. Experience in a supervised workshop and a portfolio of completed objects may help someone enter the field. Education routes and job titles vary, and professional productions may hire people for specific projects. Geometry helps with shapes and proportions, art helps with color and texture, and technical reading helps with interpreting designs. Working with tools, paints and adhesives requires appropriate training, ventilation and protection. Deadlines and changing creative decisions can make the work demanding. Students interested in props can begin with safe classroom materials such as paper or cardboard. This occupation shows that a practical craft skill can be a vital part of a large creative production."
+    ],
+    "word_count": 249,
+    "vocabulary": [
+      "prop",
+      "fabrication",
+      "scale"
+    ],
+    "ticker_text": "A movie artifact can look like ancient metal even when it was built in a modern workshop.",
+    "source_leads": [
+      {
+        "name": "ScreenSkills — Prop Maker",
+        "url": "https://www.screenskills.com/job-profiles/browse/creative-industries/crossover-roles/prop-maker-creative-industries/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "UK National Careers Service — Prop Maker",
+        "url": "https://nationalcareers.service.gov.uk/job-profiles/prop-maker",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "UK role references used for general craft duties; verify U.S. training pathways independently."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 19 (2026-12-06)",
+      "alt": "Adult prop maker detailing a fictional decorative helmet in a workshop.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp19-prop-maker.webp",
+      "thumbnail": "assets/thumbnails/exp19-prop-maker.webp",
+      "hero_dimensions": [
+        552,
+        230
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp19-game-designer",
+      "exp19-animator"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 24,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Film and theatre prop maker",
+      "prop",
+      "fabrication",
+      "scale"
+    ],
+    "ad_teaser": "A movie artifact can look like ancient metal even when it was built in a modern workshop.",
+    "source_evidence": [
+      {
+        "name": "ScreenSkills — Prop Maker",
+        "url": "https://www.screenskills.com/job-profiles/browse/creative-industries/crossover-roles/prop-maker-creative-industries/",
+        "supports": "Prop fabrication, materials and creative production tasks; UK industry source."
+      },
+      {
+        "name": "UK National Careers Service — Prop Maker",
+        "url": "https://nationalcareers.service.gov.uk/job-profiles/prop-maker",
+        "supports": "Workshop settings and training routes; local U.S. requirements vary."
+      }
+    ],
+    "career_details": {
+      "occupation": "Film and theatre prop maker",
+      "training_pathway": "Theatre technology, model making, art or fabrication training; workshop experience and portfolio.",
+      "school_subjects": "Art, geometry, design, technical reading",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.screenskills.com/job-profiles/browse/creative-industries/crossover-roles/prop-maker-creative-industries/"
+    }
+  },
+  {
+    "id": "exp19-animator",
+    "cycle": 5,
+    "batch": 19,
+    "intended_version": "1.0-expansion-19",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Artists Who Make a Drawing Learn to Run",
+    "hook": "A character that moves naturally needs more than a collection of attractive pictures.",
+    "paragraphs": [
+      "An animator creates the movement that makes a character or object seem alive on a screen. In a game or animated film, the animator might study how a person walks, plan the important poses and adjust the movement between them. Timing can change the meaning of an action: a quick turn may suggest surprise, while a slow movement can suggest tiredness or caution. Some animators work with drawings, others move three-dimensional digital models, and some use physical objects in stop-motion productions. The animator usually works with other creative specialists who design characters, build scenes or produce sound. A short movement may require many adjustments before it feels believable. Even exaggerated cartoon motion benefits from an understanding of how real objects move.",
+      "A bachelor's degree in animation, computer graphics, fine arts or a related area is a common professional pathway. A strong portfolio or demonstration reel showing finished animation is also useful, and training routes differ by employer and specialty. Art helps with shape and expression, physics helps with movement, and storytelling helps explain what an action should communicate. Digital skills are important in many animation jobs, but drawing and observation can be valuable even with simple tools. Animators may spend long periods working at a computer and revising scenes based on feedback. A student can practice by making a short bouncing-ball animation or a few drawings of a character walking. The occupation combines creativity with patient, detailed problem-solving."
+    ],
+    "word_count": 238,
+    "vocabulary": [
+      "animation",
+      "timing",
+      "demonstration reel"
+    ],
+    "ticker_text": "A character that moves naturally needs more than a collection of attractive pictures.",
+    "source_leads": [
+      {
+        "name": "BLS — Special Effects Artists and Animators",
+        "url": "https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 19 (2026-12-06)",
+      "alt": "Adult animator using a pen display to refine a character run cycle.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp19-animator.webp",
+      "thumbnail": "assets/thumbnails/exp19-animator.webp",
+      "hero_dimensions": [
+        551,
+        230
+      ],
+      "thumbnail_dimensions": [
+        320,
+        134
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp19-game-designer",
+      "exp19-prop-maker"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 24,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Animator",
+      "animation",
+      "timing",
+      "demonstration reel"
+    ],
+    "ad_teaser": "A character that moves naturally needs more than a collection of attractive pictures.",
+    "source_evidence": [
+      {
+        "name": "BLS — Special Effects Artists and Animators",
+        "url": "https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm",
+        "supports": "Animation work, teamwork, education and portfolios."
+      }
+    ],
+    "career_details": {
+      "occupation": "Animator",
+      "training_pathway": "Animation, graphics or fine arts education, commonly a bachelor’s degree; portfolio or reel.",
+      "school_subjects": "Art, physics, storytelling, computer technology",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/arts-and-design/multimedia-artists-and-animators.htm"
+    }
+  },
+  {
+    "id": "exp19-geological-technician",
+    "cycle": 5,
+    "batch": 19,
+    "intended_version": "1.0-expansion-19",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Helps Scientists Read the History Hidden in Rock Samples?",
+    "hook": "A cylinder of rock can carry information about a place far below the ground.",
+    "paragraphs": [
+      "A geological technician helps scientists and engineers collect and organize information about Earth materials. Depending on the project, the technician may record observations at a field site, label rock or sediment samples, use instruments or help prepare materials for laboratory testing. A sample taken from a particular depth is more useful when its location and other details are recorded correctly. Technicians may help with projects involving natural resources, environmental studies or construction investigations. Their observations can help specialists understand the ground beneath a proposed project or the characteristics of a local rock formation. Not every technician works outdoors every day; some spend much of their time handling data and samples in a laboratory. Careful labeling and measurement make the information useful to the whole team.",
+      "An associate degree or other postsecondary training in applied science or a related technology is a typical starting route, although more technical positions may require a bachelor's degree. Earth science, chemistry, math and geography provide useful background for understanding samples and maps. Field assignments can involve remote sites, rough terrain, weather and industrial equipment, so workers need appropriate training and safety procedures. The work also requires accurate records and clear communication. A student in Central Washington can begin to notice the different rock formations visible in the landscape, although collecting samples requires permission and attention to safety. Geological technology connects that interest in rocks and landforms to the practical work of collecting evidence that scientists and engineers can use."
+    ],
+    "word_count": 244,
+    "vocabulary": [
+      "geology",
+      "core sample",
+      "field observation"
+    ],
+    "ticker_text": "A cylinder of rock can carry information about a place far below the ground.",
+    "source_leads": [
+      {
+        "name": "BLS — Geological and Hydrologic Technicians",
+        "url": "https://www.bls.gov/ooh/life-physical-and-social-science/geological-and-petroleum-technicians.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 19 (2026-12-06)",
+      "alt": "Adult geological technician examining rock core samples at an outdoor field site.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp19-geological-technician.webp",
+      "thumbnail": "assets/thumbnails/exp19-geological-technician.webp",
+      "hero_dimensions": [
+        551,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp19-laboratory-technician",
+      "exp19-wildlife-biologist"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 24,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Geological technician",
+      "geology",
+      "core sample",
+      "field observation"
+    ],
+    "ad_teaser": "A cylinder of rock can carry information about a place far below the ground.",
+    "source_evidence": [
+      {
+        "name": "BLS — Geological and Hydrologic Technicians",
+        "url": "https://www.bls.gov/ooh/life-physical-and-social-science/geological-and-petroleum-technicians.htm",
+        "supports": "Sample collection, technical work and education."
+      }
+    ],
+    "career_details": {
+      "occupation": "Geological technician",
+      "training_pathway": "Applied science or geological technology associate degree is typical; more technical roles may require a bachelor’s degree.",
+      "school_subjects": "Earth science, chemistry, math, geography",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/life-physical-and-social-science/geological-and-petroleum-technicians.htm"
+    }
+  },
+  {
+    "id": "exp19-laboratory-technician",
+    "cycle": 5,
+    "batch": 19,
+    "intended_version": "1.0-expansion-19",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Tests the Sample After It Leaves the Doctor’s Office?",
+    "hook": "A small labeled tube can help a healthcare team answer an important question.",
+    "paragraphs": [
+      "When a healthcare provider orders a laboratory test, the sample may travel to a room filled with instruments, computers and carefully labeled containers. A clinical laboratory technician helps perform tests on specimens and record results according to established procedures. The exact duties depend on the workplace and the worker's qualifications. A technician might prepare a sample, operate testing equipment or check that a test system is functioning correctly. Correct labeling is especially important because results must be connected to the correct patient. Laboratory workers also follow quality checks so that a machine or sample problem does not quietly create an unreliable result. Their findings help healthcare professionals make decisions, but the technician does not independently diagnose a patient or prescribe treatment.",
+      "Clinical laboratory technicians often complete an associate degree in clinical laboratory science, while clinical laboratory technologists commonly need a bachelor's degree. Certification, licensing and employer requirements vary. Biology helps explain cells and microorganisms, chemistry connects to the substances being measured, and math helps with interpreting numerical results. Careful technical reading and good recordkeeping are also essential. The work may involve contact with infectious specimens, repeated tasks, protective equipment and evening or weekend shifts. Students should explore laboratory science through supervised school activities rather than handling potentially infectious materials. A clinical laboratory career can appeal to someone interested in healthcare who also enjoys careful experiments, specialized equipment and finding answers through measurement."
+    ],
+    "word_count": 232,
+    "vocabulary": [
+      "specimen",
+      "quality control",
+      "clinical laboratory"
+    ],
+    "ticker_text": "A small labeled tube can help a healthcare team answer an important question.",
+    "source_leads": [
+      {
+        "name": "BLS — Clinical Laboratory Technologists and Technicians",
+        "url": "https://www.bls.gov/ooh/healthcare/clinical-laboratory-technologists-and-technicians.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Healthcare career awareness only; verify current state credentials and scope of practice. Not a clinical procedure guide."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 19 (2026-12-06)",
+      "alt": "Adult clinical laboratory technician using a pipette near labeled specimen tubes in a laboratory.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp19-laboratory-technician.webp",
+      "thumbnail": "assets/thumbnails/exp19-laboratory-technician.webp",
+      "hero_dimensions": [
+        552,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp19-dental-hygienist",
+      "exp19-surgical-technologist",
+      "exp19-radiologic-technologist"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 24,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Clinical laboratory technician",
+      "specimen",
+      "quality control",
+      "clinical laboratory"
+    ],
+    "ad_teaser": "A small labeled tube can help a healthcare team answer an important question.",
+    "source_evidence": [
+      {
+        "name": "BLS — Clinical Laboratory Technologists and Technicians",
+        "url": "https://www.bls.gov/ooh/healthcare/clinical-laboratory-technologists-and-technicians.htm",
+        "supports": "Sample testing, safety, associate and bachelor’s degree distinctions."
+      }
+    ],
+    "career_details": {
+      "occupation": "Clinical laboratory technician",
+      "training_pathway": "Clinical laboratory science associate degree for technician roles; verify applicable credentials and employer requirements.",
+      "school_subjects": "Biology, chemistry, math, technical reading",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/healthcare/clinical-laboratory-technologists-and-technicians.htm"
+    }
+  },
+  {
+    "id": "exp19-wildlife-biologist",
+    "cycle": 5,
+    "batch": 19,
+    "intended_version": "1.0-expansion-19",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "How Do Scientists Learn Where Wild Animals Go?",
+    "hook": "Watching one animal can help answer a much larger question about a population.",
+    "paragraphs": [
+      "Wildlife biologists study animals and how they interact with their surroundings. A biologist might help estimate how many animals live in an area, study changes in their habitat or use location data to investigate movement patterns. The work may involve binoculars and field notebooks as well as maps, computer models and information from other researchers. A wildlife biologist needs to think about whether observations are representative of the wider population. Seeing several elk near a road, for example, does not necessarily mean the entire region contains more elk than last year. Some projects help land managers understand how changes in habitat, disease or human activity affect wildlife. The research may involve cooperation with government agencies, universities, landowners and Tribal natural resource programs.",
+      "A bachelor's degree in wildlife biology, zoology, ecology or a related field is a typical entry route, while advanced research roles may require a graduate degree. Biology helps explain animal behavior, math helps with population estimates, and geography and computer mapping help with studying habitats. Fieldwork can involve early mornings, difficult weather and remote terrain, while reports and data analysis may occupy much of the rest of the job. Research involving animal handling requires appropriate permissions, training and ethical procedures. Students can explore wildlife observation by watching animals from a safe distance and recording what they notice without disturbing them. The forests, shrublands and rivers of Central Washington offer many opportunities to become curious about how animals live and how their habitats change."
+    ],
+    "word_count": 245,
+    "vocabulary": [
+      "habitat",
+      "population",
+      "ecology"
+    ],
+    "ticker_text": "Watching one animal can help answer a much larger question about a population.",
+    "source_leads": [
+      {
+        "name": "BLS — Zoologists and Wildlife Biologists",
+        "url": "https://www.bls.gov/OOH/life-physical-and-social-science/zoologists-and-wildlife-biologists.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Review local wildlife and Tribal natural resource context if adding specific regional examples."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 19 (2026-12-06)",
+      "alt": "Adult wildlife biologist using binoculars to observe elk from a distance in a mountain meadow.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp19-wildlife-biologist.webp",
+      "thumbnail": "assets/thumbnails/exp19-wildlife-biologist.webp",
+      "hero_dimensions": [
+        551,
+        229
+      ],
+      "thumbnail_dimensions": [
+        320,
+        133
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp19-geological-technician",
+      "exp19-laboratory-technician"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 24,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Wildlife biologist",
+      "habitat",
+      "population",
+      "ecology"
+    ],
+    "ad_teaser": "Watching one animal can help answer a much larger question about a population.",
+    "source_evidence": [
+      {
+        "name": "BLS — Zoologists and Wildlife Biologists",
+        "url": "https://www.bls.gov/OOH/life-physical-and-social-science/zoologists-and-wildlife-biologists.htm",
+        "supports": "Wildlife research, population tracking, mapping and educational pathways."
+      }
+    ],
+    "career_details": {
+      "occupation": "Wildlife biologist",
+      "training_pathway": "Bachelor’s degree in wildlife biology, ecology or related field; graduate education for some research roles.",
+      "school_subjects": "Biology, math, geography, computer mapping",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/OOH/life-physical-and-social-science/zoologists-and-wildlife-biologists.htm"
+    }
+  }
+]

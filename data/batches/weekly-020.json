@@ -1,0 +1,1060 @@
+[
+  {
+    "id": "exp20-locomotive-engineer",
+    "cycle": 5,
+    "batch": 20,
+    "intended_version": "1.0-expansion-20",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Drives a Train That Can Stretch for Miles?",
+    "hook": "A locomotive engineer controls a vehicle whose stopping distance can be much longer than a car’s.",
+    "paragraphs": [
+      "A locomotive engineer operates the engines that move freight or passenger trains along railroad tracks. From the cab, the engineer monitors speed, signals, instruments and changing track conditions. A freight train may carry hundreds of containers, vehicles or loads of agricultural products. Its weight and length affect how it responds when the engineer changes speed. Engineers communicate with conductors and dispatchers and must follow railroad operating rules. They cannot simply steer around an obstacle like a driver on a highway. The route is determined by tracks and switches, and safe operation depends on planning ahead. In Washington, trains help move goods between inland communities and ports, making railroad work part of a much larger transportation network.",
+      "Many locomotive engineers begin in another railroad occupation and gain experience before completing employer training and the required federal certification process. A university degree is not the typical entry requirement, but technical reading, math and communication are valuable. Physics helps explain momentum and braking, while geography helps students understand transportation routes. Railroad operations can continue through nights, holidays and difficult weather, so schedules may be irregular and workers may spend time away from home. Engineers must remain alert for long periods and meet applicable fitness and safety requirements. Students interested in trains can explore railroad history, transportation maps and model railways without entering railroad property. This career involves much more than enjoying trains: it demands reliable judgment, patience and responsibility for an enormous moving system."
+    ],
+    "word_count": 241,
+    "vocabulary": [
+      "momentum",
+      "locomotive",
+      "certification"
+    ],
+    "ticker_text": "A locomotive engineer controls a vehicle whose stopping distance can be much longer than a car’s.",
+    "source_leads": [
+      {
+        "name": "BLS — Railroad Workers",
+        "url": "https://www.bls.gov/OOH/transportation-and-material-moving/railroad-occupations.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Verify current jurisdiction-specific licensing, certification or authorization before publication.",
+      "Verify illustrative equipment and workplace safety with a qualified occupational reviewer."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 20 (2026-12-06)",
+      "alt": "Adult locomotive engineer at the controls of a train cab.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp20-locomotive-engineer.webp",
+      "thumbnail": "assets/thumbnails/exp20-locomotive-engineer.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp20-tugboat-captain",
+      "exp20-marine-mechanic"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 25,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Locomotive engineer",
+      "momentum",
+      "locomotive",
+      "certification"
+    ],
+    "ad_teaser": "A locomotive engineer controls a vehicle whose stopping distance can be much longer than a car’s.",
+    "source_evidence": [
+      {
+        "name": "BLS — Railroad Workers",
+        "url": "https://www.bls.gov/OOH/transportation-and-material-moving/railroad-occupations.htm",
+        "supports": "Duties, railroad training and federal certification."
+      }
+    ],
+    "career_details": {
+      "occupation": "Locomotive engineer",
+      "training_pathway": "Railroad employment and experience, employer training and required FRA certification.",
+      "school_subjects": "Physics, math, geography, technical reading",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/OOH/transportation-and-material-moving/railroad-occupations.htm"
+    }
+  },
+  {
+    "id": "exp20-tugboat-captain",
+    "cycle": 5,
+    "batch": 20,
+    "intended_version": "1.0-expansion-20",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Small Boat That Helps Move an Enormous Ship",
+    "hook": "A powerful tugboat helps vessels maneuver where there is little room for mistakes.",
+    "paragraphs": [
+      "A tugboat captain directs a relatively compact but powerful vessel that can assist ships, move barges or perform other towing work. In a busy harbor, a large ship may have limited room to turn and respond slowly to changes in movement. Tug crews help manage these movements in coordination with other mariners. The captain watches currents, weather, vessel traffic and navigation instruments while communicating with the crew. Some tugs operate in coastal waters, while others work on rivers or in ports. The captain is responsible for more than steering: planning the work, monitoring conditions and maintaining safe communication are important parts of the job. A tugboat is a useful example of how teamwork and mechanical power can help move cargo across the world.",
+      "A person interested in becoming a tugboat captain may start in a deck crew position, build documented experience at sea and complete approved training and assessments. In the United States, the Coast Guard issues merchant mariner credentials and relevant towing vessel endorsements. Requirements depend on the vessel and waters involved. Math and geography support navigation, physics helps explain forces and currents, and clear communication is essential. Work may involve overnight watches, rough weather, heavy equipment and extended periods away from home. Mariners must learn emergency procedures and follow safety rules around moving vessels and equipment. A maritime career is one possible alternative to a traditional college pathway, although maritime academies also offer degree routes. Students can explore the field by studying how ports and river transportation systems operate."
+    ],
+    "word_count": 251,
+    "vocabulary": [
+      "towing vessel",
+      "current",
+      "mariner credential"
+    ],
+    "ticker_text": "A powerful tugboat helps vessels maneuver where there is little room for mistakes.",
+    "source_leads": [
+      {
+        "name": "BLS — Water Transportation Workers",
+        "url": "https://www.bls.gov/ooh/transportation-and-material-moving/water-transportation-occupations.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "US Coast Guard — Towing Vessel Endorsements",
+        "url": "https://www.dco.uscg.mil/nmc/exams/towing-vessel-endorsements/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Verify current jurisdiction-specific licensing, certification or authorization before publication.",
+      "Verify illustrative equipment and workplace safety with a qualified occupational reviewer."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 20 (2026-12-06)",
+      "alt": "Adult tugboat captain in a wheelhouse overlooking a harbor.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp20-tugboat-captain.webp",
+      "thumbnail": "assets/thumbnails/exp20-tugboat-captain.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp20-locomotive-engineer",
+      "exp20-marine-mechanic"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 25,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Tugboat captain",
+      "towing vessel",
+      "current",
+      "mariner credential"
+    ],
+    "ad_teaser": "A powerful tugboat helps vessels maneuver where there is little room for mistakes.",
+    "source_evidence": [
+      {
+        "name": "BLS — Water Transportation Workers",
+        "url": "https://www.bls.gov/ooh/transportation-and-material-moving/water-transportation-occupations.htm",
+        "supports": "Maritime duties, training and work schedules."
+      },
+      {
+        "name": "US Coast Guard — Towing Vessel Endorsements",
+        "url": "https://www.dco.uscg.mil/nmc/exams/towing-vessel-endorsements/",
+        "supports": "Specialized towing credential categories."
+      }
+    ],
+    "career_details": {
+      "occupation": "Tugboat captain",
+      "training_pathway": "Maritime experience, approved training and applicable US Coast Guard credentials and towing endorsements.",
+      "school_subjects": "Math, geography, physics, communication",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/transportation-and-material-moving/water-transportation-occupations.htm"
+    }
+  },
+  {
+    "id": "exp20-marine-mechanic",
+    "cycle": 5,
+    "batch": 20,
+    "intended_version": "1.0-expansion-20",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Fixes a Boat When Its Engine Will Not Start?",
+    "hook": "A boat engine must work reliably in an environment where water creates extra challenges.",
+    "paragraphs": [
+      "A marine mechanic services and repairs boats and their mechanical systems. A customer might bring in a boat that starts poorly, loses power or has an unreliable steering system. The mechanic gathers information about the problem and inspects the equipment to determine what needs repair. Work can involve engines, fuel systems, electrical components, propellers and other boat equipment. Water creates special challenges because moisture and corrosion can damage parts. Some mechanics work mainly on outboard motors, while others work with larger inboard engines or additional marine systems. A boat that runs well at a dock may still need careful testing before it is ready for normal operation. The job combines the problem solving of a vehicle mechanic with an understanding of the conditions boats encounter.",
+      "Marine mechanics may learn through a technical college program, employer training or manufacturer courses. A high school diploma or equivalent is a common starting point, and more specialized equipment can require additional training. Physics helps explain engines and mechanical motion, electricity connects to troubleshooting, and math supports measurements. Reading technical instructions is important because different engine models have different requirements. The work can involve noise, awkward positions, fuel, heavy parts and busy seasonal schedules. Shops use safety procedures to manage these risks, and work on running engines requires trained supervision. Someone who likes repairing RC vehicles or understanding mechanical systems might find marine technology interesting. Students can explore engine models and classroom electrical projects safely while learning the basic ideas behind the machines that power boats."
+    ],
+    "word_count": 251,
+    "vocabulary": [
+      "corrosion",
+      "outboard motor",
+      "diagnostics"
+    ],
+    "ticker_text": "A boat engine must work reliably in an environment where water creates extra challenges.",
+    "source_leads": [
+      {
+        "name": "BLS — Small Engine Mechanics",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/small-engine-mechanics.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Verify illustrative equipment and workplace safety with a qualified occupational reviewer."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 20 (2026-12-06)",
+      "alt": "Adult marine mechanic examining an outboard engine in a boatyard.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp20-marine-mechanic.webp",
+      "thumbnail": "assets/thumbnails/exp20-marine-mechanic.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp20-locomotive-engineer",
+      "exp20-tugboat-captain"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 25,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Marine mechanic",
+      "corrosion",
+      "outboard motor",
+      "diagnostics"
+    ],
+    "ad_teaser": "A boat engine must work reliably in an environment where water creates extra challenges.",
+    "source_evidence": [
+      {
+        "name": "BLS — Small Engine Mechanics",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/small-engine-mechanics.htm",
+        "supports": "Motorboat mechanics, equipment repair and training."
+      }
+    ],
+    "career_details": {
+      "occupation": "Marine mechanic",
+      "training_pathway": "Marine service technical training or employer training; manufacturer-specific courses may be helpful.",
+      "school_subjects": "Physics, electricity, math, technical reading",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/small-engine-mechanics.htm"
+    }
+  },
+  {
+    "id": "exp20-cnc-machinist",
+    "cycle": 5,
+    "batch": 20,
+    "intended_version": "1.0-expansion-20",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Machines That Turn a Digital Drawing Into a Metal Part",
+    "hook": "Precision manufacturing connects a computer design to a real object.",
+    "paragraphs": [
+      "A CNC machinist uses computer numerical control equipment to create parts with carefully specified shapes and dimensions. A machine might produce a bracket for an aircraft, a component for a medical device or a replacement piece for industrial equipment. The machinist reads technical drawings, prepares the machine for the assigned work and checks whether the resulting part meets its specifications. Computer programs guide the movement of cutting tools, but people still need to understand materials, tools and measurements. Even a small difference in a part’s size can matter when it must fit into a larger machine. A tolerance describes how much variation a design allows. Machinists use precision measuring equipment to compare finished pieces with their intended dimensions and identify problems before parts are sent onward.",
+      "Students interested in CNC machining can explore technical college certificates, apprenticeships and employer training. Some machinists first learn conventional machine tools before specializing in computer controlled equipment. Geometry and algebra help with dimensions and coordinates, while computer aided design connects to digital drawings. Technical reading helps workers interpret instructions and specifications accurately. Machine shops may involve noise, metal chips, coolants and powerful moving equipment, so guards and approved safety procedures are essential. Students should practice with supervised classroom tools rather than attempting industrial machining independently. Designing a simple object in a computer modeling program is a useful introduction to the thinking behind manufacturing. CNC machinists show how a person can combine computer skills with hands-on craftsmanship to make physical objects that other people depend on."
+    ],
+    "word_count": 251,
+    "vocabulary": [
+      "CNC",
+      "tolerance",
+      "CAD"
+    ],
+    "ticker_text": "Precision manufacturing connects a computer design to a real object.",
+    "source_leads": [
+      {
+        "name": "BLS — Machinists and Tool and Die Makers",
+        "url": "https://www.bls.gov/ooh/production/machinists-and-tool-and-die-makers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Verify illustrative equipment and workplace safety with a qualified occupational reviewer."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 20 (2026-12-06)",
+      "alt": "Adult CNC machinist operating an enclosed machining center.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp20-cnc-machinist.webp",
+      "thumbnail": "assets/thumbnails/exp20-cnc-machinist.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp20-tool-die-maker",
+      "exp20-industrial-maintenance",
+      "exp20-aircraft-composites"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 25,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "CNC machinist",
+      "CNC",
+      "tolerance",
+      "CAD"
+    ],
+    "ad_teaser": "Precision manufacturing connects a computer design to a real object.",
+    "source_evidence": [
+      {
+        "name": "BLS — Machinists and Tool and Die Makers",
+        "url": "https://www.bls.gov/ooh/production/machinists-and-tool-and-die-makers.htm",
+        "supports": "Precision machining, CAD/CAM, CNC and training."
+      }
+    ],
+    "career_details": {
+      "occupation": "CNC machinist",
+      "training_pathway": "Technical college machining program, apprenticeship or employer training.",
+      "school_subjects": "Geometry, algebra, CAD, technical reading",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/production/machinists-and-tool-and-die-makers.htm"
+    }
+  },
+  {
+    "id": "exp20-tool-die-maker",
+    "cycle": 5,
+    "batch": 20,
+    "intended_version": "1.0-expansion-20",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Makes the Tools That Make Thousands of Other Things?",
+    "hook": "Factories depend on specially designed tools that can repeat the same shape accurately.",
+    "paragraphs": [
+      "A tool and die maker creates specialized equipment used to manufacture other products. A die can help form or cut material into a particular shape, while a fixture holds a part in the correct position during manufacturing. Instead of making only the finished object, these workers often build the equipment that allows many copies of that object to be produced. Imagine a factory that needs thousands of identical metal clips: the tooling must make it possible to repeat the intended shape consistently. Tool and die makers interpret technical designs, work with precision machines and inspect components to ensure they fit together properly. They may also repair worn tooling when production quality changes. Their work sits at the intersection of design, materials science and careful metalworking.",
+      "Training may involve a machining program, a structured apprenticeship or extensive workplace instruction. A tool and die maker builds skills over time, especially when working with complicated tooling and tight tolerances. Math helps with dimensions, geometry supports understanding shapes, and computer aided design helps workers interpret and develop models. The job also requires patience, since a tiny mistake can affect many products made later. Machine shops contain heavy components and powerful equipment, so trained workers use protective equipment and follow established procedures. Some jobs involve working closely with engineers and production staff to solve manufacturing problems. Students who enjoy building models, solving mechanical puzzles or designing objects can explore these interests in supervised technical classes. This career reveals how much invisible craftsmanship goes into making everyday objects available in large quantities."
+    ],
+    "word_count": 256,
+    "vocabulary": [
+      "die",
+      "fixture",
+      "tooling"
+    ],
+    "ticker_text": "Factories depend on specially designed tools that can repeat the same shape accurately.",
+    "source_leads": [
+      {
+        "name": "BLS — Machinists and Tool and Die Makers",
+        "url": "https://www.bls.gov/ooh/production/machinists-and-tool-and-die-makers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Verify illustrative equipment and workplace safety with a qualified occupational reviewer."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 20 (2026-12-06)",
+      "alt": "Adult tool and die maker inspecting a precision metal die on a workbench.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp20-tool-die-maker.webp",
+      "thumbnail": "assets/thumbnails/exp20-tool-die-maker.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp20-cnc-machinist",
+      "exp20-industrial-maintenance",
+      "exp20-aircraft-composites"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 25,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Tool and die maker",
+      "die",
+      "fixture",
+      "tooling"
+    ],
+    "ad_teaser": "Factories depend on specially designed tools that can repeat the same shape accurately.",
+    "source_evidence": [
+      {
+        "name": "BLS — Machinists and Tool and Die Makers",
+        "url": "https://www.bls.gov/ooh/production/machinists-and-tool-and-die-makers.htm",
+        "supports": "Toolmaking, precision work and training pathways."
+      }
+    ],
+    "career_details": {
+      "occupation": "Tool and die maker",
+      "training_pathway": "Machining education, apprenticeship or extended employer training in precision tooling.",
+      "school_subjects": "Math, geometry, CAD, materials science",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/production/machinists-and-tool-and-die-makers.htm"
+    }
+  },
+  {
+    "id": "exp20-industrial-maintenance",
+    "cycle": 5,
+    "batch": 20,
+    "intended_version": "1.0-expansion-20",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The People Who Keep an Entire Factory From Standing Still",
+    "hook": "A quiet production line can be a sign that a maintenance team has a problem to solve.",
+    "paragraphs": [
+      "An industrial maintenance technician helps keep machinery working in factories, warehouses and other large facilities. A production line might use conveyors, motors, pumps, sensors and computer controls. When something stops working correctly, the technician investigates clues to identify the cause. A worn bearing may create unusual vibration, or a sensor may stop sending the expected signal. Maintenance also includes scheduled inspections and repairs intended to prevent breakdowns before they interrupt production. Unlike a worker who operates one machine every day, a maintenance technician may need to understand several connected systems. The job often involves sharing information with operators and other specialists. In a food packing facility, for example, reliable equipment helps products move through sorting and packaging without unnecessary delays.",
+      "A high school diploma or equivalent and extended workplace training are common starting points for machinery maintenance occupations. Technical college programs in industrial maintenance, mechatronics or related fields can help develop useful skills. Electricity, physics, algebra and computer technology all connect to modern factory equipment. Technicians must read diagrams and explain their observations clearly. The work can involve shift schedules, noise, heavy components and unexpected equipment failures. Workers follow approved energy isolation and guarding procedures to protect themselves and other people. Some repairs require specialists rather than a single technician doing everything. Students who enjoy diagnosing why a classroom robot or mechanical model is not working can build similar problem-solving habits through safe supervised projects. This career is about keeping a complicated system dependable, not simply waiting for something to break."
+    ],
+    "word_count": 251,
+    "vocabulary": [
+      "preventive maintenance",
+      "bearing",
+      "troubleshooting"
+    ],
+    "ticker_text": "A quiet production line can be a sign that a maintenance team has a problem to solve.",
+    "source_leads": [
+      {
+        "name": "BLS — Industrial Machinery Mechanics and Maintenance Workers",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/industrial-machinery-mechanics-and-maintenance-workers-and-millwrights.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Verify illustrative equipment and workplace safety with a qualified occupational reviewer."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 20 (2026-12-06)",
+      "alt": "Adult maintenance technician inspecting a large industrial motor.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp20-industrial-maintenance.webp",
+      "thumbnail": "assets/thumbnails/exp20-industrial-maintenance.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp20-cnc-machinist",
+      "exp20-tool-die-maker",
+      "exp20-aircraft-composites"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 25,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Industrial maintenance technician",
+      "preventive maintenance",
+      "bearing",
+      "troubleshooting"
+    ],
+    "ad_teaser": "A quiet production line can be a sign that a maintenance team has a problem to solve.",
+    "source_evidence": [
+      {
+        "name": "BLS — Industrial Machinery Mechanics and Maintenance Workers",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/industrial-machinery-mechanics-and-maintenance-workers-and-millwrights.htm",
+        "supports": "Machine diagnostics, maintenance and occupational training."
+      }
+    ],
+    "career_details": {
+      "occupation": "Industrial maintenance technician",
+      "training_pathway": "Industrial maintenance or mechatronics training plus employer instruction; requirements vary.",
+      "school_subjects": "Electricity, physics, algebra, computer technology",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/industrial-machinery-mechanics-and-maintenance-workers-and-millwrights.htm"
+    }
+  },
+  {
+    "id": "exp20-electrical-lineworker",
+    "cycle": 5,
+    "batch": 20,
+    "intended_version": "1.0-expansion-20",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Restores Power When a Storm Knocks Out the Lights?",
+    "hook": "The electricity reaching your home depends on people who maintain a large network of power lines.",
+    "paragraphs": [
+      "Electrical lineworkers install, maintain and repair equipment that carries electricity between power sources and customers. Their workplace may include utility poles, underground cables and distribution equipment. After a storm, damaged lines can leave entire neighborhoods without power. A line crew helps inspect the damage and restore service under the utility’s safety procedures. Lineworkers also perform planned maintenance and construction when there is no emergency. Their job differs from that of an electrician who mainly works on wiring inside buildings. Because the power system connects many locations, changing equipment at one point can affect other parts of the network. Workers coordinate with dispatchers and other crew members. Understanding electricity is important, but so is knowing how to communicate and follow a carefully planned sequence of work.",
+      "A common route into this field involves a high school diploma or equivalent, technical training and a paid apprenticeship or other structured employer training. Math helps with measurements, physics connects to electricity, and technical reading supports interpreting diagrams and procedures. Lineworkers may climb, use specialized vehicles and work outdoors in extreme weather. Emergency repairs can require irregular hours and travel. High voltage, heights and heavy equipment create serious hazards, so only properly trained and authorized workers should perform this work. Students should never approach damaged electrical lines or imitate utility repairs. A safe way to explore the underlying ideas is through supervised low voltage classroom circuits. For someone who enjoys outdoor work, teamwork and hands-on problem solving, electrical linework is an important example of a skilled trade that supports an entire community."
+    ],
+    "word_count": 257,
+    "vocabulary": [
+      "distribution",
+      "apprenticeship",
+      "voltage"
+    ],
+    "ticker_text": "The electricity reaching your home depends on people who maintain a large network of power lines.",
+    "source_leads": [
+      {
+        "name": "BLS — Electrical Power-Line Installers and Repairers",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/line-installers-and-repairers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Verify current jurisdiction-specific licensing, certification or authorization before publication.",
+      "Verify illustrative equipment and workplace safety with a qualified occupational reviewer."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 20 (2026-12-06)",
+      "alt": "Adult electrical lineworker in a bucket truck near utility equipment; conceptual scene only.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp20-electrical-lineworker.webp",
+      "thumbnail": "assets/thumbnails/exp20-electrical-lineworker.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp20-land-surveyor",
+      "exp20-water-well-driller"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 25,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Electrical lineworker",
+      "distribution",
+      "apprenticeship",
+      "voltage"
+    ],
+    "ad_teaser": "The electricity reaching your home depends on people who maintain a large network of power lines.",
+    "source_evidence": [
+      {
+        "name": "BLS — Electrical Power-Line Installers and Repairers",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/line-installers-and-repairers.htm",
+        "supports": "Linework duties, training and physical demands."
+      }
+    ],
+    "career_details": {
+      "occupation": "Electrical lineworker",
+      "training_pathway": "Technical education and employer training or apprenticeship; verify utility-specific requirements.",
+      "school_subjects": "Math, physics, electricity, technical reading",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/line-installers-and-repairers.htm"
+    }
+  },
+  {
+    "id": "exp20-land-surveyor",
+    "cycle": 5,
+    "batch": 20,
+    "intended_version": "1.0-expansion-20",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Figures Out Exactly Where a Piece of Land Begins and Ends?",
+    "hook": "A property boundary is not always as simple as following a fence.",
+    "paragraphs": [
+      "A land surveyor measures and documents the locations of features on the Earth’s surface. Surveyors may help establish legal property boundaries, prepare information for construction or map the terrain around a proposed road. They use instruments that measure angles and distances, satellite positioning equipment and computer mapping tools. However, determining a legal boundary involves more than collecting coordinates. Surveyors may also examine earlier surveys, deeds and other records to understand how a boundary was established. A fence might not follow the actual property line, and a measurement alone may not settle a disagreement. Accurate information helps builders, property owners and public agencies make decisions. Surveying connects mathematical ideas that students learn on paper with real places that people use every day.",
+      "A bachelor’s degree is a typical starting path for professional surveyors in the United States, although some jurisdictions offer other education and experience combinations. Entry-level workers commonly gain supervised experience before qualifying for a professional license. Surveying technicians have related duties and may enter through different training routes. Geometry, trigonometry, geography and digital mapping are useful subjects. Fieldwork may involve long walks, uneven terrain, changing weather and travel between sites. Office work includes checking calculations, reviewing records and preparing maps. In Central Washington, surveying can support farms, irrigation projects, housing and transportation construction. Students can explore the principles by mapping familiar school spaces with permission and comparing measurements, without treating a classroom map as a legal survey. The occupation combines outdoor observation with precise technical work."
+    ],
+    "word_count": 247,
+    "vocabulary": [
+      "boundary",
+      "coordinates",
+      "surveying"
+    ],
+    "ticker_text": "A property boundary is not always as simple as following a fence.",
+    "source_leads": [
+      {
+        "name": "BLS — Surveyors",
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/surveyors.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Verify current jurisdiction-specific licensing, certification or authorization before publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 20 (2026-12-06)",
+      "alt": "Adult land surveyor using an optical surveying instrument on a tripod.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp20-land-surveyor.webp",
+      "thumbnail": "assets/thumbnails/exp20-land-surveyor.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp20-electrical-lineworker",
+      "exp20-water-well-driller"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 25,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Land surveyor",
+      "boundary",
+      "coordinates",
+      "surveying"
+    ],
+    "ad_teaser": "A property boundary is not always as simple as following a fence.",
+    "source_evidence": [
+      {
+        "name": "BLS — Surveyors",
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/surveyors.htm",
+        "supports": "Surveying duties, education and supervised experience toward licensure."
+      }
+    ],
+    "career_details": {
+      "occupation": "Land surveyor",
+      "training_pathway": "Typically a bachelor’s degree and supervised experience; verify Washington professional licensing pathways.",
+      "school_subjects": "Geometry, trigonometry, geography, digital mapping",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/architecture-and-engineering/surveyors.htm"
+    }
+  },
+  {
+    "id": "exp20-dental-lab-technician",
+    "cycle": 5,
+    "batch": 20,
+    "intended_version": "1.0-expansion-20",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Artists Who Make Replacement Teeth Look Natural",
+    "hook": "A dental laboratory combines careful measurements, materials and a surprisingly artistic eye.",
+    "paragraphs": [
+      "When a patient needs a crown, denture or another dental appliance, a dental laboratory technician may help create it. The technician works from information supplied by dental professionals, such as an impression, a digital scan or a prescription for the appliance. A replacement tooth must fit its intended location and work with the patient’s other teeth. Color and shape can also matter, especially when the restoration is visible in a smile. Laboratory technicians may work with ceramics, resins, metals and digital design equipment. Some laboratories use computer controlled manufacturing to produce components, while other stages still require careful finishing by hand. Dental laboratory work is different from examining a patient or diagnosing dental disease. It is a specialized manufacturing craft that supports the care provided by dental professionals.",
+      "Many dental laboratory technicians learn through employer training, and specialized dental technology programs are another possible route. Some workers choose professional certification as they gain experience. Art helps students notice shape, color and proportion; chemistry connects to materials; and math helps with measurements. Working with small objects requires steady hands and attention to detail. The laboratory may contain dust, specialized tools and chemicals, so trained workers use appropriate protective equipment and ventilation. Technicians also need to respect patient privacy and follow the dentist’s instructions. Someone who enjoys model making, sculpture or detailed digital design may find this occupation interesting even without wanting to work directly with patients. It is a useful example of how artistic ability and technical accuracy can contribute to healthcare."
+    ],
+    "word_count": 251,
+    "vocabulary": [
+      "restoration",
+      "dental appliance",
+      "ceramics"
+    ],
+    "ticker_text": "A dental laboratory combines careful measurements, materials and a surprisingly artistic eye.",
+    "source_leads": [
+      {
+        "name": "BLS — Dental and Ophthalmic Laboratory Technicians",
+        "url": "https://www.bls.gov/ooh/production/dental-and-ophthalmic-laboratory-technicians-and-medical-appliance-technicians.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Dental laboratory career awareness only; not a clinical procedure guide."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 20 (2026-12-06)",
+      "alt": "Adult dental laboratory technician shaping a model tooth at a laboratory bench.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp20-dental-lab-technician.webp",
+      "thumbnail": "assets/thumbnails/exp20-dental-lab-technician.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp20-aircraft-composites",
+      "exp20-sound-engineer"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 25,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Dental laboratory technician",
+      "restoration",
+      "dental appliance",
+      "ceramics"
+    ],
+    "ad_teaser": "A dental laboratory combines careful measurements, materials and a surprisingly artistic eye.",
+    "source_evidence": [
+      {
+        "name": "BLS — Dental and Ophthalmic Laboratory Technicians",
+        "url": "https://www.bls.gov/ooh/production/dental-and-ophthalmic-laboratory-technicians-and-medical-appliance-technicians.htm",
+        "supports": "Dental appliance fabrication and workplace training."
+      }
+    ],
+    "career_details": {
+      "occupation": "Dental laboratory technician",
+      "training_pathway": "Employer training or dental laboratory technology program; optional professional certification pathways.",
+      "school_subjects": "Art, chemistry, math, digital design",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/production/dental-and-ophthalmic-laboratory-technicians-and-medical-appliance-technicians.htm"
+    }
+  },
+  {
+    "id": "exp20-water-well-driller",
+    "cycle": 5,
+    "batch": 20,
+    "intended_version": "1.0-expansion-20",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Helps Find Water Hidden Beneath the Ground?",
+    "hook": "Some homes and farms depend on a carefully constructed opening into underground water-bearing material.",
+    "paragraphs": [
+      "A water well driller constructs wells that can provide access to groundwater. Underground water can occupy spaces in sediment or fractures in rock rather than forming a giant open lake. Drillers use specialized equipment to create an opening through layers of earth and rock, working with the information available about local geology. They install components that help protect the well and record information about its construction. A well must be designed and constructed with attention to water quality and protection from contamination. The driller cannot guarantee that every location will produce enough water for a customer’s needs. Conditions below the surface can change over short distances. In farming regions such as Central Washington, understanding groundwater is important because homes, agriculture and the environment can depend on how water resources are managed.",
+      "New workers may start as helpers under experienced drillers. Washington regulates well construction and generally requires operators who construct or decommission wells to hold an appropriate state license, subject to specific exceptions. Licensing and water-use rules are separate matters. Earth science helps explain rock and groundwater, math helps with measurements, and mechanical knowledge is useful around drilling equipment. The work can involve heavy machinery, noise, mud, outdoor weather and travel. Workers follow safety and environmental requirements, and drilling is not a suitable activity for untrained students. A classroom model of groundwater moving through gravel and sand can demonstrate basic concepts safely. This career combines geology, machinery and public responsibility because a properly constructed well can be important to a community for many years."
+    ],
+    "word_count": 254,
+    "vocabulary": [
+      "groundwater",
+      "aquifer",
+      "well construction"
+    ],
+    "ticker_text": "Some homes and farms depend on a carefully constructed opening into underground water-bearing material.",
+    "source_leads": [
+      {
+        "name": "Washington Ecology — Information for Drillers",
+        "url": "https://ecology.wa.gov/water-shorelines/water-supply/wells/information-for-drillers",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "Washington Ecology — Wells",
+        "url": "https://ecology.wa.gov/water-shorelines/water-supply/wells",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Verify current jurisdiction-specific licensing, certification or authorization before publication.",
+      "Verify illustrative equipment and workplace safety with a qualified occupational reviewer."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 20 (2026-12-06)",
+      "alt": "Adult water well driller working beside a drilling rig in an outdoor setting.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp20-water-well-driller.webp",
+      "thumbnail": "assets/thumbnails/exp20-water-well-driller.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp20-electrical-lineworker",
+      "exp20-land-surveyor"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 25,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Water well driller",
+      "groundwater",
+      "aquifer",
+      "well construction"
+    ],
+    "ad_teaser": "Some homes and farms depend on a carefully constructed opening into underground water-bearing material.",
+    "source_evidence": [
+      {
+        "name": "Washington Ecology — Information for Drillers",
+        "url": "https://ecology.wa.gov/water-shorelines/water-supply/wells/information-for-drillers",
+        "supports": "Washington well operator licensing."
+      },
+      {
+        "name": "Washington Ecology — Wells",
+        "url": "https://ecology.wa.gov/water-shorelines/water-supply/wells",
+        "supports": "Well construction and reporting information."
+      }
+    ],
+    "career_details": {
+      "occupation": "Water well driller",
+      "training_pathway": "Supervised industry experience and applicable Washington well operator license.",
+      "school_subjects": "Earth science, math, mechanics, environmental science",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://ecology.wa.gov/water-shorelines/water-supply/wells/information-for-drillers"
+    }
+  },
+  {
+    "id": "exp20-aircraft-composites",
+    "cycle": 5,
+    "batch": 20,
+    "intended_version": "1.0-expansion-20",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "How Do Workers Make Aircraft Parts From Layers of Fibers?",
+    "hook": "Some aircraft components are made from materials that combine strength with relatively low weight.",
+    "paragraphs": [
+      "An aircraft composites technician works with materials made by combining different substances to obtain useful properties. A common example is a material containing strong fibers held together by a resin. Depending on the design, composite materials can help create stiff or strong components without using as much weight as some alternative materials. In aerospace manufacturing, technicians may prepare materials, help form components and inspect finished work according to documented requirements. Fiber orientation affects how a part handles loads. Quality control is especially important because defects may not always be obvious from the outside. Technicians collaborate with engineers and inspectors. Some work involves new components, while appropriately qualified specialists may also work on approved repairs. Aircraft composites connect chemistry, materials science and precision craftsmanship.",
+      "Technical college programs in advanced manufacturing or aerospace composites can provide an entry route, alongside employer training. Washington has aerospace composite training programs. Requirements vary depending on whether the job involves manufacturing, inspection or regulated aircraft maintenance. A manufacturing certificate alone does not authorize all maintenance work on aircraft. Chemistry helps explain resins, physics helps explain forces, and geometry supports understanding curved shapes and material layouts. The work can involve repetitive tasks, dust and chemical exposure, so trained workers use appropriate protective equipment and controlled work areas. Technical reading and accurate documentation matter as much as manual skills. Students can explore composite concepts with safe school materials such as layered paper and compare how different arrangements resist bending. This career illustrates how the design of a material itself can be part of the engineering challenge."
+    ],
+    "word_count": 258,
+    "vocabulary": [
+      "composite",
+      "resin",
+      "fiber orientation"
+    ],
+    "ticker_text": "Some aircraft components are made from materials that combine strength with relatively low weight.",
+    "source_leads": [
+      {
+        "name": "Washington Career Bridge — Aerospace Composites Technician",
+        "url": "https://careerbridge.wa.gov/learn/program/1218",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "FAA — Composite Manufacturing Technology",
+        "url": "https://academy.faa.gov/catalog/CPNT/Details/2087",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication.",
+      "Verify current jurisdiction-specific licensing, certification or authorization before publication.",
+      "Verify illustrative equipment and workplace safety with a qualified occupational reviewer."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 20 (2026-12-06)",
+      "alt": "Adult aerospace composites technician inspecting a fiber-reinforced component in a workshop.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp20-aircraft-composites.webp",
+      "thumbnail": "assets/thumbnails/exp20-aircraft-composites.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp20-cnc-machinist",
+      "exp20-tool-die-maker",
+      "exp20-industrial-maintenance"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 25,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Aircraft composites technician",
+      "composite",
+      "resin",
+      "fiber orientation"
+    ],
+    "ad_teaser": "Some aircraft components are made from materials that combine strength with relatively low weight.",
+    "source_evidence": [
+      {
+        "name": "Washington Career Bridge — Aerospace Composites Technician",
+        "url": "https://careerbridge.wa.gov/learn/program/1218",
+        "supports": "Example Washington advanced composites manufacturing program."
+      },
+      {
+        "name": "FAA — Composite Manufacturing Technology",
+        "url": "https://academy.faa.gov/catalog/CPNT/Details/2087",
+        "supports": "Manufacturing quality and safety considerations for aerospace composites."
+      }
+    ],
+    "career_details": {
+      "occupation": "Aircraft composites technician",
+      "training_pathway": "Advanced manufacturing or aerospace composites certificate and employer training; maintenance credentials depend on duties.",
+      "school_subjects": "Chemistry, physics, geometry, technical reading",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://careerbridge.wa.gov/learn/program/1218"
+    }
+  },
+  {
+    "id": "exp20-sound-engineer",
+    "cycle": 5,
+    "batch": 20,
+    "intended_version": "1.0-expansion-20",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Makes Every Instrument in a Concert Sound Clear?",
+    "hook": "The sound an audience hears depends on more than the musicians playing onstage.",
+    "paragraphs": [
+      "A sound engineer helps capture, combine and reproduce audio for music, films, broadcasts and live events. During a concert, different voices and instruments may produce very different sound levels. The audio team works to make the overall performance clear and balanced for listeners. A sound engineer may work with microphones, mixing equipment, speakers and computer software. In a recording studio, individual sounds can be captured and adjusted as part of a larger recording. At a live event, the engineer may respond to changing conditions while the performance continues. A room’s size and surfaces influence how sound reflects and reaches the audience. The work therefore combines creative decisions with a practical understanding of acoustics. Good audio is often unnoticed because listeners can focus on the performance instead of struggling to hear it.",
+      "Education routes vary. Some people enter through audio production certificates, associate degrees or practical workplace training, while others study music technology or related subjects at a university. Experience and a portfolio of projects may help demonstrate skills. Physics explains sound waves, music develops listening skills, and computer technology supports digital editing. The job can include evening and weekend events, long rehearsals, equipment setup and exposure to loud sound. Audio professionals use appropriate hearing protection and safe workplace practices. Clear communication helps when musicians, performers and production teams have different needs. Students can explore audio editing by creating a short school-approved podcast or mixing recordings at comfortable listening levels. Sound engineering is a career where scientific understanding helps people make creative choices that an audience can hear."
+    ],
+    "word_count": 257,
+    "vocabulary": [
+      "acoustics",
+      "mixing",
+      "audio production"
+    ],
+    "ticker_text": "The sound an audience hears depends on more than the musicians playing onstage.",
+    "source_leads": [
+      {
+        "name": "BLS — Broadcast, Sound, and Video Technicians",
+        "url": "https://www.bls.gov/ooh/media-and-communication/broadcast-and-sound-engineering-technicians.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment accuracy before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 20 (2026-12-06)",
+      "alt": "Adult sound engineer at a recording studio mixing console.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp20-sound-engineer.webp",
+      "thumbnail": "assets/thumbnails/exp20-sound-engineer.webp",
+      "hero_dimensions": [
+        506,
+        250
+      ],
+      "thumbnail_dimensions": [
+        320,
+        158
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp20-dental-lab-technician",
+      "exp20-aircraft-composites"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 25,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Sound engineer",
+      "acoustics",
+      "mixing",
+      "audio production"
+    ],
+    "ad_teaser": "The sound an audience hears depends on more than the musicians playing onstage.",
+    "source_evidence": [
+      {
+        "name": "BLS — Broadcast, Sound, and Video Technicians",
+        "url": "https://www.bls.gov/ooh/media-and-communication/broadcast-and-sound-engineering-technicians.htm",
+        "supports": "Audio equipment, settings, career training and duties."
+      }
+    ],
+    "career_details": {
+      "occupation": "Sound engineer",
+      "training_pathway": "Audio production certificate, degree or practical employer training; routes differ by industry.",
+      "school_subjects": "Physics, music, computer technology, communication",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/media-and-communication/broadcast-and-sound-engineering-technicians.htm"
+    }
+  }
+]

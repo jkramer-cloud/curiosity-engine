@@ -1,0 +1,1033 @@
+[
+  {
+    "id": "exp16-septic-service",
+    "cycle": 5,
+    "batch": 16,
+    "intended_version": "1.0-expansion-16",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Job That Keeps Waste From Backing Up Into Your Home",
+    "hook": "Some homes depend on a waste system buried beneath the yard, and someone has to keep it working.",
+    "paragraphs": [
+      "If a home is too far from a community sewer, it may use its own septic system. A buried tank collects wastewater and allows solids to settle while liquid moves onward for treatment in the system. Over time, the accumulated solids need to be removed. A septic tank service technician travels to properties with a specialized truck and vacuum equipment. The technician locates access points, services the tank, checks for signs of trouble and transports collected waste to an authorized facility. It is a job that combines mechanical equipment, customer service and environmental protection. Good records help property owners understand when maintenance has occurred and whether further repairs might be necessary.",
+      "A person interested in this career might start after high school with supervised training from a septic service company. Some duties require a commercial driver's license or other local qualifications, so requirements depend on the employer and location. Science helps explain why wastewater can contain harmful microorganisms, while math helps with equipment readings and estimating volumes. Workers may deal with unpleasant odors, outdoor weather and heavy hoses. Hazardous gases and confined spaces are serious concerns; a tank is never a place for an untrained person to enter. Although the work can be messy, it helps protect homes, groundwater and the people who live nearby. A technician's success is often measured by problems that never happen."
+    ],
+    "word_count": 226,
+    "vocabulary": [
+      "septic system",
+      "wastewater",
+      "groundwater"
+    ],
+    "ticker_text": "Some homes depend on a waste system buried beneath the yard, and someone has to keep it working.",
+    "source_leads": [
+      {
+        "name": "O*NET OnLine",
+        "url": "https://www.onetonline.org/link/summary/47-4071.00",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 16 (2026-12-06)",
+      "alt": "Septic service worker with a vacuum truck and hose beside an outdoor access opening.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp16-septic-service.webp",
+      "thumbnail": "assets/thumbnails/exp16-septic-service.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp16-sewer-camera",
+      "exp16-industrial-sanitation",
+      "exp16-rendering-operator"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 21,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Septic tank service technician",
+      "septic system",
+      "wastewater",
+      "groundwater"
+    ],
+    "ad_teaser": "Some homes depend on a waste system buried beneath the yard, and someone has to keep it working.",
+    "source_evidence": [
+      {
+        "name": "O*NET OnLine",
+        "url": "https://www.onetonline.org/link/summary/47-4071.00",
+        "supports": "Septic service duties and equipment; occupational titles and skills."
+      }
+    ],
+    "career_details": {
+      "occupation": "Septic tank service technician",
+      "training_pathway": "Employer training; commercial driving and local credentials may be required.",
+      "school_subjects": "Biology, environmental science, math, mechanical technology",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.onetonline.org/link/summary/47-4071.00"
+    }
+  },
+  {
+    "id": "exp16-sewer-camera",
+    "cycle": 5,
+    "batch": 16,
+    "intended_version": "1.0-expansion-16",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Robot Camera That Travels Through Underground Pipes",
+    "hook": "A public works technician can investigate a buried pipe without digging up an entire street.",
+    "paragraphs": [
+      "When a sewer line develops a problem, the evidence may be hidden several feet below a road. Sewer camera inspection technicians help find it. They work with video equipment designed to travel through pipes, including small remotely controlled camera vehicles for some larger lines. From a control station, an operator can inspect the footage, record the location of visible defects and document conditions such as cracks, roots or debris. Engineers and repair crews use that information to decide whether a pipe needs cleaning, further investigation or repair. The camera does not fix the pipe itself, but it can make a difficult underground problem much easier to understand.",
+      "This career is part of public works and infrastructure maintenance. An entry route may involve experience with sewer maintenance, employer training and specialized inspection credentials. Some jobs also require a commercial driver's license. The work draws on technology, careful observation and clear written communication. Imagine identifying a damaged section in a video game map, then writing a report so another player knows exactly where to investigate. Real inspection records have to be much more precise. Technicians may work near traffic, wastewater and hazardous access structures, so professional crews follow safety procedures rather than exploring pipes themselves. If you like remote-control vehicles and solving visual puzzles, this is a surprising example of those interests connecting with a useful career."
+    ],
+    "word_count": 225,
+    "vocabulary": [
+      "infrastructure",
+      "inspection",
+      "defect"
+    ],
+    "ticker_text": "A public works technician can investigate a buried pipe without digging up an entire street.",
+    "source_leads": [
+      {
+        "name": "City of Madison — classification specification",
+        "url": "https://www.governmentjobs.com/careers/madisonwi/classspecs/1039858",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 16 (2026-12-06)",
+      "alt": "Technician at a video control station with a small sewer inspection camera robot.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp16-sewer-camera.webp",
+      "thumbnail": "assets/thumbnails/exp16-sewer-camera.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp16-septic-service",
+      "exp16-industrial-sanitation",
+      "exp16-rendering-operator"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 21,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Sewer camera inspection technician",
+      "infrastructure",
+      "inspection",
+      "defect"
+    ],
+    "ad_teaser": "A public works technician can investigate a buried pipe without digging up an entire street.",
+    "source_evidence": [
+      {
+        "name": "City of Madison — classification specification",
+        "url": "https://www.governmentjobs.com/careers/madisonwi/classspecs/1039858",
+        "supports": "Municipal CCTV inspection technician duties including camera operation and sewer documentation."
+      }
+    ],
+    "career_details": {
+      "occupation": "Sewer camera inspection technician",
+      "training_pathway": "Public works or utility experience; employer and inspection-specific training.",
+      "school_subjects": "Technology, geometry, writing, environmental science",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.governmentjobs.com/careers/madisonwi/classspecs/1039858"
+    }
+  },
+  {
+    "id": "exp16-industrial-sanitation",
+    "cycle": 5,
+    "batch": 16,
+    "intended_version": "1.0-expansion-16",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Cleans the Machines That Make Our Food?",
+    "hook": "Cleaning a factory is a specialized job, not just a bigger version of washing dishes.",
+    "paragraphs": [
+      "A food processing plant may produce thousands of packages during a shift. Before production can safely continue, equipment and work areas must be cleaned according to the facility's sanitation program. Industrial sanitation technicians help remove food residues and other unwanted material from machinery and surfaces. Some facilities have automated cleaning systems that circulate cleaning solutions through enclosed equipment. Other areas need workers to clean accessible parts using appropriate tools. Technicians follow written procedures, document completed tasks and report equipment conditions that might prevent effective cleaning. Their work supports food safety even though customers rarely see the people doing it.",
+      "A high school education and supervised workplace training can provide a starting route into this field, depending on the facility. Workers need to understand instructions, recognize hazards and pay attention to details. Chemistry explains why different cleaning products work on different kinds of residue; biology explains why controlling microorganisms matters. Industrial sanitation can involve wet floors, powerful equipment, cleaning chemicals, unusual hours and physically demanding work. Workers must be trained in the facility's safety rules, including keeping machinery from starting unexpectedly during cleaning. The job should not be confused with ordinary household cleaning. A reliable sanitation crew is part of the team that makes it possible for a factory to produce food consistently and safely."
+    ],
+    "word_count": 214,
+    "vocabulary": [
+      "sanitation",
+      "residue",
+      "microorganism"
+    ],
+    "ticker_text": "Cleaning a factory is a specialized job, not just a bigger version of washing dishes.",
+    "source_leads": [
+      {
+        "name": "O*NET OnLine",
+        "url": "https://www.onetonline.org/link/details/51-9192.00",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 16 (2026-12-06)",
+      "alt": "Industrial sanitation technician in protective equipment cleaning stainless-steel machinery.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp16-industrial-sanitation.webp",
+      "thumbnail": "assets/thumbnails/exp16-industrial-sanitation.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp16-septic-service",
+      "exp16-sewer-camera",
+      "exp16-rendering-operator"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 21,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Industrial sanitation technician",
+      "sanitation",
+      "residue",
+      "microorganism"
+    ],
+    "ad_teaser": "Cleaning a factory is a specialized job, not just a bigger version of washing dishes.",
+    "source_evidence": [
+      {
+        "name": "O*NET OnLine",
+        "url": "https://www.onetonline.org/link/details/51-9192.00",
+        "supports": "Sanitation and clean-in-place operator duties, industrial washing equipment and job skills."
+      }
+    ],
+    "career_details": {
+      "occupation": "Industrial sanitation technician",
+      "training_pathway": "Employer training; facility-specific food safety and equipment safety instruction.",
+      "school_subjects": "Chemistry, biology, technical reading",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.onetonline.org/link/details/51-9192.00"
+    }
+  },
+  {
+    "id": "exp16-rendering-operator",
+    "cycle": 5,
+    "batch": 16,
+    "intended_version": "1.0-expansion-16",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Factory That Finds a Second Use for Animal Leftovers",
+    "hook": "Materials that people do not eat can become useful industrial ingredients rather than being thrown away.",
+    "paragraphs": [
+      "Food production creates animal-derived materials that are not sold as ordinary cuts of meat, including certain fats and bones. Rendering is an industrial process that separates and processes these materials into useful ingredients. Depending on the input material and applicable rules, the resulting fats and protein products can be used in areas such as animal feed, fertilizer, soap or fuel. A rendering plant operator helps run the equipment that moves and processes the material. Operators may monitor gauges and control systems, keep production records and report unusual conditions to maintenance staff. Different facilities use different equipment, and not every material is suitable for every possible end product.",
+      "This job is one example of how factory careers can combine environmental questions with machinery. Entry routes differ by employer: some production jobs provide on-the-job training, while maintenance and laboratory positions may require additional technical education. Chemistry helps explain why heating and separation can change a mixture. Math and computer skills can help workers interpret readings and production records. Rendering facilities can have strong odors, heat, moving machinery and biological hazards, so safe work procedures are essential. There are also important rules governing the handling and use of animal-derived products. It is not glamorous work, but it shows why people who operate industrial processes are part of the larger story of how resources are used and reused."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "rendering",
+      "byproduct",
+      "separation"
+    ],
+    "ticker_text": "Materials that people do not eat can become useful industrial ingredients rather than being thrown away.",
+    "source_leads": [
+      {
+        "name": "North American Renderers Association (industry association)",
+        "url": "https://nara.org/what-is-rendering/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      },
+      {
+        "name": "North American Renderers Association — careers",
+        "url": "https://nara.org/about-us/careers/",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication.",
+      "Industry association source; independently verify process and specific operator duties."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 16 (2026-12-06)",
+      "alt": "Non-graphic rendering plant equipment and an operator monitoring a control panel.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp16-rendering-operator.webp",
+      "thumbnail": "assets/thumbnails/exp16-rendering-operator.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp16-septic-service",
+      "exp16-sewer-camera",
+      "exp16-industrial-sanitation"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 21,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Rendering plant operator",
+      "rendering",
+      "byproduct",
+      "separation"
+    ],
+    "ad_teaser": "Materials that people do not eat can become useful industrial ingredients rather than being thrown away.",
+    "source_evidence": [
+      {
+        "name": "North American Renderers Association (industry association)",
+        "url": "https://nara.org/what-is-rendering/",
+        "supports": "Rendering process converts animal byproducts into fats and protein ingredients; uses vary."
+      },
+      {
+        "name": "North American Renderers Association — careers",
+        "url": "https://nara.org/about-us/careers/",
+        "supports": "Industry career context; individual employer qualifications vary."
+      }
+    ],
+    "career_details": {
+      "occupation": "Rendering plant operator",
+      "training_pathway": "Employer-specific production training; specialized maintenance and lab roles differ.",
+      "school_subjects": "Chemistry, agriculture, math, manufacturing technology",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://nara.org/what-is-rendering/"
+    }
+  },
+  {
+    "id": "exp16-wastewater-operator",
+    "cycle": 5,
+    "batch": 16,
+    "intended_version": "1.0-expansion-16",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "What Happens After You Flush the Toilet?",
+    "hook": "The water leaving your home begins a journey through a system operated by people who protect public health.",
+    "paragraphs": [
+      "In a community connected to a sewer system, wastewater travels through pipes to a treatment facility. Wastewater treatment operators help keep the plant functioning. A typical plant uses several processes to remove unwanted material from water. Screens can remove large debris, settling can separate solids, and biological treatment uses microorganisms to break down certain pollutants. Operators monitor equipment, examine water samples, record readings and respond when results suggest that something is not working properly. The treatment process varies with the plant design and the rules it must meet. Operators help ensure that treated water meets required standards before it is discharged or reused for an approved purpose.",
+      "This career is an example of science being used every day outside a classroom. Many operators enter with a high school diploma and receive extensive workplace training. State certification or licensing is often part of becoming a qualified operator, and requirements vary. Chemistry helps workers interpret water tests, biology explains the role of microorganisms, and math helps them work with flow rates and measurements. Treatment plants may operate around the clock, and workers can encounter unpleasant odors, chemicals and hazardous equipment. They need to follow safety procedures and communicate carefully with coworkers. A good operator is not just watching a screen; the job requires understanding how an entire system fits together and noticing small changes before they become bigger problems."
+    ],
+    "word_count": 227,
+    "vocabulary": [
+      "treatment",
+      "effluent",
+      "microorganism"
+    ],
+    "ticker_text": "The water leaving your home begins a journey through a system operated by people who protect public health.",
+    "source_leads": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/production/water-and-wastewater-treatment-plant-and-system-operators.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 16 (2026-12-06)",
+      "alt": "Wastewater operator examining a sample beside an outdoor treatment basin.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp16-wastewater-operator.webp",
+      "thumbnail": "assets/thumbnails/exp16-wastewater-operator.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp16-septic-service",
+      "exp16-sewer-camera",
+      "exp16-industrial-sanitation"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 21,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Wastewater treatment plant operator",
+      "treatment",
+      "effluent",
+      "microorganism"
+    ],
+    "ad_teaser": "The water leaving your home begins a journey through a system operated by people who protect public health.",
+    "source_evidence": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/production/water-and-wastewater-treatment-plant-and-system-operators.htm",
+        "supports": "Operator responsibilities, workplace training, certification and working conditions."
+      }
+    ],
+    "career_details": {
+      "occupation": "Wastewater treatment plant operator",
+      "training_pathway": "High school plus supervised training; state operator certification or licensing often required.",
+      "school_subjects": "Chemistry, biology, math, environmental science",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/production/water-and-wastewater-treatment-plant-and-system-operators.htm"
+    }
+  },
+  {
+    "id": "exp16-welder",
+    "cycle": 5,
+    "batch": 16,
+    "intended_version": "1.0-expansion-16",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The People Who Turn Separate Pieces of Metal Into One",
+    "hook": "A skilled welder can help build a structure that must hold together for years.",
+    "paragraphs": [
+      "A metal bridge, farm trailer or industrial machine may contain joints made by welders. Welding joins materials through processes that commonly involve heat, pressure or both. A welder needs to understand the materials being joined and the specifications for the finished part. Before making a joint, a worker may study a drawing, measure the pieces and check how they fit. During and after welding, the worker must pay attention to the quality of the joint and whether it meets the required standards. A weld that looks attractive is not necessarily strong enough for its purpose. Some projects require inspections and tests to verify the quality of the completed work.",
+      "People can enter welding through technical education, apprenticeships or employer training. Many positions begin with a high school diploma or equivalent and technical practice; certain projects require specific welding qualifications. Geometry helps with angles and fitting parts, and science helps explain how materials respond to heat. Welding can involve intense light, fumes, hot metal and fire hazards. Professionals use appropriate protective equipment and trained safety procedures. A middle school student does not need to weld to begin developing useful skills: accurate measurement, reading diagrams and patient problem-solving are valuable starting points. Whether the finished product is a small bracket or part of a much larger structure, the quality of the work depends on attention to detail."
+    ],
+    "word_count": 225,
+    "vocabulary": [
+      "weld",
+      "specification",
+      "inspection"
+    ],
+    "ticker_text": "A skilled welder can help build a structure that must hold together for years.",
+    "source_leads": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/production/welders-cutters-solderers-and-brazers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 16 (2026-12-06)",
+      "alt": "Welder wearing a protective helmet and gloves while working on metal in a shop.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp16-welder.webp",
+      "thumbnail": "assets/thumbnails/exp16-welder.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp16-septic-service",
+      "exp16-sewer-camera",
+      "exp16-industrial-sanitation"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 21,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Welder",
+      "weld",
+      "specification",
+      "inspection"
+    ],
+    "ad_teaser": "A skilled welder can help build a structure that must hold together for years.",
+    "source_evidence": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/production/welders-cutters-solderers-and-brazers.htm",
+        "supports": "Welding duties, technical training, safety and blueprint reading."
+      }
+    ],
+    "career_details": {
+      "occupation": "Welder",
+      "training_pathway": "Technical school, employer training or apprenticeship; job-specific qualifications may apply.",
+      "school_subjects": "Geometry, physical science, shop technology, technical drawing",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/production/welders-cutters-solderers-and-brazers.htm"
+    }
+  },
+  {
+    "id": "exp16-electrician",
+    "cycle": 5,
+    "batch": 16,
+    "intended_version": "1.0-expansion-16",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The People Who Make a Building Come to Life",
+    "hook": "Lights, outlets and machines depend on electrical systems that someone has designed and installed correctly.",
+    "paragraphs": [
+      "A building needs more than walls and a roof before it can operate. Electrical systems carry power to lights, outlets, equipment and control devices. Electricians install and maintain these systems using drawings, measuring instruments and specialized tools. On a new construction project, an electrician may coordinate with other trades so wires and equipment fit the building's design. In an existing facility, the job may involve investigating a circuit that has stopped working. Finding the cause requires more than guessing which component is broken. Electricians interpret test results and compare conditions with the requirements of the system and applicable electrical codes.",
+      "A common route into this trade is an apprenticeship that combines supervised paid work with classroom instruction. Licensing and training requirements vary by state and type of electrical work. Algebra and physical science help explain electrical relationships, while reading skills help electricians interpret technical information. The job may involve ladders, tight spaces and physically demanding tasks. Electricity can cause severe injury, so only trained people should work on electrical equipment using appropriate safety procedures. A student interested in this field can learn with classroom-approved low-voltage projects, not household wiring. A well-built electrical system is largely invisible to the people using it, which makes the electrician's careful work easy to overlook until something stops functioning."
+    ],
+    "word_count": 214,
+    "vocabulary": [
+      "circuit",
+      "apprenticeship",
+      "electrical code"
+    ],
+    "ticker_text": "Lights, outlets and machines depend on electrical systems that someone has designed and installed correctly.",
+    "source_leads": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 16 (2026-12-06)",
+      "alt": "Electrician in protective gear examining a control panel with a test instrument; conceptual scene.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp16-electrician.webp",
+      "thumbnail": "assets/thumbnails/exp16-electrician.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp16-septic-service",
+      "exp16-sewer-camera",
+      "exp16-industrial-sanitation"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 21,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Electrician",
+      "circuit",
+      "apprenticeship",
+      "electrical code"
+    ],
+    "ad_teaser": "Lights, outlets and machines depend on electrical systems that someone has designed and installed correctly.",
+    "source_evidence": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+        "supports": "Installation and maintenance, apprenticeship route, technical and safety demands."
+      }
+    ],
+    "career_details": {
+      "occupation": "Electrician",
+      "training_pathway": "Registered or other approved apprenticeship; state-specific licensing requirements.",
+      "school_subjects": "Algebra, physics, technology, technical reading",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm"
+    }
+  },
+  {
+    "id": "exp16-plumber",
+    "cycle": 5,
+    "batch": 16,
+    "intended_version": "1.0-expansion-16",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Hidden Network That Makes Clean Water Reach a Faucet",
+    "hook": "Inside walls and beneath floors is a network of pipes that has to work reliably.",
+    "paragraphs": [
+      "Every time you turn on a faucet, a plumbing system delivers water where you need it. Plumbers install and repair piping systems, fixtures and related equipment. They work with plans that show where pipes need to go and how the plumbing must fit around walls, electrical systems and other parts of a building. When a leak occurs, the visible puddle may be far from the actual problem. A plumber must investigate, identify the cause and choose a repair that meets the requirements of the system. Proper drainage and protection of the drinking water supply are important parts of plumbing, not just making sure that a faucet turns on.",
+      "A common training route is an apprenticeship that combines classroom lessons with supervised work. Some people begin with a technical school program. Licensing rules depend on the state and the type of work, and experienced plumbers may advance to supervision or business ownership. Math helps with measurements and layouts, while physical science helps explain pressure, gravity and flow. The work can include lifting materials, working in cramped places and responding to urgent problems at inconvenient times. There are also risks from hot water, equipment and contaminated wastewater. The next time you use a drinking fountain or a school restroom, consider how many carefully connected parts are working behind the scenes to make an ordinary action possible."
+    ],
+    "word_count": 224,
+    "vocabulary": [
+      "fixture",
+      "drainage",
+      "flow"
+    ],
+    "ticker_text": "Inside walls and beneath floors is a network of pipes that has to work reliably.",
+    "source_leads": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 16 (2026-12-06)",
+      "alt": "Plumber working on pipes and fittings in an unfinished building.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp16-plumber.webp",
+      "thumbnail": "assets/thumbnails/exp16-plumber.webp",
+      "hero_dimensions": [
+        478,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp16-septic-service",
+      "exp16-sewer-camera",
+      "exp16-industrial-sanitation"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 21,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Plumber",
+      "fixture",
+      "drainage",
+      "flow"
+    ],
+    "ad_teaser": "Inside walls and beneath floors is a network of pipes that has to work reliably.",
+    "source_evidence": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm",
+        "supports": "Piping installation and repair, apprenticeships and licensing variation."
+      }
+    ],
+    "career_details": {
+      "occupation": "Plumber",
+      "training_pathway": "Apprenticeship or technical training; applicable state and local credentials.",
+      "school_subjects": "Math, physical science, technical drawing",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm"
+    }
+  },
+  {
+    "id": "exp16-millwright",
+    "cycle": 5,
+    "batch": 16,
+    "intended_version": "1.0-expansion-16",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Mechanics Who Put Giant Factory Machines Together",
+    "hook": "Moving a machine that weighs several tons is only half the challenge; getting its parts lined up is the other half.",
+    "paragraphs": [
+      "A factory may contain large machines that must be installed in exactly the right location to operate properly. Millwrights specialize in installing, moving, dismantling and assembling industrial machinery. A machine might arrive in sections, and the workers need to interpret its drawings, organize its parts and coordinate the work needed to put everything together. Once installed, connected parts must be aligned accurately. For example, two rotating shafts can cause problems if they do not line up as intended. Millwrights use measuring equipment and their understanding of mechanical systems to help establish correct alignment. Other industrial maintenance specialists may then help keep that machinery working throughout its useful life.",
+      "Millwrights often learn through an apprenticeship that combines instruction with supervised work. A high school diploma or equivalent is a typical starting qualification. Geometry, measurement, physics and technical drawing are useful because the job involves understanding how individual components fit together. Workers may be around heavy loads, industrial machinery, noise and equipment with stored energy, so trained crews use appropriate protection and safety procedures. Some jobs involve travel or shutdown work when a factory is not producing goods. If you enjoy building complex mechanical projects, this career applies similar problem-solving skills on a much larger scale. A successful installation can support an entire production line and the people who depend on it."
+    ],
+    "word_count": 220,
+    "vocabulary": [
+      "millwright",
+      "alignment",
+      "shaft"
+    ],
+    "ticker_text": "Moving a machine that weighs several tons is only half the challenge; getting its parts lined up is the other half.",
+    "source_leads": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/industrial-machinery-mechanics-and-maintenance-workers-and-millwrights.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 16 (2026-12-06)",
+      "alt": "Millwright using precision alignment equipment on industrial machinery.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp16-millwright.webp",
+      "thumbnail": "assets/thumbnails/exp16-millwright.webp",
+      "hero_dimensions": [
+        479,
+        267
+      ],
+      "thumbnail_dimensions": [
+        320,
+        178
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp16-septic-service",
+      "exp16-sewer-camera",
+      "exp16-industrial-sanitation"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 21,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Millwright",
+      "millwright",
+      "alignment",
+      "shaft"
+    ],
+    "ad_teaser": "Moving a machine that weighs several tons is only half the challenge; getting its parts lined up is the other half.",
+    "source_evidence": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/industrial-machinery-mechanics-and-maintenance-workers-and-millwrights.htm",
+        "supports": "Millwright installation, disassembly, alignment and apprenticeship training."
+      }
+    ],
+    "career_details": {
+      "occupation": "Millwright",
+      "training_pathway": "Apprenticeship with classroom instruction and supervised industrial work.",
+      "school_subjects": "Geometry, physics, drafting, mechanical technology",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/industrial-machinery-mechanics-and-maintenance-workers-and-millwrights.htm"
+    }
+  },
+  {
+    "id": "exp16-hvac",
+    "cycle": 5,
+    "batch": 16,
+    "intended_version": "1.0-expansion-16",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "The Job That Keeps Your Classroom Comfortable in Every Season",
+    "hook": "A technician helps the equipment that moves heat work when the weather changes.",
+    "paragraphs": [
+      "When a classroom gets too hot or a grocery store's refrigerator stops cooling, the problem may be handled by a heating, ventilation, air conditioning and refrigeration technician. This field is often shortened to HVAC or HVACR. Technicians install, inspect and repair systems that heat, cool or circulate air. Refrigeration equipment also helps preserve food and other temperature-sensitive products. A technician may investigate an unusual noise, check system performance or replace a failed component. The job requires understanding electrical controls and how heat moves through a system. A comfortable room is the result of many components working together, not simply a thermostat setting.",
+      "Many technicians begin with a technical school certificate or similar training and continue learning on the job. Apprenticeships are another route, and work involving regulated refrigerants may require certification. Math helps workers interpret temperature and pressure readings; physical science explains energy transfer. HVAC work may take place in hot attics, cold outdoor locations or crowded equipment rooms. Technicians can face electrical, chemical and mechanical hazards and must use trained safety procedures. Some workers respond to service calls outside normal business hours. Students who like diagnosing problems and seeing a measurable result may find the field interesting. A repaired system can make a school comfortable again or prevent a store from losing temperature-sensitive goods."
+    ],
+    "word_count": 215,
+    "vocabulary": [
+      "HVAC",
+      "refrigeration",
+      "heat transfer"
+    ],
+    "ticker_text": "A technician helps the equipment that moves heat work when the weather changes.",
+    "source_leads": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/heating-air-conditioning-and-refrigeration-mechanics-and-installers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 16 (2026-12-06)",
+      "alt": "HVAC technician inspecting an outdoor heating and cooling unit.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp16-hvac.webp",
+      "thumbnail": "assets/thumbnails/exp16-hvac.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp16-septic-service",
+      "exp16-sewer-camera",
+      "exp16-industrial-sanitation"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 21,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Heating, ventilation, air conditioning and refrigeration technician",
+      "HVAC",
+      "refrigeration",
+      "heat transfer"
+    ],
+    "ad_teaser": "A technician helps the equipment that moves heat work when the weather changes.",
+    "source_evidence": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/heating-air-conditioning-and-refrigeration-mechanics-and-installers.htm",
+        "supports": "HVACR duties, technical schooling, apprenticeship and certification requirements."
+      }
+    ],
+    "career_details": {
+      "occupation": "Heating, ventilation, air conditioning and refrigeration technician",
+      "training_pathway": "Technical certificate, apprenticeship or supervised training; refrigerant credentials where required.",
+      "school_subjects": "Physics, algebra, electrical technology",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/heating-air-conditioning-and-refrigeration-mechanics-and-installers.htm"
+    }
+  },
+  {
+    "id": "exp16-elevator-mechanic",
+    "cycle": 5,
+    "batch": 16,
+    "intended_version": "1.0-expansion-16",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Who Makes Sure an Elevator Stops at the Right Floor?",
+    "hook": "A machine carrying people between floors depends on specialists who understand both mechanics and electronics.",
+    "paragraphs": [
+      "When you press an elevator button, a control system tells the equipment where to go. Different elevator designs use different methods to move the car, and doors, sensors and other safety systems must work together. Elevator installers and repairers assemble new equipment, perform maintenance and investigate problems in existing installations. Their work can involve mechanical components, electronic controls and detailed records of completed service. If an elevator repeatedly stops unevenly or a door behaves unexpectedly, a qualified mechanic must investigate the cause rather than simply resetting the machine. Escalators and moving walkways are related equipment that some workers in the trade also maintain.",
+      "An apprenticeship is a common route into this occupation. Trainees learn with experienced workers and study related subjects, including electrical systems, mathematics and safety. Some jurisdictions require licensing. Working around shafts, heavy moving machinery and electrical equipment presents serious hazards, which is why elevators are serviced only by qualified workers. The job may require lifting, climbing and being available for urgent repairs. Someone who enjoys mechanical puzzles, electronics and careful testing may find it appealing. Think about the last time you used an elevator without worrying about what was happening behind the doors. A specialist's job is to help make that experience dependable for the many people who use it."
+    ],
+    "word_count": 213,
+    "vocabulary": [
+      "control system",
+      "sensor",
+      "apprenticeship"
+    ],
+    "ticker_text": "A machine carrying people between floors depends on specialists who understand both mechanics and electronics.",
+    "source_leads": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/elevator-installers-and-repairers.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 16 (2026-12-06)",
+      "alt": "Elevator mechanic inspecting machinery in a service area; conceptual rather than a safety diagram.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp16-elevator-mechanic.webp",
+      "thumbnail": "assets/thumbnails/exp16-elevator-mechanic.webp",
+      "hero_dimensions": [
+        478,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp16-septic-service",
+      "exp16-sewer-camera",
+      "exp16-industrial-sanitation"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 21,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Elevator and escalator installer and repairer",
+      "control system",
+      "sensor",
+      "apprenticeship"
+    ],
+    "ad_teaser": "A machine carrying people between floors depends on specialists who understand both mechanics and electronics.",
+    "source_evidence": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/elevator-installers-and-repairers.htm",
+        "supports": "Elevator and escalator installation and service, apprenticeship training and hazards."
+      }
+    ],
+    "career_details": {
+      "occupation": "Elevator and escalator installer and repairer",
+      "training_pathway": "Apprenticeship; jurisdiction-specific licensing and qualifications may apply.",
+      "school_subjects": "Physics, algebra, electronics, mechanical technology",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/construction-and-extraction/elevator-installers-and-repairers.htm"
+    }
+  },
+  {
+    "id": "exp16-wind-technician",
+    "cycle": 5,
+    "batch": 16,
+    "intended_version": "1.0-expansion-16",
+    "family": "Careers & Life Skills",
+    "category": "Careers & Life Skills",
+    "title": "Imagine Going to Work High Above the Ground",
+    "hook": "A wind turbine is a power plant on a tower, and trained technicians keep it operating.",
+    "paragraphs": [
+      "A wind farm can look peaceful from a distance, with enormous blades turning across the landscape. Inside each turbine is a collection of mechanical and electrical equipment that requires inspection and maintenance. Wind turbine service technicians monitor systems, investigate faults, check components and perform scheduled repairs. Much of the work occurs in the nacelle, the housing near the top of a turbine tower. Technicians may use computer systems to interpret information from sensors before deciding what needs further inspection. They also keep service records so that coworkers can understand what has been checked and what maintenance may be needed in the future.",
+      "Many wind technicians attend a technical training program after high school and receive additional supervised workplace training. Electricity, physics, math and mechanical technology are useful subjects. The occupation can involve climbing tall towers, working in confined spaces, outdoor weather and travel between turbines. Workers require specialized training and protective equipment for work at height, and conditions may limit when work can be performed. It is not a career for everyone, even if the view is spectacular. Wind energy depends not only on engineers who design turbines but also on skilled people who maintain them. In regions with wind farms, the job connects classroom science with the real equipment that produces electricity."
+    ],
+    "word_count": 213,
+    "vocabulary": [
+      "nacelle",
+      "turbine",
+      "sensor"
+    ],
+    "ticker_text": "A wind turbine is a power plant on a tower, and trained technicians keep it operating.",
+    "source_leads": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/wind-turbine-technicians.htm",
+        "status": "core_claims_source_screened_independent_review_pending"
+      }
+    ],
+    "review_holds": [
+      "Independent factual, reading-level and teacher editorial review pending; verify local training and credential requirements.",
+      "AI-generated conceptual scene, not a safety-training illustration; review PPE and equipment details before student publication."
+    ],
+    "reading_audience": "Grades 5-8",
+    "editorial_status": "teacher_review_pending",
+    "fact_check_status": "core_claims_source_screened_independent_review_pending",
+    "image": {
+      "status": "illustration_created_review_pending",
+      "credit": "AI-generated illustration, Curiosity Engine Expansion 16 (2026-12-06)",
+      "alt": "Harnessed wind technician inside a turbine nacelle with a wind farm visible beyond.",
+      "note": "Conceptual illustration; not documentary photography or safety instruction.",
+      "hero": "assets/heroes/exp16-wind-technician.webp",
+      "thumbnail": "assets/thumbnails/exp16-wind-technician.webp",
+      "hero_dimensions": [
+        479,
+        268
+      ],
+      "thumbnail_dimensions": [
+        320,
+        179
+      ],
+      "review_status": "teacher_accuracy_and_rights_review_pending"
+    },
+    "related_ids": [
+      "exp16-septic-service",
+      "exp16-sewer-camera",
+      "exp16-industrial-sanitation"
+    ],
+    "published_at": null,
+    "reviewed_at": null,
+    "drafted_at": "2026-12-06",
+    "release_round": 21,
+    "tags": [
+      "Careers & Life Skills",
+      "Career Explorer",
+      "Wind turbine service technician",
+      "nacelle",
+      "turbine",
+      "sensor"
+    ],
+    "ad_teaser": "A wind turbine is a power plant on a tower, and trained technicians keep it operating.",
+    "source_evidence": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/wind-turbine-technicians.htm",
+        "supports": "Turbine maintenance, postsecondary training, on-the-job instruction and work at heights."
+      }
+    ],
+    "career_details": {
+      "occupation": "Wind turbine service technician",
+      "training_pathway": "Postsecondary technical training plus supervised on-the-job training.",
+      "school_subjects": "Physics, electricity, math, mechanical technology",
+      "education_scope": "United States; verify local requirements",
+      "pay_status": "not yet verified for this exact role; no earnings estimate shown",
+      "source_url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/wind-turbine-technicians.htm"
+    }
+  }
+]
