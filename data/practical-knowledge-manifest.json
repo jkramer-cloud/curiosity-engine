@@ -1,0 +1,2268 @@
+{
+  "schema": 1,
+  "status": "editorial_review_build",
+  "article_count": 320,
+  "expected_existing_count": 360,
+  "expected_combined_count": 680,
+  "individual_art_uploaded": 0,
+  "artwork_groups": [
+    {
+      "folder": "assets/article-art/practical-001-080",
+      "count": 80
+    },
+    {
+      "folder": "assets/article-art/practical-081-160",
+      "count": 80
+    },
+    {
+      "folder": "assets/article-art/practical-161-240",
+      "count": 80
+    },
+    {
+      "folder": "assets/article-art/practical-241-320",
+      "count": 80
+    }
+  ],
+  "articles": [
+    {
+      "id": "pk-001-why-the-large-drink-seems-like-a-better-deal",
+      "sequence": 1,
+      "path": "assets/article-art/practical-001-080/pk-001-why-the-large-drink-seems-like-a-better-deal.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-002-why-prices-end-in-99-cents",
+      "sequence": 2,
+      "path": "assets/article-art/practical-001-080/pk-002-why-prices-end-in-99-cents.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-003-price-anchoring-why-the-first-price-matters",
+      "sequence": 3,
+      "path": "assets/article-art/practical-001-080/pk-003-price-anchoring-why-the-first-price-matters.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-004-why-expensive-products-can-seem-better",
+      "sequence": 4,
+      "path": "assets/article-art/practical-001-080/pk-004-why-expensive-products-can-seem-better.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-005-the-psychology-of-three-pricing-options",
+      "sequence": 5,
+      "path": "assets/article-art/practical-001-080/pk-005-the-psychology-of-three-pricing-options.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-006-why-retailers-use-suggested-retail-prices",
+      "sequence": 6,
+      "path": "assets/article-art/practical-001-080/pk-006-why-retailers-use-suggested-retail-prices.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-007-why-paying-10-feels-different-from-paying-9-99",
+      "sequence": 7,
+      "path": "assets/article-art/practical-001-080/pk-007-why-paying-10-feels-different-from-paying-9-99.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-008-the-psychology-of-free-shipping",
+      "sequence": 8,
+      "path": "assets/article-art/practical-001-080/pk-008-the-psychology-of-free-shipping.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-009-why-bundles-can-make-us-spend-more",
+      "sequence": 9,
+      "path": "assets/article-art/practical-001-080/pk-009-why-bundles-can-make-us-spend-more.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-010-when-discounts-create-a-false-sense-of-value",
+      "sequence": 10,
+      "path": "assets/article-art/practical-001-080/pk-010-when-discounts-create-a-false-sense-of-value.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-011-why-grocery-stores-put-essentials-in-the-back",
+      "sequence": 11,
+      "path": "assets/article-art/practical-001-080/pk-011-why-grocery-stores-put-essentials-in-the-back.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-012-why-products-at-eye-level-get-noticed",
+      "sequence": 12,
+      "path": "assets/article-art/practical-001-080/pk-012-why-products-at-eye-level-get-noticed.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-013-the-psychology-of-checkout-aisles",
+      "sequence": 13,
+      "path": "assets/article-art/practical-001-080/pk-013-the-psychology-of-checkout-aisles.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-014-why-shopping-carts-are-so-large",
+      "sequence": 14,
+      "path": "assets/article-art/practical-001-080/pk-014-why-shopping-carts-are-so-large.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-015-how-music-can-influence-shopping-behavior",
+      "sequence": 15,
+      "path": "assets/article-art/practical-001-080/pk-015-how-music-can-influence-shopping-behavior.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-016-how-stores-use-scents-to-influence-your-experience",
+      "sequence": 16,
+      "path": "assets/article-art/practical-001-080/pk-016-how-stores-use-scents-to-influence-your-experience.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-017-why-stores-rearrange-their-products",
+      "sequence": 17,
+      "path": "assets/article-art/practical-001-080/pk-017-why-stores-rearrange-their-products.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-018-why-bright-packaging-gets-your-attention",
+      "sequence": 18,
+      "path": "assets/article-art/practical-001-080/pk-018-why-bright-packaging-gets-your-attention.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-019-how-product-samples-encourage-purchases",
+      "sequence": 19,
+      "path": "assets/article-art/practical-001-080/pk-019-how-product-samples-encourage-purchases.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-020-why-shopping-while-hungry-changes-your-decisions",
+      "sequence": 20,
+      "path": "assets/article-art/practical-001-080/pk-020-why-shopping-while-hungry-changes-your-decisions.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-021-the-hidden-psychology-of-restaurant-menus",
+      "sequence": 21,
+      "path": "assets/article-art/practical-001-080/pk-021-the-hidden-psychology-of-restaurant-menus.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-022-why-restaurants-offer-combo-meals",
+      "sequence": 22,
+      "path": "assets/article-art/practical-001-080/pk-022-why-restaurants-offer-combo-meals.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-023-why-all-you-can-eat-buffets-can-be-profitable",
+      "sequence": 23,
+      "path": "assets/article-art/practical-001-080/pk-023-why-all-you-can-eat-buffets-can-be-profitable.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-024-how-food-descriptions-change-expectations",
+      "sequence": 24,
+      "path": "assets/article-art/practical-001-080/pk-024-how-food-descriptions-change-expectations.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-025-why-food-photographs-make-us-hungry",
+      "sequence": 25,
+      "path": "assets/article-art/practical-001-080/pk-025-why-food-photographs-make-us-hungry.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-026-why-restaurants-promote-their-signature-items",
+      "sequence": 26,
+      "path": "assets/article-art/practical-001-080/pk-026-why-restaurants-promote-their-signature-items.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-027-how-portion-sizes-influence-how-much-we-eat",
+      "sequence": 27,
+      "path": "assets/article-art/practical-001-080/pk-027-how-portion-sizes-influence-how-much-we-eat.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-028-why-restaurants-ask-about-add-ons",
+      "sequence": 28,
+      "path": "assets/article-art/practical-001-080/pk-028-why-restaurants-ask-about-add-ons.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-029-the-economics-of-fountain-drinks",
+      "sequence": 29,
+      "path": "assets/article-art/practical-001-080/pk-029-the-economics-of-fountain-drinks.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-030-how-restaurant-loyalty-programs-encourage-repeat-visits",
+      "sequence": 30,
+      "path": "assets/article-art/practical-001-080/pk-030-how-restaurant-loyalty-programs-encourage-repeat-visits.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-031-why-limited-time-offers-feel-urgent",
+      "sequence": 31,
+      "path": "assets/article-art/practical-001-080/pk-031-why-limited-time-offers-feel-urgent.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-032-only-two-left-understanding-scarcity-marketing",
+      "sequence": 32,
+      "path": "assets/article-art/practical-001-080/pk-032-only-two-left-understanding-scarcity-marketing.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-033-why-celebrity-endorsements-work",
+      "sequence": 33,
+      "path": "assets/article-art/practical-001-080/pk-033-why-celebrity-endorsements-work.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-034-how-brand-colors-influence-first-impressions",
+      "sequence": 34,
+      "path": "assets/article-art/practical-001-080/pk-034-how-brand-colors-influence-first-impressions.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-035-why-nostalgia-helps-sell-products",
+      "sequence": 35,
+      "path": "assets/article-art/practical-001-080/pk-035-why-nostalgia-helps-sell-products.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-036-how-companies-sell-a-lifestyle-instead-of-a-product",
+      "sequence": 36,
+      "path": "assets/article-art/practical-001-080/pk-036-how-companies-sell-a-lifestyle-instead-of-a-product.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-037-why-customer-testimonials-influence-us",
+      "sequence": 37,
+      "path": "assets/article-art/practical-001-080/pk-037-why-customer-testimonials-influence-us.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-038-how-packaging-changes-our-expectations",
+      "sequence": 38,
+      "path": "assets/article-art/practical-001-080/pk-038-how-packaging-changes-our-expectations.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-039-why-loyalty-points-feel-like-free-money",
+      "sequence": 39,
+      "path": "assets/article-art/practical-001-080/pk-039-why-loyalty-points-feel-like-free-money.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-040-recognizing-the-difference-between-a-want-and-a-manufactured-want",
+      "sequence": 40,
+      "path": "assets/article-art/practical-001-080/pk-040-recognizing-the-difference-between-a-want-and-a-manufactured-want.webp",
+      "fallback_hero": "assets/heroes/exp25-contactless-payment.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-contactless-payment.webp"
+    },
+    {
+      "id": "pk-041-unit-pricing-finding-the-actual-best-deal",
+      "sequence": 41,
+      "path": "assets/article-art/practical-001-080/pk-041-unit-pricing-finding-the-actual-best-deal.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-042-shrinkflation-paying-the-same-for-less",
+      "sequence": 42,
+      "path": "assets/article-art/practical-001-080/pk-042-shrinkflation-paying-the-same-for-less.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-043-when-buying-in-bulk-actually-saves-money",
+      "sequence": 43,
+      "path": "assets/article-art/practical-001-080/pk-043-when-buying-in-bulk-actually-saves-money.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-044-are-name-brands-really-better-than-store-brands",
+      "sequence": 44,
+      "path": "assets/article-art/practical-001-080/pk-044-are-name-brands-really-better-than-store-brands.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-045-did-you-save-money-or-just-spend-less",
+      "sequence": 45,
+      "path": "assets/article-art/practical-001-080/pk-045-did-you-save-money-or-just-spend-less.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-046-when-buy-one-get-one-free-isn-t-a-good-deal",
+      "sequence": 46,
+      "path": "assets/article-art/practical-001-080/pk-046-when-buy-one-get-one-free-isn-t-a-good-deal.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-047-why-cheap-products-sometimes-cost-more",
+      "sequence": 47,
+      "path": "assets/article-art/practical-001-080/pk-047-why-cheap-products-sometimes-cost-more.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-048-when-is-an-extended-warranty-worth-considering",
+      "sequence": 48,
+      "path": "assets/article-art/practical-001-080/pk-048-when-is-an-extended-warranty-worth-considering.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-049-understanding-price-matching",
+      "sequence": 49,
+      "path": "assets/article-art/practical-001-080/pk-049-understanding-price-matching.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-050-why-comparing-prices-before-shopping-matters",
+      "sequence": 50,
+      "path": "assets/article-art/practical-001-080/pk-050-why-comparing-prices-before-shopping-matters.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-051-why-compounding-frequency-changes-the-final-balance",
+      "sequence": 51,
+      "path": "assets/article-art/practical-001-080/pk-051-why-compounding-frequency-changes-the-final-balance.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-052-how-inflation-changes-your-purchasing-power",
+      "sequence": 52,
+      "path": "assets/article-art/practical-001-080/pk-052-how-inflation-changes-your-purchasing-power.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-053-the-difference-between-gross-pay-and-take-home-pay",
+      "sequence": 53,
+      "path": "assets/article-art/practical-001-080/pk-053-the-difference-between-gross-pay-and-take-home-pay.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-054-why-emergency-funds-matter",
+      "sequence": 54,
+      "path": "assets/article-art/practical-001-080/pk-054-why-emergency-funds-matter.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-055-how-credit-scores-work",
+      "sequence": 55,
+      "path": "assets/article-art/practical-001-080/pk-055-how-credit-scores-work.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-056-what-happens-when-you-only-make-minimum-payments",
+      "sequence": 56,
+      "path": "assets/article-art/practical-001-080/pk-056-what-happens-when-you-only-make-minimum-payments.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-057-understanding-simple-interest",
+      "sequence": 57,
+      "path": "assets/article-art/practical-001-080/pk-057-understanding-simple-interest.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-058-how-debit-cards-differ-from-credit-cards",
+      "sequence": 58,
+      "path": "assets/article-art/practical-001-080/pk-058-how-debit-cards-differ-from-credit-cards.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-059-what-a-bank-actually-does-with-your-money",
+      "sequence": 59,
+      "path": "assets/article-art/practical-001-080/pk-059-what-a-bank-actually-does-with-your-money.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-060-how-overdraft-fees-work",
+      "sequence": 60,
+      "path": "assets/article-art/practical-001-080/pk-060-how-overdraft-fees-work.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-061-why-a-cheap-car-can-become-expensive",
+      "sequence": 61,
+      "path": "assets/article-art/practical-001-080/pk-061-why-a-cheap-car-can-become-expensive.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-062-depreciation-why-things-lose-value",
+      "sequence": 62,
+      "path": "assets/article-art/practical-001-080/pk-062-depreciation-why-things-lose-value.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-063-the-difference-between-buying-and-leasing",
+      "sequence": 63,
+      "path": "assets/article-art/practical-001-080/pk-063-the-difference-between-buying-and-leasing.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-064-why-monthly-payments-don-t-tell-the-whole-story",
+      "sequence": 64,
+      "path": "assets/article-art/practical-001-080/pk-064-why-monthly-payments-don-t-tell-the-whole-story.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-065-understanding-insurance-deductibles",
+      "sequence": 65,
+      "path": "assets/article-art/practical-001-080/pk-065-understanding-insurance-deductibles.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-066-the-hidden-cost-of-owning-a-pet",
+      "sequence": 66,
+      "path": "assets/article-art/practical-001-080/pk-066-the-hidden-cost-of-owning-a-pet.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-067-how-maintenance-can-save-money",
+      "sequence": 67,
+      "path": "assets/article-art/practical-001-080/pk-067-how-maintenance-can-save-money.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-068-the-cost-of-replacing-versus-repairing-something",
+      "sequence": 68,
+      "path": "assets/article-art/practical-001-080/pk-068-the-cost-of-replacing-versus-repairing-something.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-069-why-energy-efficient-products-can-cost-less-over-time",
+      "sequence": 69,
+      "path": "assets/article-art/practical-001-080/pk-069-why-energy-efficient-products-can-cost-less-over-time.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-070-how-to-calculate-cost-per-use",
+      "sequence": 70,
+      "path": "assets/article-art/practical-001-080/pk-070-how-to-calculate-cost-per-use.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-071-why-your-budget-needs-a-cash-flow-calendar",
+      "sequence": 71,
+      "path": "assets/article-art/practical-001-080/pk-071-why-your-budget-needs-a-cash-flow-calendar.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-072-fixed-expenses-versus-variable-expenses",
+      "sequence": 72,
+      "path": "assets/article-art/practical-001-080/pk-072-fixed-expenses-versus-variable-expenses.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-073-how-small-purchases-add-up-over-time",
+      "sequence": 73,
+      "path": "assets/article-art/practical-001-080/pk-073-how-small-purchases-add-up-over-time.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-074-why-saving-automatically-can-be-helpful",
+      "sequence": 74,
+      "path": "assets/article-art/practical-001-080/pk-074-why-saving-automatically-can-be-helpful.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-075-understanding-sales-tax",
+      "sequence": 75,
+      "path": "assets/article-art/practical-001-080/pk-075-understanding-sales-tax.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-076-how-restaurant-tipping-works",
+      "sequence": 76,
+      "path": "assets/article-art/practical-001-080/pk-076-how-restaurant-tipping-works.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-077-how-gift-cards-can-lose-their-usefulness",
+      "sequence": 77,
+      "path": "assets/article-art/practical-001-080/pk-077-how-gift-cards-can-lose-their-usefulness.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-078-the-difference-between-needs-and-wants",
+      "sequence": 78,
+      "path": "assets/article-art/practical-001-080/pk-078-the-difference-between-needs-and-wants.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-079-how-buy-now-pay-later-services-work",
+      "sequence": 79,
+      "path": "assets/article-art/practical-001-080/pk-079-how-buy-now-pay-later-services-work.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-080-what-apr-actually-means",
+      "sequence": 80,
+      "path": "assets/article-art/practical-001-080/pk-080-what-apr-actually-means.webp",
+      "fallback_hero": "assets/heroes/budget.webp",
+      "fallback_thumbnail": "assets/thumbnails/budget.webp"
+    },
+    {
+      "id": "pk-081-the-sunk-cost-fallacy-knowing-when-to-stop",
+      "sequence": 81,
+      "path": "assets/article-art/practical-081-160/pk-081-the-sunk-cost-fallacy-knowing-when-to-stop.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-082-confirmation-bias-seeing-what-you-already-believe",
+      "sequence": 82,
+      "path": "assets/article-art/practical-081-160/pk-082-confirmation-bias-seeing-what-you-already-believe.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-083-the-halo-effect-when-one-good-quality-changes-everything",
+      "sequence": 83,
+      "path": "assets/article-art/practical-081-160/pk-083-the-halo-effect-when-one-good-quality-changes-everything.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-084-the-availability-heuristic-why-recent-events-feel-more-common",
+      "sequence": 84,
+      "path": "assets/article-art/practical-081-160/pk-084-the-availability-heuristic-why-recent-events-feel-more-common.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-085-survivorship-bias-learning-from-people-you-never-hear-about",
+      "sequence": 85,
+      "path": "assets/article-art/practical-081-160/pk-085-survivorship-bias-learning-from-people-you-never-hear-about.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-086-the-dunning-kruger-effect-confidence-versus-competence",
+      "sequence": 86,
+      "path": "assets/article-art/practical-081-160/pk-086-the-dunning-kruger-effect-confidence-versus-competence.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-087-hindsight-bias-why-everything-seems-obvious-afterward",
+      "sequence": 87,
+      "path": "assets/article-art/practical-081-160/pk-087-hindsight-bias-why-everything-seems-obvious-afterward.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-088-the-framing-effect-how-wording-changes-decisions",
+      "sequence": 88,
+      "path": "assets/article-art/practical-081-160/pk-088-the-framing-effect-how-wording-changes-decisions.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-089-the-endowment-effect-why-we-value-what-we-own",
+      "sequence": 89,
+      "path": "assets/article-art/practical-081-160/pk-089-the-endowment-effect-why-we-value-what-we-own.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-090-the-status-quo-bias-why-we-resist-change",
+      "sequence": 90,
+      "path": "assets/article-art/practical-081-160/pk-090-the-status-quo-bias-why-we-resist-change.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-091-how-habit-loops-work",
+      "sequence": 91,
+      "path": "assets/article-art/practical-081-160/pk-091-how-habit-loops-work.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-092-why-starting-is-often-the-hardest-part",
+      "sequence": 92,
+      "path": "assets/article-art/practical-081-160/pk-092-why-starting-is-often-the-hardest-part.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-093-how-small-improvements-can-build-over-time",
+      "sequence": 93,
+      "path": "assets/article-art/practical-081-160/pk-093-how-small-improvements-can-build-over-time.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-094-why-immediate-rewards-are-so-appealing",
+      "sequence": 94,
+      "path": "assets/article-art/practical-081-160/pk-094-why-immediate-rewards-are-so-appealing.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-095-how-your-environment-shapes-your-habits",
+      "sequence": 95,
+      "path": "assets/article-art/practical-081-160/pk-095-how-your-environment-shapes-your-habits.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-096-why-motivation-comes-and-goes",
+      "sequence": 96,
+      "path": "assets/article-art/practical-081-160/pk-096-why-motivation-comes-and-goes.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-097-the-difference-between-motivation-and-discipline",
+      "sequence": 97,
+      "path": "assets/article-art/practical-081-160/pk-097-the-difference-between-motivation-and-discipline.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-098-how-implementation-intentions-help-you-follow-through",
+      "sequence": 98,
+      "path": "assets/article-art/practical-081-160/pk-098-how-implementation-intentions-help-you-follow-through.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-099-why-progress-feels-more-rewarding-when-you-can-see-it",
+      "sequence": 99,
+      "path": "assets/article-art/practical-081-160/pk-099-why-progress-feels-more-rewarding-when-you-can-see-it.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-100-how-habit-stacking-can-help-build-routines",
+      "sequence": 100,
+      "path": "assets/article-art/practical-081-160/pk-100-how-habit-stacking-can-help-build-routines.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-101-why-people-follow-the-crowd",
+      "sequence": 101,
+      "path": "assets/article-art/practical-081-160/pk-101-why-people-follow-the-crowd.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-102-the-bystander-effect",
+      "sequence": 102,
+      "path": "assets/article-art/practical-081-160/pk-102-the-bystander-effect.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-103-why-we-overestimate-how-much-others-notice-us",
+      "sequence": 103,
+      "path": "assets/article-art/practical-081-160/pk-103-why-we-overestimate-how-much-others-notice-us.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-104-how-peer-pressure-influences-decisions",
+      "sequence": 104,
+      "path": "assets/article-art/practical-081-160/pk-104-how-peer-pressure-influences-decisions.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-105-why-groupthink-can-lead-to-poor-decisions",
+      "sequence": 105,
+      "path": "assets/article-art/practical-081-160/pk-105-why-groupthink-can-lead-to-poor-decisions.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-106-the-psychology-of-reciprocity",
+      "sequence": 106,
+      "path": "assets/article-art/practical-081-160/pk-106-the-psychology-of-reciprocity.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-107-why-first-impressions-can-be-difficult-to-change",
+      "sequence": 107,
+      "path": "assets/article-art/practical-081-160/pk-107-why-first-impressions-can-be-difficult-to-change.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-108-why-we-sometimes-agree-even-when-we-disagree",
+      "sequence": 108,
+      "path": "assets/article-art/practical-081-160/pk-108-why-we-sometimes-agree-even-when-we-disagree.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-109-how-social-comparison-affects-our-perceptions",
+      "sequence": 109,
+      "path": "assets/article-art/practical-081-160/pk-109-how-social-comparison-affects-our-perceptions.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-110-why-people-behave-differently-in-groups",
+      "sequence": 110,
+      "path": "assets/article-art/practical-081-160/pk-110-why-people-behave-differently-in-groups.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-111-what-decision-fatigue-means",
+      "sequence": 111,
+      "path": "assets/article-art/practical-081-160/pk-111-what-decision-fatigue-means.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-112-why-too-many-choices-can-feel-overwhelming",
+      "sequence": 112,
+      "path": "assets/article-art/practical-081-160/pk-112-why-too-many-choices-can-feel-overwhelming.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-113-how-fear-of-missing-out-influences-decisions",
+      "sequence": 113,
+      "path": "assets/article-art/practical-081-160/pk-113-how-fear-of-missing-out-influences-decisions.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-114-why-losses-can-feel-worse-than-equivalent-gains-feel-good",
+      "sequence": 114,
+      "path": "assets/article-art/practical-081-160/pk-114-why-losses-can-feel-worse-than-equivalent-gains-feel-good.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-115-how-emotions-influence-risk-taking",
+      "sequence": 115,
+      "path": "assets/article-art/practical-081-160/pk-115-how-emotions-influence-risk-taking.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-116-why-taking-a-break-can-improve-a-decision",
+      "sequence": 116,
+      "path": "assets/article-art/practical-081-160/pk-116-why-taking-a-break-can-improve-a-decision.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-117-understanding-the-planning-fallacy",
+      "sequence": 117,
+      "path": "assets/article-art/practical-081-160/pk-117-understanding-the-planning-fallacy.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-118-why-we-underestimate-our-future-needs",
+      "sequence": 118,
+      "path": "assets/article-art/practical-081-160/pk-118-why-we-underestimate-our-future-needs.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-119-how-reversible-decisions-reduce-risk",
+      "sequence": 119,
+      "path": "assets/article-art/practical-081-160/pk-119-how-reversible-decisions-reduce-risk.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-120-why-changing-your-mind-can-be-a-strength",
+      "sequence": 120,
+      "path": "assets/article-art/practical-081-160/pk-120-why-changing-your-mind-can-be-a-strength.webp",
+      "fallback_hero": "assets/heroes/exp24-visual-color.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp24-visual-color.webp"
+    },
+    {
+      "id": "pk-121-why-apps-use-infinite-scrolling",
+      "sequence": 121,
+      "path": "assets/article-art/practical-081-160/pk-121-why-apps-use-infinite-scrolling.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-122-how-autoplay-keeps-you-watching",
+      "sequence": 122,
+      "path": "assets/article-art/practical-081-160/pk-122-how-autoplay-keeps-you-watching.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-123-why-notifications-are-often-red",
+      "sequence": 123,
+      "path": "assets/article-art/practical-081-160/pk-123-why-notifications-are-often-red.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-124-how-recommendation-algorithms-learn-your-interests",
+      "sequence": 124,
+      "path": "assets/article-art/practical-081-160/pk-124-how-recommendation-algorithms-learn-your-interests.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-125-why-social-media-platforms-compete-for-your-attention",
+      "sequence": 125,
+      "path": "assets/article-art/practical-081-160/pk-125-why-social-media-platforms-compete-for-your-attention.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-126-how-streaks-encourage-daily-engagement",
+      "sequence": 126,
+      "path": "assets/article-art/practical-081-160/pk-126-how-streaks-encourage-daily-engagement.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-127-why-pull-to-refresh-can-feel-rewarding",
+      "sequence": 127,
+      "path": "assets/article-art/practical-081-160/pk-127-why-pull-to-refresh-can-feel-rewarding.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-128-understanding-filter-bubbles",
+      "sequence": 128,
+      "path": "assets/article-art/practical-081-160/pk-128-understanding-filter-bubbles.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-129-why-outrage-gets-attention-online",
+      "sequence": 129,
+      "path": "assets/article-art/practical-081-160/pk-129-why-outrage-gets-attention-online.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-130-how-default-settings-influence-your-choices",
+      "sequence": 130,
+      "path": "assets/article-art/practical-081-160/pk-130-how-default-settings-influence-your-choices.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-131-why-video-games-use-virtual-currency",
+      "sequence": 131,
+      "path": "assets/article-art/practical-081-160/pk-131-why-video-games-use-virtual-currency.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-132-how-battle-passes-encourage-regular-play",
+      "sequence": 132,
+      "path": "assets/article-art/practical-081-160/pk-132-how-battle-passes-encourage-regular-play.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-133-the-psychology-of-loot-boxes",
+      "sequence": 133,
+      "path": "assets/article-art/practical-081-160/pk-133-the-psychology-of-loot-boxes.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-134-why-games-offer-limited-time-skins",
+      "sequence": 134,
+      "path": "assets/article-art/practical-081-160/pk-134-why-games-offer-limited-time-skins.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-135-how-daily-login-rewards-build-habits",
+      "sequence": 135,
+      "path": "assets/article-art/practical-081-160/pk-135-how-daily-login-rewards-build-habits.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-136-why-some-games-sell-convenience",
+      "sequence": 136,
+      "path": "assets/article-art/practical-081-160/pk-136-why-some-games-sell-convenience.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-137-how-free-to-play-games-make-money",
+      "sequence": 137,
+      "path": "assets/article-art/practical-081-160/pk-137-how-free-to-play-games-make-money.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-138-the-difference-between-buying-and-licensing-a-digital-game",
+      "sequence": 138,
+      "path": "assets/article-art/practical-081-160/pk-138-the-difference-between-buying-and-licensing-a-digital-game.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-139-why-digital-currency-bundles-leave-unspent-balances",
+      "sequence": 139,
+      "path": "assets/article-art/practical-081-160/pk-139-why-digital-currency-bundles-leave-unspent-balances.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-140-understanding-the-real-cost-of-microtransactions",
+      "sequence": 140,
+      "path": "assets/article-art/practical-081-160/pk-140-understanding-the-real-cost-of-microtransactions.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-141-how-phishing-messages-create-urgency",
+      "sequence": 141,
+      "path": "assets/article-art/practical-081-160/pk-141-how-phishing-messages-create-urgency.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-142-recognizing-fake-online-storefronts",
+      "sequence": 142,
+      "path": "assets/article-art/practical-081-160/pk-142-recognizing-fake-online-storefronts.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-143-why-strong-passwords-matter",
+      "sequence": 143,
+      "path": "assets/article-art/practical-081-160/pk-143-why-strong-passwords-matter.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-144-how-multifactor-authentication-protects-accounts",
+      "sequence": 144,
+      "path": "assets/article-art/practical-081-160/pk-144-how-multifactor-authentication-protects-accounts.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-145-how-qr-code-scams-work",
+      "sequence": 145,
+      "path": "assets/article-art/practical-081-160/pk-145-how-qr-code-scams-work.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-146-why-public-wi-fi-requires-caution",
+      "sequence": 146,
+      "path": "assets/article-art/practical-081-160/pk-146-why-public-wi-fi-requires-caution.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-147-how-data-breaches-affect-everyday-people",
+      "sequence": 147,
+      "path": "assets/article-art/practical-081-160/pk-147-how-data-breaches-affect-everyday-people.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-148-what-happens-to-your-information-when-you-install-an-app",
+      "sequence": 148,
+      "path": "assets/article-art/practical-081-160/pk-148-what-happens-to-your-information-when-you-install-an-app.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-149-how-impersonation-scams-build-trust",
+      "sequence": 149,
+      "path": "assets/article-art/practical-081-160/pk-149-how-impersonation-scams-build-trust.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-150-recognizing-too-good-to-be-true-online-offers",
+      "sequence": 150,
+      "path": "assets/article-art/practical-081-160/pk-150-recognizing-too-good-to-be-true-online-offers.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-151-dark-patterns-when-websites-manipulate-your-choices",
+      "sequence": 151,
+      "path": "assets/article-art/practical-081-160/pk-151-dark-patterns-when-websites-manipulate-your-choices.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-152-why-some-subscriptions-are-difficult-to-cancel",
+      "sequence": 152,
+      "path": "assets/article-art/practical-081-160/pk-152-why-some-subscriptions-are-difficult-to-cancel.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-153-how-free-trials-become-paid-subscriptions",
+      "sequence": 153,
+      "path": "assets/article-art/practical-081-160/pk-153-how-free-trials-become-paid-subscriptions.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-154-how-to-recognize-suspicious-product-reviews",
+      "sequence": 154,
+      "path": "assets/article-art/practical-081-160/pk-154-how-to-recognize-suspicious-product-reviews.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-155-why-sponsored-search-results-appear-first",
+      "sequence": 155,
+      "path": "assets/article-art/practical-081-160/pk-155-why-sponsored-search-results-appear-first.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-156-how-influencer-affiliate-links-work",
+      "sequence": 156,
+      "path": "assets/article-art/practical-081-160/pk-156-how-influencer-affiliate-links-work.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-157-why-websites-ask-you-to-accept-cookies",
+      "sequence": 157,
+      "path": "assets/article-art/practical-081-160/pk-157-why-websites-ask-you-to-accept-cookies.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-158-how-online-advertising-follows-your-interests",
+      "sequence": 158,
+      "path": "assets/article-art/practical-081-160/pk-158-how-online-advertising-follows-your-interests.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-159-why-ai-generated-information-needs-verification",
+      "sequence": 159,
+      "path": "assets/article-art/practical-081-160/pk-159-why-ai-generated-information-needs-verification.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-160-understanding-the-difference-between-popularity-and-accuracy-online",
+      "sequence": 160,
+      "path": "assets/article-art/practical-081-160/pk-160-understanding-the-difference-between-popularity-and-accuracy-online.webp",
+      "fallback_hero": "assets/heroes/passkeys.webp",
+      "fallback_thumbnail": "assets/thumbnails/passkeys.webp"
+    },
+    {
+      "id": "pk-161-how-to-read-an-electricity-bill",
+      "sequence": 161,
+      "path": "assets/article-art/practical-161-240/pk-161-how-to-read-an-electricity-bill.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-162-how-to-read-a-water-bill",
+      "sequence": 162,
+      "path": "assets/article-art/practical-161-240/pk-162-how-to-read-a-water-bill.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-163-what-circuit-breakers-actually-do",
+      "sequence": 163,
+      "path": "assets/article-art/practical-161-240/pk-163-what-circuit-breakers-actually-do.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-164-why-changing-air-filters-matters",
+      "sequence": 164,
+      "path": "assets/article-art/practical-161-240/pk-164-why-changing-air-filters-matters.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-165-understanding-laundry-care-symbols",
+      "sequence": 165,
+      "path": "assets/article-art/practical-161-240/pk-165-understanding-laundry-care-symbols.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-166-the-difference-between-cleaning-and-disinfecting",
+      "sequence": 166,
+      "path": "assets/article-art/practical-161-240/pk-166-the-difference-between-cleaning-and-disinfecting.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-167-what-food-expiration-dates-actually-mean",
+      "sequence": 167,
+      "path": "assets/article-art/practical-161-240/pk-167-what-food-expiration-dates-actually-mean.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-168-why-refrigerators-have-different-temperature-zones",
+      "sequence": 168,
+      "path": "assets/article-art/practical-161-240/pk-168-why-refrigerators-have-different-temperature-zones.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-169-how-to-compare-household-cleaning-products",
+      "sequence": 169,
+      "path": "assets/article-art/practical-161-240/pk-169-how-to-compare-household-cleaning-products.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-170-why-knowing-where-your-water-shutoff-is-matters",
+      "sequence": 170,
+      "path": "assets/article-art/practical-161-240/pk-170-why-knowing-where-your-water-shutoff-is-matters.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-171-how-to-read-the-numbers-on-a-tire",
+      "sequence": 171,
+      "path": "assets/article-art/practical-161-240/pk-171-how-to-read-the-numbers-on-a-tire.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-172-why-tire-pressure-matters",
+      "sequence": 172,
+      "path": "assets/article-art/practical-161-240/pk-172-why-tire-pressure-matters.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-173-what-dashboard-warning-lights-tell-you",
+      "sequence": 173,
+      "path": "assets/article-art/practical-161-240/pk-173-what-dashboard-warning-lights-tell-you.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-174-why-engines-need-oil-changes",
+      "sequence": 174,
+      "path": "assets/article-art/practical-161-240/pk-174-why-engines-need-oil-changes.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-175-understanding-vehicle-maintenance-schedules",
+      "sequence": 175,
+      "path": "assets/article-art/practical-161-240/pk-175-understanding-vehicle-maintenance-schedules.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-176-how-fuel-economy-affects-transportation-costs",
+      "sequence": 176,
+      "path": "assets/article-art/practical-161-240/pk-176-how-fuel-economy-affects-transportation-costs.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-177-why-used-vehicles-need-prepurchase-inspections",
+      "sequence": 177,
+      "path": "assets/article-art/practical-161-240/pk-177-why-used-vehicles-need-prepurchase-inspections.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-178-understanding-vehicle-insurance-coverage",
+      "sequence": 178,
+      "path": "assets/article-art/practical-161-240/pk-178-understanding-vehicle-insurance-coverage.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-179-why-driving-habits-affect-fuel-consumption",
+      "sequence": 179,
+      "path": "assets/article-art/practical-161-240/pk-179-why-driving-habits-affect-fuel-consumption.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-180-how-to-prepare-a-basic-vehicle-emergency-kit",
+      "sequence": 180,
+      "path": "assets/article-art/practical-161-240/pk-180-how-to-prepare-a-basic-vehicle-emergency-kit.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-181-how-rental-agreements-work",
+      "sequence": 181,
+      "path": "assets/article-art/practical-161-240/pk-181-how-rental-agreements-work.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-182-understanding-security-deposits",
+      "sequence": 182,
+      "path": "assets/article-art/practical-161-240/pk-182-understanding-security-deposits.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-183-what-renters-insurance-covers",
+      "sequence": 183,
+      "path": "assets/article-art/practical-161-240/pk-183-what-renters-insurance-covers.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-184-how-to-compare-internet-service-plans",
+      "sequence": 184,
+      "path": "assets/article-art/practical-161-240/pk-184-how-to-compare-internet-service-plans.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-185-understanding-cell-phone-plans",
+      "sequence": 185,
+      "path": "assets/article-art/practical-161-240/pk-185-understanding-cell-phone-plans.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-186-how-to-read-a-contract-before-signing-it",
+      "sequence": 186,
+      "path": "assets/article-art/practical-161-240/pk-186-how-to-read-a-contract-before-signing-it.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-187-why-keeping-receipts-can-protect-you",
+      "sequence": 187,
+      "path": "assets/article-art/practical-161-240/pk-187-why-keeping-receipts-can-protect-you.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-188-what-to-look-for-when-choosing-a-place-to-live",
+      "sequence": 188,
+      "path": "assets/article-art/practical-161-240/pk-188-what-to-look-for-when-choosing-a-place-to-live.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-189-why-maintaining-important-documents-matters",
+      "sequence": 189,
+      "path": "assets/article-art/practical-161-240/pk-189-why-maintaining-important-documents-matters.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-190-understanding-credit-reports",
+      "sequence": 190,
+      "path": "assets/article-art/practical-161-240/pk-190-understanding-credit-reports.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-191-how-to-read-a-job-description",
+      "sequence": 191,
+      "path": "assets/article-art/practical-161-240/pk-191-how-to-read-a-job-description.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-192-what-employers-look-for-in-a-resume",
+      "sequence": 192,
+      "path": "assets/article-art/practical-161-240/pk-192-what-employers-look-for-in-a-resume.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-193-how-to-prepare-for-a-job-interview",
+      "sequence": 193,
+      "path": "assets/article-art/practical-161-240/pk-193-how-to-prepare-for-a-job-interview.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-194-understanding-hourly-pay-versus-salary",
+      "sequence": 194,
+      "path": "assets/article-art/practical-161-240/pk-194-understanding-hourly-pay-versus-salary.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-195-how-employee-benefits-affect-compensation",
+      "sequence": 195,
+      "path": "assets/article-art/practical-161-240/pk-195-how-employee-benefits-affect-compensation.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-196-why-professional-references-matter",
+      "sequence": 196,
+      "path": "assets/article-art/practical-161-240/pk-196-why-professional-references-matter.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-197-understanding-a-pay-stub",
+      "sequence": 197,
+      "path": "assets/article-art/practical-161-240/pk-197-understanding-a-pay-stub.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-198-how-to-write-a-professional-email",
+      "sequence": 198,
+      "path": "assets/article-art/practical-161-240/pk-198-how-to-write-a-professional-email.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-199-what-makes-a-job-offer-worth-comparing",
+      "sequence": 199,
+      "path": "assets/article-art/practical-161-240/pk-199-what-makes-a-job-offer-worth-comparing.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-200-how-to-recognize-a-suspicious-job-posting",
+      "sequence": 200,
+      "path": "assets/article-art/practical-161-240/pk-200-how-to-recognize-a-suspicious-job-posting.webp",
+      "fallback_hero": "assets/heroes/exp16-plumber.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp16-plumber.webp"
+    },
+    {
+      "id": "pk-201-listening-to-understand-instead-of-listening-to-respond",
+      "sequence": 201,
+      "path": "assets/article-art/practical-161-240/pk-201-listening-to-understand-instead-of-listening-to-respond.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-202-the-difference-between-hearing-and-active-listening",
+      "sequence": 202,
+      "path": "assets/article-art/practical-161-240/pk-202-the-difference-between-hearing-and-active-listening.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-203-how-open-ended-questions-improve-conversations",
+      "sequence": 203,
+      "path": "assets/article-art/practical-161-240/pk-203-how-open-ended-questions-improve-conversations.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-204-why-tone-of-voice-changes-a-message",
+      "sequence": 204,
+      "path": "assets/article-art/practical-161-240/pk-204-why-tone-of-voice-changes-a-message.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-205-how-body-language-can-be-misinterpreted",
+      "sequence": 205,
+      "path": "assets/article-art/practical-161-240/pk-205-how-body-language-can-be-misinterpreted.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-206-why-silence-isn-t-always-a-bad-thing",
+      "sequence": 206,
+      "path": "assets/article-art/practical-161-240/pk-206-why-silence-isn-t-always-a-bad-thing.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-207-how-to-explain-a-complicated-idea-simply",
+      "sequence": 207,
+      "path": "assets/article-art/practical-161-240/pk-207-how-to-explain-a-complicated-idea-simply.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-208-why-asking-for-clarification-is-useful",
+      "sequence": 208,
+      "path": "assets/article-art/practical-161-240/pk-208-why-asking-for-clarification-is-useful.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-209-how-to-communicate-without-making-assumptions",
+      "sequence": 209,
+      "path": "assets/article-art/practical-161-240/pk-209-how-to-communicate-without-making-assumptions.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-210-why-written-messages-are-easily-misunderstood",
+      "sequence": 210,
+      "path": "assets/article-art/practical-161-240/pk-210-why-written-messages-are-easily-misunderstood.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-211-how-to-disagree-without-being-disrespectful",
+      "sequence": 211,
+      "path": "assets/article-art/practical-161-240/pk-211-how-to-disagree-without-being-disrespectful.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-212-why-arguments-can-escalate-so-quickly",
+      "sequence": 212,
+      "path": "assets/article-art/practical-161-240/pk-212-why-arguments-can-escalate-so-quickly.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-213-how-i-statements-can-reduce-conflict",
+      "sequence": 213,
+      "path": "assets/article-art/practical-161-240/pk-213-how-i-statements-can-reduce-conflict.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-214-the-difference-between-assertiveness-and-aggression",
+      "sequence": 214,
+      "path": "assets/article-art/practical-161-240/pk-214-the-difference-between-assertiveness-and-aggression.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-215-how-to-give-constructive-feedback",
+      "sequence": 215,
+      "path": "assets/article-art/practical-161-240/pk-215-how-to-give-constructive-feedback.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-216-how-to-receive-feedback-without-becoming-defensive",
+      "sequence": 216,
+      "path": "assets/article-art/practical-161-240/pk-216-how-to-receive-feedback-without-becoming-defensive.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-217-what-makes-an-apology-meaningful",
+      "sequence": 217,
+      "path": "assets/article-art/practical-161-240/pk-217-what-makes-an-apology-meaningful.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-218-why-understanding-someone-isn-t-the-same-as-agreeing",
+      "sequence": 218,
+      "path": "assets/article-art/practical-161-240/pk-218-why-understanding-someone-isn-t-the-same-as-agreeing.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-219-how-to-establish-healthy-personal-boundaries",
+      "sequence": 219,
+      "path": "assets/article-art/practical-161-240/pk-219-how-to-establish-healthy-personal-boundaries.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-220-when-walking-away-from-an-argument-is-the-better-choice",
+      "sequence": 220,
+      "path": "assets/article-art/practical-161-240/pk-220-when-walking-away-from-an-argument-is-the-better-choice.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-221-how-negotiation-works-in-everyday-life",
+      "sequence": 221,
+      "path": "assets/article-art/practical-161-240/pk-221-how-negotiation-works-in-everyday-life.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-222-understanding-your-best-alternative-to-an-agreement",
+      "sequence": 222,
+      "path": "assets/article-art/practical-161-240/pk-222-understanding-your-best-alternative-to-an-agreement.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-223-why-good-negotiations-can-benefit-both-sides",
+      "sequence": 223,
+      "path": "assets/article-art/practical-161-240/pk-223-why-good-negotiations-can-benefit-both-sides.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-224-how-to-recognize-emotional-manipulation",
+      "sequence": 224,
+      "path": "assets/article-art/practical-161-240/pk-224-how-to-recognize-emotional-manipulation.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-225-the-difference-between-persuasion-and-coercion",
+      "sequence": 225,
+      "path": "assets/article-art/practical-161-240/pk-225-the-difference-between-persuasion-and-coercion.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-226-why-specific-requests-work-better-than-vague-ones",
+      "sequence": 226,
+      "path": "assets/article-art/practical-161-240/pk-226-why-specific-requests-work-better-than-vague-ones.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-227-how-asking-questions-can-strengthen-a-negotiation",
+      "sequence": 227,
+      "path": "assets/article-art/practical-161-240/pk-227-how-asking-questions-can-strengthen-a-negotiation.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-228-why-making-the-first-offer-can-matter",
+      "sequence": 228,
+      "path": "assets/article-art/practical-161-240/pk-228-why-making-the-first-offer-can-matter.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-229-how-to-say-no-without-overexplaining",
+      "sequence": 229,
+      "path": "assets/article-art/practical-161-240/pk-229-how-to-say-no-without-overexplaining.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-230-why-you-shouldn-t-feel-forced-to-decide-immediately",
+      "sequence": 230,
+      "path": "assets/article-art/practical-161-240/pk-230-why-you-shouldn-t-feel-forced-to-decide-immediately.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-231-why-good-leaders-don-t-need-to-be-the-loudest",
+      "sequence": 231,
+      "path": "assets/article-art/practical-161-240/pk-231-why-good-leaders-don-t-need-to-be-the-loudest.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-232-how-delegation-helps-teams-succeed",
+      "sequence": 232,
+      "path": "assets/article-art/practical-161-240/pk-232-how-delegation-helps-teams-succeed.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-233-why-clear-expectations-prevent-problems",
+      "sequence": 233,
+      "path": "assets/article-art/practical-161-240/pk-233-why-clear-expectations-prevent-problems.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-234-how-psychological-safety-improves-teamwork",
+      "sequence": 234,
+      "path": "assets/article-art/practical-161-240/pk-234-how-psychological-safety-improves-teamwork.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-235-why-taking-responsibility-builds-trust",
+      "sequence": 235,
+      "path": "assets/article-art/practical-161-240/pk-235-why-taking-responsibility-builds-trust.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-236-how-to-recognize-and-prevent-social-loafing",
+      "sequence": 236,
+      "path": "assets/article-art/practical-161-240/pk-236-how-to-recognize-and-prevent-social-loafing.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-237-why-different-perspectives-strengthen-teams",
+      "sequence": 237,
+      "path": "assets/article-art/practical-161-240/pk-237-why-different-perspectives-strengthen-teams.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-238-how-to-make-meetings-more-productive",
+      "sequence": 238,
+      "path": "assets/article-art/practical-161-240/pk-238-how-to-make-meetings-more-productive.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-239-the-difference-between-authority-and-leadership",
+      "sequence": 239,
+      "path": "assets/article-art/practical-161-240/pk-239-the-difference-between-authority-and-leadership.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-240-how-to-build-a-reputation-for-reliability",
+      "sequence": 240,
+      "path": "assets/article-art/practical-161-240/pk-240-how-to-build-a-reputation-for-reliability.webp",
+      "fallback_hero": "assets/heroes/image-rights.webp",
+      "fallback_thumbnail": "assets/thumbnails/image-rights.webp"
+    },
+    {
+      "id": "pk-241-supply-and-demand-explained-through-everyday-products",
+      "sequence": 241,
+      "path": "assets/article-art/practical-241-320/pk-241-supply-and-demand-explained-through-everyday-products.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-242-opportunity-cost-what-you-re-giving-up",
+      "sequence": 242,
+      "path": "assets/article-art/practical-241-320/pk-242-opportunity-cost-what-you-re-giving-up.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-243-understanding-the-law-of-diminishing-returns",
+      "sequence": 243,
+      "path": "assets/article-art/practical-241-320/pk-243-understanding-the-law-of-diminishing-returns.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-244-why-scarcity-influences-value",
+      "sequence": 244,
+      "path": "assets/article-art/practical-241-320/pk-244-why-scarcity-influences-value.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-245-what-makes-demand-elastic-or-inelastic",
+      "sequence": 245,
+      "path": "assets/article-art/practical-241-320/pk-245-what-makes-demand-elastic-or-inelastic.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-246-how-competition-influences-prices",
+      "sequence": 246,
+      "path": "assets/article-art/practical-241-320/pk-246-how-competition-influences-prices.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-247-why-monopolies-can-be-problematic",
+      "sequence": 247,
+      "path": "assets/article-art/practical-241-320/pk-247-why-monopolies-can-be-problematic.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-248-how-supply-chain-disruptions-affect-prices",
+      "sequence": 248,
+      "path": "assets/article-art/practical-241-320/pk-248-how-supply-chain-disruptions-affect-prices.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-249-why-exchange-rates-change",
+      "sequence": 249,
+      "path": "assets/article-art/practical-241-320/pk-249-why-exchange-rates-change.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-250-why-interest-rates-influence-the-economy",
+      "sequence": 250,
+      "path": "assets/article-art/practical-241-320/pk-250-why-interest-rates-influence-the-economy.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-251-revenue-versus-profit",
+      "sequence": 251,
+      "path": "assets/article-art/practical-241-320/pk-251-revenue-versus-profit.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-252-understanding-profit-margins",
+      "sequence": 252,
+      "path": "assets/article-art/practical-241-320/pk-252-understanding-profit-margins.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-253-why-businesses-sell-some-products-at-a-loss",
+      "sequence": 253,
+      "path": "assets/article-art/practical-241-320/pk-253-why-businesses-sell-some-products-at-a-loss.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-254-how-wholesale-and-retail-pricing-work",
+      "sequence": 254,
+      "path": "assets/article-art/practical-241-320/pk-254-how-wholesale-and-retail-pricing-work.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-255-understanding-break-even-points",
+      "sequence": 255,
+      "path": "assets/article-art/practical-241-320/pk-255-understanding-break-even-points.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-256-why-cash-flow-matters-even-when-a-business-is-profitable",
+      "sequence": 256,
+      "path": "assets/article-art/practical-241-320/pk-256-why-cash-flow-matters-even-when-a-business-is-profitable.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-257-fixed-costs-versus-variable-costs",
+      "sequence": 257,
+      "path": "assets/article-art/practical-241-320/pk-257-fixed-costs-versus-variable-costs.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-258-how-franchises-work",
+      "sequence": 258,
+      "path": "assets/article-art/practical-241-320/pk-258-how-franchises-work.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-259-why-subscription-businesses-value-repeat-customers",
+      "sequence": 259,
+      "path": "assets/article-art/practical-241-320/pk-259-why-subscription-businesses-value-repeat-customers.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-260-how-economies-of-scale-reduce-costs",
+      "sequence": 260,
+      "path": "assets/article-art/practical-241-320/pk-260-how-economies-of-scale-reduce-costs.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-261-how-dynamic-pricing-works",
+      "sequence": 261,
+      "path": "assets/article-art/practical-241-320/pk-261-how-dynamic-pricing-works.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-262-why-airline-tickets-change-prices",
+      "sequence": 262,
+      "path": "assets/article-art/practical-241-320/pk-262-why-airline-tickets-change-prices.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-263-why-hotels-charge-different-prices-on-different-days",
+      "sequence": 263,
+      "path": "assets/article-art/practical-241-320/pk-263-why-hotels-charge-different-prices-on-different-days.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-264-how-seasonal-clearance-sales-work",
+      "sequence": 264,
+      "path": "assets/article-art/practical-241-320/pk-264-how-seasonal-clearance-sales-work.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-265-why-some-products-are-sold-exclusively-at-certain-stores",
+      "sequence": 265,
+      "path": "assets/article-art/practical-241-320/pk-265-why-some-products-are-sold-exclusively-at-certain-stores.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-266-how-premium-and-budget-brands-can-share-a-manufacturer",
+      "sequence": 266,
+      "path": "assets/article-art/practical-241-320/pk-266-how-premium-and-budget-brands-can-share-a-manufacturer.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-267-why-some-products-become-collectible",
+      "sequence": 267,
+      "path": "assets/article-art/practical-241-320/pk-267-why-some-products-become-collectible.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-268-how-resellers-make-money",
+      "sequence": 268,
+      "path": "assets/article-art/practical-241-320/pk-268-how-resellers-make-money.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-269-why-some-businesses-charge-convenience-fees",
+      "sequence": 269,
+      "path": "assets/article-art/practical-241-320/pk-269-why-some-businesses-charge-convenience-fees.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-270-how-auctions-determine-prices",
+      "sequence": 270,
+      "path": "assets/article-art/practical-241-320/pk-270-how-auctions-determine-prices.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-271-how-businesses-identify-problems-worth-solving",
+      "sequence": 271,
+      "path": "assets/article-art/practical-241-320/pk-271-how-businesses-identify-problems-worth-solving.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-272-what-makes-a-product-a-minimum-viable-product",
+      "sequence": 272,
+      "path": "assets/article-art/practical-241-320/pk-272-what-makes-a-product-a-minimum-viable-product.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-273-why-companies-test-products-before-launching",
+      "sequence": 273,
+      "path": "assets/article-art/practical-241-320/pk-273-why-companies-test-products-before-launching.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-274-how-customer-feedback-improves-products",
+      "sequence": 274,
+      "path": "assets/article-art/practical-241-320/pk-274-how-customer-feedback-improves-products.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-275-why-some-good-products-still-fail",
+      "sequence": 275,
+      "path": "assets/article-art/practical-241-320/pk-275-why-some-good-products-still-fail.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-276-understanding-patents-copyrights-and-trademarks",
+      "sequence": 276,
+      "path": "assets/article-art/practical-241-320/pk-276-understanding-patents-copyrights-and-trademarks.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-277-how-crowdfunding-works",
+      "sequence": 277,
+      "path": "assets/article-art/practical-241-320/pk-277-how-crowdfunding-works.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-278-why-businesses-sometimes-outsource-work",
+      "sequence": 278,
+      "path": "assets/article-art/practical-241-320/pk-278-why-businesses-sometimes-outsource-work.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-279-what-creates-a-competitive-advantage",
+      "sequence": 279,
+      "path": "assets/article-art/practical-241-320/pk-279-what-creates-a-competitive-advantage.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-280-how-businesses-balance-risk-and-reward",
+      "sequence": 280,
+      "path": "assets/article-art/practical-241-320/pk-280-how-businesses-balance-risk-and-reward.webp",
+      "fallback_hero": "assets/heroes/exp25-compound-interest.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp25-compound-interest.webp"
+    },
+    {
+      "id": "pk-281-first-principles-thinking-starting-with-what-you-know",
+      "sequence": 281,
+      "path": "assets/article-art/practical-241-320/pk-281-first-principles-thinking-starting-with-what-you-know.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-282-second-order-thinking-what-happens-next",
+      "sequence": 282,
+      "path": "assets/article-art/practical-241-320/pk-282-second-order-thinking-what-happens-next.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-283-occam-s-razor-when-simpler-explanations-are-preferable",
+      "sequence": 283,
+      "path": "assets/article-art/practical-241-320/pk-283-occam-s-razor-when-simpler-explanations-are-preferable.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-284-hanlon-s-razor-considering-mistakes-before-malice",
+      "sequence": 284,
+      "path": "assets/article-art/practical-241-320/pk-284-hanlon-s-razor-considering-mistakes-before-malice.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-285-the-pareto-principle-understanding-the-80-20-rule",
+      "sequence": 285,
+      "path": "assets/article-art/practical-241-320/pk-285-the-pareto-principle-understanding-the-80-20-rule.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-286-inversion-solving-a-problem-backward",
+      "sequence": 286,
+      "path": "assets/article-art/practical-241-320/pk-286-inversion-solving-a-problem-backward.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-287-the-circle-of-competence-knowing-your-limits",
+      "sequence": 287,
+      "path": "assets/article-art/practical-241-320/pk-287-the-circle-of-competence-knowing-your-limits.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-288-thinking-in-systems-instead-of-isolated-events",
+      "sequence": 288,
+      "path": "assets/article-art/practical-241-320/pk-288-thinking-in-systems-instead-of-isolated-events.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-289-understanding-positive-and-negative-feedback-loops",
+      "sequence": 289,
+      "path": "assets/article-art/practical-241-320/pk-289-understanding-positive-and-negative-feedback-loops.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-290-the-bottleneck-principle-finding-what-slows-everything-down",
+      "sequence": 290,
+      "path": "assets/article-art/practical-241-320/pk-290-the-bottleneck-principle-finding-what-slows-everything-down.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-291-correlation-does-not-mean-causation",
+      "sequence": 291,
+      "path": "assets/article-art/practical-241-320/pk-291-correlation-does-not-mean-causation.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-292-how-statistics-can-be-misleading",
+      "sequence": 292,
+      "path": "assets/article-art/practical-241-320/pk-292-how-statistics-can-be-misleading.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-293-why-sample-size-matters",
+      "sequence": 293,
+      "path": "assets/article-art/practical-241-320/pk-293-why-sample-size-matters.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-294-why-a-rising-total-can-hide-a-slowdown",
+      "sequence": 294,
+      "path": "assets/article-art/practical-241-320/pk-294-why-a-rising-total-can-hide-a-slowdown.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-295-the-difference-between-anecdotes-and-evidence",
+      "sequence": 295,
+      "path": "assets/article-art/practical-241-320/pk-295-the-difference-between-anecdotes-and-evidence.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-296-cherry-picking-when-only-convenient-facts-are-shared",
+      "sequence": 296,
+      "path": "assets/article-art/practical-241-320/pk-296-cherry-picking-when-only-convenient-facts-are-shared.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-297-recognizing-false-dilemmas",
+      "sequence": 297,
+      "path": "assets/article-art/practical-241-320/pk-297-recognizing-false-dilemmas.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-298-understanding-the-straw-man-argument",
+      "sequence": 298,
+      "path": "assets/article-art/practical-241-320/pk-298-understanding-the-straw-man-argument.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-299-why-repetition-can-make-false-information-feel-true",
+      "sequence": 299,
+      "path": "assets/article-art/practical-241-320/pk-299-why-repetition-can-make-false-information-feel-true.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-300-how-to-evaluate-the-credibility-of-a-source",
+      "sequence": 300,
+      "path": "assets/article-art/practical-241-320/pk-300-how-to-evaluate-the-credibility-of-a-source.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-301-the-eisenhower-matrix-urgent-versus-important",
+      "sequence": 301,
+      "path": "assets/article-art/practical-241-320/pk-301-the-eisenhower-matrix-urgent-versus-important.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-302-how-time-blocking-helps-organize-your-day",
+      "sequence": 302,
+      "path": "assets/article-art/practical-241-320/pk-302-how-time-blocking-helps-organize-your-day.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-303-the-pomodoro-technique-and-focused-work",
+      "sequence": 303,
+      "path": "assets/article-art/practical-241-320/pk-303-the-pomodoro-technique-and-focused-work.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-304-why-multitasking-can-reduce-efficiency",
+      "sequence": 304,
+      "path": "assets/article-art/practical-241-320/pk-304-why-multitasking-can-reduce-efficiency.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-305-how-checklists-prevent-mistakes",
+      "sequence": 305,
+      "path": "assets/article-art/practical-241-320/pk-305-how-checklists-prevent-mistakes.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-306-why-breaking-large-projects-into-smaller-tasks-works",
+      "sequence": 306,
+      "path": "assets/article-art/practical-241-320/pk-306-why-breaking-large-projects-into-smaller-tasks-works.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-307-understanding-parkinson-s-law",
+      "sequence": 307,
+      "path": "assets/article-art/practical-241-320/pk-307-understanding-parkinson-s-law.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-308-how-task-batching-can-save-time",
+      "sequence": 308,
+      "path": "assets/article-art/practical-241-320/pk-308-how-task-batching-can-save-time.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-309-why-leaving-extra-time-in-a-schedule-matters",
+      "sequence": 309,
+      "path": "assets/article-art/practical-241-320/pk-309-why-leaving-extra-time-in-a-schedule-matters.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-310-how-a-personal-weekly-review-helps-you-stay-organized",
+      "sequence": 310,
+      "path": "assets/article-art/practical-241-320/pk-310-how-a-personal-weekly-review-helps-you-stay-organized.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-311-root-cause-analysis-looking-beyond-the-symptoms",
+      "sequence": 311,
+      "path": "assets/article-art/practical-241-320/pk-311-root-cause-analysis-looking-beyond-the-symptoms.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-312-how-the-five-whys-technique-works",
+      "sequence": 312,
+      "path": "assets/article-art/practical-241-320/pk-312-how-the-five-whys-technique-works.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-313-how-to-troubleshoot-a-problem-systematically",
+      "sequence": 313,
+      "path": "assets/article-art/practical-241-320/pk-313-how-to-troubleshoot-a-problem-systematically.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-314-why-testing-one-variable-at-a-time-matters",
+      "sequence": 314,
+      "path": "assets/article-art/practical-241-320/pk-314-why-testing-one-variable-at-a-time-matters.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-315-how-to-use-a-decision-matrix",
+      "sequence": 315,
+      "path": "assets/article-art/practical-241-320/pk-315-how-to-use-a-decision-matrix.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-316-expected-value-when-equal-averages-hide-different-risks",
+      "sequence": 316,
+      "path": "assets/article-art/practical-241-320/pk-316-expected-value-when-equal-averages-hide-different-risks.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-317-how-to-make-an-estimate-without-knowing-every-detail",
+      "sequence": 317,
+      "path": "assets/article-art/practical-241-320/pk-317-how-to-make-an-estimate-without-knowing-every-detail.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-318-why-redundancy-makes-systems-more-reliable",
+      "sequence": 318,
+      "path": "assets/article-art/practical-241-320/pk-318-why-redundancy-makes-systems-more-reliable.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-319-the-difference-between-temporary-fixes-and-permanent-solutions",
+      "sequence": 319,
+      "path": "assets/article-art/practical-241-320/pk-319-the-difference-between-temporary-fixes-and-permanent-solutions.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    },
+    {
+      "id": "pk-320-how-to-learn-from-a-mistake-without-repeating-it",
+      "sequence": 320,
+      "path": "assets/article-art/practical-241-320/pk-320-how-to-learn-from-a-mistake-without-repeating-it.webp",
+      "fallback_hero": "assets/heroes/exp21-misleading-graphs.webp",
+      "fallback_thumbnail": "assets/thumbnails/exp21-misleading-graphs.webp"
+    }
+  ]
+}
